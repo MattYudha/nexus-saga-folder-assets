@@ -1,0 +1,178 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "244",
+  "assetKey": "hero/244-normal",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 26
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/avanger_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/avanger_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/avanger_hand.msh",
+    "map/resource/mesh/avenger_cap.msh",
+    "map/resource/mesh/avenger_cloak.msh",
+    "map/resource/mesh/avenger_weapon.msh",
+    "map/resource/mesh/drop_avanger_upper.msh",
+    "map/resource/mesh/drop_avenger_cap.msh",
+    "map/resource/mesh/drop_avenger_cloak.msh",
+    "map/resource/mesh/drop_avenger_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "avenger_branch_01.ani",
+    "avenger_branch_02.ani",
+    "avenger_branch_03.ani",
+    "avenger_charge_att_01.ani",
+    "avenger_charge_att_02_loop.ani",
+    "avenger_charge_att_02_start.ani",
+    "avenger_dash_att_01.ani",
+    "avenger_dash_att_02.ani",
+    "avenger_dash_att_03.ani",
+    "avenger_dash_branch_01.ani",
+    "avenger_dash_branch_02.ani",
+    "avenger_dash_branch_03.ani",
+    "avenger_dash_charge_att_01.ani",
+    "avenger_dash_charge_att_02_start.ani",
+    "avenger_dash_run.ani",
+    "avenger_defence.ani",
+    "avenger_delay.ani",
+    "avenger_half_charge_action.ani",
+    "avenger_half_charge_loop.ani",
+    "avenger_half_charge_start.ani",
+    "avenger_jump_att_01.ani",
+    "avenger_jump_att_02.ani",
+    "avenger_jump_att_03.ani",
+    "avenger_jump_att_04.ani",
+    "avenger_jump_branch_01.ani",
+    "avenger_jump_branch_02.ani",
+    "avenger_jump_branch_03.ani",
+    "avenger_jump_branch_04.ani",
+    "avenger_jump_charge_att_01.ani",
+    "avenger_jump_charge_att_02_start.ani",
+    "avenger_jump_dash_att_01.ani",
+    "avenger_jump_dash_att_loop.ani"
+   ],
+   "nAnimRefs": 69
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 246,
+ "name": "Avanger",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "avanger_body",
+ "mesh": "avanger_body",
+ "controls": [
+  "J  244ES_fenrir_asd",
+  "K  244MS_SD"
+ ],
+ "gear": [
+  34400,
+  34401,
+  34402,
+  34403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "244-skill1",
+   "kind": "melee",
+   "startup": 4,
+   "active": 9,
+   "recovery": 5,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/fenrir_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "펜리르 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "244-skill4",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 16,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 600 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 35,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/avenger_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

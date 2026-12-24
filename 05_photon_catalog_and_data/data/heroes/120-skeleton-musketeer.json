@@ -1,0 +1,157 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "118",
+  "assetKey": "hero/118-skeleton-musketeer",
+  "roleReason": "weapon 'Magic Stick' contains 'stick'",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 5,
+   "skills": 4,
+   "attributes": 50
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/galaxy_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/galaxy_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_galaxy_cap.msh",
+    "map/resource/mesh/drop_galaxy_cloak.msh",
+    "map/resource/mesh/drop_galaxy_upper.msh",
+    "map/resource/mesh/drop_galaxy_weapon.msh",
+    "map/resource/mesh/galaxy_cap.msh",
+    "map/resource/mesh/galaxy_cloak.msh",
+    "map/resource/mesh/galaxy_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2014santa_as_action.ani",
+    "2014santa_as_delay.ani",
+    "2015_korean_asd_action.ani",
+    "2015_korean_asd_att.ani",
+    "2015_korean_asd_delay.ani",
+    "award_motion_bad_01.ani",
+    "blackspear_ad_action.ani",
+    "blackspear_ad_delay.ani",
+    "blackspear_ad_loop.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "catch_standstun_03.ani",
+    "catch_standstun_04.ani",
+    "galaxy_branch_01.ani",
+    "galaxy_branch_02.ani",
+    "galaxy_branch_03.ani",
+    "galaxy_charge_fire.ani",
+    "galaxy_charge_loop.ani",
+    "galaxy_charge_move.ani",
+    "galaxy_charge_start.ani",
+    "galaxy_dash_att_01.ani",
+    "galaxy_dash_att_02.ani",
+    "galaxy_dash_att_03.ani",
+    "galaxy_dash_att_04.ani",
+    "galaxy_dash_run.ani",
+    "galaxy_defence.ani",
+    "galaxy_delay.ani",
+    "galaxy_jump_att_01.ani",
+    "galaxy_jump_att_02.ani",
+    "galaxy_jump_charge_att.ani",
+    "galaxy_jump_dash_bk.ani",
+    "galaxy_jump_dash_fr.ani"
+   ],
+   "nAnimRefs": 62
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 120,
+ "name": "Skeleton Musketeer",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / ranged",
+ "portrait": "galaxy_body",
+ "mesh": "galaxy_body",
+ "controls": [
+  "J  118MS_SD",
+  "K  118ES_2014santa_as"
+ ],
+ "gear": [
+  21800,
+  21801,
+  21802,
+  21803
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "118-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 144,
+   "recovery": 144,
+   "cooldown": 20,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 2,
+   "launchUp": 19,
+   "hitStun": 60,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/galaxy_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "118-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/2014santa_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "118. 2014 산타",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

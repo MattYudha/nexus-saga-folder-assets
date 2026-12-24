@@ -1,0 +1,194 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "029",
+  "assetKey": "hero/029-death-knight",
+  "roleReason": "display_name contains 'knight'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 14,
+   "attributes": 75
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/deathknight_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/deathknight_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/deathknight_cloak.msh",
+    "map/resource/mesh/deathknight_hand.msh",
+    "map/resource/mesh/deathknight_helmet.msh",
+    "map/resource/mesh/deathknight_sword.msh",
+    "map/resource/mesh/drop_deathknight_cloak.msh",
+    "map/resource/mesh/drop_deathknight_helmet.msh",
+    "map/resource/mesh/drop_deathknight_sword.msh",
+    "map/resource/mesh/drop_deathknight_upper.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_04.ani",
+    "deathknight_ad_action.ani",
+    "deathknight_ad_delay.ani",
+    "deathknight_as_action.ani",
+    "deathknight_as_delay.ani",
+    "deathknight_asd_action.ani",
+    "deathknight_asd_delay.ani",
+    "deathknight_asd_stun_move.ani",
+    "deathknight_branch_01.ani",
+    "deathknight_branch_02.ani",
+    "deathknight_branch_03.ani",
+    "deathknight_charge_att_02.ani",
+    "deathknight_charge_attack_01.ani",
+    "deathknight_charge_loop.ani",
+    "deathknight_charge_loop_move.ani",
+    "deathknight_dash_att_02.ani",
+    "deathknight_dash_attack_01.ani",
+    "deathknight_delay.ani",
+    "deathknight_jump_attack_01.ani",
+    "deathknight_normal_attack_01.ani",
+    "deathknight_normal_attack_02.ani",
+    "deathknight_normal_attack_03.ani",
+    "deathknight_sd_delay.ani",
+    "deathknight_sd_end.ani",
+    "deathknight_sd_loop.ani",
+    "deathknight_sd_start.ani",
+    "deathknight_shop_delay.ani",
+    "earthmage_asd_action.ani",
+    "earthmage_asd_delay.ani",
+    "earthmage_asd_end.ani",
+    "elaim_as_action.ani"
+   ],
+   "nAnimRefs": 53
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 31,
+ "name": "Death Knight",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "deathknight_body",
+ "mesh": "deathknight_body",
+ "controls": [
+  "J  029MS_DeathSlash",
+  "K  029MS_powerup_DeathSlash"
+ ],
+ "gear": [
+  12900,
+  12901,
+  12902,
+  12903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 5.0,
+  "attackRange2": 7.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "029-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 3,
+   "recovery": 3,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 16,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "defence_face.dds 300 all"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/deathknight_sd_start.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "029-skill12",
+   "kind": "melee",
+   "startup": 18,
+   "active": 3,
+   "recovery": 3,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 80,
+   "knockback": 16,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "defence_face.dds 300 all"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/deathknight_sd_start.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

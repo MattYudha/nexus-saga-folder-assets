@@ -1,0 +1,244 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "153",
+  "assetKey": "hero/153-strider",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 58
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/strider_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/strider_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_strider_cap.msh",
+    "map/resource/mesh/drop_strider_cloak.msh",
+    "map/resource/mesh/drop_strider_upper.msh",
+    "map/resource/mesh/drop_strider_weapon.msh",
+    "map/resource/mesh/strider_cap.msh",
+    "map/resource/mesh/strider_cloak.msh",
+    "map/resource/mesh/strider_hand.msh",
+    "map/resource/mesh/strider_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "metal_ad_action.ani",
+    "metal_ad_delay.ani",
+    "public_change_pose.ani",
+    "public_wound_03_action.ani",
+    "public_wound_05_action.ani",
+    "public_wound_06_action.ani",
+    "savage_wounded_weak02.ani",
+    "strider_branch_01.ani",
+    "strider_branch_02.ani",
+    "strider_branch_03.ani",
+    "strider_charge_att_01.ani",
+    "strider_counter_att.ani",
+    "strider_dash_att_01.ani",
+    "strider_dash_att_02.ani",
+    "strider_dash_att_03.ani",
+    "strider_dash_branch_01.ani",
+    "strider_dash_branch_02.ani",
+    "strider_dash_branch_03.ani",
+    "strider_dash_charge_end.ani",
+    "strider_dash_charge_jump.ani",
+    "strider_dash_charge_jump_end.ani",
+    "strider_dash_charge_run.ani",
+    "strider_dash_charge_start.ani",
+    "strider_dash_run.ani",
+    "strider_defence.ani",
+    "strider_defence_crictical_wounded.ani",
+    "strider_defence_normal_wounded.ani",
+    "strider_delay.ani",
+    "strider_extend_att.ani"
+   ],
+   "nAnimRefs": 49
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 155,
+ "name": "Strider",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "strider_body01",
+ "mesh": "strider_body",
+ "controls": [
+  "J  153MS_SD",
+  "K  153MS_01_SD"
+ ],
+ "gear": [
+  25300,
+  25301,
+  25302,
+  25303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "153-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 48,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 9,
+     "type": "expression",
+     "param": "attack_face.dds 250 all"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/metal_ad_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "153-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 48,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 9,
+     "type": "expression",
+     "param": "attack_face.dds 250 all"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/metal_ad_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

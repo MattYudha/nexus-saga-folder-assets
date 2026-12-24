@@ -1,0 +1,279 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "023",
+  "assetKey": "hero/023-reaper",
+  "roleReason": "weapon 'Grim Reaper Scythe' contains 'scythe'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 10,
+   "attributes": 39
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/reaper_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/reaper_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_reaper_hat.msh",
+    "map/resource/mesh/drop_reaper_scroll.msh",
+    "map/resource/mesh/drop_reaper_scythe.msh",
+    "map/resource/mesh/drop_reaper_upper.msh",
+    "map/resource/mesh/reaper_hand.msh",
+    "map/resource/mesh/reaper_hat.msh",
+    "map/resource/mesh/reaper_scroll.msh",
+    "map/resource/mesh/reaper_scythe.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "forcer_asd_action.ani",
+    "forcer_asd_charge.ani",
+    "forcer_asd_charge_powerup02.ani",
+    "forcer_asd_delay.ani",
+    "forcer_asd_fire.ani",
+    "ninja_dash_run.ani",
+    "ninja_stun04_01.ani",
+    "public_change_pose.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_jump_end.ani",
+    "public_standstun_02.ani",
+    "reaper_ad_delay.ani",
+    "reaper_ad_end.ani",
+    "reaper_ad_start.ani",
+    "reaper_as_action.ani",
+    "reaper_as_delay.ani",
+    "reaper_asd_action.ani",
+    "reaper_asd_catch_floating.ani",
+    "reaper_asd_delay.ani",
+    "reaper_asd_floating.ani",
+    "reaper_asd_jump_action.ani",
+    "reaper_branch.ani",
+    "reaper_charge_attack_01.ani",
+    "reaper_dash_attack_01.ani",
+    "reaper_dash_attack_02.ani",
+    "reaper_defense.ani",
+    "reaper_defense_critical_wounded.ani",
+    "reaper_defense_normal_wounded.ani"
+   ],
+   "nAnimRefs": 61
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 25,
+ "name": "Reaper",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / close",
+ "portrait": "reaper_body",
+ "mesh": "reaper_body",
+ "controls": [
+  "J  Death_Assualt",
+  "K  Soul_Restraint"
+ ],
+ "gear": [
+  12300,
+  12301,
+  12302,
+  12303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 0.7999999999999998,
+  "attackRange2": 2.8,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "023-skill1",
+   "kind": "melee",
+   "startup": 27,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 2,
+   "launchUp": 20,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 440 all"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/023/sd_effect_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "reaper_attack_move.txt"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "reaper_sd.txt"
+    },
+    {
+     "tick": 25,
+     "type": "trail",
+     "param": "reaper_trail_01.dds add 100 100 weapon 200 "
+    },
+    {
+     "tick": 26,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": "1800"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 34,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 34,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/reaper_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "023-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 500 all"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "reaper_asd.txt"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/023/asd_effect_02.wav"
+    },
+    {
+     "tick": 9,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/reaper_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "007",
+  "assetKey": "hero/007-robin-hood",
+  "roleReason": "display_name contains 'robin'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 16,
+   "attributes": 69
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/walker_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/walker_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_walker_arrow_magazine.msh",
+    "map/resource/mesh/drop_walker_hat.msh",
+    "map/resource/mesh/drop_walker_longbow.msh",
+    "map/resource/mesh/drop_walker_upper.msh",
+    "map/resource/mesh/walker_arrow_magazine.msh",
+    "map/resource/mesh/walker_hat.msh",
+    "map/resource/mesh/walker_longbow.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "gladiator_defense_dash.ani",
+    "hunter_aim_center.ani",
+    "hunter_aim_down.ani",
+    "hunter_aim_up.ani",
+    "hunter_branch.ani",
+    "hunter_branch02.ani",
+    "hunter_cap_special_action.ani",
+    "hunter_cap_special_delay.ani",
+    "hunter_counter_att_01.ani",
+    "hunter_dash_rolling.ani",
+    "hunter_delay.ani",
+    "hunter_double_jump.ani",
+    "hunter_double_jump_bk.ani",
+    "hunter_double_jump_lt.ani",
+    "hunter_double_jump_rt.ani",
+    "hunter_fire_center.ani",
+    "hunter_fire_down.ani",
+    "hunter_fire_up.ani",
+    "hunter_jump_aim_center.ani",
+    "hunter_jump_aim_down.ani",
+    "hunter_jump_aim_up.ani",
+    "hunter_jump_fire_center.ani",
+    "hunter_jump_fire_down.ani",
+    "hunter_jump_fire_up.ani",
+    "hunter_move_back.ani",
+    "hunter_move_front.ani",
+    "hunter_move_left.ani",
+    "hunter_move_right.ani",
+    "hunter_normal_attack_01.ani",
+    "hunter_normal_attack_02.ani",
+    "hunter_normal_run.ani"
+   ],
+   "nAnimRefs": 58
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 9,
+ "name": "Robin Hood",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "walker_body",
+ "mesh": "walker_body",
+ "controls": [
+  "J  MultiShot",
+  "K  AirDumbling"
+ ],
+ "gear": [
+  10700,
+  10701,
+  10702,
+  10703
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 15.5,
+  "attackRange2": 17.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "007-skill1",
+   "kind": "projectile",
+   "startup": 1,
+   "active": 19,
+   "recovery": 20,
+   "cooldown": 26,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 12,
+   "launchUp": 5,
+   "hitStun": 28,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 600 all"
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "bow_fire.txt"
+    },
+    {
+     "tick": 2,
+     "type": "vfx",
+     "param": "7"
+    },
+    {
+     "tick": 2,
+     "type": "sfx",
+     "param": "mercenary/007/bow_shot_01.wav"
+    },
+    {
+     "tick": 2,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hunter_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "name/ani contains 'shot'"
+   }
+  },
+  "skill": {
+   "moveId": "007-skill2",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "217",
+  "assetKey": "hero/217-rocket-launcher",
+  "roleReason": "display_name contains 'launcher'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 8
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/rocketlauncher_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/rocketlauncher_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_rocketlauncher_cap.msh",
+    "map/resource/mesh/drop_rocketlauncher_cloak.msh",
+    "map/resource/mesh/drop_rocketlauncher_upper.msh",
+    "map/resource/mesh/drop_rocketlauncher_weapon.msh",
+    "map/resource/mesh/rocketlauncher_cap.msh",
+    "map/resource/mesh/rocketlauncher_cloak.msh",
+    "map/resource/mesh/rocketlauncher_hand.msh",
+    "map/resource/mesh/rocketlauncher_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_03.ani",
+    "desp_dash_branch_01.ani",
+    "desp_dash_branch_02.ani",
+    "forcer_ad_start.ani",
+    "gunner_defence_critical_wounded.ani",
+    "gunner_defence_normal_wounded.ani",
+    "knight_wounded_weak.ani",
+    "lightning_stun_01.ani",
+    "omen_ad_action.ani",
+    "omen_ad_delay.ani",
+    "omen_ad_fire.ani",
+    "public_change_pose.ani",
+    "public_wound_03_action.ani",
+    "public_wound_06_action.ani",
+    "rocketlauncher_charge_att_01.ani",
+    "rocketlauncher_charge_att_02.ani",
+    "rocketlauncher_charge_delay.ani",
+    "rocketlauncher_charge_loop.ani",
+    "rocketlauncher_dash_att_01.ani",
+    "rocketlauncher_dash_run.ani",
+    "rocketlauncher_defence.ani",
+    "rocketlauncher_delay.ani",
+    "rocketlauncher_jump_att.ani",
+    "rocketlauncher_jump_end.ani",
+    "rocketlauncher_jumpping.ani",
+    "rocketlauncher_nor_att_01.ani",
+    "rocketlauncher_nor_att_02.ani",
+    "rocketlauncher_nor_run.ani",
+    "rocketlauncher_reload.ani",
+    "rocketlauncher_reload_move.ani",
+    "rocketlauncher_sd_action.ani",
+    "rocketlauncher_sd_delay.ani"
+   ],
+   "nAnimRefs": 35
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 219,
+ "name": "Rocket Launcher",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "rocketlauncher_body",
+ "mesh": "rocketlauncher_body",
+ "controls": [
+  "J  217ES_omen_ad",
+  "K  217MS_SD"
+ ],
+ "gear": [
+  31700,
+  31701,
+  31702,
+  31703
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "217-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/omen_ad_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "오멘의 투구",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "217-skill2",
+   "kind": "melee",
+   "startup": 4,
+   "active": 8,
+   "recovery": 3,
+   "cooldown": 39,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": "rocketlauncher_sd_fire.txt"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "equip/311007/as_effect_01.wav"
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/031/031_robot_effect_03.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/rocketlauncher_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

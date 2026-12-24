@@ -1,0 +1,42 @@
+{
+  "_note": "Hero asli Nexus Saga. Angka move = nilai yang SUDAH berjalan di NxCombatSystem/NxProjectileSystem (balance TTK 2026-11-26). Tick 60 Hz; jarak dalam unit Quantum (meter).",
+  "heroId": 1,
+  "name": "PULSE-X",
+  "archetype": "Gunner",
+  "starter": true,
+  "price": "hero_std",
+  "rotationFree": false,
+  "releaseSeason": 1,
+  "tagline": "Zoner / Ranged",
+  "portrait": "hero_pulse",
+  "controls": ["J  Tembak", "K  Charged (tembus)", "Shift  Dash (kebal)", "L  Guard 180"],
+  "gear": [1010, 1011, 1012, 1013],
+  "ai": { "style": "zoner", "retreatRange2": 12, "advanceRange2": 52, "attackRange2": 0, "attackInterval": 40 },
+  "moves": {
+    "attack": {
+      "moveId": "pulse_tembak",
+      "kind": "projectile",
+      "startup": 0, "active": 0, "recovery": 0, "cooldown": 24,
+      "groundOnly": false, "allowedInCritical": true, "isSkill": false,
+      "damage": 12, "knockback": 2, "launchUp": 0, "hitStun": 5, "hitPause": 0, "range": 1.35,
+      "projectileSpeed": 15, "projectileLife": 44,
+      "events": [
+        { "tick": 0, "type": "vfx", "param": "pulse_muzzle" },
+        { "tick": 0, "type": "sfx", "param": "pulse_shot" }
+      ]
+    },
+    "skill": {
+      "moveId": "pulse_charged",
+      "kind": "projectile",
+      "startup": 0, "active": 0, "recovery": 0, "cooldown": 72,
+      "groundOnly": true, "allowedInCritical": true, "isSkill": true,
+      "damage": 24, "knockback": 2, "launchUp": 0, "hitStun": 5, "hitPause": 0, "range": 1.35,
+      "projectileSpeed": 20, "projectileLife": 54,
+      "events": [
+        { "tick": 0, "type": "vfx", "param": "pulse_muzzle_charged" },
+        { "tick": 0, "type": "sfx", "param": "pulse_charged" },
+        { "tick": 0, "type": "expression", "param": "focus" }
+      ]
+    }
+  }
+}

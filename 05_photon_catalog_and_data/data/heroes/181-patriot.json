@@ -1,0 +1,204 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "179",
+  "assetKey": "hero/179-patriot",
+  "roleReason": "weapon 'Patriot Launcher' contains 'launcher'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 36
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/patriot_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/patriot_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_patriot_cap.msh",
+    "map/resource/mesh/drop_patriot_cloak.msh",
+    "map/resource/mesh/drop_patriot_upper.msh",
+    "map/resource/mesh/drop_patriot_weapon.msh",
+    "map/resource/mesh/patriot_cap.msh",
+    "map/resource/mesh/patriot_cloak.msh",
+    "map/resource/mesh/patriot_hand.msh",
+    "map/resource/mesh/patriot_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "knight_wounded_weak.ani",
+    "patriot_ad_action.ani",
+    "patriot_ad_delay.ani",
+    "patriot_ad_loop.ani",
+    "patriot_as_action.ani",
+    "patriot_as_delay.ani",
+    "patriot_as_loop.ani",
+    "patriot_as_loop_hw.ani",
+    "patriot_as_move_bk.ani",
+    "patriot_as_move_fr.ani",
+    "patriot_as_move_lt.ani",
+    "patriot_as_move_rt.ani",
+    "patriot_asd_action.ani",
+    "patriot_asd_delay.ani",
+    "patriot_branch_01.ani",
+    "patriot_branch_02.ani",
+    "patriot_branch_03.ani",
+    "patriot_charge_att_01.ani",
+    "patriot_charge_att_01_hw.ani",
+    "patriot_charge_end.ani",
+    "patriot_charge_loop.ani",
+    "patriot_charge_loop_hw.ani",
+    "patriot_charge_move.ani",
+    "patriot_charge_move_hw.ani",
+    "patriot_dash_att_01.ani",
+    "patriot_dash_att_02.ani",
+    "patriot_dash_branch_01.ani",
+    "patriot_dash_branch_02.ani",
+    "patriot_dash_charge_att_01.ani"
+   ],
+   "nAnimRefs": 61
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 181,
+ "name": "Patriot",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "patriot_body",
+ "mesh": "patriot_body",
+ "controls": [
+  "J  179MS_SD",
+  "K  179MS_ASD"
+ ],
+ "gear": [
+  27900,
+  27901,
+  27902,
+  27903
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "179-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 16,
+   "knockback": 1,
+   "launchUp": 18,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/179/179_swing_02.wav"
+    },
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land2_31.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_hit_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "patriot_sd_ready.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/patriot_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "179-skill3",
+   "kind": "melee",
+   "startup": 7,
+   "active": 14,
+   "recovery": 6,
+   "cooldown": 14,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/179/179_swing_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "patriot_asd_ready.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/patriot_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

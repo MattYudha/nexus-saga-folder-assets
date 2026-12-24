@@ -1,0 +1,239 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "071",
+  "assetKey": "hero/071-iori",
+  "roleReason": "move_range 20 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 39
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/iori_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/iori_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/iori_cap.msh",
+    "map/resource/mesh/iori_cloak.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 4,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "fighter_normal_run.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "hook_wounded_weak.ani",
+    "infinity_ad_action.ani",
+    "infinity_ad_delay.ani",
+    "iori_ad_action.ani",
+    "iori_ad_delay.ani",
+    "iori_as_action.ani",
+    "iori_as_att_01.ani",
+    "iori_as_delay.ani",
+    "iori_asd_action.ani",
+    "iori_asd_att_01.ani",
+    "iori_asd_att_02.ani",
+    "iori_asd_att_03.ani",
+    "iori_asd_att_04.ani",
+    "iori_asd_att_05.ani",
+    "iori_asd_att_06.ani",
+    "iori_asd_att_07.ani",
+    "iori_asd_att_08.ani",
+    "iori_asd_delay.ani",
+    "iori_asd_stun_01.ani",
+    "iori_asd_stun_02.ani",
+    "iori_asd_wound.ani",
+    "iori_branch_01.ani",
+    "iori_branch_02.ani",
+    "iori_branch_03.ani",
+    "iori_branch_04.ani",
+    "iori_charge_att_01.ani",
+    "iori_cmd_att_01_1.ani",
+    "iori_cmd_att_01_2.ani"
+   ],
+   "nAnimRefs": 72
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 73,
+ "name": "Iori",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "iori_body",
+ "mesh": "iori_body",
+ "controls": [
+  "J  071MS_SD",
+  "K  071MS_ASD"
+ ],
+ "gear": [
+  17100,
+  17101,
+  17102,
+  17103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 0,
+  "attackRange2": 1.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "071-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 72,
+   "recovery": 0,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 6,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "iori_sd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "l_hand"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 1200 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 48,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 66,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 72,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/iori_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "071-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 12,
+   "recovery": 12,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 8,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 100 all"
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "special collision_iori_sd_head.cms"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "iori_dash_move.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/iori_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

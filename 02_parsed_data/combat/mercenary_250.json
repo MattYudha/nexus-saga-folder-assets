@@ -1,0 +1,5253 @@
+{
+ "mercenary": "250",
+ "display_name": "Normal",
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\250\\250_attack.ini",
+   "bytes": 31537,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 27,
+   "n_keys": 998,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\250\\250_skill.ini",
+   "bytes": 2827,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 80,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\250\\250_buff.ini",
+   "bytes": 6578,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 10,
+   "n_keys": 183,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "item": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\250\\250_item.ini",
+   "bytes": 14274,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 5,
+   "n_keys": 372,
+   "dup_keys": 1,
+   "n_disabled_keys": 4,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\250\\250_growth.ini",
+   "bytes": 1388,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 6,
+   "n_keys": 41,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 26,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "25001": {
+   "id": 25001,
+   "slot": "바터니스트 의상",
+   "identity": {
+    "type": 61,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 15.0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.2,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.75,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 4,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 600,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 450,
+    "ball_air_blow_power": 900
+   },
+   "range": {
+    "explosion_range": 180.0,
+    "trace_range": 1000.0
+   },
+   "timing": {
+    "live_time": 500,
+    "trace_duration": 1000,
+    "trace_speed": 1275.0,
+    "trace_rotate_speed": 500.0,
+    "move_speed": 1275.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 2,
+    "target_buff1": "250EB_botanist_asd_catch",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "250EB_botanist_asd_catch_air",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "250EB_botanist_asd_catch"
+   },
+   "assets": {
+    "explosion_effect": "botanist_asd_bullet_exp.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "weapon_effect": "botanist_asd_bullet.txt",
+    "wounded_sound": "equip/311023/ad_loop.wav",
+    "defensed_sound": "equip/311023/ad_loop.wav"
+   },
+   "raw": {
+    "type": 61,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.2,
+    "air_blow_power": 2.75,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 4,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_down_attack": 1,
+    "damage_rate": 15.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "gangsi_blocking_rate": 50,
+    "target_trace_pos_rate": 0.75,
+    "down_target_trace_pos_rate": 0.25,
+    "live_time": 500,
+    "move_speed": 1275.0,
+    "rotate_speed": 250,
+    "is_explosion_weapon": 1,
+    "explosion_range": 180.0,
+    "trace_duration": 1000,
+    "trace_range": 1000.0,
+    "trace_speed": 1275.0,
+    "trace_rotate_speed": 500.0,
+    "target_buff_cnt": 2,
+    "target_buff1": "250EB_botanist_asd_catch",
+    "target_buff2": "298EB_ASD_WoundRate",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "250EB_botanist_asd_catch_air",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "250EB_botanist_asd_catch",
+    "target_down_buff2": "298EB_ASD_WoundRate",
+    "weapon_effect": "botanist_asd_bullet.txt",
+    "explosion_effect": "botanist_asd_bullet_exp.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "boom_effect": "sp2_bomb_explosion.txt",
+    "fire_sound": "equip/311023/ad_loop.wav",
+    "wounded_sound": "equip/311023/ad_loop.wav",
+    "defensed_sound": "equip/311023/ad_loop.wav",
+    "ball_push_power": 600,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 450,
+    "ball_air_blow_power": 900,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25002": {
+   "id": 25002,
+   "slot": null,
+   "identity": {
+    "type": 29,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 2.5,
+    "disable_hit_count": 1
+   },
+   "force": {
+    "push_power": 0.0,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 90,
+    "npc_blocking_rate": 25,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 0
+   },
+   "hit": {
+    "attack_direction_type": 0
+   },
+   "target_buffs": {},
+   "assets": {
+    "no_item_drop": 1
+   },
+   "raw": {
+    "type": 29,
+    "element_type": 0,
+    "push_power_linear": 1,
+    "push_power": 0.0,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "attack_direction_type": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 0,
+    "no_item_drop": 1,
+    "disable_hit_count": 1,
+    "damage_rate": 2.5,
+    "blocking_rate": 90,
+    "npc_blocking_rate": 25
+   },
+   "raw_notes": {}
+  },
+  "25003": {
+   "id": 25003,
+   "slot": "250. 누아다; Normal",
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 7.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 3.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 94,
+    "npc_blocking_rate": 95,
+    "FC_blocking_rate": 70,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "165MB_Nor_Att_01"
+   },
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 3.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "damage_rate": 7.0,
+    "blocking_rate": 94,
+    "npc_blocking_rate": 95,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 70,
+    "target_buff_cnt": 1,
+    "target_buff1": "165MB_Nor_Att_01",
+    "extra_gauge_type": 21,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25004": {
+   "id": 25004,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 7.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 3.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 93,
+    "npc_blocking_rate": 95,
+    "FC_blocking_rate": 70,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 3.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "damage_rate": 7.0,
+    "blocking_rate": 93,
+    "npc_blocking_rate": 95,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 70,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25005": {
+   "id": 25005,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 7.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 3.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 92,
+    "npc_blocking_rate": 95,
+    "FC_blocking_rate": 70,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 3.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "damage_rate": 7.0,
+    "blocking_rate": 92,
+    "npc_blocking_rate": 95,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 70,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25006": {
+   "id": 25006,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 9.0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 1.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.25,
+    "blow_target": 5,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1200,
+    "ball_blow_power": 600,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 600
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 90,
+    "npc_blocking_rate": 95,
+    "FC_blocking_rate": 70,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.25,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.25,
+    "blow_target": 5,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 9.0,
+    "blocking_rate": 90,
+    "npc_blocking_rate": 95,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 70,
+    "explosion_effect": "deathknight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 1200,
+    "ball_blow_power": 600,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 600,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25007": {
+   "id": 25007,
+   "slot": "Dash",
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 8.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.0,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 250,
+    "ball_blow_power": 600,
+    "ball_air_push_power": 250,
+    "ball_air_blow_power": 600
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 93,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 115,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.25
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "165MB_Nor_Att_01"
+   },
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 2.0,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.25,
+    "damage_rate": 8.0,
+    "blocking_rate": 93,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 115,
+    "target_buff_cnt": 1,
+    "target_buff1": "165MB_Nor_Att_01",
+    "extra_gauge_type": 21,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 250,
+    "ball_blow_power": 600,
+    "ball_air_push_power": 250,
+    "ball_air_blow_power": 600,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25008": {
+   "id": 25008,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 8.0
+   },
+   "force": {
+    "push_power": 1.75,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 500,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 500,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 92,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 115,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.65
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.75,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.65,
+    "damage_rate": 8.0,
+    "blocking_rate": 92,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 115,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 500,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 500,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25009": {
+   "id": 25009,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 10.0
+   },
+   "force": {
+    "push_power": 0.25,
+    "push_power_linear": 1,
+    "blow_power": 3.25,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 3.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 300,
+    "ball_blow_power": 1500,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 1500
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 90,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 85,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.25,
+    "blow_power": 3.25,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 3.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 10.0,
+    "blocking_rate": 90,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 85,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 300,
+    "ball_blow_power": 1500,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 1500,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25010": {
+   "id": 25010,
+   "slot": "Jump",
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 4.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 1.0,
+    "air_push_power": 0.1,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.45,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 300,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 95,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.1,
+    "air_blow_power": 2.45,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 4.0,
+    "blocking_rate": 95,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 300,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25011": {
+   "id": 25011,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 4.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 1.0,
+    "air_push_power": 0.1,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.45,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 300,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 96,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.1,
+    "air_blow_power": 2.45,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "damage_rate": 4.0,
+    "blocking_rate": 96,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 300,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25012": {
+   "id": 25012,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 4.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 1.75,
+    "air_push_power": 0.1,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.45,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 300,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 95,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 1.75,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.1,
+    "air_blow_power": 2.45,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "damage_rate": 4.0,
+    "blocking_rate": 95,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 300,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25013": {
+   "id": 25013,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 1.75,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 300,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 95,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "western_exp03.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 1.75,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "damage_rate": 6.0,
+    "blocking_rate": 95,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "explosion_effect": "western_exp03.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 300,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25014": {
+   "id": 25014,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 8.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 2.25,
+    "air_push_power": 0.8,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 0.5,
+    "blow_target": 8,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 75,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 0,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 2.25,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.8,
+    "air_blow_power": 2.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 0.5,
+    "blow_target": 8,
+    "attack_direction_type": 0,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 8.0,
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 75,
+    "change_jumpping_limit_cnt": 2,
+    "change_jumpping": 1,
+    "change_jumpping_power_rate": 0.65,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25022": {
+   "id": 25022,
+   "slot": "Counter",
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 10.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 3.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.5,
+    "blow_target": 5,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1200,
+    "ball_blow_power": 600,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 600
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 90,
+    "npc_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_02.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 3.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.5,
+    "blow_target": 5,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 10.0,
+    "blocking_rate": 90,
+    "npc_blocking_rate": 100,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_02.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 1200,
+    "ball_blow_power": 600,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 600,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25015": {
+   "id": 25015,
+   "slot": "Charge",
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 12.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1200,
+    "ball_blow_power": 300,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 300
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 88,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.7,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.7,
+    "frozen_break": 1,
+    "damage_rate": 12.0,
+    "blocking_rate": 88,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 50,
+    "FC_blocking_rate": 85,
+    "extra_gauge_type": 21,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 1200,
+    "ball_blow_power": 300,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 300,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25016": {
+   "id": 25016,
+   "slot": null,
+   "identity": {
+    "type": 8,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 8.0,
+    "disable_hit_count": 1
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.0,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.25,
+    "blow_target": 0,
+    "gangsi_push_power": 125.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 125.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 125,
+    "ball_blow_power": 125,
+    "ball_air_push_power": 125,
+    "ball_air_blow_power": 125
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "FC_blocking_rate": 0,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "change_next_item_tpye": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "no_item_drop": 1
+   },
+   "raw": {
+    "type": 8,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.25,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_grappling_state": 12,
+    "change_next_item_tpye": 1,
+    "no_item_drop": 1,
+    "disable_hit_count": 1,
+    "enable_escape_catch": 0,
+    "enable_defense_sound": 1,
+    "enable_protect_col": 1,
+    "damage_rate": 8.0,
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "gangsi_blocking_rate": 0,
+    "FC_blocking_rate": 0,
+    "zone_collision_type": 3,
+    "zone_wound_type": 3,
+    "zone_live_time": 500,
+    "zone_offset": 15.0,
+    "zone_height_offset": 0.0,
+    "zone_range": 50.0,
+    "zone_width": 50.0,
+    "zone_up_height": 50.0,
+    "zone_under_height": 50.0,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 125,
+    "ball_blow_power": 125,
+    "ball_air_push_power": 125,
+    "ball_air_blow_power": 125,
+    "gangsi_push_power": 125.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 125.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {
+    "enable_escape_catch": "spec"
+   }
+  },
+  "25017": {
+   "id": 25017,
+   "slot": null,
+   "identity": {},
+   "damage": {},
+   "force": {},
+   "range": {},
+   "timing": {},
+   "guard": {},
+   "hit": {},
+   "target_buffs": {},
+   "assets": {},
+   "raw": {},
+   "raw_notes": {}
+  },
+  "25018": {
+   "id": 25018,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 10.0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 3.25,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 3.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 0.5,
+    "blow_target": 7,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 0,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 0,
+    "ball_air_blow_power": 1200
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 90,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 0,
+    "enable_down_attack": 0,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 2,
+    "target_buff1": "250MB_Charge_Cnt",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "250MB_Charge_Cnt",
+    "target_air_buff2": "000_Fast_Getup",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "250MB_Charge_Cnt"
+   },
+   "assets": {
+    "explosion_effect": "nuada_charge_att_exp.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 3.25,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 3.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 0.5,
+    "blow_target": 7,
+    "attack_direction_type": 0,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_wound_skill": 0,
+    "enable_escape_catch": 1,
+    "enable_down_attack": 0,
+    "frozen_break": 1,
+    "damage_rate": 10.0,
+    "blocking_rate": 90,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "target_buff_cnt": 2,
+    "target_buff1": "250MB_Charge_Cnt",
+    "target_buff2": "000_Fast_Getup",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "250MB_Charge_Cnt",
+    "target_down_buff2": "000_Fast_Getup",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "250MB_Charge_Cnt",
+    "target_air_buff2": "000_Fast_Getup",
+    "explosion_effect": "nuada_charge_att_exp.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 0,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 0,
+    "ball_air_blow_power": 1200,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25026": {
+   "id": 25026,
+   "slot": null,
+   "identity": {
+    "type": 29,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 0.0,
+    "disable_hit_count": 1
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.25,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 7
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 0
+   },
+   "target_buffs": {},
+   "assets": {
+    "no_item_drop": 1
+   },
+   "raw": {
+    "type": 29,
+    "element_type": 0,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.25,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 7,
+    "attack_direction_type": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1,
+    "no_item_drop": 1,
+    "disable_hit_count": 1,
+    "damage_rate": 0.0,
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0
+   },
+   "raw_notes": {}
+  },
+  "25019": {
+   "id": 25019,
+   "slot": null,
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 2.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 2.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10
+   },
+   "range": {
+    "move_range": 700.0,
+    "map_collisionbox_rate": 0.1
+   },
+   "timing": {
+    "move_speed": 1650.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "FC_blocking_rate": 50,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.75
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 2
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "250EB_Charge_dummy_01",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "250EB_Charge_dummy_01",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "250EB_Charge_dummy_01"
+   },
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "weapon_effect": "bee_fire.txt",
+    "wounded_sound": "mercenary/014/spear_hit_01.wav",
+    "defensed_sound": "mercenary/014/spear_def_01.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 2,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 2.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.75,
+    "enable_down_attack": 1,
+    "damage_rate": 2.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "gangsi_blocking_rate": 50,
+    "FC_blocking_rate": 50,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.1,
+    "move_speed": 1650.0,
+    "move_range": 700.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "250EB_Charge_dummy_01",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "250EB_Charge_dummy_01",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "250EB_Charge_dummy_01",
+    "weapon_effect": "bee_fire.txt",
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/014/spear_hit_01.wav",
+    "defensed_sound": "mercenary/014/spear_def_01.wav"
+   },
+   "raw_notes": {}
+  },
+  "25020": {
+   "id": 25020,
+   "slot": null,
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 1.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 2.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10
+   },
+   "range": {
+    "move_range": 700.0,
+    "map_collisionbox_rate": 0.1
+   },
+   "timing": {
+    "move_speed": 1650.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "FC_blocking_rate": 50,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.75
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 2
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "250EB_Charge_dummy_02",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "250EB_Charge_dummy_02",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "250EB_Charge_dummy_02"
+   },
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "weapon_effect": "bee_fire.txt",
+    "wounded_sound": "mercenary/014/spear_hit_01.wav",
+    "defensed_sound": "mercenary/014/spear_def_01.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 2,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 2.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.75,
+    "enable_down_attack": 1,
+    "damage_rate": 1.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "gangsi_blocking_rate": 50,
+    "FC_blocking_rate": 50,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.1,
+    "move_speed": 1650.0,
+    "move_range": 700.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "250EB_Charge_dummy_02",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "250EB_Charge_dummy_02",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "250EB_Charge_dummy_02",
+    "weapon_effect": "bee_fire.txt",
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/014/spear_hit_01.wav",
+    "defensed_sound": "mercenary/014/spear_def_01.wav"
+   },
+   "raw_notes": {}
+  },
+  "25021": {
+   "id": 25021,
+   "slot": null,
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 1.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 12
+   },
+   "range": {
+    "move_range": 700.0,
+    "map_collisionbox_rate": 0.1
+   },
+   "timing": {
+    "move_speed": 1650.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "FC_blocking_rate": 50,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.75
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 2
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "250EB_Charge_dummy_03",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "250EB_Charge_dummy_03",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "250EB_Charge_dummy_03"
+   },
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "weapon_effect": "bee_fire.txt",
+    "wounded_sound": "mercenary/014/spear_hit_01.wav",
+    "defensed_sound": "mercenary/014/spear_def_01.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 2,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 12,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.75,
+    "enable_down_attack": 1,
+    "damage_rate": 1.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "gangsi_blocking_rate": 50,
+    "FC_blocking_rate": 50,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.1,
+    "move_speed": 1650.0,
+    "move_range": 700.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "250EB_Charge_dummy_03",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "250EB_Charge_dummy_03",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "250EB_Charge_dummy_03",
+    "weapon_effect": "bee_fire.txt",
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/014/spear_hit_01.wav",
+    "defensed_sound": "mercenary/014/spear_def_01.wav"
+   },
+   "raw_notes": {}
+  },
+  "25023": {
+   "id": 25023,
+   "slot": null,
+   "identity": {
+    "type": 8,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 8.0,
+    "disable_hit_count": 1
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.0,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.25,
+    "blow_target": 0,
+    "gangsi_push_power": 125.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 125.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 125,
+    "ball_blow_power": 125,
+    "ball_air_push_power": 125,
+    "ball_air_blow_power": 125
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "FC_blocking_rate": 0,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "change_next_item_tpye": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "no_item_drop": 1
+   },
+   "raw": {
+    "type": 8,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.25,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_grappling_state": 12,
+    "change_next_item_tpye": 1,
+    "no_item_drop": 1,
+    "disable_hit_count": 1,
+    "enable_escape_catch": 0,
+    "enable_defense_sound": 1,
+    "enable_protect_col": 1,
+    "damage_rate": 8.0,
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "gangsi_blocking_rate": 0,
+    "FC_blocking_rate": 0,
+    "zone_collision_type": 3,
+    "zone_wound_type": 3,
+    "zone_live_time": 500,
+    "zone_offset": 15.0,
+    "zone_height_offset": 0.0,
+    "zone_range": 50.0,
+    "zone_width": 50.0,
+    "zone_up_height": 50.0,
+    "zone_under_height": 50.0,
+    "target_defense_buff_cnt": 1,
+    "target_defense_buff1": "250MB_Charge_Defenes_Att",
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "extra_gauge_type": 21,
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 125,
+    "ball_blow_power": 125,
+    "ball_air_push_power": 125,
+    "ball_air_blow_power": 125,
+    "gangsi_push_power": 125.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 125.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {
+    "enable_escape_catch": "spec"
+   }
+  },
+  "25025": {
+   "id": 25025,
+   "slot": null,
+   "identity": {
+    "type": 29,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 9.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 91,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 85,
+    "defense_break_type": 1,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 29,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 1,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 9.0,
+    "blocking_rate": 91,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 85,
+    "change_jumpping": 1,
+    "change_jumpping_power_rate": 0.8,
+    "explosion_effect": "deathknight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_darkwhite.txt",
+    "wounded_sound": "mercenary/015/glove_hit_01.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25024": {
+   "id": 25024,
+   "slot": "SD",
+   "identity": {
+    "type": 7,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 15.0,
+    "char_piercing": 1
+   },
+   "force": {
+    "push_power": 0.0,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 500,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 500
+   },
+   "range": {
+    "explosion_range": 100.0,
+    "map_collisionbox_rate": 0.65
+   },
+   "timing": {
+    "move_speed": 1675.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 70,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 3,
+    "team_attack_no_damage_enable": 0
+   },
+   "target_buffs": {
+    "target_buff_cnt": 2,
+    "target_buff1": "167EB_Nuada_AD_Slow",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "167EB_Nuada_AD_Slow",
+    "target_air_buff2": "001_Stun_3sec",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "167EB_Nuada_AD_Slow"
+   },
+   "assets": {
+    "explosion_effect": "",
+    "extra_explosion_effect": "",
+    "weapon_effect": "nuada_sd_claiomhsolais_01.txt",
+    "defensed_sound": "mercenary/004/fire_hit_02.wav"
+   },
+   "raw": {
+    "type": 7,
+    "element_type": 0,
+    "shake_camera": 3,
+    "push_power_linear": 1,
+    "push_power": 0.0,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "team_attack_no_damage_enable": 0,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "damage_rate": 15.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 70,
+    "char_piercing": 1,
+    "map_collisionbox_rate": 0.65,
+    "explosion_range": 100.0,
+    "start_height": 1000.0,
+    "move_speed": 1675.0,
+    "target_buff_cnt": 2,
+    "target_buff1": "167EB_Nuada_AD_Slow",
+    "target_buff2": "001_Stun_3sec",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "167EB_Nuada_AD_Slow",
+    "target_air_buff2": "001_Stun_3sec",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "167EB_Nuada_AD_Slow",
+    "target_down_buff2": "001_Stun_3sec",
+    "weapon_effect": "nuada_sd_claiomhsolais_01.txt",
+    "boom_effect": "nuada_sd_claiomhsolais_exp.txt",
+    "explosion_effect": "",
+    "extra_explosion_effect": "",
+    "explosion_sound": "mercenary/004/fire_hit_02.wav",
+    "defensed_sound": "mercenary/004/fire_hit_02.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 500,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 500,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "바터니스트 의상",
+   "name": "250ES_botanist_asd",
+   "desc_name": "Venom Lock",
+   "desc": "Creates vines to attack surrounding targets",
+   "type": 2,
+   "sub_type": 0,
+   "gauge": {
+    "need_gauge": 22.0
+   },
+   "motion": {
+    "ani": "botanist_asd_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 300,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "botanist_asd_delay.ani",
+    "pre_delay_effect": "skill_eff_green.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": 1,
+    "end_next_jump_amt": 750.0,
+    "end_next_land_rate": 0.1,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": 1,
+    "init_move_speed_jump_skill": 1,
+    "gravity_jump_rate": 0.5
+   },
+   "jump": {
+    "enabled": 1,
+    "max_height": 5000.0,
+    "dir_rot": null,
+    "ani": "botanist_asd_jump_action.ani",
+    "time_rate": 0.5,
+    "end_delay": 0,
+    "pre_delay_time": 300,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": 0
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": 1,
+    "owner": [
+     "250EB_botanist_asd",
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack207#s250_armor",
+    "emoticon": "Ex2SkillIconPack207#s250_armor",
+    "camera_event": null,
+    "screen_blind": {}
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "250ES_botanist_asd",
+    "desc_name": "Venom Lock",
+    "desc": "Creates vines to attack surrounding targets",
+    "type": 2,
+    "sub_type": 0,
+    "need_gauge": 22.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "skill_cancel_by_buff": 1,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_green.txt",
+    "pre_delay_animation": "botanist_asd_delay.ani",
+    "pre_delay_time": 300,
+    "skill_motion": "botanist_asd_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "no_change_fall_state": 0,
+    "init_jump_power": 1,
+    "init_move_speed_jump_skill": 1,
+    "skill_gravity_jump_rate": 0.5,
+    "enable_jumping_skill": 1,
+    "enable_jumping_skill_max_height": 5000.0,
+    "jump_pre_delay_protect": 1,
+    "jump_pre_delay_effect": "skill_eff_green.txt",
+    "jump_pre_delay_animation": "botanist_asd_jump_delay.ani",
+    "jump_pre_delay_time": 300,
+    "jump_skill_motion": "botanist_asd_jump_action.ani",
+    "jump_animation_time_rate": 0.5,
+    "jump_animation_end_delay": 0,
+    "skill_end_next_jump_amt": 750.0,
+    "skill_end_next_land_rate": 0.1,
+    "owner_buff_cnt": 1,
+    "owner_buff1": "250EB_botanist_asd",
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "enable_wound_skill": 1,
+    "icon": "Ex2SkillIconPack207#s250_armor",
+    "skill_emoticon": "Ex2SkillIconPack207#s250_armor"
+   },
+   "raw_notes": {
+    "no_change_fall_state": "jump"
+   }
+  },
+  "skill2": {
+   "section": "skill2",
+   "slot": "250. 누아다; SD",
+   "name": "250MS_SD",
+   "desc_name": "Cleave Solichou",
+   "desc": "A greatsword falls from the sky and attacks",
+   "type": 3,
+   "sub_type": 60,
+   "gauge": {
+    "need_gauge": 40.0
+   },
+   "motion": {
+    "ani": "nuada_sd_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": "nuada_sd_loop.ani",
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 300,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "nuada_sd_delay.ani",
+    "pre_delay_effect": "skill_eff_white.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": 1000.0,
+    "magic_view": null,
+    "magic_speed": 1500.0,
+    "magic_offset": 300.0,
+    "ready_circle": null,
+    "blud_guid": "nuada_sd_circle_drop.txt",
+    "red_guid": "nuada_sd_circle_drop.txt"
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "SkillIconPack107#s250_weapon",
+    "emoticon": "SkillIconPack107#s250_weapon",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "250MS_SD",
+    "desc_name": "Cleave Solichou",
+    "desc": "A greatsword falls from the sky and attacks",
+    "type": 3,
+    "sub_type": 60,
+    "need_gauge": 40.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_white.txt",
+    "pre_delay_animation": "nuada_sd_delay.ani",
+    "pre_delay_time": 300,
+    "loop_animation": "nuada_sd_loop.ani",
+    "skill_motion": "nuada_sd_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "skill_end_motion": "nuada_sd_end.ani",
+    "end_motion_rate": 1.0,
+    "max_attack_cnt": 1,
+    "normal_circle_attack_type": 25024,
+    "normal_circle_duration": 1000,
+    "normal_circle": "nuada_sd_circle.txt",
+    "normal_fix_circle": "none.txt",
+    "red_guid_circle": "nuada_sd_circle_drop.txt",
+    "blud_guid_circle": "nuada_sd_circle_drop.txt",
+    "magic_circle_offset": 300.0,
+    "magic_circle_range": 1000.0,
+    "magic_circle_radius": 375.0,
+    "magic_circle_move_speed": 1500.0,
+    "magic_circle_height_gap": 1000.0,
+    "switch_skill": 200,
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "icon": "SkillIconPack107#s250_weapon",
+    "skill_emoticon": "SkillIconPack107#s250_weapon"
+   },
+   "raw_notes": {
+    "normal_circle": "magic circle",
+    "red_guid_circle": "drop point"
+   }
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "바터니스트 의상",
+   "name": "250EB_botanist_asd",
+   "identity": {
+    "type": 99,
+    "good_bad_type": 2,
+    "operation_type": 2
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25001,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 99,
+    "name": "250EB_botanist_asd",
+    "operation_type": 2,
+    "gauge_per_tick": 0.3,
+    "tick_time": 100,
+    "FC_tic_time": 50,
+    "good_bad_type": 2,
+    "disable_down_state": 1,
+    "search_angle": 360,
+    "search_range": 375,
+    "target_wound_type": 3,
+    "fire_gap_time": 850,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25001,
+    "call_attribute1_time": 0,
+    "call_attribute1_angle": 1,
+    "call_attribute1_range": 100
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "250EB_botanist_asd_catch",
+   "identity": {
+    "type": 112,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 2750,
+    "duration_npc": 1000,
+    "duration_boss_npc": 875
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "033EB_corpse_ad_object",
+    "036EB_devil_object",
+    "043EB_BadGangsi_TagetEquip",
+    "051EB_powered_object",
+    "066EB_chemical_as_state",
+    "067EB_Fenrir_AD_object",
+    "067EB_metal_asd_object",
+    "097MB_Mummy_TagetEquip"
+   ],
+   "suicide_exc": [
+    "001_Ascension_State",
+    "003_GODBless_State",
+    "004_Stone_State",
+    "017EB_GODBless_State",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "003MB_AD_State_Powerup_No2",
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 19,
+    "suicide_exception_cnt": 11
+   },
+   "raw": {
+    "type": 112,
+    "name": "250EB_botanist_asd_catch",
+    "operation_type": 1,
+    "duration": 2750,
+    "duration_npc": 1000,
+    "duration_boss_npc": 875,
+    "good_bad_type": 1,
+    "hit_count": 3,
+    "enable_team_attack": 0,
+    "invisible_weapon": 1,
+    "creator_look": 1,
+    "cancel_by_escape_skill": 1,
+    "buff_effect": "botanist_asd_stun.txt",
+    "buff_end_effect": "botanist_asd_stun_end.txt",
+    "buff_end_buff": "250EB_botanist_asd_attack",
+    "hold_animation": "pharaoh_asd_stun.ani",
+    "loop_sound": "mercenary/029/asd_effect_02.wav",
+    "suicide_exception_cnt": 11,
+    "suicide_exception_buff1": "001_Ascension_State",
+    "suicide_exception_buff2": "003_GODBless_State",
+    "suicide_exception_buff3": "004_Stone_State",
+    "suicide_exception_buff4": "017EB_GODBless_State",
+    "suicide_exception_buff5": "034EB_kumiho_State",
+    "suicide_exception_buff6": "000_protect_State1",
+    "suicide_exception_buff7": "000_protect_State2",
+    "suicide_exception_buff8": "000_protect_State3",
+    "suicide_exception_buff9": "npc_protection_state",
+    "suicide_exception_buff10": "052EB_druid_protect",
+    "suicide_exception_buff11": "003MB_AD_State_Powerup_No2",
+    "killing_exception_cnt": 19,
+    "killing_buff1": "033EB_corpse_ad_object",
+    "killing_buff2": "036EB_devil_object",
+    "killing_buff3": "043EB_BadGangsi_TagetEquip",
+    "killing_buff4": "051EB_powered_object",
+    "killing_buff5": "066EB_chemical_as_state",
+    "killing_buff6": "067EB_Fenrir_AD_object",
+    "killing_buff7": "067EB_metal_asd_object",
+    "killing_buff8": "097MB_Mummy_TagetEquip",
+    "killing_buff9": "097MB_ASD_TagetEquip",
+    "killing_buff10": "070EB_giant_asd_object",
+    "killing_buff11": "073EB_thunderbird_asd_Object",
+    "killing_buff12": "074EB_zombie_targetcontrol",
+    "killing_buff13": "074EB_zombie_tagetequip",
+    "killing_buff14": "075EB_brucelee_as_Object",
+    "killing_buff15": "081EB_megabat_asd_Object",
+    "killing_buff16": "089EB_korean_ad_Object",
+    "killing_buff17": "094EB_idol_as_targetcontrol",
+    "killing_buff18": "094EB_idol_as_tagetequip",
+    "killing_buff19": "096EB_guardian_asd_Object"
+   }
+  },
+  "buff3": {
+   "slot": null,
+   "name": "250EB_botanist_asd_catch_air",
+   "identity": {
+    "type": 112,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 3000
+   },
+   "damage": {},
+   "force": {},
+   "move": {
+    "float_friction_amt": 250.0,
+    "float_gravity_amt": 0.0,
+    "float_jump_power": 0.0,
+    "float_blow_rate": 0.0
+   },
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "033EB_corpse_ad_object",
+    "036EB_devil_object",
+    "043EB_BadGangsi_TagetEquip",
+    "051EB_powered_object",
+    "066EB_chemical_as_state",
+    "067EB_Fenrir_AD_object",
+    "067EB_metal_asd_object",
+    "097MB_Mummy_TagetEquip"
+   ],
+   "suicide_exc": [
+    "001_Ascension_State",
+    "003_GODBless_State",
+    "004_Stone_State",
+    "017EB_GODBless_State",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "003MB_AD_State_Powerup_No2",
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "cancel_type": 2,
+    "killing_exception_cnt": 19,
+    "suicide_exception_cnt": 11
+   },
+   "raw": {
+    "type": 112,
+    "name": "250EB_botanist_asd_catch_air",
+    "operation_type": 1,
+    "duration": 3000,
+    "good_bad_type": 1,
+    "float_min_time": 3000,
+    "float_max_time": 3000,
+    "hit_count": 1,
+    "enable_team_attack": 0,
+    "cancel_type": 2,
+    "move_type": 0,
+    "land_type": 0,
+    "invisible_weapon": 1,
+    "creator_look": 1,
+    "cancel_by_escape_skill": 1,
+    "set_float_state": 1,
+    "float_action_stop": 0,
+    "float_jump_power": 0.0,
+    "float_gravity_amt": 0.0,
+    "float_friction_amt": 250.0,
+    "float_blow_rate": 0.0,
+    "float_speed_rate": 0.0,
+    "float_end_jump_power": 0.0,
+    "enable_end_jump_state": 0,
+    "buff_effect": "botanist_asd_stun.txt",
+    "buff_end_effect": "botanist_asd_stun_end.txt",
+    "buff_end_buff": "250EB_botanist_asd_attack",
+    "hold_air_animation": "deathknight_asd_stun_move.ani",
+    "loop_sound": "mercenary/029/asd_effect_02.wav",
+    "suicide_exception_cnt": 11,
+    "suicide_exception_buff1": "001_Ascension_State",
+    "suicide_exception_buff2": "003_GODBless_State",
+    "suicide_exception_buff3": "004_Stone_State",
+    "suicide_exception_buff4": "017EB_GODBless_State",
+    "suicide_exception_buff5": "034EB_kumiho_State",
+    "suicide_exception_buff6": "000_protect_State1",
+    "suicide_exception_buff7": "000_protect_State2",
+    "suicide_exception_buff8": "000_protect_State3",
+    "suicide_exception_buff9": "npc_protection_state",
+    "suicide_exception_buff10": "052EB_druid_protect",
+    "suicide_exception_buff11": "003MB_AD_State_Powerup_No2",
+    "killing_exception_cnt": 19,
+    "killing_buff1": "033EB_corpse_ad_object",
+    "killing_buff2": "036EB_devil_object",
+    "killing_buff3": "043EB_BadGangsi_TagetEquip",
+    "killing_buff4": "051EB_powered_object",
+    "killing_buff5": "066EB_chemical_as_state",
+    "killing_buff6": "067EB_Fenrir_AD_object",
+    "killing_buff7": "067EB_metal_asd_object",
+    "killing_buff8": "097MB_Mummy_TagetEquip",
+    "killing_buff9": "097MB_ASD_TagetEquip",
+    "killing_buff10": "070EB_giant_asd_object",
+    "killing_buff11": "073EB_thunderbird_asd_Object",
+    "killing_buff12": "074EB_zombie_targetcontrol",
+    "killing_buff13": "074EB_zombie_tagetequip",
+    "killing_buff14": "075EB_brucelee_as_Object",
+    "killing_buff15": "081EB_megabat_asd_Object",
+    "killing_buff16": "089EB_korean_ad_Object",
+    "killing_buff17": "094EB_idol_as_targetcontrol",
+    "killing_buff18": "094EB_idol_as_tagetequip",
+    "killing_buff19": "096EB_guardian_asd_Object"
+   }
+  },
+  "buff4": {
+   "slot": null,
+   "name": "250EB_botanist_asd_attack",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 50
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25002,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "250EB_botanist_asd_attack",
+    "operation_type": 1,
+    "duration": 50,
+    "good_bad_type": 1,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25002,
+    "call_attribute1_time": 0
+   }
+  },
+  "buff5": {
+   "slot": null,
+   "name": "298EB_ASD_WoundRate",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 0,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 2750
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "298EB_ASD_WoundRate",
+    "operation_type": 1,
+    "duration": 2750,
+    "good_bad_type": 0,
+    "wounded_cnt": 0,
+    "wounded_rate": 0.3
+   }
+  },
+  "buff6": {
+   "slot": "250. 누아다; Charge",
+   "name": "250MB_Charge_Speed",
+   "identity": {
+    "type": 2,
+    "good_bad_type": 0,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 0
+   },
+   "damage": {},
+   "force": {},
+   "move": {
+    "speed_add_value": 0
+   },
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 2,
+    "name": "250MB_Charge_Speed",
+    "operation_type": 1,
+    "duration": 0,
+    "good_bad_type": 0,
+    "call_area_weapon_name": "250MA_Nuada_Charge",
+    "call_area_weapon_time": 1,
+    "speed_add_value": 0
+   }
+  },
+  "buff7": {
+   "slot": null,
+   "name": "250MB_Charge_Defenes_Att",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 50
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25025,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "250MB_Charge_Defenes_Att",
+    "operation_type": 1,
+    "duration": 50,
+    "good_bad_type": 1,
+    "disable_down_state": 1,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25025,
+    "call_attribute1_time": 0
+   }
+  },
+  "buff8": {
+   "slot": null,
+   "name": "250MB_Charge_Cnt",
+   "identity": {
+    "type": 57,
+    "good_bad_type": 0,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 10000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    "250MB_Charge_Cnt_Att"
+   ],
+   "misc": {
+    "immune_cnt": 1
+   },
+   "raw": {
+    "type": 57,
+    "name": "250MB_Charge_Cnt",
+    "operation_type": 1,
+    "duration": 10000,
+    "good_bad_type": 0,
+    "get_up_state_force_end": 1,
+    "duration_init": 1,
+    "immune_cnt": 1,
+    "immune_buff": "250MB_Charge_Cnt_Att"
+   }
+  },
+  "buff9": {
+   "slot": null,
+   "name": "250MB_Charge_Cnt_Att",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 50
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25026,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "250MB_Charge_Cnt_Att",
+    "operation_type": 1,
+    "duration": 50,
+    "good_bad_type": 1,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25026,
+    "call_attribute1_time": 0,
+    "call_attribute1_wound_ani": "guanyu_wounded_weak.ani",
+    "call_attribute1_wound_duration": 405
+   }
+  }
+ },
+ "items": {
+  "item1": {
+   "slot": "250.누아다; Weapon",
+   "name": "Nuada Weapon",
+   "item_type": "WEAPON",
+   "sub_type": "NUADA",
+   "armor_class": 5.0,
+   "speed_class": -5.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_nuada_weapon.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     "nuada_weapon",
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": "collision_boxer_weapon.cms",
+    "collision_mesh_scale": 1.0
+   },
+   "camera": {
+    "item_cam": {
+     "item_cam_height": 540.0,
+     "item_cam_distance": 1200.0,
+     "item_cam_fov": 35.0,
+     "item_cam_zoom_time": 500
+    },
+    "run_cam": {
+     "run_cam_height": 540.0,
+     "run_cam_distance": 1200.0,
+     "run_cam_fov": 35.0
+    }
+   },
+   "raw": {
+    "name": "Nuada Weapon",
+    "code": 250,
+    "set_item_code": 700250,
+    "growth_info_num1": 2501,
+    "item_large_icon0": "ItemIconPack108#n250_weapon",
+    "grade_type": 3,
+    "item_type": "WEAPON",
+    "sub_type": "NUADA",
+    "armor_class": 5.0,
+    "speed_class": -5.0,
+    "priority_defense": 30.0,
+    "priority_dash": 30.0,
+    "priority_jump": 30.0,
+    "priority_getup": 30.0,
+    "priority_wounded": 30.0,
+    "priority_delay": 30.0,
+    "priority_run": 30.0,
+    "priority_attack": 30.0,
+    "priority_extend_attack": 30.0,
+    "delay_camera_buff": "000_Delay_Sight",
+    "item_cam_height": 540.0,
+    "item_cam_distance": 1200.0,
+    "item_cam_fov": 35.0,
+    "item_cam_zoom_time": 500,
+    "run_cam_height": 540.0,
+    "run_cam_distance": 1200.0,
+    "run_cam_fov": 35.0,
+    "run_cam_zoom_time": 500,
+    "charging_cam_height": 540.0,
+    "charging_cam_distance": 1200.0,
+    "charging_cam_fov": 35.0,
+    "charging_cam_zoom_distance": 500,
+    "field_mesh0": "staticmodel/drop_nuada_weapon.txt",
+    "equip_mesh0": "nuada_weapon",
+    "collision_mesh": "collision_boxer_weapon.cms",
+    "collision_mesh_scale": 1.0,
+    "delay_animation": "nuada_delay.ani",
+    "run_animation": "nuada_nor_run.ani",
+    "start_motion": "public_change_pose.ani",
+    "shop_motion": "nuada_shop_delay.ani",
+    "special_motion": "nuada_shop_delay.ani",
+    "special_motion_camera": 8,
+    "win_motion": "win_motion_02.ani",
+    "lose_motion": "",
+    "award_motion_0": "win_motion_02.ani",
+    "award_motion_1": "award_motion_bad_01.ani",
+    "defense_animation": "nuada_defence.ani",
+    "defense_weak_wounded_ani": "public_defense_normal_wounded.ani",
+    "defense_strong_wounded_ani": "public_defense_critical_wounded.ani",
+    "defense_skill_wounded_ani": "public_defense_critical_wounded.ani",
+    "defense_weak_wounded_rate": 0.45,
+    "defense_strong_wounded_rate": 0.6,
+    "defense_skill_wounded_rate": 1.0,
+    "defense_pre_duration": 0,
+    "defense_end_duration": 135,
+    "defense_duration": 200,
+    "defense_duration_extend": 1000,
+    "defense_damage_rate": 1.0,
+    "autotarget_range": 450.0,
+    "autotarget_min_angle": 0.0,
+    "autotarget_max_angle": 120.0,
+    "max_combo": 4,
+    "normal_attack01": "nuada_nor_att_01.ani",
+    "normal_attack02": "nuada_nor_att_02.ani",
+    "normal_attack03": "nuada_nor_att_03.ani",
+    "normal_attack04": "nuada_nor_att_04.ani",
+    "normal_attack01_time_rate": 1.0,
+    "normal_attack02_time_rate": 1.0,
+    "normal_attack03_time_rate": 1.0,
+    "normal_attack04_time_rate": 1.0,
+    "normal_attack01_delay": 300,
+    "normal_attack02_delay": 300,
+    "normal_attack03_delay": 300,
+    "normal_attack04_delay": 0,
+    "normal_attack01_type_count": 1,
+    "normal_attack01_type1": 25003,
+    "normal_attack02_type_count": 1,
+    "normal_attack02_type1": 25004,
+    "normal_attack03_type_count": 1,
+    "normal_attack03_type1": 25005,
+    "normal_attack04_type_count": 1,
+    "normal_attack04_type1": 25006,
+    "normal_attack01_force_cnt": 1,
+    "normal_attack01_force_move1": 1700,
+    "normal_attack01_force_friction1": 12.5,
+    "normal_attack02_force_cnt": 1,
+    "normal_attack02_force_move1": 1700,
+    "normal_attack02_force_friction1": 12.5,
+    "normal_attack03_force_cnt": 1,
+    "normal_attack03_force_move1": 1700,
+    "normal_attack03_force_friction1": 12.5,
+    "normal_attack04_force_cnt": 1,
+    "normal_attack04_force_move1": 1700,
+    "normal_attack04_force_friction1": 15.0,
+    "normal_attack01_type1_wounded": "guanyu_wounded_weak.ani",
+    "normal_attack01_type1_wounded_time": 405,
+    "normal_attack02_type1_wounded": "guanyu_wounded_weak.ani",
+    "normal_attack02_type1_wounded_time": 405,
+    "normal_attack03_type1_wounded": "guanyu_wounded_weak.ani",
+    "normal_attack03_type1_wounded_time": 405,
+    "normal_attack04_type1_wounded": "public_wound_05_action.ani",
+    "normal_attack04_type1_wounded_time": 1250,
+    "dash_autotarget_range": 400.0,
+    "dash_autotarget_min_angle": 0.0,
+    "dash_autotarget_max_angle": 100.0,
+    "dash_type": "CHARGE_COMBO_DASH",
+    "dash_animation": "nuada_dash_run.ani",
+    "dash_run_max_speed_rate": 1.32,
+    "dash_charge_time": 100,
+    "dash_charge_speed_rate": 0.0,
+    "charging_dash_ani_cnt": 3,
+    "charging_dash_ani1": "nuada_charge_loop_01.ani",
+    "charging_dash_ani2": "nuada_charge_loop_01.ani",
+    "charging_dash_ani3": "nuada_charge_loop_01.ani",
+    "dash_attack": "nuada_dash_att_01.ani",
+    "dash_attack_time_rate": 1.0,
+    "dash_attack_delay": 0,
+    "dash_attack_type_count": 1,
+    "dash_attack_type1": 25007,
+    "dash_attack_force_cnt": 1,
+    "dash_attack_force_move1": 1200,
+    "dash_attack_force_friction1": 5.0,
+    "dash_attack_type1_wounded": "knight_wounded_weak.ani",
+    "dash_attack_type1_wounded_time": 500,
+    "enable_extra_dash_attack": 1,
+    "extra_dash_max_cnt": 2,
+    "extra_dash_attack1": "nuada_dash_att_02.ani",
+    "extra_dash_attack1_time_rate": 1.0,
+    "extra_dash_attack1_delay": 0,
+    "extra_dash_attack1_type_count": 1,
+    "extra_dash_attack1_type1": 25008,
+    "extra_dash_attack1_force_cnt": 1,
+    "extra_dash_attack1_force_move1": 1200,
+    "extra_dash_attack1_force_friction1": 5.0,
+    "extra_dash_attack1_type1_wounded": "guanyu_wounded_weak.ani",
+    "extra_dash_attack1_type1_wounded_time": 405,
+    "extra_dash_attack2": "nuada_dash_att_03.ani",
+    "extra_dash_attack2_time_rate": 1.0,
+    "extra_dash_attack2_delay": 0,
+    "extra_dash_attack2_type_count": 1,
+    "extra_dash_attack2_type1": 25009,
+    "extra_dash_attack2_force_cnt": 1,
+    "extra_dash_attack2_force_move1": 1400,
+    "extra_dash_attack2_force_friction1": 5.0,
+    "dash_extend_type": 73,
+    "jump_autotarget_range": 450.0,
+    "jump_autotarget_min_angle": 0.0,
+    "jump_autotarget_max_angle": 120.0,
+    "jump_type": "CHARGE_COMBO2",
+    "jump_power_rate": 1.05,
+    "jump_charging_time": 150,
+    "rotate_jump_attack_enable": 1,
+    "jump_air_power": 275.0,
+    "jump_air_force_power": 0.0,
+    "extend_jump_speed_rate_front": 0.5,
+    "extend_jump_speed_rate_side": 0.5,
+    "extend_jump_speed_rate_back": 0.5,
+    "jump_attack_enable": 1,
+    "jump_max_combo": 4,
+    "jump_attack1": "nuada_jump_att_01.ani",
+    "jump_attack2": "nuada_jump_att_02.ani",
+    "jump_attack3": "nuada_jump_att_03.ani",
+    "jump_attack4": "nuada_jump_att_04.ani",
+    "jump_attack1_time_rate": 1.0,
+    "jump_attack2_time_rate": 1.0,
+    "jump_attack3_time_rate": 1.0,
+    "jump_attack4_time_rate": 1.0,
+    "jump_attack1_delay": 0,
+    "jump_attack2_delay": 0,
+    "jump_attack3_delay": 0,
+    "jump_attack4_delay": 0,
+    "jump_attack1_type_count": 1,
+    "jump_attack1_type1": 25010,
+    "jump_attack2_type_count": 1,
+    "jump_attack2_type1": 25011,
+    "jump_attack3_type_count": 1,
+    "jump_attack3_type1": 25012,
+    "jump_attack4_type_count": 1,
+    "jump_attack4_type1": 25013,
+    "jump_extend_type": 36,
+    "charging_time": 150,
+    "charging_jump_ani_cnt": 4,
+    "charging_jump_ani1": "nuada_jump_branch_01.ani",
+    "charging_jump_ani2": "nuada_jump_branch_02.ani",
+    "charging_jump_ani3": "nuada_jump_branch_03.ani",
+    "charging_jump_ani4": "nuada_jump_branch_04.ani",
+    "jump_charge_jump_power": 300.0,
+    "jump_charge_gravity_rate": 1.0,
+    "jump_charge_base_range": 25.0,
+    "enable_jump_combo_dash": 1,
+    "max_jump_combo_dash_count": 1,
+    "use_jump_dash_rotate": 1,
+    "dash_jump_attack": "nuada_jump_dash.ani",
+    "dash_jump_attack_time_rate": 1.0,
+    "dash_jump_attack_delay": 0,
+    "dash_jump_attack_type_count": 1,
+    "dash_jump_attack_type1": 25014,
+    "dash_jump_attack_force_cnt": 1,
+    "dash_jump_attack_force_move1": 2500.0,
+    "dash_jump_attack_force_friction1": 10.0,
+    "jump_end_animation": "nuada_jump_end.ani",
+    "jump_landing_rate": 0.4,
+    "extend_jump_end_animation": "nuada_jump_end.ani",
+    "extend_landing_rate": 1.8,
+    "enable_counter_attack": 1,
+    "counter_attack": "nuada_counter_att_01.ani",
+    "counter_attack_time_rate": 1.0,
+    "counter_attack_delay": 0,
+    "counter_attack_type_count": 1,
+    "counter_attack_type1": 25022,
+    "counter_attack_force_cnt": 1,
+    "counter_attack_force_move1": 1500,
+    "counter_attack_force_friction1": 5.0,
+    "counter_attack_type1_wounded": "public_wound_05_action.ani",
+    "counter_attack_type1_wounded_time": 1500,
+    "charge_time": 150,
+    "attack_ready_animation1": "nuada_branch_01.ani",
+    "attack_ready_animation2": "nuada_branch_02.ani",
+    "attack_ready_animation3": "nuada_branch_03.ani",
+    "attack_ready_animation4": "nuada_branch_04.ani",
+    "gathering_animation": "nuada_charge_loop_02.ani",
+    "gathering_ani_rate": 1.0,
+    "enable_charge_jump": 1,
+    "run_delay_ani_name": "nuada_charge_loop_01.ani",
+    "run_delay_ani_rate": 0.5,
+    "run_delay_ani_predelay": 0,
+    "run_loop_ani_name": "nuada_charge_att_01.ani",
+    "run_loop_ani_rate": 1.0,
+    "run_loop_ani_predelay": 0,
+    "run_end_ani_name": "nuada_charge_att_02.ani",
+    "run_end_ani_rate": 1.0,
+    "run_end_ani_predelay": 0,
+    "run_speed": 2500.0,
+    "run_dist": 500.0,
+    "run_duration": 600.0,
+    "run_attach_type": 25016,
+    "jump_gathering_animation": "nuada_jump_charge_loop_02.ani",
+    "jump_gathering_ani_rate": 1.0,
+    "run_jump_delay_ani_name": "nuada_jump_charge_loop_02.ani",
+    "run_jump_delay_ani_rate": 0.5,
+    "run_jump_delay_ani_predelay": 0,
+    "run_jump_loop_ani_name": "nuada_jump_charge_att_01.ani",
+    "run_jump_loop_ani_rate": 1.0,
+    "run_jump_loop_ani_predelay": 0,
+    "run_jump_end_ani_name": "nuada_jump_charge_att_02.ani",
+    "run_jump_end_ani_rate": 1.0,
+    "run_jump_end_ani_predelay": 0,
+    "lucifer_jump_attack_grap_loop_ani_FromJump": "nuada_charge_Start.ani",
+    "lucifer_jump_attack_grap_loop2_ani_FromJump": "kyo_sd_stun.ani",
+    "lucifer_jump_attack_grap_loop_aniRate_FromJump": 1.0,
+    "lucifer_jump_attack_grap_gravity_FromJump": 10000,
+    "lucifer_jump_attack_grap_jump_power_FromJump": 0,
+    "lucifer_jump_attack_grap_target_loop_gap_range": 50,
+    "lucifer_jump_attack_grap_char_height_rate": 0.3,
+    "lucifer_jump_land_attack_ani_FromJump": "nuada_charge_att_02.ani",
+    "lucifer_jump_land_attack_FromJump": 25018,
+    "defence_collision_time": 450,
+    "run_object_attach_type": 25023,
+    "max_dummy_count": 1,
+    "dummy_char_cnt": 3,
+    "dummy_char1_name": "250ED_Charge_dummy_01",
+    "dummy_char1_offset": -100.0,
+    "dummy_char1_side_offset": 150.0,
+    "dummy_char2_name": "250ED_Charge_dummy_02",
+    "dummy_char2_offset": -100.0,
+    "dummy_char2_side_offset": -150.0,
+    "dummy_char3_name": "250ED_Charge_dummy_03",
+    "dummy_char3_offset": 100.0,
+    "dummy_char3_side_offset": 0.0,
+    "jump_flash_special_check_time": 3000,
+    "teleport_end_jump_power": 1000.0,
+    "jump_special_max_count": 1,
+    "charge_object_time": 150,
+    "charge_mesh_cnt": 6,
+    "charge_mesh1": "nuada_body_nuada",
+    "charge_mesh2": "nuada_hand_nuada",
+    "charge_mesh3": "nuada_cap_nuada",
+    "charge_mesh4": "nuada_cloak_nuada",
+    "charge_mesh5": "human_face_76_nuada",
+    "charge_mesh6": "hair_52_nuada",
+    "charge_female_mesh_cnt": 6,
+    "charge_female_mesh1": "nuada_body_hw_nuada",
+    "charge_female_mesh2": "nuada_hand_nuada",
+    "charge_female_mesh3": "nuada_cap_hw_nuada",
+    "charge_female_mesh4": "nuada_cloak_nuada",
+    "charge_female_mesh5": "face_83_hw_nuada",
+    "charge_female_mesh6": "hair_49_hw_nuada",
+    "werewolf_buff_cnt": 1,
+    "werewolf_buff1": "250MB_Charge_Speed",
+    "charge_effect": "nuada_charge_area.txt",
+    "change_object_attack": "nuada_change.ani",
+    "change_object_atack_time_rate": 1.0,
+    "change_object_attack_type_count": 1,
+    "change_object_attack_type1": 25015,
+    "change_object_attack_force_cnt": 1,
+    "change_object_attack_force_move1": 1500,
+    "change_object_attack_force_friction1": 7.5,
+    "extra_gauge_base_inc_rate": 5.0,
+    "extra_gauge_att_rate": 3.0,
+    "extra_gauge_att_def_rate": 0.0,
+    "extra_gauge_wound_rate": 2.0,
+    "extra_gauge_wound_def_rate": 2.0,
+    "extra_gauge_base_dec_rate": 5.0,
+    "extra_gauge_att_dec_rate": 0.0,
+    "extra_gauge_att_def_dec_rate": 0.0,
+    "extra_gauge_wound_dec_rate": 2.0,
+    "extra_gauge_wound_def_dec_rate": 2.0,
+    "max_extra_gauge": 100.0,
+    "need_extra_gauge": 100.0,
+    "skill0": "250MS_SD",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 40.0
+   }
+  },
+  "item2": {
+   "slot": "Normal; Dash; Jump; Counter; Charge; SD; Armor",
+   "name": "Nuada Armor",
+   "item_type": "ARMOR",
+   "sub_type": "DEFAULT",
+   "armor_class": 5.0,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_nuada_upper.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     "nuada_body",
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     "nuada_hand",
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": null,
+    "collision_mesh_scale": null
+   },
+   "camera": {
+    "item_cam": {},
+    "run_cam": {}
+   },
+   "raw": {
+    "name": "Nuada Armor",
+    "code": 100250,
+    "set_item_code": 700250,
+    "growth_info_num1": 2502,
+    "item_large_icon0": "Ex2ItemIconPack203#n093_armor",
+    "grade_type": 3,
+    "item_type": "ARMOR",
+    "sub_type": "DEFAULT",
+    "armor_class": 5.0,
+    "speed_class": 0.0,
+    "priority_defense": 10.0,
+    "priority_dash": 10.0,
+    "priority_jump": 10.0,
+    "priority_getup": 10.0,
+    "priority_wounded": 10.0,
+    "priority_delay": 10.0,
+    "priority_run": 10.0,
+    "priority_attack": 10.0,
+    "priority_extend_attack": 10.0,
+    "field_mesh0": "staticmodel/drop_nuada_upper.txt",
+    "body_mesh0": "nuada_body",
+    "hand_mesh0": "nuada_hand",
+    "item_equip_effect": "eq_nuada_body.txt",
+    "item_equip_effect_hw": "eq_nuada_body_hw.txt",
+    "skill0": "093ES_nuada_asd",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 40.0
+   }
+  },
+  "item3": {
+   "slot": "ASD; Cap",
+   "name": "Nuada Helmet",
+   "item_type": "HELMET",
+   "sub_type": null,
+   "armor_class": 2.5,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_nuada_cap.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     "nuada_cap",
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": null,
+    "collision_mesh_scale": null
+   },
+   "camera": {
+    "item_cam": {},
+    "run_cam": {}
+   },
+   "raw": {
+    "name": "Nuada Helmet",
+    "code": 200250,
+    "set_item_code": 700250,
+    "growth_info_num1": 2503,
+    "item_large_icon0": "Ex2ItemIconPack305#n167_cap",
+    "grade_type": 3,
+    "item_type": "HELMET",
+    "armor_class": 2.5,
+    "speed_class": 0.0,
+    "field_mesh0": "staticmodel/drop_nuada_cap.txt",
+    "equip_mesh0": "nuada_cap",
+    "hair_change_all0_hm": 1,
+    "hair_change_all0_hw": 3,
+    "skill0": "167ES_Nuada_AD",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 44.0
+   }
+  },
+  "item4": {
+   "slot": "AD; Cloak",
+   "name": "Nuada Cloak",
+   "item_type": "CLOAK",
+   "sub_type": null,
+   "armor_class": 2.5,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_nuada_cloak.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     "nuada_cloak",
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": null,
+    "collision_mesh_scale": null
+   },
+   "camera": {
+    "item_cam": {},
+    "run_cam": {}
+   },
+   "raw": {
+    "name": "Nuada Cloak",
+    "code": 300250,
+    "set_item_code": 700250,
+    "growth_info_num1": 2503,
+    "item_large_icon0": "Ex2ItemIconPack408#n278_cloak",
+    "grade_type": 3,
+    "item_type": "CLOAK",
+    "armor_class": 2.5,
+    "speed_class": 0.0,
+    "spring_biped": "Bip01 Mantle01",
+    "field_mesh0": "staticmodel/drop_nuada_cloak.txt",
+    "equip_mesh0": "nuada_cloak",
+    "skill0": "278ES_AS",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 40.0
+   }
+  }
+ },
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "바터니스트 의상",
+   "growth_info_num": 11250,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_2",
+   "slot": "250. 누아다; SD",
+   "growth_info_num": 2501,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_3",
+   "slot": "ASD",
+   "growth_info_num": 2502,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_4",
+   "slot": "AD",
+   "growth_info_num": 2503,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_5",
+   "slot": "AS",
+   "growth_info_num": 2504,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {
+  "item1": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_nuada_weapon.txt",
+    "mesh_name": "drop_nuada_weapon",
+    "mesh": [
+     "map/resource/mesh/drop_nuada_weapon.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_nuada_weapon.txt",
+     "rs/resource/model/staticmodel/drop_nuada_weapon.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "equip_mesh",
+    "source": "nuada_weapon",
+    "mesh_name": "nuada_weapon",
+    "mesh": [
+     "map/resource/mesh/nuada_weapon.msh"
+    ],
+    "material": [
+     "rs/resource/material/nuada_weapon.txt"
+    ],
+    "texture": [
+     "map/resource/texture/nuada_weapon.dds"
+    ]
+   }
+  ],
+  "item2": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_nuada_upper.txt",
+    "mesh_name": "drop_nuada_upper",
+    "mesh": [
+     "map/resource/mesh/drop_nuada_upper.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_nuada_upper.txt",
+     "rs/resource/model/staticmodel/drop_nuada_upper.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "body_mesh",
+    "source": "nuada_body",
+    "mesh_name": "nuada_body",
+    "mesh": [
+     "map/resource/mesh/nuada_body.msh"
+    ],
+    "material": [
+     "rs/resource/material/nuada_body.txt"
+    ],
+    "texture": [
+     "map/resource/texture/nuada_body.dds"
+    ]
+   },
+   {
+    "family": "hand_mesh",
+    "source": "nuada_hand",
+    "mesh_name": "nuada_hand",
+    "mesh": [
+     "map/resource/mesh/nuada_hand.msh"
+    ],
+    "material": [
+     "rs/resource/material/nuada_hand.txt"
+    ],
+    "texture": [
+     "map/resource/texture/nuada_hand.dds"
+    ]
+   }
+  ],
+  "item3": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_nuada_cap.txt",
+    "mesh_name": "drop_nuada_cap",
+    "mesh": [
+     "map/resource/mesh/drop_nuada_cap.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_nuada_cap.txt",
+     "rs/resource/model/staticmodel/drop_nuada_cap.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "equip_mesh",
+    "source": "nuada_cap",
+    "mesh_name": "nuada_cap",
+    "mesh": [
+     "map/resource/mesh/nuada_cap.msh"
+    ],
+    "material": [
+     "rs/resource/material/nuada_cap.txt"
+    ],
+    "texture": [
+     "map/resource/texture/nuada_cap.dds"
+    ]
+   }
+  ],
+  "item4": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_nuada_cloak.txt",
+    "mesh_name": "drop_nuada_cloak",
+    "mesh": [
+     "map/resource/mesh/drop_nuada_cloak.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_nuada_cloak.txt",
+     "rs/resource/model/staticmodel/drop_nuada_cloak.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "equip_mesh",
+    "source": "nuada_cloak",
+    "mesh_name": "nuada_cloak",
+    "mesh": [
+     "map/resource/mesh/nuada_cloak.msh"
+    ],
+    "material": [
+     "rs/resource/material/nuada_cloak.txt"
+    ],
+    "texture": [
+     "map/resource/texture/nuada_cloak.dds"
+    ]
+   }
+  ]
+ },
+ "assets_refs": {
+  ".ani": [
+   "award_motion_bad_01.ani",
+   "botanist_asd_action.ani",
+   "botanist_asd_delay.ani",
+   "botanist_asd_jump_action.ani",
+   "botanist_asd_jump_delay.ani",
+   "deathknight_asd_stun_move.ani",
+   "guanyu_wounded_weak.ani",
+   "knight_wounded_weak.ani",
+   "kyo_sd_stun.ani",
+   "nuada_branch_01.ani",
+   "nuada_branch_02.ani",
+   "nuada_branch_03.ani",
+   "nuada_branch_04.ani",
+   "nuada_change.ani",
+   "nuada_charge_Start.ani",
+   "nuada_charge_att_01.ani",
+   "nuada_charge_att_02.ani",
+   "nuada_charge_loop_01.ani",
+   "nuada_charge_loop_02.ani",
+   "nuada_counter_att_01.ani",
+   "nuada_dash_att_01.ani",
+   "nuada_dash_att_02.ani",
+   "nuada_dash_att_03.ani",
+   "nuada_dash_run.ani",
+   "nuada_defence.ani",
+   "nuada_delay.ani",
+   "nuada_jump_att_01.ani",
+   "nuada_jump_att_02.ani",
+   "nuada_jump_att_03.ani",
+   "nuada_jump_att_04.ani",
+   "nuada_jump_branch_01.ani",
+   "nuada_jump_branch_02.ani",
+   "nuada_jump_branch_03.ani",
+   "nuada_jump_branch_04.ani",
+   "nuada_jump_charge_att_01.ani",
+   "nuada_jump_charge_att_02.ani",
+   "nuada_jump_charge_loop_02.ani",
+   "nuada_jump_dash.ani",
+   "nuada_jump_end.ani",
+   "nuada_nor_att_01.ani",
+   "nuada_nor_att_02.ani",
+   "nuada_nor_att_03.ani",
+   "nuada_nor_att_04.ani",
+   "nuada_nor_run.ani",
+   "nuada_sd_action.ani",
+   "nuada_sd_delay.ani",
+   "nuada_sd_end.ani",
+   "nuada_sd_loop.ani",
+   "nuada_shop_delay.ani",
+   "pharaoh_asd_stun.ani",
+   "public_change_pose.ani",
+   "public_defense_critical_wounded.ani",
+   "public_defense_normal_wounded.ani",
+   "public_wound_05_action.ani",
+   "win_motion_02.ani"
+  ],
+  ".msh": [
+   "map/resource/mesh/drop_nuada_cap.msh",
+   "map/resource/mesh/drop_nuada_cloak.msh",
+   "map/resource/mesh/drop_nuada_upper.msh",
+   "map/resource/mesh/drop_nuada_weapon.msh",
+   "map/resource/mesh/nuada_body.msh",
+   "map/resource/mesh/nuada_cap.msh",
+   "map/resource/mesh/nuada_cloak.msh",
+   "map/resource/mesh/nuada_hand.msh",
+   "map/resource/mesh/nuada_weapon.msh"
+  ],
+  ".cms": [
+   "collision_boxer_weapon.cms"
+  ],
+  ".txt": [
+   "attack_eff_darkwhite.txt",
+   "attack_eff_green.txt",
+   "bee_fire.txt",
+   "botanist_asd_bullet.txt",
+   "botanist_asd_bullet_exp.txt",
+   "botanist_asd_stun.txt",
+   "botanist_asd_stun_end.txt",
+   "deathknight_exp01.txt",
+   "deathknight_exp03.txt",
+   "eq_nuada_body.txt",
+   "eq_nuada_body_hw.txt",
+   "none.txt",
+   "nuada_charge_area.txt",
+   "nuada_charge_att_exp.txt",
+   "nuada_sd_circle.txt",
+   "nuada_sd_circle_drop.txt",
+   "nuada_sd_claiomhsolais_01.txt",
+   "nuada_sd_claiomhsolais_exp.txt",
+   "rs/resource/material/drop_nuada_cap.txt",
+   "rs/resource/material/drop_nuada_cloak.txt",
+   "rs/resource/material/drop_nuada_upper.txt",
+   "rs/resource/material/drop_nuada_weapon.txt",
+   "rs/resource/material/nuada_body.txt",
+   "rs/resource/material/nuada_cap.txt",
+   "rs/resource/material/nuada_cloak.txt",
+   "rs/resource/material/nuada_hand.txt",
+   "rs/resource/material/nuada_weapon.txt",
+   "rs/resource/model/staticmodel/drop_nuada_cap.txt",
+   "rs/resource/model/staticmodel/drop_nuada_cloak.txt",
+   "rs/resource/model/staticmodel/drop_nuada_upper.txt",
+   "rs/resource/model/staticmodel/drop_nuada_weapon.txt",
+   "skill_eff_green.txt",
+   "skill_eff_white.txt",
+   "sp2_bomb_explosion.txt",
+   "staticmodel/drop_nuada_cap.txt",
+   "staticmodel/drop_nuada_cloak.txt",
+   "staticmodel/drop_nuada_upper.txt",
+   "staticmodel/drop_nuada_weapon.txt",
+   "western_exp03.txt"
+  ],
+  ".wav": [
+   "equip/311023/ad_loop.wav",
+   "mercenary/000/foot_def_01.wav",
+   "mercenary/000/foot_hit_02.wav",
+   "mercenary/004/fire_hit_02.wav",
+   "mercenary/014/spear_def_01.wav",
+   "mercenary/014/spear_hit_01.wav",
+   "mercenary/015/glove_def_01.wav",
+   "mercenary/015/glove_hit_01.wav",
+   "mercenary/015/glove_hit_02.wav",
+   "mercenary/029/asd_effect_02.wav"
+  ],
+  ".dds": [
+   "map/resource/texture/nuada_body.dds",
+   "map/resource/texture/nuada_cap.dds",
+   "map/resource/texture/nuada_cloak.dds",
+   "map/resource/texture/nuada_hand.dds",
+   "map/resource/texture/nuada_weapon.dds"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "award_motion_bad_01.ani",
+    "found": [
+     "rs/resource/animation/award_motion_bad_01.ani"
+    ]
+   },
+   {
+    "name": "botanist_asd_action.ani",
+    "found": [
+     "rs/resource/animation/botanist_asd_action.ani"
+    ]
+   },
+   {
+    "name": "botanist_asd_delay.ani",
+    "found": [
+     "rs/resource/animation/botanist_asd_delay.ani"
+    ]
+   },
+   {
+    "name": "botanist_asd_jump_action.ani",
+    "found": [
+     "rs/resource/animation/botanist_asd_jump_action.ani"
+    ]
+   },
+   {
+    "name": "botanist_asd_jump_delay.ani",
+    "found": [
+     "rs/resource/animation/botanist_asd_jump_delay.ani"
+    ]
+   },
+   {
+    "name": "deathknight_asd_stun_move.ani",
+    "found": [
+     "rs/resource/animation/deathknight_asd_stun_move.ani"
+    ]
+   },
+   {
+    "name": "guanyu_wounded_weak.ani",
+    "found": []
+   },
+   {
+    "name": "knight_wounded_weak.ani",
+    "found": []
+   },
+   {
+    "name": "kyo_sd_stun.ani",
+    "found": [
+     "rs/resource/animation/kyo_sd_stun.ani"
+    ]
+   },
+   {
+    "name": "nuada_branch_01.ani",
+    "found": [
+     "rs/resource/animation/nuada_branch_01.ani"
+    ]
+   },
+   {
+    "name": "nuada_branch_02.ani",
+    "found": [
+     "rs/resource/animation/nuada_branch_02.ani"
+    ]
+   },
+   {
+    "name": "nuada_branch_03.ani",
+    "found": [
+     "rs/resource/animation/nuada_branch_03.ani"
+    ]
+   },
+   {
+    "name": "nuada_branch_04.ani",
+    "found": [
+     "rs/resource/animation/nuada_branch_04.ani"
+    ]
+   },
+   {
+    "name": "nuada_change.ani",
+    "found": [
+     "rs/resource/animation/nuada_change.ani"
+    ]
+   },
+   {
+    "name": "nuada_charge_Start.ani",
+    "found": [
+     "rs/resource/animation/nuada_charge_start.ani"
+    ]
+   },
+   {
+    "name": "nuada_charge_att_01.ani",
+    "found": [
+     "rs/resource/animation/nuada_charge_att_01.ani"
+    ]
+   },
+   {
+    "name": "nuada_charge_att_02.ani",
+    "found": [
+     "rs/resource/animation/nuada_charge_att_02.ani"
+    ]
+   },
+   {
+    "name": "nuada_charge_loop_01.ani",
+    "found": [
+     "rs/resource/animation/nuada_charge_loop_01.ani"
+    ]
+   },
+   {
+    "name": "nuada_charge_loop_02.ani",
+    "found": [
+     "rs/resource/animation/nuada_charge_loop_02.ani"
+    ]
+   },
+   {
+    "name": "nuada_counter_att_01.ani",
+    "found": [
+     "rs/resource/animation/nuada_counter_att_01.ani"
+    ]
+   },
+   {
+    "name": "nuada_dash_att_01.ani",
+    "found": [
+     "rs/resource/animation/nuada_dash_att_01.ani"
+    ]
+   },
+   {
+    "name": "nuada_dash_att_02.ani",
+    "found": [
+     "rs/resource/animation/nuada_dash_att_02.ani"
+    ]
+   },
+   {
+    "name": "nuada_dash_att_03.ani",
+    "found": [
+     "rs/resource/animation/nuada_dash_att_03.ani"
+    ]
+   },
+   {
+    "name": "nuada_dash_run.ani",
+    "found": [
+     "rs/resource/animation/nuada_dash_run.ani"
+    ]
+   },
+   {
+    "name": "nuada_defence.ani",
+    "found": [
+     "rs/resource/animation/nuada_defence.ani"
+    ]
+   },
+   {
+    "name": "nuada_delay.ani",
+    "found": [
+     "rs/resource/animation/nuada_delay.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_att_01.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_att_01.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_att_02.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_att_02.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_att_03.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_att_03.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_att_04.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_att_04.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_branch_01.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_branch_01.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_branch_02.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_branch_02.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_branch_03.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_branch_03.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_branch_04.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_branch_04.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_charge_att_01.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_charge_att_01.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_charge_att_02.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_charge_att_02.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_charge_loop_02.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_charge_loop_02.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_dash.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_dash.ani"
+    ]
+   },
+   {
+    "name": "nuada_jump_end.ani",
+    "found": [
+     "rs/resource/animation/nuada_jump_end.ani"
+    ]
+   },
+   {
+    "name": "nuada_nor_att_01.ani",
+    "found": [
+     "rs/resource/animation/nuada_nor_att_01.ani"
+    ]
+   },
+   {
+    "name": "nuada_nor_att_02.ani",
+    "found": [
+     "rs/resource/animation/nuada_nor_att_02.ani"
+    ]
+   },
+   {
+    "name": "nuada_nor_att_03.ani",
+    "found": [
+     "rs/resource/animation/nuada_nor_att_03.ani"
+    ]
+   },
+   {
+    "name": "nuada_nor_att_04.ani",
+    "found": [
+     "rs/resource/animation/nuada_nor_att_04.ani"
+    ]
+   },
+   {
+    "name": "nuada_nor_run.ani",
+    "found": [
+     "rs/resource/animation/nuada_nor_run.ani"
+    ]
+   },
+   {
+    "name": "nuada_sd_action.ani",
+    "found": [
+     "rs/resource/animation/nuada_sd_action.ani"
+    ]
+   },
+   {
+    "name": "nuada_sd_delay.ani",
+    "found": [
+     "rs/resource/animation/nuada_sd_delay.ani"
+    ]
+   },
+   {
+    "name": "nuada_sd_end.ani",
+    "found": [
+     "rs/resource/animation/nuada_sd_end.ani"
+    ]
+   },
+   {
+    "name": "nuada_sd_loop.ani",
+    "found": [
+     "rs/resource/animation/nuada_sd_loop.ani"
+    ]
+   },
+   {
+    "name": "nuada_shop_delay.ani",
+    "found": [
+     "rs/resource/animation/nuada_shop_delay.ani"
+    ]
+   },
+   {
+    "name": "pharaoh_asd_stun.ani",
+    "found": [
+     "rs/resource/animation/pharaoh_asd_stun.ani"
+    ]
+   },
+   {
+    "name": "public_change_pose.ani",
+    "found": [
+     "rs/resource/animation/public_change_pose.ani"
+    ]
+   },
+   {
+    "name": "public_defense_critical_wounded.ani",
+    "found": [
+     "rs/resource/animation/public_defense_critical_wounded.ani"
+    ]
+   },
+   {
+    "name": "public_defense_normal_wounded.ani",
+    "found": [
+     "rs/resource/animation/public_defense_normal_wounded.ani"
+    ]
+   },
+   {
+    "name": "public_wound_05_action.ani",
+    "found": []
+   },
+   {
+    "name": "win_motion_02.ani",
+    "found": [
+     "rs/resource/animation/win_motion_02.ani"
+    ]
+   }
+  ],
+  ".skl": [],
+  ".msh": [
+   {
+    "name": "map/resource/mesh/drop_nuada_cap.msh",
+    "found": [
+     "map/resource/mesh/drop_nuada_cap.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/drop_nuada_cloak.msh",
+    "found": [
+     "map/resource/mesh/drop_nuada_cloak.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/drop_nuada_upper.msh",
+    "found": [
+     "map/resource/mesh/drop_nuada_upper.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/drop_nuada_weapon.msh",
+    "found": [
+     "map/resource/mesh/drop_nuada_weapon.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/nuada_body.msh",
+    "found": [
+     "map/resource/mesh/nuada_body.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/nuada_cap.msh",
+    "found": [
+     "map/resource/mesh/nuada_cap.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/nuada_cloak.msh",
+    "found": [
+     "map/resource/mesh/nuada_cloak.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/nuada_hand.msh",
+    "found": [
+     "map/resource/mesh/nuada_hand.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/nuada_weapon.msh",
+    "found": [
+     "map/resource/mesh/nuada_weapon.msh"
+    ]
+   }
+  ],
+  ".cms": [
+   {
+    "name": "collision_boxer_weapon.cms",
+    "found": [
+     "rs/resource/mesh/collision_boxer_weapon.cms"
+    ]
+   }
+  ],
+  ".txt": [
+   {
+    "name": "attack_eff_darkwhite.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_darkwhite.txt"
+    ]
+   },
+   {
+    "name": "attack_eff_green.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_green.txt"
+    ]
+   },
+   {
+    "name": "bee_fire.txt",
+    "found": [
+     "rs/resource/effect/bee_fire.txt"
+    ]
+   },
+   {
+    "name": "botanist_asd_bullet.txt",
+    "found": [
+     "rs/resource/effect/botanist_asd_bullet.txt"
+    ]
+   },
+   {
+    "name": "botanist_asd_bullet_exp.txt",
+    "found": [
+     "rs/resource/effect/botanist_asd_bullet_exp.txt"
+    ]
+   },
+   {
+    "name": "botanist_asd_stun.txt",
+    "found": [
+     "rs/resource/effect/botanist_asd_stun.txt"
+    ]
+   },
+   {
+    "name": "botanist_asd_stun_end.txt",
+    "found": [
+     "rs/resource/effect/botanist_asd_stun_end.txt"
+    ]
+   },
+   {
+    "name": "deathknight_exp01.txt",
+    "found": [
+     "rs/resource/effect/deathknight_exp01.txt"
+    ]
+   },
+   {
+    "name": "deathknight_exp03.txt",
+    "found": [
+     "rs/resource/effect/deathknight_exp03.txt"
+    ]
+   },
+   {
+    "name": "eq_nuada_body.txt",
+    "found": [
+     "rs/resource/effect/eq_nuada_body.txt"
+    ]
+   },
+   {
+    "name": "eq_nuada_body_hw.txt",
+    "found": [
+     "rs/resource/effect/eq_nuada_body_hw.txt"
+    ]
+   },
+   {
+    "name": "none.txt",
+    "found": [
+     "rs/resource/effect/none.txt"
+    ]
+   },
+   {
+    "name": "nuada_charge_area.txt",
+    "found": [
+     "rs/resource/effect/nuada_charge_area.txt"
+    ]
+   },
+   {
+    "name": "nuada_charge_att_exp.txt",
+    "found": [
+     "rs/resource/effect/nuada_charge_att_exp.txt"
+    ]
+   },
+   {
+    "name": "nuada_sd_circle.txt",
+    "found": [
+     "rs/resource/effect/nuada_sd_circle.txt"
+    ]
+   },
+   {
+    "name": "nuada_sd_circle_drop.txt",
+    "found": [
+     "rs/resource/effect/nuada_sd_circle_drop.txt"
+    ]
+   },
+   {
+    "name": "nuada_sd_claiomhsolais_01.txt",
+    "found": [
+     "rs/resource/effect/nuada_sd_claiomhsolais_01.txt"
+    ]
+   },
+   {
+    "name": "nuada_sd_claiomhsolais_exp.txt",
+    "found": [
+     "rs/resource/effect/nuada_sd_claiomhsolais_exp.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_nuada_cap.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_cap.txt",
+     "rs/resource/model/staticmodel/drop_nuada_cap.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_nuada_cloak.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_cloak.txt",
+     "rs/resource/model/staticmodel/drop_nuada_cloak.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_nuada_upper.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_upper.txt",
+     "rs/resource/model/staticmodel/drop_nuada_upper.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_nuada_weapon.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_weapon.txt",
+     "rs/resource/model/staticmodel/drop_nuada_weapon.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/nuada_body.txt",
+    "found": [
+     "rs/resource/material/nuada_body.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/nuada_cap.txt",
+    "found": [
+     "rs/resource/material/nuada_cap.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/nuada_cloak.txt",
+    "found": [
+     "rs/resource/material/nuada_cloak.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/nuada_hand.txt",
+    "found": [
+     "rs/resource/material/nuada_hand.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/nuada_weapon.txt",
+    "found": [
+     "rs/resource/material/nuada_weapon.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_nuada_cap.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_cap.txt",
+     "rs/resource/model/staticmodel/drop_nuada_cap.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_nuada_cloak.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_cloak.txt",
+     "rs/resource/model/staticmodel/drop_nuada_cloak.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_nuada_upper.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_upper.txt",
+     "rs/resource/model/staticmodel/drop_nuada_upper.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_nuada_weapon.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_weapon.txt",
+     "rs/resource/model/staticmodel/drop_nuada_weapon.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_green.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_green.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_white.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_white.txt"
+    ]
+   },
+   {
+    "name": "sp2_bomb_explosion.txt",
+    "found": [
+     "rs/resource/effect/sp2_bomb_explosion.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_nuada_cap.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_cap.txt",
+     "rs/resource/model/staticmodel/drop_nuada_cap.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_nuada_cloak.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_cloak.txt",
+     "rs/resource/model/staticmodel/drop_nuada_cloak.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_nuada_upper.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_upper.txt",
+     "rs/resource/model/staticmodel/drop_nuada_upper.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_nuada_weapon.txt",
+    "found": [
+     "rs/resource/material/drop_nuada_weapon.txt",
+     "rs/resource/model/staticmodel/drop_nuada_weapon.txt"
+    ]
+   },
+   {
+    "name": "western_exp03.txt",
+    "found": [
+     "rs/resource/effect/western_exp03.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "equip/311023/ad_loop.wav",
+    "found": [
+     "map/resource/wave/equip/211019/ad_loop.wav",
+     "map/resource/wave/equip/211024/ad_loop.wav",
+     "map/resource/wave/equip/211026/ad_loop.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/foot_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/foot_hit_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_hit_02.wav"
+    ]
+   },
+   {
+    "name": "mercenary/004/fire_hit_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/004/fire_hit_02.wav"
+    ]
+   },
+   {
+    "name": "mercenary/014/spear_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/014/spear_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/014/spear_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/014/spear_hit_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/015/glove_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/015/glove_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/015/glove_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/015/glove_hit_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/015/glove_hit_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/015/glove_hit_02.wav"
+    ]
+   },
+   {
+    "name": "mercenary/029/asd_effect_02.wav",
+    "found": [
+     "map/resource/wave/equip/111001/asd_effect_02.wav",
+     "map/resource/wave/equip/111002/asd_effect_02.wav",
+     "map/resource/wave/equip/111004/asd_effect_02.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [
+   {
+    "name": "map/resource/texture/nuada_body.dds",
+    "found": [
+     "map/resource/texture/nuada_body.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/nuada_cap.dds",
+    "found": [
+     "map/resource/texture/nuada_cap.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/nuada_cloak.dds",
+    "found": [
+     "map/resource/texture/nuada_cloak.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/nuada_hand.dds",
+    "found": [
+     "map/resource/texture/nuada_hand.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/nuada_weapon.dds",
+    "found": [
+     "map/resource/texture/nuada_weapon.dds"
+    ]
+   }
+  ],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

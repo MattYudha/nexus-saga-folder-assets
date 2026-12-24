@@ -1,0 +1,195 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "214",
+  "assetKey": "hero/214-normal",
+  "roleReason": "item sub_type WERE_WOLF",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 6,
+   "attributes": 35
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/spider_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/spider_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_spider_cap.msh",
+    "map/resource/mesh/drop_spider_cloak.msh",
+    "map/resource/mesh/drop_spider_upper.msh",
+    "map/resource/mesh/drop_spider_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/spider_cap.msh",
+    "map/resource/mesh/spider_cloak.msh",
+    "map/resource/mesh/spider_hand.msh",
+    "map/resource/mesh/spider_weapon.msh"
+   ],
+   "nMeshes": 10,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "award_motion_bad_03.ani",
+    "catch_standstun_01.ani",
+    "ghostshadow_as_action.ani",
+    "ghostshadow_as_delay.ani",
+    "ghostshadow_as_loop.ani",
+    "ghostshadow_as_warp.ani",
+    "ghostshadow_as_warp_02.ani",
+    "giant_ad_action.ani",
+    "giant_ad_delay.ani",
+    "jackfrost_dash_branch.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "odin_as_stun.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_standstun_01.ani",
+    "public_wound_03_action.ani",
+    "samurai_asd_stun_fr.ani",
+    "savage_defense_critical_wounded.ani",
+    "savage_defense_normal_wounded.ani",
+    "shadow_wounded_weak03.ani",
+    "sith_asd_action.ani",
+    "sith_asd_delay.ani",
+    "sith_asd_loop.ani",
+    "spider_ad_action.ani",
+    "spider_ad_delay.ani",
+    "spider_as_action.ani",
+    "spider_as_delay.ani",
+    "spider_asd_action.ani"
+   ],
+   "nAnimRefs": 74
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 216,
+ "name": "Spider",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "spider_body",
+ "mesh": "spider_body",
+ "controls": [
+  "J  214ES_sith_asd",
+  "K  214MS_ASD"
+ ],
+ "gear": [
+  31400,
+  31401,
+  31402,
+  31403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "214-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "sith_asd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "41"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/sith_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "시즈 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "214-skill4",
+   "kind": "melee",
+   "startup": 10,
+   "active": 20,
+   "recovery": 9,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/214/spider_asd_start.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "equip/111010/asd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/spider_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

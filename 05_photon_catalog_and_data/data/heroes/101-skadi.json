@@ -1,0 +1,148 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "099",
+  "assetKey": "hero/099-skadi",
+  "roleReason": "weapon 'Skadi Ice Spear' contains 'spear'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 27
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/skadi_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/skadi_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_skadi_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/skadi_cap.msh",
+    "map/resource/mesh/skadi_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "catch_standstun_03.ani",
+    "eva_as_action.ani",
+    "eva_as_aim_center.ani",
+    "eva_as_aim_down.ani",
+    "eva_as_aim_up.ani",
+    "eva_as_att_center.ani",
+    "eva_as_att_down.ani",
+    "eva_as_att_up.ani",
+    "eva_as_delay.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "musket_dash_rolling.ani",
+    "nuclearsoldier_ad_action.ani",
+    "nuclearsoldier_ad_att.ani",
+    "nuclearsoldier_ad_delay.ani",
+    "nuclearsoldier_ad_hold.ani",
+    "nuclearsoldier_ad_jump_end.ani",
+    "nuclearsoldier_ad_jump_ready.ani",
+    "nuclearsoldier_ad_jumpping.ani",
+    "nuclearsoldier_ad_move.ani",
+    "object_stone_jump.ani",
+    "object_stone_run.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_jump_end.ani",
+    "public_jump_ready.ani",
+    "public_standstun_09.ani",
+    "public_wound_03_action.ani",
+    "savage_wounded_weak02.ani"
+   ],
+   "nAnimRefs": 64
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 101,
+ "name": "Skadi",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "skadi_body",
+ "mesh": "skadi_body",
+ "controls": [
+  "J  099MS_SD",
+  "K  099ES_eva_as"
+ ],
+ "gear": [
+  19900,
+  19901,
+  19902,
+  19903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "099-skill1",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/skadi_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "099-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 46,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/eva_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "099. �̺������",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

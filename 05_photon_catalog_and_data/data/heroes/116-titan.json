@@ -1,0 +1,206 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "114",
+  "assetKey": "hero/114-titan",
+  "roleReason": "display_name contains 'titan'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 39
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/titan_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/titan_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_titan_cloak.msh",
+    "map/resource/mesh/drop_titan_weapon.msh",
+    "map/resource/mesh/titan_cloak.msh",
+    "map/resource/mesh/titan_weapon.msh",
+    "rs/resource/mesh/drop_titan_cap.msh",
+    "rs/resource/mesh/titan_cap.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "desp_sd_delay.ani",
+    "dimension_as_stun.ani",
+    "dimension_asd_float_end.ani",
+    "instantmove_as_action.ani",
+    "instantmove_as_att.ani",
+    "instantmove_as_delay.ani",
+    "instantmove_as_loop.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "madblaster_ad_action.ani",
+    "madblaster_ad_action_jump.ani",
+    "madblaster_ad_att.ani",
+    "madblaster_ad_delay.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_wound_01_action_fr.ani",
+    "titan_branch_01.ani",
+    "titan_branch_02.ani",
+    "titan_branch_03.ani",
+    "titan_charge_att_01.ani",
+    "titan_charge_att_02.ani",
+    "titan_charge_att_03.ani",
+    "titan_dash_att_01.ani",
+    "titan_dash_charge_att.ani",
+    "titan_dash_charge_move.ani",
+    "titan_dash_charge_start.ani",
+    "titan_dash_run.ani",
+    "titan_defence.ani",
+    "titan_delay.ani",
+    "titan_jump_att_01.ani"
+   ],
+   "nAnimRefs": 49
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 116,
+ "name": "Titan",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / close",
+ "portrait": "titan_body",
+ "mesh": "titan_body",
+ "controls": [
+  "J  114MS_SD",
+  "K  114ES_instantmove_as"
+ ],
+ "gear": [
+  21400,
+  21401,
+  21402,
+  21403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "114-skill1",
+   "kind": "melee",
+   "startup": 16,
+   "active": 5,
+   "recovery": 15,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 16,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": "asura_slide.txt"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 25,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/titan_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "114-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 46,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/instantmove_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "114. 점퍼 가방",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

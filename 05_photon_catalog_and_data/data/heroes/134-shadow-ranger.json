@@ -1,0 +1,197 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "132",
+  "assetKey": "hero/132-shadow-ranger",
+  "roleReason": "display_name contains 'ranger'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 48
+  },
+  "assembly": {
+   "bodyMesh": "rs/resource/mesh/shadowranger_body.msh",
+   "bodyMeshes": [
+    "rs/resource/mesh/shadowranger_body.msh"
+   ],
+   "gearMeshes": [
+    "rs/resource/mesh/drop_shadowranger_cap.msh",
+    "rs/resource/mesh/drop_shadowranger_cloak.msh",
+    "rs/resource/mesh/drop_shadowranger_upper.msh",
+    "rs/resource/mesh/drop_shadowranger_weapon.msh",
+    "rs/resource/mesh/shadowranger_cap.msh",
+    "rs/resource/mesh/shadowranger_cloak.msh",
+    "rs/resource/mesh/shadowranger_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "chemical_asd_run.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "lupin_asd_stun.ani",
+    "metalthief_ad_att.ani",
+    "metalthief_ad_delay.ani",
+    "metalthief_ad_jump.ani",
+    "metalthief_ad_loop.ani",
+    "public_change_pose.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_wound_01_down_bk.ani",
+    "public_wound_01_down_fr.ani",
+    "public_wound_06_action.ani",
+    "shadowranger_ad_action.ani",
+    "shadowranger_ad_att.ani",
+    "shadowranger_ad_delay.ani",
+    "shadowranger_ad_loop.ani",
+    "shadowranger_ad_stun.ani",
+    "shadowranger_as_action.ani",
+    "shadowranger_as_att_01.ani",
+    "shadowranger_as_att_02.ani",
+    "shadowranger_as_att_03.ani",
+    "shadowranger_as_delay.ani",
+    "shadowranger_asd_action.ani",
+    "shadowranger_asd_att.ani",
+    "shadowranger_asd_delay.ani",
+    "shadowranger_branch_01.ani",
+    "shadowranger_branch_02.ani",
+    "shadowranger_branch_03.ani"
+   ],
+   "nAnimRefs": 91
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 134,
+ "name": "Shadow Ranger",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "shadowranger_body",
+ "mesh": "shadowranger_body",
+ "controls": [
+  "J  132MS_SD",
+  "K  132MS_ASD"
+ ],
+ "gear": [
+  23200,
+  23201,
+  23202,
+  23203
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "132-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 46,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "132-skill2",
+   "kind": "melee",
+   "startup": 24,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 2,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/009/ice_shield_00.wav"
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "mercenary/001/sword_trust_00.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_hit_03.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "shadowranger_asd_range.txt"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/shadowranger_asd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

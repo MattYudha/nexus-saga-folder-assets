@@ -1,0 +1,174 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "229",
+  "assetKey": "hero/229-size",
+  "roleReason": "item sub_type THROWBOMB",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 3,
+   "attributes": 39
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/size_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/size_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_pirate_bomb.msh",
+    "map/resource/mesh/drop_size_cap.msh",
+    "map/resource/mesh/drop_size_cloak.msh",
+    "map/resource/mesh/drop_size_upper.msh",
+    "map/resource/mesh/drop_size_weapon.msh",
+    "map/resource/mesh/pokeball_cloak_eff_equip.msh",
+    "map/resource/mesh/size_cap.msh",
+    "map/resource/mesh/size_cloak.msh",
+    "map/resource/mesh/size_hand.msh",
+    "map/resource/mesh/size_weapon.msh"
+   ],
+   "nMeshes": 11,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "hook_asd_delay.ani",
+    "hook_asd_end.ani",
+    "hook_asd_loop.ani",
+    "hook_asd_start.ani",
+    "hook_bomb_attack_jumping.ani",
+    "hook_bomb_delay.ani",
+    "hook_bomb_jump_end.ani",
+    "hook_bomb_jump_ready.ani",
+    "hook_bomb_jumpping.ani",
+    "hook_bomb_run.ani",
+    "hook_bomb_throw.ani",
+    "hook_dash_action_01.ani",
+    "knight_wounded_weak.ani",
+    "omen_asd_action.ani",
+    "omen_asd_delay.ani",
+    "pharaoh_asd_stun.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_jump_end.ani",
+    "public_jump_ready.ani",
+    "public_standstun_01.ani",
+    "public_wound_03_action.ani",
+    "public_wound_07_action_bk.ani",
+    "size_branch_01.ani",
+    "size_branch_02.ani",
+    "size_branch_03.ani",
+    "size_branch_04.ani"
+   ],
+   "nAnimRefs": 71
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 231,
+ "name": "Size",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "size_body",
+ "mesh": "size_body",
+ "controls": [
+  "J  229ES_pokeball_AS",
+  "K  229MS_SD"
+ ],
+ "gear": [
+  32900,
+  32901,
+  32902,
+  32903
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "229-skill1",
+   "kind": "projectile",
+   "startup": 2,
+   "active": 5,
+   "recovery": 3,
+   "cooldown": 32,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hook_asd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "포켓볼",
+    "kindReason": "name/ani contains 'ball'"
+   }
+  },
+  "skill": {
+   "moveId": "229-skill3",
+   "kind": "lunge",
+   "startup": 4,
+   "active": 8,
+   "recovery": 3,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land.wav"
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "000_public_jump_dust.txt"
+    },
+    {
+     "tick": 6,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "dashTicks": 8,
+   "invulnTicks": 8,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/size_jump_end.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "name/ani contains 'jump'"
+   }
+  }
+ }
+}

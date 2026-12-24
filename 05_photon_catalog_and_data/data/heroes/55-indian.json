@@ -1,0 +1,230 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "053",
+  "assetKey": "hero/053-indian",
+  "roleReason": "move_range 1100 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 11,
+   "attributes": 32
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/indian_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/indian_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/indian_cap.msh",
+    "map/resource/mesh/indian_cloak.msh",
+    "map/resource/mesh/indian_hand.msh",
+    "map/resource/mesh/indian_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "arabian_defense.ani",
+    "arabian_defense_critical_wounded.ani",
+    "arabian_defense_normal_wounded.ani",
+    "arabian_normal_run.ani",
+    "avenger_ad_delay.ani",
+    "avenger_ad_loop.ani",
+    "award_motion_bad_01.ani",
+    "catch_army_walk.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_03.ani",
+    "flash_as_action.ani",
+    "flash_as_delay.ani",
+    "flash_as_loop.ani",
+    "flash_powerup_as_action.ani",
+    "guanyu_wounded_weak02.ani",
+    "indian_ad_delay.ani",
+    "indian_ad_loop.ani",
+    "indian_ad_start.ani",
+    "indian_ad_stun_delay.ani",
+    "indian_ad_stun_move.ani",
+    "indian_as_action.ani",
+    "indian_as_delay.ani",
+    "indian_as_loop.ani",
+    "indian_asd_action.ani",
+    "indian_asd_delay.ani",
+    "indian_asd_end.ani",
+    "indian_branch_01.ani",
+    "indian_branch_02.ani",
+    "indian_branch_03.ani",
+    "indian_branch_04.ani",
+    "indian_charge_att_01.ani",
+    "indian_charge_att_02.ani"
+   ],
+   "nAnimRefs": 80
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 55,
+ "name": "Indian",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "indian_body",
+ "mesh": "indian_body",
+ "controls": [
+  "J  053MS_SD",
+  "K  053MS_ASD"
+ ],
+ "gear": [
+  15300,
+  15301,
+  15302,
+  15303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 9.0,
+  "attackRange2": 11.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "053-skill1",
+   "kind": "melee",
+   "startup": 27,
+   "active": 3,
+   "recovery": 15,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 6.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 410 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 25,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 26,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "4"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "indian_charge_fire_02.txt"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/030/ad_effect_01.wav"
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/indian_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "053-skill2",
+   "kind": "melee",
+   "startup": 4,
+   "active": 9,
+   "recovery": 5,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "indian_asd_slide.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 300 all"
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/indian_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

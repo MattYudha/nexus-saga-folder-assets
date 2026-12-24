@@ -1,0 +1,295 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "070",
+  "assetKey": "hero/070-barbarian",
+  "roleReason": "weapon 'Barbarian Double Axe' contains 'axe'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 39
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/barbarian_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/barbarian_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/barbarian_cap.msh",
+    "map/resource/mesh/barbarian_cloak.msh",
+    "map/resource/mesh/barbarian_hand.msh",
+    "map/resource/mesh/barbarian_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "giant_change.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "barbarian_ad_action.ani",
+    "barbarian_ad_delay.ani",
+    "barbarian_ad_stun.ani",
+    "barbarian_as_action.ani",
+    "barbarian_as_delay.ani",
+    "barbarian_asd_action.ani",
+    "barbarian_asd_att_01.ani",
+    "barbarian_asd_att_02.ani",
+    "barbarian_asd_delay.ani",
+    "barbarian_asd_loop.ani",
+    "barbarian_asd_stun.ani",
+    "barbarian_asd_swing.ani",
+    "barbarian_asd_swing02.ani",
+    "barbarian_branch_01.ani",
+    "barbarian_branch_02.ani",
+    "barbarian_branch_03.ani",
+    "barbarian_charge_action.ani",
+    "barbarian_charge_att_01.ani",
+    "barbarian_charge_loop.ani",
+    "barbarian_dash_att_01.ani",
+    "barbarian_dash_att_end.ani",
+    "barbarian_dash_run.ani",
+    "barbarian_defense.ani",
+    "barbarian_delay.ani",
+    "barbarian_jump_att_01.ani",
+    "barbarian_jump_end.ani",
+    "barbarian_jumpping.ani",
+    "barbarian_nor_att_01.ani",
+    "barbarian_nor_att_02.ani",
+    "barbarian_nor_att_03.ani",
+    "barbarian_nor_run.ani"
+   ],
+   "nAnimRefs": 68
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 72,
+ "name": "BarBarian",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "barbarian_body01",
+ "mesh": "barbarian_body",
+ "controls": [
+  "J  070MS_SD",
+  "K  070MS_ASD"
+ ],
+ "gear": [
+  17000,
+  17001,
+  17002,
+  17003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "070-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 15,
+   "recovery": 15,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "skill_eff_red.txt"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/041/exorcist_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "defence_face.dds 600 all"
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": "paladin_asd.txt"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "barbarian_sd_zone.txt"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/025/asd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/006/asd_voice_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/041/exorcist_effect_02.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/barbarian_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "070-skill2",
+   "kind": "melee",
+   "startup": 24,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 16,
+   "launchUp": 1,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 300 all"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "barbarian_asd_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "l_hand 1.2 1.2 1.2 50"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "r_hand 1.2 1.2 1.2 50"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "l_hand"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 27,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/barbarian_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

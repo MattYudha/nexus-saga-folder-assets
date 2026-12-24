@@ -1,0 +1,204 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "065",
+  "assetKey": "hero/065-witch",
+  "roleReason": "display_name contains 'witch'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 9,
+   "attributes": 27
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/witch_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/witch_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/witch_cap.msh",
+    "map/resource/mesh/witch_cloak.msh",
+    "map/resource/mesh/witch_weapon.msh"
+   ],
+   "nMeshes": 4,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_03.ani",
+    "drill_asd_att.ani",
+    "drill_asd_burrow.ani",
+    "drill_asd_delay.ani",
+    "hook_as_down_delay.ani",
+    "knight_wounded_weak02.ani",
+    "knight_wounded_weak03.ani",
+    "metalgear_as_action.ani",
+    "metalgear_as_delay.ani",
+    "object_ghost_stun.ani",
+    "public_change_pose.ani",
+    "public_dash_fail_00.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_standstun_01.ani",
+    "public_standstun_03.ani",
+    "public_wound_03_action.ani",
+    "servant_ad_float.ani",
+    "stryker_ad_action.ani",
+    "stryker_ad_delay.ani",
+    "stryker_ad_end.ani",
+    "win_motion_03.ani",
+    "witch_ad_action.ani",
+    "witch_ad_delay.ani",
+    "witch_as_action.ani",
+    "witch_as_delay.ani",
+    "witch_asd_action.ani"
+   ],
+   "nAnimRefs": 59
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 67,
+ "name": "Witch",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / close",
+ "portrait": "witch_body",
+ "mesh": "witch_body",
+ "controls": [
+  "J  065MS_SD",
+  "K  065MS_ASD"
+ ],
+ "gear": [
+  16500,
+  16501,
+  16502,
+  16503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 0.5,
+  "attackRange2": 2.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "065-skill1",
+   "kind": "melee",
+   "startup": 4,
+   "active": 9,
+   "recovery": 5,
+   "cooldown": 20,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 170 all"
+    },
+    {
+     "tick": 2,
+     "type": "sfx",
+     "param": "mercenary/061/gatotkaca_as_effect.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "witch_sd_action.txt"
+    },
+    {
+     "tick": 10,
+     "type": "expression",
+     "param": "defence_face.dds 170 all"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/witch_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "065-skill2",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "witch_asd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/062/062_cat_effect_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/witch_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

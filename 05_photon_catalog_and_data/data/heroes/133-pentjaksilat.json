@@ -1,0 +1,307 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "131",
+  "assetKey": "hero/131-pentjaksilat",
+  "roleReason": "move_range 1000 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 35
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/pentjaksilat_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/pentjaksilat_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_pentjaksilat_cap.msh",
+    "map/resource/mesh/drop_pentjaksilat_upper.msh",
+    "map/resource/mesh/drop_pentjaksilat_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/pentjaksilat_cap.msh",
+    "map/resource/mesh/pentjaksilat_weapon.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "guanyu_wounded_weak.ani",
+    "ninja_dash_run.ani",
+    "ninja_double_jump.ani",
+    "ninja_double_jump_bk.ani",
+    "ninja_double_jump_lt.ani",
+    "ninja_double_jump_rt.ani",
+    "paladin_wound_dash.ani",
+    "pentjaksilat_ad_action.ani",
+    "pentjaksilat_ad_delay.ani",
+    "pentjaksilat_as_action.ani",
+    "pentjaksilat_as_delay.ani",
+    "pentjaksilat_as_loop.ani",
+    "pentjaksilat_asd_delay.ani",
+    "pentjaksilat_asd_fire.ani",
+    "pentjaksilat_asd_gather_01.ani",
+    "pentjaksilat_asd_gather_02.ani",
+    "pentjaksilat_asd_gather_03.ani",
+    "pentjaksilat_asd_jump_action.ani",
+    "pentjaksilat_asd_jump_delay.ani",
+    "pentjaksilat_asd_jump_land.ani",
+    "pentjaksilat_branch_01.ani",
+    "pentjaksilat_branch_02.ani",
+    "pentjaksilat_branch_03.ani",
+    "pentjaksilat_branch_04.ani",
+    "pentjaksilat_charge_aim_center.ani",
+    "pentjaksilat_charge_aim_down.ani",
+    "pentjaksilat_charge_aim_move.ani",
+    "pentjaksilat_charge_aim_up.ani",
+    "pentjaksilat_charge_att.ani",
+    "pentjaksilat_charge_att_down.ani"
+   ],
+   "nAnimRefs": 72
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 133,
+ "name": "Pentjaksilat",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "pentjaksilat_body",
+ "mesh": "pentjaksilat_body",
+ "controls": [
+  "J  131MS_SD",
+  "K  131MS_ASD"
+ ],
+ "gear": [
+  23100,
+  23101,
+  23102,
+  23103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 8.0,
+  "attackRange2": 10.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "131-skill1",
+   "kind": "melee",
+   "startup": 1,
+   "active": 72,
+   "recovery": 17,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 24,
+   "knockback": 14,
+   "launchUp": 2,
+   "hitStun": 16,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "special collision_pentjaksilat_sd.cms"
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/017/dagger_swing_02.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "pentjaksilat_sd_att_01.txt"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "pentjaksilat_sd_action.txt"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 14,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": "special collision_pentjaksilat_sd.cms"
+    },
+    {
+     "tick": 23,
+     "type": "sfx",
+     "param": "mercenary/017/dagger_swing_02.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 26,
+     "type": "vfx",
+     "param": "pentjaksilat_sd_att_01.txt"
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": "special collision_pentjaksilat_sd.cms"
+    },
+    {
+     "tick": 44,
+     "type": "sfx",
+     "param": "mercenary/017/dagger_swing_02.wav"
+    },
+    {
+     "tick": 46,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": "pentjaksilat_sd_att_01.txt"
+    },
+    {
+     "tick": 51,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 58,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 64,
+     "type": "vfx",
+     "param": "special collision_pentjaksilat_sd.cms"
+    },
+    {
+     "tick": 64,
+     "type": "sfx",
+     "param": "mercenary/017/dagger_swing_02.wav"
+    },
+    {
+     "tick": 69,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 71,
+     "type": "vfx",
+     "param": "pentjaksilat_sd_att_01.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/pentjaksilat_sd_loop.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "131-skill2",
+   "kind": "melee",
+   "startup": 10,
+   "active": 20,
+   "recovery": 9,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "pentjaksilat_asd_fire.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/006/sword_hit_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/pentjaksilat_asd_fire.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

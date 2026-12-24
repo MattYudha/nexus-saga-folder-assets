@@ -1,0 +1,249 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "080",
+  "assetKey": "hero/080-goh-yumira",
+  "roleReason": "weapon 'YuMi-Ra Wooden Sword' contains 'sword'",
+  "reachBand": "close",
+  "counts": {
+   "items": 5,
+   "skills": 7,
+   "attributes": 44
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/mira_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/mira_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_mira_cap.msh",
+    "map/resource/mesh/drop_mira_cloak.msh",
+    "map/resource/mesh/drop_mira_upper.msh",
+    "map/resource/mesh/drop_mira_weapon.msh",
+    "map/resource/mesh/mira_cap.msh",
+    "map/resource/mesh/mira_cloak.msh",
+    "map/resource/mesh/mira_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "instantmove_asd_action.ani",
+    "instantmove_asd_delay.ani",
+    "instantmove_asd_warp.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "ksf_ad_getup.ani",
+    "ksf_ad_rolling.ani",
+    "kurma_ad_action.ani",
+    "kurma_ad_charge.ani",
+    "kurma_ad_delay.ani",
+    "mira_ad_action.ani",
+    "mira_ad_delay.ani",
+    "mira_as_action.ani",
+    "mira_as_delay.ani",
+    "mira_asd_action.ani",
+    "mira_asd_att_01.ani",
+    "mira_asd_delay.ani",
+    "mira_asd_loop.ani",
+    "mira_asd_stun.ani",
+    "mira_branch_01.ani",
+    "mira_branch_02.ani",
+    "mira_branch_03.ani",
+    "mira_charge_att_01.ani",
+    "mira_charge_att_02.ani",
+    "mira_counter_att_01.ani",
+    "mira_dash_att_01.ani",
+    "mira_dash_att_02.ani",
+    "mira_dash_branch.ani",
+    "mira_dash_run.ani",
+    "mira_defense.ani"
+   ],
+   "nAnimRefs": 77
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 82,
+ "name": "GOH YuMiRa",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "mira_body",
+ "mesh": "mira_body",
+ "controls": [
+  "J  080MS_SD",
+  "K  080MS_ASD"
+ ],
+ "gear": [
+  18000,
+  18001,
+  18002,
+  18003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.0,
+  "attackRange2": 5.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "080-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 3,
+   "recovery": 9,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 4,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "nfl_dash.txt"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "mira_sd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "mira_sd_speech.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/009/staff_swing_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/mira_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "080-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 18,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 8,
+   "launchUp": 1,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "l_hand"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/mira_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

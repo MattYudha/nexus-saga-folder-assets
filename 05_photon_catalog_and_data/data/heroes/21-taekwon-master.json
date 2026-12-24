@@ -1,0 +1,318 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "019",
+  "assetKey": "hero/019-taekwon-master",
+  "roleReason": "move_range 1250 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 12,
+   "attributes": 53
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/fighter_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/fighter_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_fighter_band.msh",
+    "map/resource/mesh/drop_fighter_glove.msh",
+    "map/resource/mesh/drop_fighter_sign.msh",
+    "map/resource/mesh/drop_fighter_upper.msh",
+    "map/resource/mesh/fighter_band.msh",
+    "map/resource/mesh/fighter_glove.msh",
+    "map/resource/mesh/fighter_sign.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Boomerang_as_action.ani",
+    "Boomerang_as_delay.ani",
+    "Boomerang_powerup_as_action_01.ani",
+    "Boomerang_powerup_as_action_02.ani",
+    "award_motion_bad_01.ani",
+    "boomerang_stun.ani",
+    "boxer_jump_attack_01_end.ani",
+    "brucelee_down_action.ani",
+    "brucelee_jump_action.ani",
+    "brucelee_stand_action.ani",
+    "brucelee_stand_delay.ani",
+    "fighter_ASD_delay.ani",
+    "fighter_ad_breakfall.ani",
+    "fighter_ad_landing.ani",
+    "fighter_as_action.ani",
+    "fighter_as_delay.ani",
+    "fighter_asd_action.ani",
+    "fighter_asd_delay.ani",
+    "fighter_asd_jump_action.ani",
+    "fighter_branch01.ani",
+    "fighter_branch02.ani",
+    "fighter_branch03.ani",
+    "fighter_branch04.ani",
+    "fighter_charge_attack_01.ani",
+    "fighter_counter_attack_01.ani",
+    "fighter_dash_att_02.ani",
+    "fighter_dash_attack_01.ani",
+    "fighter_dash_run.ani",
+    "fighter_defense.ani",
+    "fighter_delay.ani",
+    "fighter_jump_attack_01.ani",
+    "fighter_jump_attack_02.ani"
+   ],
+   "nAnimRefs": 59
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 21,
+ "name": "Taekwon Master",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "fighter_body",
+ "mesh": "fighter_body",
+ "controls": [
+  "J  RayPalm",
+  "K  TwistKick"
+ ],
+ "gear": [
+  11900,
+  11901,
+  11902,
+  11903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 10.5,
+  "attackRange2": 12.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "019-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 18,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 12,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 199 all"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "expression",
+     "param": "attack_face.dds 250 all"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_02.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "fighter_charge02.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/fighter_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "019-skill2",
+   "kind": "melee",
+   "startup": 17,
+   "active": 27,
+   "recovery": 16,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 48,
+   "knockback": 1,
+   "launchUp": 19,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": "r_foot 1.25 1.25 1.25 100"
+    },
+    {
+     "tick": 17,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_01.wav"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": "r_foot"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "fighter_asd01.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "11"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "fighter_rfoot_eff.txt"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/019/asd_effect_01.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 39,
+     "type": "vfx",
+     "param": "fighter_asd02.txt"
+    },
+    {
+     "tick": 40,
+     "type": "vfx",
+     "param": "fighter_rfoot_eff.txt"
+    },
+    {
+     "tick": 40,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 40,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 41,
+     "type": "vfx",
+     "param": "r_foot"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 42,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_02.wav"
+    },
+    {
+     "tick": 42,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 48,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/fighter_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

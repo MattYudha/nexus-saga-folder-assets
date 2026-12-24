@@ -1,0 +1,760 @@
+{
+ "mercenary": "272",
+ "display_name": null,
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\272\\272_attack.ini",
+   "bytes": 1643,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 49,
+   "dup_keys": 0,
+   "n_disabled_keys": 1,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\272\\272_skill.ini",
+   "bytes": 1036,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 30,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\272\\272_buff.ini",
+   "bytes": 1759,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 5,
+   "n_keys": 61,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\272\\272_growth.ini",
+   "bytes": 308,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 1,
+   "n_keys": 9,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 1,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "27201": {
+   "id": 27201,
+   "slot": "아자젤 의상",
+   "identity": {
+    "type": 38,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 5.0,
+    "char_piercing": 1
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.0,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1
+   },
+   "range": {
+    "explosion_range": 60.0,
+    "map_collisionbox_rate": 0.25
+   },
+   "timing": {
+    "live_time": 1350,
+    "move_speed": 1600.0
+   },
+   "guard": {
+    "blocking_rate": 100,
+    "npc_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "004_Fire_BurnState_Meteo",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "004_Fire_BurnState_Meteo",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "004_Fire_BurnState_Meteo"
+   },
+   "assets": {
+    "explosion_effect": "hunter_exp03.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "weapon_effect": "azazel_asd_weapon.txt",
+    "wounded_sound": "mercenary/004/fire_hit_02.wav",
+    "defensed_sound": "mercenary/004/fire_hit_02.wav"
+   },
+   "raw": {
+    "type": 38,
+    "element_type": 0,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "damage_rate": 5.0,
+    "blocking_rate": 100,
+    "npc_blocking_rate": 100,
+    "char_piercing": 1,
+    "map_collisionbox_rate": 0.25,
+    "collision_list_refresh_time": 225,
+    "live_time": 1350,
+    "tsunami_speed": 400.0,
+    "explosion_range": 60.0,
+    "explosion_in_range": 55.0,
+    "weapon_up_height": 75.0,
+    "weapon_under_height": 75.0,
+    "start_height": 1000.0,
+    "move_speed": 1600.0,
+    "attack_dir_look": 1,
+    "skill_dependency": 1,
+    "target_buff_cnt": 1,
+    "target_buff1": "004_Fire_BurnState_Meteo",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "004_Fire_BurnState_Meteo",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "004_Fire_BurnState_Meteo",
+    "weapon_effect": "azazel_asd_weapon.txt",
+    "boom_effect": "azazel_asd_boom.txt",
+    "tsunami_effect": "azazel_asd_tsunami.txt",
+    "tsunami_end_effect": "none.txt",
+    "explosion_effect": "hunter_exp03.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "wounded_sound": "mercenary/004/fire_hit_02.wav",
+    "defensed_sound": "mercenary/004/fire_hit_02.wav"
+   },
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "아자젤 의상",
+   "name": "272ES_ASD",
+   "desc_name": "Fall of Agony",
+   "desc": "Summon the flames of corruption from the sky (D key summon)",
+   "type": 2,
+   "sub_type": 0,
+   "gauge": {
+    "need_gauge": 30.0
+   },
+   "motion": {
+    "ani": "azazel_asd_delay.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 0,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "azazel_asd_delay.ani",
+    "pre_delay_effect": "skill_eff_green.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": 4,
+    "owner": [
+     "272EB_ASD_State",
+     "272EB_ASD_Speed"
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack208#s272_armor",
+    "emoticon": "Ex2SkillIconPack208#s272_armor",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "272ES_ASD",
+    "desc_name": "Fall of Agony",
+    "desc": "Summon the flames of corruption from the sky (D key summon)",
+    "type": 2,
+    "sub_type": 0,
+    "need_gauge": 30.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_green.txt",
+    "pre_delay_animation": "azazel_asd_delay.ani",
+    "pre_delay_time": 0,
+    "skill_motion": "azazel_asd_delay.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "on_off_enable": 1,
+    "use_buff_motion_end": 1,
+    "owner_buff_cnt": 4,
+    "owner_buff1": "272EB_ASD_State",
+    "owner_buff2": "272EB_ASD_Speed",
+    "owner_buff3": "272EB_ASD_Weapon",
+    "owner_buff4": "272EB_ASD_Protect",
+    "icon": "Ex2SkillIconPack208#s272_armor",
+    "skill_emoticon": "Ex2SkillIconPack208#s272_armor"
+   },
+   "raw_notes": {
+    "pre_delay_protect": "Stand",
+    "skill_motion": "action",
+    "on_off_enable": "Spec"
+   }
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "아자젤 의상",
+   "name": "272EB_ASD_State",
+   "identity": {
+    "type": 64,
+    "good_bad_type": 2,
+    "operation_type": 2
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 64,
+    "name": "272EB_ASD_State",
+    "operation_type": 2,
+    "gauge_per_tick": 0.1,
+    "tick_time": 150,
+    "FC_tic_time": 75,
+    "good_bad_type": 2,
+    "buff_effect": "azazel_asd_loop.txt",
+    "limit_attack": 1,
+    "limit_defense": 1,
+    "limit_jump": 0,
+    "limit_skill": 1,
+    "limit_extend_jump": 1,
+    "limit_dash": 1,
+    "enable_owner_item_skill": 1,
+    "disable_change_char": 1,
+    "disable_down_state": 1
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "272EB_ASD_Speed",
+   "identity": {
+    "type": 58,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000,
+    "duration_npc": 5000,
+    "duration_boss_npc": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {
+    "speed_add_value": 100
+   },
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 58,
+    "name": "272EB_ASD_Speed",
+    "operation_type": 1,
+    "duration": 5000,
+    "duration_npc": 5000,
+    "duration_boss_npc": 5000,
+    "good_bad_type": 2,
+    "char_collision_skip": 0,
+    "call_attribute_enable_height": 0.0,
+    "enable_delay_state": 0,
+    "speed_add_value": 100,
+    "delay_animation": "azazel_asd_action.ani",
+    "move_animation": "azazel_asd_move.ani",
+    "jump_ready_animation": "",
+    "jump_animation": "azazel_asd_jumpping.ani",
+    "jump_end_animation": "azazel_asd_jump_end.ani",
+    "jump_end_ani_rate": 1.0
+   }
+  },
+  "buff3": {
+   "slot": null,
+   "name": "272EB_ASD_Weapon",
+   "identity": {
+    "type": 113,
+    "good_bad_type": 2,
+    "operation_type": 2
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 113,
+    "name": "272EB_ASD_Weapon",
+    "operation_type": 2,
+    "gauge_per_tick": 0.1,
+    "tick_time": 150,
+    "FC_tic_time": 75,
+    "good_bad_type": 2,
+    "invisible_weapon": 1,
+    "disable_down_state": 1,
+    "fire_gap_time": 750,
+    "fire_sound": "mercenary/004/fire_hit_01.wav",
+    "gravity_time": 0,
+    "gravity_amt": 1250.0,
+    "attack_index": 27201,
+    "attack_index_resist": "",
+    "attack_wounded": "savage_wounded_weak02.ani",
+    "attack_wounded_time": "",
+    "attack_wounded_loop_ani": 0,
+    "delay_effect": "azazel_asd_delay.txt",
+    "attack_effect": "azazel_asd_attack.txt"
+   }
+  },
+  "buff4": {
+   "slot": null,
+   "name": "272EB_ASD_Protect",
+   "identity": {
+    "type": 35,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 1000
+   },
+   "damage": {
+    "damage_rate": 0.0
+   },
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 35,
+    "name": "272EB_ASD_Protect",
+    "operation_type": 1,
+    "duration": 1000,
+    "good_bad_type": 2,
+    "damage_rate": 0.0
+   }
+  }
+ },
+ "items": null,
+ "growth": [],
+ "item_meshes": {},
+ "assets_refs": {
+  ".ani": [
+   "azazel_asd_action.ani",
+   "azazel_asd_delay.ani",
+   "azazel_asd_jump_end.ani",
+   "azazel_asd_jumpping.ani",
+   "azazel_asd_move.ani",
+   "savage_wounded_weak02.ani"
+  ],
+  ".txt": [
+   "attack_eff_green.txt",
+   "azazel_asd_attack.txt",
+   "azazel_asd_boom.txt",
+   "azazel_asd_delay.txt",
+   "azazel_asd_loop.txt",
+   "azazel_asd_tsunami.txt",
+   "azazel_asd_weapon.txt",
+   "hunter_exp03.txt",
+   "none.txt",
+   "skill_eff_green.txt"
+  ],
+  ".wav": [
+   "mercenary/004/fire_hit_01.wav",
+   "mercenary/004/fire_hit_02.wav"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "azazel_asd_action.ani",
+    "found": [
+     "rs/resource/animation/azazel_asd_action.ani"
+    ]
+   },
+   {
+    "name": "azazel_asd_delay.ani",
+    "found": [
+     "rs/resource/animation/azazel_asd_delay.ani"
+    ]
+   },
+   {
+    "name": "azazel_asd_jump_end.ani",
+    "found": [
+     "rs/resource/animation/azazel_asd_jump_end.ani"
+    ]
+   },
+   {
+    "name": "azazel_asd_jumpping.ani",
+    "found": [
+     "rs/resource/animation/azazel_asd_jumpping.ani"
+    ]
+   },
+   {
+    "name": "azazel_asd_move.ani",
+    "found": [
+     "rs/resource/animation/azazel_asd_move.ani"
+    ]
+   },
+   {
+    "name": "savage_wounded_weak02.ani",
+    "found": []
+   }
+  ],
+  ".skl": [],
+  ".msh": [],
+  ".cms": [],
+  ".txt": [
+   {
+    "name": "attack_eff_green.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_green.txt"
+    ]
+   },
+   {
+    "name": "azazel_asd_attack.txt",
+    "found": [
+     "rs/resource/effect/azazel_asd_attack.txt"
+    ]
+   },
+   {
+    "name": "azazel_asd_boom.txt",
+    "found": [
+     "rs/resource/effect/azazel_asd_boom.txt"
+    ]
+   },
+   {
+    "name": "azazel_asd_delay.txt",
+    "found": [
+     "rs/resource/effect/azazel_asd_delay.txt"
+    ]
+   },
+   {
+    "name": "azazel_asd_loop.txt",
+    "found": [
+     "rs/resource/effect/azazel_asd_loop.txt"
+    ]
+   },
+   {
+    "name": "azazel_asd_tsunami.txt",
+    "found": [
+     "rs/resource/effect/azazel_asd_tsunami.txt"
+    ]
+   },
+   {
+    "name": "azazel_asd_weapon.txt",
+    "found": [
+     "rs/resource/effect/azazel_asd_weapon.txt"
+    ]
+   },
+   {
+    "name": "hunter_exp03.txt",
+    "found": [
+     "rs/resource/effect/hunter_exp03.txt"
+    ]
+   },
+   {
+    "name": "none.txt",
+    "found": [
+     "rs/resource/effect/none.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_green.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_green.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "mercenary/004/fire_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/004/fire_hit_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/004/fire_hit_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/004/fire_hit_02.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

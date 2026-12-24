@@ -1,0 +1,328 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "017",
+  "assetKey": "hero/017-kage-ninja",
+  "roleReason": "display_name contains 'ninja'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 9,
+   "attributes": 47
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/ninja_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/ninja_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_ninja_cloak.msh",
+    "map/resource/mesh/drop_ninja_hat.msh",
+    "map/resource/mesh/drop_ninja_tando.msh",
+    "map/resource/mesh/drop_ninja_upper.msh",
+    "map/resource/mesh/ninja_cloak.msh",
+    "map/resource/mesh/ninja_hat.msh",
+    "map/resource/mesh/ninja_tando.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "angel_ad_action.ani",
+    "angel_ad_delay_01.ani",
+    "award_motion_bad_01.ani",
+    "brucelee_01_down_action.ani",
+    "brucelee_01_jump_action.ani",
+    "brucelee_01_stand_action.ani",
+    "brucelee_01_stand_delay.ani",
+    "military_as_action_02.ani",
+    "military_as_delay.ani",
+    "ninja_ad_delay.ani",
+    "ninja_ad_end.ani",
+    "ninja_ad_start.ani",
+    "ninja_as_action.ani",
+    "ninja_as_delay.ani",
+    "ninja_asd_action.ani",
+    "ninja_asd_delay.ani",
+    "ninja_asd_jump_action.ani",
+    "ninja_branch.ani",
+    "ninja_branch02.ani",
+    "ninja_branch03.ani",
+    "ninja_branch04.ani",
+    "ninja_charge_attack_01.ani",
+    "ninja_counter_att_01.ani",
+    "ninja_dash_attack_01.ani",
+    "ninja_dash_run.ani",
+    "ninja_delay.ani",
+    "ninja_double_jump.ani",
+    "ninja_double_jump_bk.ani",
+    "ninja_double_jump_lt.ani",
+    "ninja_double_jump_rt.ani",
+    "ninja_jump_attack_01.ani",
+    "ninja_jump_attack_01_end.ani"
+   ],
+   "nAnimRefs": 56
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 19,
+ "name": "Kage Ninja",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "ninja_body",
+ "mesh": "ninja_body",
+ "controls": [
+  "J  SpinAttack",
+  "K  Suriken"
+ ],
+ "gear": [
+  11700,
+  11701,
+  11702,
+  11703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 15.5,
+  "attackRange2": 17.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "017-skill1",
+   "kind": "melee",
+   "startup": 11,
+   "active": 30,
+   "recovery": 19,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 48,
+   "knockback": 2,
+   "launchUp": 14,
+   "hitStun": 24,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 10,
+     "type": "trail",
+     "param": "ninja_trail_01.dds add 60 150 weapon 200 true"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": "3"
+    },
+    {
+     "tick": 11,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/017/dagger_swing_01.wav"
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": "3"
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/017/dagger_swing_01.wav"
+    },
+    {
+     "tick": 25,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 25,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 32,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 32,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 35,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 35,
+     "type": "vfx",
+     "param": "5"
+    },
+    {
+     "tick": 35,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/017/dagger_swing_01.wav"
+    },
+    {
+     "tick": 37,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ninja_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "017-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 12,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 50 all"
+    },
+    {
+     "tick": 3,
+     "type": "expression",
+     "param": "attack_face.dds 550 all"
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/017/asd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ninja_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

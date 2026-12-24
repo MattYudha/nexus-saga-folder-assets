@@ -1,0 +1,307 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "116",
+  "assetKey": "hero/116-jump",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 88
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/kimyunseong_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/kimyunseong_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_kimyunseong_cap.msh",
+    "map/resource/mesh/drop_kimyunseong_upper.msh",
+    "map/resource/mesh/drop_kimyunseong_weapon.msh",
+    "map/resource/mesh/kimyunseong_cap.msh",
+    "map/resource/mesh/kimyunseong_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "kimyunseong_ad_delay.ani",
+    "kimyunseong_ad_loop.ani",
+    "kimyunseong_as_action.ani",
+    "kimyunseong_as_delay.ani",
+    "kimyunseong_as_down_action.ani",
+    "kimyunseong_as_jump_action.ani",
+    "kimyunseong_asd_action.ani",
+    "kimyunseong_asd_delay.ani",
+    "kimyunseong_asd_jump_action.ani",
+    "kimyunseong_branch_01.ani",
+    "kimyunseong_branch_02.ani",
+    "kimyunseong_branch_03.ani",
+    "kimyunseong_charge_att.ani",
+    "kimyunseong_count_att.ani",
+    "kimyunseong_dash_att_01.ani",
+    "kimyunseong_dash_att_02.ani",
+    "kimyunseong_defence.ani",
+    "kimyunseong_delay.ani",
+    "kimyunseong_jump_att_01.ani",
+    "kimyunseong_jump_att_02.ani",
+    "kimyunseong_jump_att_03.ani",
+    "kimyunseong_jump_branch.ani",
+    "kimyunseong_jump_dash_bk.ani",
+    "kimyunseong_jump_dash_fr.ani",
+    "kimyunseong_jump_dash_lt.ani",
+    "kimyunseong_jump_dash_rt.ani",
+    "kimyunseong_jump_end.ani",
+    "kimyunseong_jumpping.ani",
+    "kimyunseong_nor_att_01.ani",
+    "kimyunseong_nor_att_01_return.ani"
+   ],
+   "nAnimRefs": 64
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 118,
+ "name": "JUMP [116]",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "kimyunseong_body",
+ "mesh": "kimyunseong_body",
+ "controls": [
+  "J  116MS_SD",
+  "K  116MS_ASD"
+ ],
+ "gear": [
+  21600,
+  21601,
+  21602,
+  21603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "116-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 20,
+   "recovery": 25,
+   "cooldown": 43,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 16,
+   "knockback": 8,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 550 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "kimyunseong_cyl_eff.txt"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/116/kimyunseong_sd_action.wav"
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/kimyunseong_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "116-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 20,
+   "recovery": 19,
+   "cooldown": 45,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 22,
+   "knockback": 6,
+   "launchUp": 6,
+   "hitStun": 60,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "pickup_face.dds 330 all"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "1500"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/007/as_shot_00.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 17,
+     "type": "sfx",
+     "param": "mercenary/116/kimyunseong_asd.wav"
+    },
+    {
+     "tick": 19,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "expression",
+     "param": "attack_face.dds 340 all"
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "sfx",
+     "param": "mercenary/116/kimyunseong_asd.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "kimyunseong_asd_action.txt"
+    },
+    {
+     "tick": 26,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 26,
+     "type": "sfx",
+     "param": "mercenary/116/kimyunseong_asd.wav"
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 29,
+     "type": "sfx",
+     "param": "mercenary/116/kimyunseong_asd.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 34,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 34,
+     "type": "sfx",
+     "param": "mercenary/116/kimyunseong_asd.wav"
+    },
+    {
+     "tick": 35,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 37,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 37,
+     "type": "sfx",
+     "param": "mercenary/116/kimyunseong_asd.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/kimyunseong_asd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

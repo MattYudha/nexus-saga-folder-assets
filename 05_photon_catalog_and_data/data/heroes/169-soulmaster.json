@@ -1,0 +1,167 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "167",
+  "assetKey": "hero/167-soulmaster",
+  "roleReason": "move_range 8000 cm >= 2000 cm (p90 korpus = 2500 cm)",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 29
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/soulmaster_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/soulmaster_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_soulmaster_cap.msh",
+    "map/resource/mesh/drop_soulmaster_cloak.msh",
+    "map/resource/mesh/drop_soulmaster_upper.msh",
+    "map/resource/mesh/drop_soulmaster_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/soulmaster_cap.msh",
+    "map/resource/mesh/soulmaster_cloak.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2015_korean_asd_att.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_03.ani",
+    "catch_standstun_04.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "jowoon_ad_stun.ani",
+    "lich_charge_dash.ani",
+    "lich_charge_loop.ani",
+    "lich_charge_move.ani",
+    "lich_defense.ani",
+    "lich_defense_critical_wounded.ani",
+    "lich_defense_normal_wounded.ani",
+    "mai_jump_dash_end.ani",
+    "nuada_ad_action.ani",
+    "nuada_ad_delay.ani",
+    "public_attack_canceal_01.ani",
+    "public_change_pose.ani",
+    "public_dash_fail_00.ani",
+    "public_standstun_01.ani",
+    "public_standstun_09.ani",
+    "public_wound_03_action.ani",
+    "public_wound_06_action.ani",
+    "shaolin_ad_att.ani",
+    "soulmaster_branch_01.ani",
+    "soulmaster_charge_att.ani",
+    "soulmaster_dash_att_01.ani",
+    "soulmaster_dash_att_02.ani",
+    "soulmaster_dash_branch_01.ani",
+    "soulmaster_dash_branch_02.ani",
+    "soulmaster_dash_charge_att_01.ani"
+   ],
+   "nAnimRefs": 62
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 169,
+ "name": "Soulmaster",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / ranged",
+ "portrait": "soulmaster_body",
+ "mesh": "soulmaster_body",
+ "controls": [
+  "J  167ES_telepata_ASD",
+  "K  167ES_Nuada_AD"
+ ],
+ "gear": [
+  26700,
+  26701,
+  26702,
+  26703
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "167-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/031/031_robot_effect_06.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/011/booster_takeoff_00.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/telepata_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "비밀 능력자 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "167-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nuada_ad_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "167. 누아다 투구",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

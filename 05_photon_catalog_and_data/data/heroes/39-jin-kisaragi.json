@@ -1,0 +1,259 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "037",
+  "assetKey": "hero/037-jin-kisaragi",
+  "roleReason": "move_range 500 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 8,
+   "attributes": 17
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/jin_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/jin_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_jin_cap.msh",
+    "map/resource/mesh/drop_jin_cloak.msh",
+    "map/resource/mesh/drop_jin_upper.msh",
+    "map/resource/mesh/drop_jin_weapon.msh",
+    "map/resource/mesh/jin_cap.msh",
+    "map/resource/mesh/jin_cloak.msh",
+    "map/resource/mesh/jin_hand.msh",
+    "map/resource/mesh/jin_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "hook_wounded_weak.ani",
+    "ice_double_jump.ani",
+    "ice_double_jump_bk.ani",
+    "ice_double_jump_lt.ani",
+    "ice_double_jump_rt.ani",
+    "jin_ad_action.ani",
+    "jin_ad_delay.ani",
+    "jin_ad_jump_action.ani",
+    "jin_as_action.ani",
+    "jin_as_delay.ani",
+    "jin_asd_action.ani",
+    "jin_asd_delay.ani",
+    "jin_asd_jump_action.ani",
+    "jin_branch_01.ani",
+    "jin_charge_attack_01.ani",
+    "jin_dash_attack_01.ani",
+    "jin_dash_run.ani",
+    "jin_defense.ani",
+    "jin_defense_critical_wounded.ani",
+    "jin_defense_normal_wounded.ani",
+    "jin_delay.ani",
+    "jin_ex1_sd_action.ani",
+    "jin_ex1_sd_delay.ani",
+    "jin_jump_attack_01.ani",
+    "jin_jump_attack_03.ani",
+    "jin_normal_attack_01.ani",
+    "jin_normal_attack_02.ani",
+    "jin_normal_attack_03.ani",
+    "jin_normal_run.ani",
+    "jin_sd_action.ani"
+   ],
+   "nAnimRefs": 46
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 39,
+ "name": "Jin-Kisaragi",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "jin_body",
+ "mesh": "jin_body",
+ "controls": [
+  "J  037MS_SD",
+  "K  037MS_ASD"
+ ],
+ "gear": [
+  13700,
+  13701,
+  13702,
+  13703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.0,
+  "attackRange2": 5.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "037-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 18,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 6,
+   "launchUp": 14,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "jin_weapon.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "jin_weapon"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/037/jin_effect_02.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/037/jin_effect_10.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "expression",
+     "param": "defence_face.dds 200 all"
+    },
+    {
+     "tick": 35,
+     "type": "sfx",
+     "param": "mercenary/037/jin_effect_04.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/jin_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "WEAPON",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "037-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 18,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 4,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 600 all"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "jin_asd.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/037/jin_effect_14.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/jin_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

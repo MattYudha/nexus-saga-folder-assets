@@ -1,0 +1,174 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "120",
+  "assetKey": "hero/120-skeleton-shaman",
+  "roleReason": "display_name contains 'shaman'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 40
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/nangin_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/nangin_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_nangin_cap.msh",
+    "map/resource/mesh/drop_nangin_cloak.msh",
+    "map/resource/mesh/drop_nangin_upper.msh",
+    "map/resource/mesh/drop_nangin_weapon.msh",
+    "map/resource/mesh/nangin_cap.msh",
+    "map/resource/mesh/nangin_cloak.msh",
+    "map/resource/mesh/nangin_hand.msh",
+    "map/resource/mesh/nangin_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_03.ani",
+    "deathangel_as_warp.ani",
+    "deathangel_as_warp_catch.ani",
+    "demolisher_ad_action.ani",
+    "demolisher_ad_delay.ani",
+    "demolisher_ad_end_att.ani",
+    "lightning_stun_01.ani",
+    "nangin_ad_action.ani",
+    "nangin_ad_delay.ani",
+    "nangin_as_action.ani",
+    "nangin_as_delay.ani",
+    "nangin_as_end.ani",
+    "nangin_as_loop.ani",
+    "nangin_asd_action.ani",
+    "nangin_asd_delay.ani",
+    "nangin_branch_01.ani",
+    "nangin_branch_02.ani",
+    "nangin_branch_03.ani",
+    "nangin_charge_att.ani",
+    "nangin_charge_fail.ani",
+    "nangin_charge_loop.ani",
+    "nangin_charge_move.ani",
+    "nangin_count_att.ani",
+    "nangin_dash_att_01.ani",
+    "nangin_dash_att_02.ani",
+    "nangin_dash_charge_att.ani",
+    "nangin_dash_run.ani",
+    "nangin_defence.ani",
+    "nangin_delay.ani",
+    "nangin_jump_att.ani"
+   ],
+   "nAnimRefs": 65
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 122,
+ "name": "Skeleton Shaman",
+ "archetype": "Support",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Support / mid-or-unknown",
+ "portrait": "nangin_body",
+ "mesh": "nangin_body",
+ "controls": [
+  "J  120MS_SD",
+  "K  120MS_ASD"
+ ],
+ "gear": [
+  22000,
+  22001,
+  22002,
+  22003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "120-skill1",
+   "kind": "melee",
+   "startup": 4,
+   "active": 9,
+   "recovery": 5,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "nangin_weapon.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "nangin_sd_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nangin_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "120-skill2",
+   "kind": "melee",
+   "startup": 7,
+   "active": 14,
+   "recovery": 6,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "nangin_asd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 250 all"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nangin_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

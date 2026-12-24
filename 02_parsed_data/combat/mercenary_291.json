@@ -1,0 +1,525 @@
+{
+ "mercenary": "291",
+ "display_name": null,
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\291\\291_attack.ini",
+   "bytes": 1759,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 52,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\291\\291_skill.ini",
+   "bytes": 930,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 28,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\291\\291_buff.ini",
+   "bytes": 933,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 31,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\291\\291_growth.ini",
+   "bytes": 372,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 9,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 1,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "29101": {
+   "id": 29101,
+   "slot": "5월 한정판 장비(망토); AS",
+   "identity": {
+    "type": 61,
+    "element_type": 1
+   },
+   "damage": {
+    "damage_rate": 13.0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 0,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.75,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 600,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 450,
+    "ball_air_blow_power": 900
+   },
+   "range": {
+    "trace_range": 1000.0
+   },
+   "timing": {
+    "live_time": 750,
+    "trace_duration": 1000,
+    "trace_speed": 1275.0,
+    "trace_rotate_speed": 500.0,
+    "move_speed": 1000.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "006_SummonFire_State",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "006_SummonFire_State",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "006_SummonFire_State"
+   },
+   "assets": {
+    "explosion_effect": "fire_exp03.txt",
+    "extra_explosion_effect": "attack_eff_red.txt",
+    "weapon_effect": "oni_cloak_bullet.txt",
+    "wounded_sound": "mercenary/004/fire_hit_01.wav",
+    "defensed_sound": "mercenary/004/fire_hit_01.wav"
+   },
+   "raw": {
+    "type": 61,
+    "element_type": 1,
+    "shake_camera": 44,
+    "push_power_linear": 0,
+    "push_power": 0.5,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.75,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_down_attack": 1,
+    "damage_rate": 13.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 50,
+    "gangsi_blocking_rate": 50,
+    "target_trace_pos_rate": 0.75,
+    "down_target_trace_pos_rate": 0.25,
+    "live_time": 750,
+    "move_speed": 1000.0,
+    "rotate_speed": 1250,
+    "trace_duration": 1000,
+    "trace_range": 1000.0,
+    "trace_speed": 1275.0,
+    "trace_rotate_speed": 500.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "006_SummonFire_State",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "006_SummonFire_State",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "006_SummonFire_State",
+    "weapon_effect": "oni_cloak_bullet.txt",
+    "explosion_effect": "fire_exp03.txt",
+    "extra_explosion_effect": "attack_eff_red.txt",
+    "wounded_sound": "mercenary/004/fire_hit_01.wav",
+    "defensed_sound": "mercenary/004/fire_hit_01.wav",
+    "ball_push_power": 600,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 450,
+    "ball_air_blow_power": 900,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "5월 한정판 장비(망토); AS",
+   "name": "291ES_AS",
+   "desc_name": "Flame Summon",
+   "desc": "Summon flames that follow you",
+   "type": 2,
+   "sub_type": 0,
+   "gauge": {
+    "need_gauge": 29.0
+   },
+   "motion": {
+    "ani": "oni_cloak_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 300,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "fire_as2_delay.ani",
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": 1,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": 1,
+    "owner": [
+     "291EB_AS_State",
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack401#s006_cloak",
+    "emoticon": "Ex2SkillIconPack401#s006_cloak",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "291ES_AS",
+    "desc_name": "Flame Summon",
+    "desc": "Summon flames that follow you",
+    "type": 2,
+    "sub_type": 0,
+    "need_gauge": 29.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "skill_cancel_by_buff": 1,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_animation": "fire_as2_delay.ani",
+    "pre_delay_time": 300,
+    "skill_motion": "oni_cloak_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "owner_buff_cnt": 1,
+    "owner_buff1": "291EB_AS_State",
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "icon": "Ex2SkillIconPack401#s006_cloak",
+    "skill_emoticon": "Ex2SkillIconPack401#s006_cloak"
+   },
+   "raw_notes": {}
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "5월 한정판 장비(망토); AS",
+   "name": "291EB_AS_State",
+   "identity": {
+    "type": 99,
+    "good_bad_type": 2,
+    "operation_type": 2
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 3,
+    "call_attribute1_index": 29101,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 99,
+    "name": "291EB_AS_State",
+    "operation_type": 2,
+    "gauge_per_tick": 0.1,
+    "tick_time": 1500,
+    "FC_tic_time": 1500,
+    "good_bad_type": 2,
+    "invisible_cloak": 1,
+    "disable_down_state": 1,
+    "search_angle": 360,
+    "search_range": 300,
+    "target_wound_type": 3,
+    "fire_gap_time": 750,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 3,
+    "call_attribute1_index": 29101,
+    "call_attribute1_resistance": 611,
+    "call_attribute1_time": 0,
+    "call_attribute1_angle": 1,
+    "call_attribute1_range": 100,
+    "call_attribute2_index": 29101,
+    "call_attribute2_resistance": 611,
+    "call_attribute2_time": 0,
+    "call_attribute2_angle": 121,
+    "call_attribute2_range": 100,
+    "call_attribute3_index": 29101,
+    "call_attribute3_resistance": 611,
+    "call_attribute3_time": 0,
+    "call_attribute3_angle": 241,
+    "call_attribute3_range": 100
+   }
+  }
+ },
+ "items": null,
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "5월 한정판 장비(망토); AS",
+   "growth_info_num": 31291,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {},
+ "assets_refs": {
+  ".ani": [
+   "fire_as2_delay.ani",
+   "oni_cloak_action.ani"
+  ],
+  ".txt": [
+   "attack_eff_red.txt",
+   "fire_exp03.txt",
+   "oni_cloak_bullet.txt",
+   "skill_eff_blue.txt"
+  ],
+  ".wav": [
+   "mercenary/004/fire_hit_01.wav"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "fire_as2_delay.ani",
+    "found": [
+     "rs/resource/animation/fire_as2_delay.ani"
+    ]
+   },
+   {
+    "name": "oni_cloak_action.ani",
+    "found": [
+     "rs/resource/animation/oni_cloak_action.ani"
+    ]
+   }
+  ],
+  ".skl": [],
+  ".msh": [],
+  ".cms": [],
+  ".txt": [
+   {
+    "name": "attack_eff_red.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_red.txt"
+    ]
+   },
+   {
+    "name": "fire_exp03.txt",
+    "found": [
+     "rs/resource/effect/fire_exp03.txt"
+    ]
+   },
+   {
+    "name": "oni_cloak_bullet.txt",
+    "found": [
+     "rs/resource/effect/oni_cloak_bullet.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_blue.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "mercenary/004/fire_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/004/fire_hit_01.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

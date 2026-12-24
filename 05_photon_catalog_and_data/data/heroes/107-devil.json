@@ -1,0 +1,161 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "105",
+  "assetKey": "hero/105-normal",
+  "roleReason": "weapon 'Demon Spear' contains 'spear'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 32
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/devil_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/devil_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/devil_cap.msh",
+    "map/resource/mesh/devil_hand.msh",
+    "map/resource/mesh/devil_weapon.msh",
+    "map/resource/mesh/devil_wing.msh",
+    "map/resource/mesh/drop_devil_weapon.msh",
+    "map/resource/mesh/drop_devil_wing.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "blaze_asd_delay.ani",
+    "blaze_asd_end.ani",
+    "blaze_asd_loop.ani",
+    "blaze_asd_start.ani",
+    "chainmagician_ad_att.ani",
+    "countermine_as_action.ani",
+    "countermine_as_delay.ani",
+    "countermine_as_end.ani",
+    "countermine_as_loop.ani",
+    "devil_branch_01.ani",
+    "devil_branch_02.ani",
+    "devil_charge_fly.ani",
+    "devil_charge_fly_att.ani",
+    "devil_charge_fly_start.ani",
+    "devil_charge_fly_stun_move.ani",
+    "devil_count_att.ani",
+    "devil_dash_att_01.ani",
+    "devil_dash_att_02.ani",
+    "devil_dash_charge_att_01.ani",
+    "devil_dash_charge_att_02.ani",
+    "devil_dash_charge_end.ani",
+    "devil_dash_run.ani",
+    "devil_defence.ani",
+    "devil_delay.ani",
+    "devil_jump_att_01.ani",
+    "devil_jump_att_02.ani",
+    "devil_jump_att_03.ani",
+    "devil_jump_branch.ani",
+    "devil_jump_end.ani",
+    "devil_jumpping.ani",
+    "devil_nor_att_01.ani"
+   ],
+   "nAnimRefs": 54
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 107,
+ "name": "Devil",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "devil_body",
+ "mesh": "devil_body",
+ "controls": [
+  "J  105MS_SD",
+  "K  105ES_countermine_as"
+ ],
+ "gear": [
+  20500,
+  20501,
+  20502,
+  20503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "105-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 36,
+   "recovery": 18,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/005/as_effect_01.wav"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "devil_sd_loop.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/devil_sd_loop.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "105. DEVIL",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "105-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/countermine_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "105. 카운터마인 장신구",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

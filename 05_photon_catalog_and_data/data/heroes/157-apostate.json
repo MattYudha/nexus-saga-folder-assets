@@ -1,0 +1,187 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "155",
+  "assetKey": "hero/155-apostate",
+  "roleReason": "move_range 1500 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 35
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/apostate_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/apostate_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/apostate_cloak.msh",
+    "map/resource/mesh/apostate_weapon.msh",
+    "map/resource/mesh/drop_apostate_cloak.msh",
+    "map/resource/mesh/drop_apostate_upper.msh",
+    "map/resource/mesh/drop_apostate_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "apostate_branch_01.ani",
+    "apostate_branch_02.ani",
+    "apostate_branch_03.ani",
+    "apostate_charge_att_01.ani",
+    "apostate_charge_att_02.ani",
+    "apostate_charge_att_02_end.ani",
+    "apostate_charge_att_03.ani",
+    "apostate_charge_att_04.ani",
+    "apostate_counter_att.ani",
+    "apostate_dash_att_01.ani",
+    "apostate_dash_att_02.ani",
+    "apostate_dash_branch_01.ani",
+    "apostate_dash_branch_02.ani",
+    "apostate_dash_charge_att_01.ani",
+    "apostate_dash_charge_att_02.ani",
+    "apostate_dash_charge_att_03.ani",
+    "apostate_dash_run.ani",
+    "apostate_defence.ani",
+    "apostate_delay.ani",
+    "apostate_jump_att_01.ani",
+    "apostate_jump_att_02.ani",
+    "apostate_jump_branch_01.ani",
+    "apostate_jump_branch_02.ani",
+    "apostate_jump_charge_att.ani",
+    "apostate_jump_dash.ani",
+    "apostate_jump_dash_end.ani",
+    "apostate_jump_end.ani",
+    "apostate_jumpping.ani",
+    "apostate_nor_att_01.ani",
+    "apostate_nor_att_01_return.ani",
+    "apostate_nor_att_02.ani",
+    "apostate_nor_att_02_return.ani"
+   ],
+   "nAnimRefs": 69
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 157,
+ "name": "Apostate",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "apostate_body",
+ "mesh": "apostate_body",
+ "controls": [
+  "J  155ES_Blackspear_AS",
+  "K  155MS_SD"
+ ],
+ "gear": [
+  25500,
+  25501,
+  25502,
+  25503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 13.0,
+  "attackRange2": 15.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "155-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 6,
+   "knockback": 4,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/blackspear_as_start.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "155. 블랙 스피어 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "155-skill3",
+   "kind": "melee",
+   "startup": 12,
+   "active": 15,
+   "recovery": 15,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 2,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "apostate_charge_drink.txt"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_04.wav"
+    },
+    {
+     "tick": 26,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 26,
+     "type": "vfx",
+     "param": "apostate_jump_charge_exp.txt"
+    },
+    {
+     "tick": 26,
+     "type": "sfx",
+     "param": "mercenary/036/zorro_effect_01.wav"
+    },
+    {
+     "tick": 27,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/apostate_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

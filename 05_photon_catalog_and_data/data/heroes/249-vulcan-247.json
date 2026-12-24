@@ -1,0 +1,231 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "247",
+  "assetKey": "hero/247-normal",
+  "roleReason": "weapon 'Volcano Mace' contains 'mace'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 57
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/vulcan_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/vulcan_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_vulcan_weapon.msh",
+    "map/resource/mesh/vulcan_cap.msh",
+    "map/resource/mesh/vulcan_cloak.msh",
+    "map/resource/mesh/vulcan_hand.msh",
+    "map/resource/mesh/vulcan_weapon.msh"
+   ],
+   "nMeshes": 6,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "guanyu_wounded_weak.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_wound_03_action.ani",
+    "volcano_01_sd_action.ani",
+    "volcano_01_sd_att_01.ani",
+    "volcano_01_sd_att_02.ani",
+    "volcano_01_sd_att_03.ani",
+    "volcano_01_sd_att_04.ani",
+    "volcano_01_sd_att_05.ani",
+    "volcano_01_sd_delay.ani",
+    "volcano_branch_01.ani",
+    "volcano_branch_02.ani",
+    "volcano_branch_03.ani",
+    "volcano_charge_att_01.ani",
+    "volcano_charge_att_02.ani",
+    "volcano_charge_att_03.ani",
+    "volcano_charge_att_04.ani",
+    "volcano_charge_loop.ani",
+    "volcano_charge_loop_move.ani",
+    "volcano_dash_att_01.ani",
+    "volcano_dash_att_02.ani",
+    "volcano_dash_branch_01.ani",
+    "volcano_dash_branch_02.ani",
+    "volcano_dash_charge_att_01.ani",
+    "volcano_dash_charge_att_02.ani",
+    "volcano_dash_charge_att_03.ani",
+    "volcano_dash_charge_loop.ani",
+    "volcano_dash_run.ani",
+    "volcano_defence.ani"
+   ],
+   "nAnimRefs": 56
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 249,
+ "name": "Vulcan [247]",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "vulcan_body",
+ "mesh": "vulcan_body",
+ "controls": [
+  "J  247MS_SD",
+  "K  247MS_01_SD"
+ ],
+ "gear": [
+  34700,
+  34701,
+  34702,
+  34703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "247-skill1",
+   "kind": "melee",
+   "startup": 24,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 24,
+   "knockback": 3,
+   "launchUp": 14,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 170 all"
+    },
+    {
+     "tick": 10,
+     "type": "expression",
+     "param": "attack_face.dds 580 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/004/staff_swing_00.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/014/asd_effect_02.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/volcano_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "247-skill2",
+   "kind": "melee",
+   "startup": 24,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 24,
+   "knockback": 3,
+   "launchUp": 14,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 170 all"
+    },
+    {
+     "tick": 10,
+     "type": "expression",
+     "param": "attack_face.dds 580 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/021/hammer_swing_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/232/232_cancel_dash_d.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/014/asd_effect_02.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/volcano_01_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

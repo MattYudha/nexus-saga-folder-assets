@@ -1,0 +1,385 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "063",
+  "assetKey": "hero/063-iljimae",
+  "roleReason": "weapon 'Plum Blossom Sword' contains 'sword'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 29
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/iljimae_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/iljimae_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/iljimae_cap.msh",
+    "map/resource/mesh/iljimae_cloak.msh",
+    "map/resource/mesh/iljimae_hand.msh",
+    "map/resource/mesh/iljimae_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "dongsu_dash_run.ani",
+    "dongsu_nor_run.ani",
+    "guanyu_wounded_weak.ani",
+    "iljimae_ad_action.ani",
+    "iljimae_ad_delay.ani",
+    "iljimae_as_action.ani",
+    "iljimae_as_delay.ani",
+    "iljimae_as_end.ani",
+    "iljimae_asd_action.ani",
+    "iljimae_asd_att_01.ani",
+    "iljimae_asd_delay.ani",
+    "iljimae_branch_01.ani",
+    "iljimae_branch_02.ani",
+    "iljimae_branch_03.ani",
+    "iljimae_branch_04.ani",
+    "iljimae_charge_search.ani",
+    "iljimae_charge_teleport.ani",
+    "iljimae_counter_att_01.ani",
+    "iljimae_dash_att_01.ani",
+    "iljimae_dash_att_02.ani",
+    "iljimae_defense.ani",
+    "iljimae_defense_crictical_wounded.ani",
+    "iljimae_defense_normal_wounded.ani",
+    "iljimae_delay.ani",
+    "iljimae_jump_att_01.ani",
+    "iljimae_jump_att_02.ani",
+    "iljimae_jump_att_03.ani",
+    "iljimae_jump_dash_att_01.ani",
+    "iljimae_nor_att_01.ani",
+    "iljimae_nor_att_02.ani",
+    "iljimae_nor_att_03.ani"
+   ],
+   "nAnimRefs": 77
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 65,
+ "name": "Iljimae",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "iljimae_body",
+ "mesh": "iljimae_body",
+ "controls": [
+  "J  063MS_SD",
+  "K  063MS_ASD"
+ ],
+ "gear": [
+  16300,
+  16301,
+  16302,
+  16303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "063-skill1",
+   "kind": "melee",
+   "startup": 16,
+   "active": 32,
+   "recovery": 24,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 1,
+   "launchUp": 14,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 11,
+     "type": "expression",
+     "param": "attack_face.dds 1500 all"
+    },
+    {
+     "tick": 13,
+     "type": "vfx",
+     "param": "r_weapon 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": "iljimae_sd_action01.txt"
+    },
+    {
+     "tick": 16,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_swing_01.wav"
+    },
+    {
+     "tick": 16,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": "iljimae_sd_action02.txt"
+    },
+    {
+     "tick": 44,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_swing_01.wav"
+    },
+    {
+     "tick": 45,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 45,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 45,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 45,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 46,
+     "type": "vfx",
+     "param": "1500"
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 54,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 69,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/iljimae_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "063-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 57,
+   "recovery": 60,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 16,
+   "knockback": 10,
+   "launchUp": 1,
+   "hitStun": 16,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 2500 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "iljimae_asd_action.txt"
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "equip/gangsi_hit_02.wav"
+    },
+    {
+     "tick": 19,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 19,
+     "type": "sfx",
+     "param": "equip/gangsi_hit_02.wav"
+    },
+    {
+     "tick": 19,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 19,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 35,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 35,
+     "type": "sfx",
+     "param": "equip/gangsi_hit_02.wav"
+    },
+    {
+     "tick": 35,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 35,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 51,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 51,
+     "type": "sfx",
+     "param": "equip/gangsi_hit_02.wav"
+    },
+    {
+     "tick": 51,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 51,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 66,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 66,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 66,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 66,
+     "type": "sfx",
+     "param": "equip/gangsi_hit_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/map/resource/mesh/iljimae_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "097",
+  "assetKey": "hero/097-anubis",
+  "roleReason": "weapon 'Anubis Spear' contains 'spear'",
+  "reachBand": "close",
+  "counts": {
+   "items": 6,
+   "skills": 7,
+   "attributes": 49
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/anubis_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/anubis_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/anubis_cap.msh",
+    "map/resource/mesh/anubis_cloak.msh",
+    "map/resource/mesh/anubis_weapon.msh",
+    "map/resource/mesh/drop_anubis_cap.msh",
+    "map/resource/mesh/drop_anubis_cloak.msh",
+    "map/resource/mesh/drop_anubis_upper.msh",
+    "map/resource/mesh/drop_anubis_weapon.msh",
+    "map/resource/mesh/drop_pirate_bomb.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 10,
+   "skeletonCandidates": [
+    "gangsi_fig_2.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "anubis_ad_action.ani",
+    "anubis_ad_delay.ani",
+    "anubis_ad_wound.ani",
+    "anubis_as_action.ani",
+    "anubis_as_delay.ani",
+    "anubis_as_stun.ani",
+    "anubis_asd_action.ani",
+    "anubis_asd_delay.ani",
+    "anubis_charge_area_create_animation.ani",
+    "anubis_charge_extend_attack.ani",
+    "anubis_charge_gather_animation.ani",
+    "anubis_charge_pre_gather_animation.ani",
+    "anubis_counter_att_01.ani",
+    "anubis_counter_att_02.ani",
+    "anubis_dash_att_01.ani",
+    "anubis_dash_att_02.ani",
+    "anubis_dash_att_03.ani",
+    "anubis_dash_charge_att_01.ani",
+    "anubis_dash_charge_branch_01.ani",
+    "anubis_dash_charge_branch_02.ani",
+    "anubis_dash_charge_branch_03.ani",
+    "anubis_dash_run.ani",
+    "anubis_defence.ani",
+    "anubis_delay.ani",
+    "anubis_jump_att_01.ani",
+    "anubis_jump_att_02.ani",
+    "anubis_jump_att_02_end.ani",
+    "anubis_jump_branch.ani",
+    "anubis_jump_end.ani",
+    "anubis_jumpping.ani",
+    "anubis_mummy_att.ani",
+    "anubis_mummy_delay.ani"
+   ],
+   "nAnimRefs": 91
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 99,
+ "name": "Anubis",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "anubis_body",
+ "mesh": "anubis_body",
+ "controls": [
+  "J  097MS_SD",
+  "K  097MS_ASD"
+ ],
+ "gear": [
+  19700,
+  19701,
+  19702,
+  19703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.0,
+  "attackRange2": 5.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "097-skill1",
+   "kind": "melee",
+   "startup": 14,
+   "active": 27,
+   "recovery": 13,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_charge_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/anubis_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "097-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 50 all"
+    },
+    {
+     "tick": 3,
+     "type": "expression",
+     "param": "attack_face.dds 550 all"
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/017/asd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "anubis_asd_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/anubis_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

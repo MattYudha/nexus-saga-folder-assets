@@ -1,0 +1,174 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "151",
+  "assetKey": "hero/151-chainmagician",
+  "roleReason": "weapon 'Chain Staff' contains 'staff'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 24
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/chainmagician_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/chainmagician_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/chainmagician_cap.msh",
+    "map/resource/mesh/chainmagician_hand.msh",
+    "map/resource/mesh/chainmagician_weapon.msh",
+    "map/resource/mesh/drop_chainmagician_cap.msh",
+    "map/resource/mesh/drop_chainmagician_cloak.msh",
+    "map/resource/mesh/drop_chainmagician_upper.msh",
+    "map/resource/mesh/drop_chainmagician_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "chainmagician_asd_stun.ani",
+    "chainmagician_branch_01.ani",
+    "chainmagician_branch_02.ani",
+    "chainmagician_branch_03.ani",
+    "chainmagician_branch_04.ani",
+    "chainmagician_charge_fire_loop.ani",
+    "chainmagician_charge_loop.ani",
+    "chainmagician_dash_att_01.ani",
+    "chainmagician_dash_att_02.ani",
+    "chainmagician_dash_att_03.ani",
+    "chainmagician_defence.ani",
+    "chainmagician_defence_critical_wounded.ani",
+    "chainmagician_defence_normal_wounded.ani",
+    "chainmagician_delay.ani",
+    "chainmagician_double_jump_bk.ani",
+    "chainmagician_double_jump_fr.ani",
+    "chainmagician_double_jump_lt.ani",
+    "chainmagician_double_jump_rt.ani",
+    "chainmagician_jump_att_01.ani",
+    "chainmagician_jump_att_02.ani",
+    "chainmagician_jump_att_03.ani",
+    "chainmagician_jump_branch_01.ani",
+    "chainmagician_jump_branch_02.ani",
+    "chainmagician_jump_branch_03.ani",
+    "chainmagician_jump_charge_att_01.ani",
+    "chainmagician_jump_end.ani",
+    "chainmagician_jumpping.ani",
+    "chainmagician_nor_att_01.ani",
+    "chainmagician_nor_att_02.ani",
+    "chainmagician_nor_att_03.ani"
+   ],
+   "nAnimRefs": 56
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 153,
+ "name": "ChainMagician",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "chainmagician_body_01",
+ "mesh": "chainmagician_body",
+ "controls": [
+  "J  151MS_SD",
+  "K  151ES_Magicengineer_ASD"
+ ],
+ "gear": [
+  25100,
+  25101,
+  25102,
+  25103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "151-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/014/asd_effect_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/chainmagician_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "151-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/005/as_effect_01.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "voice/as_voice_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/024/ad_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/magicengineer_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "151. 매직앤지니어 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

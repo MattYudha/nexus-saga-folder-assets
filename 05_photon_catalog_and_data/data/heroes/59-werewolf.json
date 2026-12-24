@@ -1,0 +1,239 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "057",
+  "assetKey": "hero/057-werewolf",
+  "roleReason": "weapon sub_type WEREWOLF",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 6,
+   "skills": 8,
+   "attributes": 41
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/werewolf_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/werewolf_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/bomberman_cap_mine.msh",
+    "map/resource/mesh/drop_pirate_bomb.msh",
+    "map/resource/mesh/werewolf_cap.msh",
+    "map/resource/mesh/werewolf_cloak.msh",
+    "map/resource/mesh/werewolf_hand.msh",
+    "map/resource/mesh/werewolf_weapon.msh",
+    "map/resource/mesh/werewolf_weapon_dummy.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "werewolf.skl",
+    "werewolf_hw.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "bomberman_ad_delay.ani",
+    "bomberman_ad_end.ani",
+    "bomberman_ad_jump.ani",
+    "bomberman_ad_jump_throw.ani",
+    "bomberman_ad_loop.ani",
+    "bomberman_ad_start.ani",
+    "brujo_ad_action.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "char_rope_move.ani",
+    "guanyu_wounded_weak.ani",
+    "hook_wounded_weak.ani",
+    "knight_dash_run.ani",
+    "knight_defense.ani",
+    "knight_normal_run.ani",
+    "knight_wounded_weak02.ani",
+    "object_stone_delay.ani",
+    "object_stone_run.ani",
+    "object_stone_throw.ani",
+    "paladin_wound_dash.ani",
+    "public_attack_canceal_01.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_loop.ani",
+    "public_defense_normal_wounded.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_08.ani",
+    "public_super_jump_ready.ani"
+   ],
+   "nAnimRefs": 95
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 59,
+ "name": "WereWolf",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "werewolf_body",
+ "mesh": "werewolf_body",
+ "controls": [
+  "J  057MS_SD",
+  "K  057MS_ASD"
+ ],
+ "gear": [
+  15700,
+  15701,
+  15702,
+  15703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "057-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 3,
+   "recovery": 21,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 24,
+   "knockback": 8,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 140 all"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 8,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 10,
+     "type": "trail",
+     "param": "knight_trail.dds add 60 100 weapon 100 true"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": "werewolf_sd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/028/arabian_sword_swing_02.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 17,
+     "type": "trail",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/werewolf_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "057-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 24,
+   "recovery": 12,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "werewolf_asd_start.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 800 all"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/057/057_asd_effect_01.wav"
+    },
+    {
+     "tick": 42,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/werewolf_asd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

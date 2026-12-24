@@ -1,0 +1,175 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "156",
+  "assetKey": "hero/156-mutant",
+  "roleReason": "move_range 500 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 36
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/mutant_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/mutant_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/mutant_cap.msh",
+    "map/resource/mesh/mutant_cloak.msh",
+    "map/resource/mesh/mutant_hand.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "evy_sd_att.ani",
+    "guanyu_wounded_weak.ani",
+    "hazama_nor_run.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "lich_delay.ani",
+    "lich_normal_run.ani",
+    "medium_ad_action.ani",
+    "medium_ad_att.ani",
+    "medium_ad_att_jump.ani",
+    "medium_ad_delay.ani",
+    "mutant_as_stun.ani",
+    "mutant_branch_01.ani",
+    "mutant_branch_02.ani",
+    "mutant_branch_03.ani",
+    "mutant_branch_04.ani",
+    "mutant_charge_att.ani",
+    "mutant_counter_att_01.ani",
+    "mutant_counter_att_02.ani",
+    "mutant_counter_att_03.ani",
+    "mutant_counter_att_04.ani",
+    "mutant_counter_att_05.ani",
+    "mutant_dash_att_01.ani",
+    "mutant_dash_att_02.ani",
+    "mutant_dash_att_03.ani",
+    "mutant_dash_charge_att.ani",
+    "mutant_dash_run.ani",
+    "mutant_defence.ani",
+    "mutant_delay.ani",
+    "mutant_double_jump_bk.ani",
+    "mutant_double_jump_fr.ani"
+   ],
+   "nAnimRefs": 76
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 158,
+ "name": "Mutant",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "mutant_body",
+ "mesh": "mutant_body",
+ "controls": [
+  "J  156MS_SD",
+  "K  156ES_Medium_AD"
+ ],
+ "gear": [
+  25600,
+  25601,
+  25602,
+  25603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.0,
+  "attackRange2": 5.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "156-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 20,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/156/156_web_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "mutant_asd_delay.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/mutant_sd_att_01.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "156. 뮤턴트",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "156-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/111111/medium_asd_start.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/medium_ad_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "156. 강령술사 모자",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

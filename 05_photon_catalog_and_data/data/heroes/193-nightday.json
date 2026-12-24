@@ -1,0 +1,188 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "191",
+  "assetKey": "hero/191-normal",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 5,
+   "attributes": 26
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/nightday_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/nightday_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_nightday_cap.msh",
+    "map/resource/mesh/drop_nightday_cloak.msh",
+    "map/resource/mesh/drop_nightday_upper.msh",
+    "map/resource/mesh/drop_nightday_weapon.msh",
+    "map/resource/mesh/nightday_cap.msh",
+    "map/resource/mesh/nightday_cloak.msh",
+    "map/resource/mesh/nightday_hand.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Nightday_sd_stun.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_04.ani",
+    "guanyu_wounded_weak02.ani",
+    "nightday_ad_action.ani",
+    "nightday_ad_delay.ani",
+    "nightday_as_action.ani",
+    "nightday_as_delay.ani",
+    "nightday_as_loop.ani",
+    "nightday_as_start.ani",
+    "nightday_asd_action.ani",
+    "nightday_asd_delay.ani",
+    "nightday_charge_att_01.ani",
+    "nightday_charge_dash_att.ani",
+    "nightday_counter_jump.ani",
+    "nightday_dash_att_01.ani",
+    "nightday_dash_att_02.ani",
+    "nightday_dash_branch_01.ani",
+    "nightday_dash_branch_02.ani",
+    "nightday_dash_run.ani",
+    "nightday_defence.ani",
+    "nightday_delay.ani",
+    "nightday_double_jump_bk.ani",
+    "nightday_double_jump_fr.ani",
+    "nightday_double_jump_lt.ani",
+    "nightday_double_jump_rt.ani",
+    "nightday_jump_att_01.ani",
+    "nightday_jump_att_02.ani",
+    "nightday_jump_att_03.ani",
+    "nightday_jump_att_04.ani",
+    "nightday_jump_branch_01.ani"
+   ],
+   "nAnimRefs": 63
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 193,
+ "name": "Nightday",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "nightday_body",
+ "mesh": "nightday_body",
+ "controls": [
+  "J  191ES_AS",
+  "K  191MS_SD"
+ ],
+ "gear": [
+  29100,
+  29101,
+  29102,
+  29103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "191-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "npc/d02/npc_d02_ifrit_skill_03_action.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "npc/d02/npc_d02_ifrit_skill_03_action.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "npc/d02/npc_d02_ifrit_skill_03_action.wav"
+    },
+    {
+     "tick": 31,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 31,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "npc/d02/npc_d02_ifrit_skill_03_action.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/uriel_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "AS",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "191-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 4,
+   "recovery": 3,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nightday_sd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

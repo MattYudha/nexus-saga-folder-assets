@@ -1,0 +1,182 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "161",
+  "assetKey": "hero/161-gwimusa",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 7,
+   "attributes": 72
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/gwimusa_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/gwimusa_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_gwimusa_cap.msh",
+    "map/resource/mesh/drop_gwimusa_cloak.msh",
+    "map/resource/mesh/drop_gwimusa_upper.msh",
+    "map/resource/mesh/drop_gwimusa_weapon.msh",
+    "map/resource/mesh/gwimusa_cap.msh",
+    "map/resource/mesh/gwimusa_cloak.msh",
+    "map/resource/mesh/gwimusa_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "boomerang_stun.ani",
+    "deathangel_as_warp.ani",
+    "deathangel_as_warp_catch.ani",
+    "guanyu_wounded_weak.ani",
+    "gwimusa_ad_action.ani",
+    "gwimusa_ad_delay.ani",
+    "gwimusa_asd_action.ani",
+    "gwimusa_asd_delay.ani",
+    "gwimusa_branch_01.ani",
+    "gwimusa_branch_02.ani",
+    "gwimusa_branch_03.ani",
+    "gwimusa_branch_04.ani",
+    "gwimusa_change.ani",
+    "gwimusa_charge_att_01.ani",
+    "gwimusa_charge_delay.ani",
+    "gwimusa_charge_loop.ani",
+    "gwimusa_dash_att_01.ani",
+    "gwimusa_dash_att_02.ani",
+    "gwimusa_dash_att_03.ani",
+    "gwimusa_dash_branch_01.ani",
+    "gwimusa_dash_branch_02.ani",
+    "gwimusa_dash_branch_03.ani",
+    "gwimusa_dash_change.ani",
+    "gwimusa_dash_charge_att_01.ani",
+    "gwimusa_dash_run.ani",
+    "gwimusa_defence.ani",
+    "gwimusa_defence_crictical_wounded.ani",
+    "gwimusa_defence_normal_wounded.ani",
+    "gwimusa_delay.ani",
+    "gwimusa_jump_att_01.ani",
+    "gwimusa_jump_att_02.ani"
+   ],
+   "nAnimRefs": 92
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 163,
+ "name": "Gwimusa",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "gwimusa_body",
+ "mesh": "gwimusa_body",
+ "controls": [
+  "J  161ES_rakshasa_ASD",
+  "K  161MS_SD"
+ ],
+ "gear": [
+  26100,
+  26101,
+  26102,
+  26103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "161-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "나찰 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "161-skill3",
+   "kind": "melee",
+   "startup": 12,
+   "active": 1,
+   "recovery": 18,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 12,
+   "launchUp": 4,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 4,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "gwimusa_jump_charge_att_01.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_effect_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/gwimusa_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

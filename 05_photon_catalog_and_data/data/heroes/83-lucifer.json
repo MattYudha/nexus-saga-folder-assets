@@ -1,0 +1,209 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "081",
+  "assetKey": "hero/081-lucifer",
+  "roleReason": "display_name contains 'lucifer'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 26
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/lucifer_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/lucifer_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_lucifer_cap.msh",
+    "map/resource/mesh/drop_lucifer_cloak.msh",
+    "map/resource/mesh/drop_lucifer_upper.msh",
+    "map/resource/mesh/drop_lucifer_weapon.msh",
+    "map/resource/mesh/lucifer_cap.msh",
+    "map/resource/mesh/lucifer_cloak.msh",
+    "map/resource/mesh/lucifer_hand.msh",
+    "map/resource/mesh/lucifer_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "bubble_ad_action.ani",
+    "bubble_ad_delay.ani",
+    "elaim_asd_stun.ani",
+    "giant_ad_stun.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "losabull_as_action.ani",
+    "losabull_as_delay.ani",
+    "losabull_as_fly.ani",
+    "lucifer_as_action.ani",
+    "lucifer_as_delay.ani",
+    "lucifer_asd_action.ani",
+    "lucifer_asd_delay.ani",
+    "lucifer_branch_02.ani",
+    "lucifer_branch_03.ani",
+    "lucifer_charge_dash_att_01.ani",
+    "lucifer_charge_fire.ani",
+    "lucifer_counter_att_01.ani",
+    "lucifer_dash_att_01.ani",
+    "lucifer_dash_att_02.ani",
+    "lucifer_dash_att_03.ani",
+    "lucifer_dash_att_04.ani",
+    "lucifer_dash_run.ani",
+    "lucifer_defense.ani",
+    "lucifer_delay.ani",
+    "lucifer_fly_delay.ani",
+    "lucifer_fly_start.ani",
+    "lucifer_flying.ani",
+    "lucifer_jump_att_01.ani",
+    "lucifer_jump_att_grap.ani",
+    "lucifer_jump_att_grap_02.ani"
+   ],
+   "nAnimRefs": 64
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 83,
+ "name": "Lucifer",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "lucifer_body",
+ "mesh": "lucifer_body",
+ "controls": [
+  "J  081MS_SD",
+  "K  081MS_ASD"
+ ],
+ "gear": [
+  18100,
+  18101,
+  18102,
+  18103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "081-skill1",
+   "kind": "melee",
+   "startup": 4,
+   "active": 9,
+   "recovery": 5,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "lucifer_sd_action.txt"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/lucifer_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "081-skill2",
+   "kind": "melee",
+   "startup": 36,
+   "active": 12,
+   "recovery": 24,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "lucifer_asd_start.txt"
+    },
+    {
+     "tick": 2,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 32,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "lucifer_asd_action.txt"
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/lucifer_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

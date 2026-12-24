@@ -1,0 +1,163 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "206",
+  "assetKey": "hero/206-ghost",
+  "roleReason": "display_name contains 'ghost'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 2,
+   "attributes": 28
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/ghost_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/ghost_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_boxer_glove.msh",
+    "map/resource/mesh/drop_ghost_cap.msh",
+    "map/resource/mesh/drop_ghost_cloak.msh",
+    "map/resource/mesh/drop_ghost_weapon.msh",
+    "map/resource/mesh/ghost_cap.msh",
+    "map/resource/mesh/ghost_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "dev_k.ani",
+    "energy_asd_action.ani",
+    "energy_asd_att.ani",
+    "energy_asd_delay.ani",
+    "energy_asd_hold.ani",
+    "energy_asd_move.ani",
+    "energy_asd_walk.ani",
+    "ghost_branch_01.ani",
+    "ghost_branch_02.ani",
+    "ghost_branch_03.ani",
+    "ghost_charge_att.ani",
+    "ghost_charge_att_a.ani",
+    "ghost_charge_att_d.ani",
+    "ghost_charge_att_dash.ani",
+    "ghost_charge_loop.ani",
+    "ghost_charge_move.ani",
+    "ghost_charge_start.ani",
+    "ghost_dash_att_01.ani",
+    "ghost_dash_att_02.ani",
+    "ghost_dash_branch_01.ani",
+    "ghost_dash_branch_02.ani",
+    "ghost_dash_charge_att_01.ani",
+    "ghost_dash_charge_att_02.ani",
+    "ghost_dash_charge_att_03.ani",
+    "ghost_dash_run.ani",
+    "ghost_defence.ani",
+    "ghost_defence_dash.ani",
+    "ghost_delay.ani",
+    "ghost_double_jump_bk.ani",
+    "ghost_double_jump_fr.ani"
+   ],
+   "nAnimRefs": 84
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 208,
+ "name": "Ghost",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "ghost_body",
+ "mesh": "ghost_body",
+ "controls": [
+  "J  206ES_nrg_asd",
+  "K  206MS_SD"
+ ],
+ "gear": [
+  30600,
+  30601,
+  30602,
+  30603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "206-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 35,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 5,
+     "type": "vfx",
+     "param": "energy_asd_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/energy_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "206. NRG 술사 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "206-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/029/asd_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ghost_sd_action_01.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

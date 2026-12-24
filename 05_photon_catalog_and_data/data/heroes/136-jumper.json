@@ -1,0 +1,157 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "134",
+  "assetKey": "hero/134-jumper",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 24
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/instantmove_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/instantmove_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_instantmove_cap.msh",
+    "map/resource/mesh/drop_instantmove_upper.msh",
+    "map/resource/mesh/drop_instantmove_weapon.msh",
+    "map/resource/mesh/instantmove_cap.msh",
+    "map/resource/mesh/instantmove_weapon.msh",
+    "rs/resource/mesh/drop_instantmove_cloak.msh",
+    "rs/resource/mesh/instantmove_cloak.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "guanyu_wounded_weak.ani",
+    "instantmove_branch_01.ani",
+    "instantmove_branch_02.ani",
+    "instantmove_branch_03.ani",
+    "instantmove_branch_04.ani",
+    "instantmove_charge_att.ani",
+    "instantmove_charge_att_end.ani",
+    "instantmove_charge_att_grap.ani",
+    "instantmove_charge_att_move.ani",
+    "instantmove_charge_att_stun.ani",
+    "instantmove_counter_att.ani",
+    "instantmove_dash_att_01.ani",
+    "instantmove_dash_att_02.ani",
+    "instantmove_dash_att_03.ani",
+    "instantmove_dash_branch_01.ani",
+    "instantmove_dash_branch_02.ani",
+    "instantmove_dash_branch_03.ani",
+    "instantmove_dash_run.ani",
+    "instantmove_defence.ani",
+    "instantmove_delay.ani",
+    "instantmove_jump_att_01.ani",
+    "instantmove_jump_att_02.ani",
+    "instantmove_jump_att_03.ani",
+    "instantmove_jump_branch_01.ani",
+    "instantmove_jump_branch_02.ani",
+    "instantmove_jump_branch_03.ani",
+    "instantmove_jump_charge_att.ani",
+    "instantmove_jump_end.ani",
+    "instantmove_jumpping.ani",
+    "instantmove_move_end.ani"
+   ],
+   "nAnimRefs": 59
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 136,
+ "name": "Jumper",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "instantmove_body",
+ "mesh": "instantmove_body",
+ "controls": [
+  "J  134MS_SD",
+  "K  134ES_megaagent_asd"
+ ],
+ "gear": [
+  23400,
+  23401,
+  23402,
+  23403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "134-skill1",
+   "kind": "melee",
+   "startup": 15,
+   "active": 30,
+   "recovery": 15,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/instantmove_sd_loop.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "134-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 6.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/megaagent_asd_delay.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "134. 메가 에이전트 슈트",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

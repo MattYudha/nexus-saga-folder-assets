@@ -1,0 +1,253 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "171",
+  "assetKey": "hero/171-powerd",
+  "roleReason": "move_range 1000 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 28
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/powered_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/powered_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_powered_cap.msh",
+    "map/resource/mesh/drop_powered_cloak.msh",
+    "map/resource/mesh/drop_powered_upper.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/powered_cap.msh",
+    "map/resource/mesh/powered_cloak.msh",
+    "map/resource/mesh/powered_hand.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "badgangsi_as_action.ani",
+    "badgangsi_as_delay.ani",
+    "badgangsi_as_jump_action.ani",
+    "catch_standstun_01.ani",
+    "hermit_ad_action.ani",
+    "hermit_ad_delay.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "medic_wounded_weak.ani",
+    "powered_branch_01.ani",
+    "powered_branch_02.ani",
+    "powered_branch_03.ani",
+    "powered_branch_04.ani",
+    "powered_charge_att_01.ani",
+    "powered_charge_att_02.ani",
+    "powered_charge_att_03.ani",
+    "powered_charge_att_04.ani",
+    "powered_counter_att_01.ani",
+    "powered_dash_att_01.ani",
+    "powered_dash_att_02.ani",
+    "powered_dash_branch_01.ani",
+    "powered_dash_branch_02.ani",
+    "powered_dash_charge_att_01.ani",
+    "powered_dash_run.ani",
+    "powered_delay.ani",
+    "powered_double_jump_bk.ani",
+    "powered_double_jump_fr.ani",
+    "powered_double_jump_lt.ani",
+    "powered_double_jump_rt.ani",
+    "powered_jump_att_01.ani",
+    "powered_jump_branch_01.ani"
+   ],
+   "nAnimRefs": 57
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 173,
+ "name": "Powerd",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "powered_body01",
+ "mesh": "powered_body",
+ "controls": [
+  "J  171MS_SD",
+  "K  171ES_Badgangsi_ASD"
+ ],
+ "gear": [
+  27100,
+  27101,
+  27102,
+  27103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 8.0,
+  "attackRange2": 10.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "171-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 20,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "powered_sd_charging_02.txt"
+    },
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/015/glove_swing_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/006/sd_effect_00.wav"
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": "4"
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": "powered_sd_fire_01.txt"
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/powered_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "171-skill2",
+   "kind": "melee",
+   "startup": 9,
+   "active": 11,
+   "recovery": 16,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 8,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 600 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "badgangsi_as_charm_hand.txt"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "7"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_02.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/badgangsi_as_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "171. 타락강시도사 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

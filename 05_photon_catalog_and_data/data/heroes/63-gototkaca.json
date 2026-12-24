@@ -1,0 +1,244 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "061",
+  "assetKey": "hero/061-gototkaca",
+  "roleReason": "weapon 'Gatogacha Knuckle' contains 'knuckle'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 8,
+   "attributes": 24
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/gatotkaca_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/gatotkaca_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/gatotkaca_cap.msh",
+    "map/resource/mesh/gatotkaca_cloak.msh",
+    "map/resource/mesh/gatotkaca_weapon.msh"
+   ],
+   "nMeshes": 4,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "boxer_jump_attack_01_end.ani",
+    "buster_ad_delay.ani",
+    "buster_ad_end.ani",
+    "buster_ad_loop.ani",
+    "buster_ad_start.ani",
+    "fighter_normal_run.ani",
+    "gatotkaca_ad_action.ani",
+    "gatotkaca_ad_delay.ani",
+    "gatotkaca_as_action.ani",
+    "gatotkaca_as_delay.ani",
+    "gatotkaca_asd_action.ani",
+    "gatotkaca_asd_att_01.ani",
+    "gatotkaca_asd_att_02.ani",
+    "gatotkaca_asd_delay.ani",
+    "gatotkaca_asd_move.ani",
+    "gatotkaca_asd_wait.ani",
+    "gatotkaca_branch_01.ani",
+    "gatotkaca_charge_loop.ani",
+    "gatotkaca_charge_ready.ani",
+    "gatotkaca_dash_att_01.ani",
+    "gatotkaca_defense.ani",
+    "gatotkaca_delay.ani",
+    "gatotkaca_jump_att_01.ani",
+    "gatotkaca_jump_att_02.ani",
+    "gatotkaca_jump_branch_01.ani",
+    "gatotkaca_jump_charge_loop.ani",
+    "gatotkaca_jump_charge_ready.ani",
+    "gatotkaca_nor_att_01.ani",
+    "gatotkaca_nor_att_02.ani",
+    "gatotkaca_nor_att_03.ani",
+    "gatotkaca_power_sd_att_01.ani"
+   ],
+   "nAnimRefs": 58
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 63,
+ "name": "Gototkaca",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "gatotkaca_body",
+ "mesh": "gatotkaca_body",
+ "controls": [
+  "J  061MS_SD",
+  "K  061MS_ASD"
+ ],
+ "gear": [
+  16100,
+  16101,
+  16102,
+  16103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "061-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 2,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "r_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "nfl_dash_start.txt"
+    },
+    {
+     "tick": 10,
+     "type": "expression",
+     "param": "attack_face.dds 1000 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/gatotkaca_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "061-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/gatotkaca_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

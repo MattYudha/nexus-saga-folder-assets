@@ -1,0 +1,192 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "163",
+  "assetKey": "hero/163-jin",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 72
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/2015_korean_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/2015_korean_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/2015_korean_cap.msh",
+    "map/resource/mesh/2015_korean_cloak.msh",
+    "map/resource/mesh/drop_2015_korean_cap.msh",
+    "map/resource/mesh/drop_2015_korean_cloak.msh",
+    "map/resource/mesh/drop_2015_korean_upper.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2015_korean_01_sd_stun.ani",
+    "2015_korean_branch_01.ani",
+    "2015_korean_branch_02.ani",
+    "2015_korean_branch_03.ani",
+    "2015_korean_branch_04.ani",
+    "2015_korean_charge_att_01.ani",
+    "2015_korean_charge_combo_att_01.ani",
+    "2015_korean_charge_combo_att_02.ani",
+    "2015_korean_charge_combo_att_03.ani",
+    "2015_korean_charge_combo_att_04.ani",
+    "2015_korean_charge_combo_att_05.ani",
+    "2015_korean_charge_combo_att_06.ani",
+    "2015_korean_charge_combo_att_07.ani",
+    "2015_korean_charge_loop.ani",
+    "2015_korean_charge_move.ani",
+    "2015_korean_charge_start.ani",
+    "2015_korean_counter_att_01.ani",
+    "2015_korean_counter_att_02.ani",
+    "2015_korean_dash_att_01.ani",
+    "2015_korean_dash_att_02.ani",
+    "2015_korean_dash_branch_01.ani",
+    "2015_korean_dash_charge_att_01.ani",
+    "2015_korean_dash_run.ani",
+    "2015_korean_defence.ani",
+    "2015_korean_delay.ani",
+    "2015_korean_double_jump_bk.ani",
+    "2015_korean_double_jump_fr.ani",
+    "2015_korean_double_jump_lt.ani",
+    "2015_korean_double_jump_rt.ani",
+    "2015_korean_extend_att_01.ani",
+    "2015_korean_extend_att_02.ani",
+    "2015_korean_extend_att_03.ani"
+   ],
+   "nAnimRefs": 74
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 165,
+ "name": "Jin",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "2015_korean_body01",
+ "mesh": "2015_korean_body",
+ "controls": [
+  "J  165ES_Furious_ASD",
+  "K  163MS_SD"
+ ],
+ "gear": [
+  26300,
+  26301,
+  26302,
+  26303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "163-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 15,
+   "recovery": 3,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 52,
+   "knockback": 10,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/009/ice_hit_02.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/furious_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "퓨리어스 갑옷",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "163-skill3",
+   "kind": "melee",
+   "startup": 4,
+   "active": 9,
+   "recovery": 5,
+   "cooldown": 46,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/027/027_ad_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/2015_korean_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

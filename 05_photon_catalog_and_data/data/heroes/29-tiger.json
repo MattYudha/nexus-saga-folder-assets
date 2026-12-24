@@ -1,0 +1,360 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "027",
+  "assetKey": "hero/027-tiger",
+  "roleReason": "move_range 575 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 11,
+   "attributes": 54
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/tiger_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/tiger_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_tiger_claw.msh",
+    "map/resource/mesh/drop_tiger_hat.msh",
+    "map/resource/mesh/drop_tiger_tail.msh",
+    "map/resource/mesh/drop_tiger_upper.msh",
+    "map/resource/mesh/tiger_claw.msh",
+    "map/resource/mesh/tiger_hat.msh",
+    "map/resource/mesh/tiger_tail.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "bubble_asd_float.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "char_rope_move.ani",
+    "earthmage_ad_action.ani",
+    "earthmage_ad_action_powerup01.ani",
+    "earthmage_ad_action_powerup02.ani",
+    "earthmage_ad_delay.ani",
+    "elaim_asd_action.ani",
+    "elaim_asd_delay.ani",
+    "elaim_asd_jump_action.ani",
+    "elaim_asd_jump_delay.ani",
+    "elaim_asd_loop.ani",
+    "elaim_asd_stun.ani",
+    "guanyu_wounded_weak.ani",
+    "hook_wounded_weak.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_standstun_08.ani",
+    "public_wound_03_action.ani",
+    "public_wound_04_action.ani",
+    "public_wound_06_action.ani",
+    "shadow_wounded_weak02.ani",
+    "shadow_wounded_weak03.ani",
+    "tiger_ad_delay.ani",
+    "tiger_ad_end.ani",
+    "tiger_ad_loop.ani",
+    "tiger_ad_move.ani"
+   ],
+   "nAnimRefs": 60
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 29,
+ "name": "Tiger",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "tiger_body",
+ "mesh": "tiger_body",
+ "controls": [
+  "J  027s_Scratch",
+  "K  027s_Rolling"
+ ],
+ "gear": [
+  12700,
+  12701,
+  12702,
+  12703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.75,
+  "attackRange2": 5.75,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "027-skill1",
+   "kind": "melee",
+   "startup": 17,
+   "active": 67,
+   "recovery": 18,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 12,
+   "launchUp": 2,
+   "hitStun": 20,
+   "hitPause": 8,
+   "range": 3.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 13,
+     "type": "trail",
+     "param": "tiger_trail_01.dds add 60 100 weapon 200 true 0-2"
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/027/027_claw_swing_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "sp2_slide_dust.txt"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 19,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 22,
+     "type": "trail",
+     "param": "tiger_trail_01.dds add 60 100 weapon 200 true 3-5"
+    },
+    {
+     "tick": 22,
+     "type": "sfx",
+     "param": "mercenary/027/027_claw_swing_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 25,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 28,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 28,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 39,
+     "type": "expression",
+     "param": "attack_face.dds 450 all"
+    },
+    {
+     "tick": 42,
+     "type": "trail",
+     "param": "tiger_trail_01.dds add 60 100 weapon 200 true 0-2"
+    },
+    {
+     "tick": 42,
+     "type": "sfx",
+     "param": "mercenary/027/027_claw_swing_01.wav"
+    },
+    {
+     "tick": 43,
+     "type": "vfx",
+     "param": "sp2_slide_dust.txt"
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": "r_weapon"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/tiger_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "027-skill2",
+   "kind": "lunge",
+   "startup": 9,
+   "active": 165,
+   "recovery": 6,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 32,
+   "knockback": 4,
+   "launchUp": 16,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "mercenary/027/027_asd_effect_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "special collision_tiger_claw4.cms"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "tiger_asd_action.txt"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 45,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 75,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 90,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 105,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 120,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 135,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 150,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 165,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 174,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "dashTicks": 165,
+   "invulnTicks": 165,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/tiger_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "name/ani contains 'roll'"
+   }
+  }
+ }
+}

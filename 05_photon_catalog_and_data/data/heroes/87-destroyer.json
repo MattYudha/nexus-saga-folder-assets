@@ -1,0 +1,184 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "085",
+  "assetKey": "hero/085-destroyer",
+  "roleReason": "weapon 'Beam Rifle' contains 'rifle'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 31
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/cyborg_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/cyborg_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/cyborg_cap.msh",
+    "map/resource/mesh/cyborg_cloak.msh",
+    "map/resource/mesh/cyborg_hand.msh",
+    "map/resource/mesh/cyborg_weapon.msh",
+    "map/resource/mesh/drop_cyborg_cap.msh",
+    "map/resource/mesh/drop_cyborg_cloak.msh",
+    "map/resource/mesh/drop_cyborg_upper.msh",
+    "map/resource/mesh/drop_cyborg_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "cyborg_ad_action.ani",
+    "cyborg_ad_delay.ani",
+    "cyborg_as_action.ani",
+    "cyborg_as_delay.ani",
+    "cyborg_asd_action.ani",
+    "cyborg_asd_delay.ani",
+    "cyborg_branch_01.ani",
+    "cyborg_branch_02.ani",
+    "cyborg_branch_03.ani",
+    "cyborg_charge01_aim_center.ani",
+    "cyborg_charge01_aim_down.ani",
+    "cyborg_charge01_aim_up.ani",
+    "cyborg_charge01_fire_center.ani",
+    "cyborg_charge01_fire_down.ani",
+    "cyborg_charge01_fire_up.ani",
+    "cyborg_charge01_move_bk.ani",
+    "cyborg_charge01_move_fr.ani",
+    "cyborg_charge01_move_lt.ani",
+    "cyborg_charge01_move_rt.ani",
+    "cyborg_charge02_aim_center.ani",
+    "cyborg_charge02_aim_down.ani",
+    "cyborg_charge02_aim_up.ani",
+    "cyborg_charge02_fire_center.ani",
+    "cyborg_charge02_fire_down.ani",
+    "cyborg_charge02_fire_up.ani",
+    "cyborg_charge02_move_bk.ani",
+    "cyborg_charge02_move_fr.ani",
+    "cyborg_charge02_move_lt.ani",
+    "cyborg_charge02_move_rt.ani",
+    "cyborg_charge_start.ani"
+   ],
+   "nAnimRefs": 77
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 87,
+ "name": "Destroyer",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "cyborg_body",
+ "mesh": "cyborg_body",
+ "controls": [
+  "J  085MS_SD",
+  "K  085MS_ASD"
+ ],
+ "gear": [
+  18500,
+  18501,
+  18502,
+  18503
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "085-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 20,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "cyborg_sd_fire_center.txt"
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/066/066_gun_effect_02.wav"
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/024/staff_swing_03.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/cyborg_sd_fire_center.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "085-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/cyborg_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

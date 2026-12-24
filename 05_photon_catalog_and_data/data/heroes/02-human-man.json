@@ -1,0 +1,217 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "000",
+  "assetKey": "hero/000-human-man",
+  "roleReason": "weapon 'White Scythe' contains 'scythe'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 20,
+   "skills": 11,
+   "attributes": 61
+  },
+  "assembly": {
+   "bodyMesh": null,
+   "bodyMeshes": [],
+   "gearMeshes": [
+    "map/resource/mesh/angel_ring.msh",
+    "map/resource/mesh/detector.msh",
+    "map/resource/mesh/detector_01.msh",
+    "map/resource/mesh/drop_angel_ring.msh",
+    "map/resource/mesh/drop_boxer_glove.msh",
+    "map/resource/mesh/drop_crown_blue.msh",
+    "map/resource/mesh/drop_crown_nor.msh",
+    "map/resource/mesh/drop_crown_red.msh",
+    "map/resource/mesh/drop_object_cementblock.msh",
+    "map/resource/mesh/drop_object_coconut.msh",
+    "map/resource/mesh/drop_object_nuclear.msh",
+    "map/resource/mesh/drop_object_rubbercone.msh",
+    "map/resource/mesh/drop_object_stone.msh",
+    "map/resource/mesh/drop_object_tube.msh",
+    "map/resource/mesh/drop_reaper_hat_02.msh",
+    "map/resource/mesh/drop_reaper_scroll_02.msh",
+    "map/resource/mesh/drop_reaper_scythe_02.msh",
+    "map/resource/mesh/drop_reaper_upper_02.msh",
+    "map/resource/mesh/equip_object_bigsnow.msh",
+    "map/resource/mesh/equip_object_cementblock.msh",
+    "map/resource/mesh/equip_object_coconut.msh",
+    "map/resource/mesh/equip_object_nuclear.msh",
+    "map/resource/mesh/equip_object_rubbercone.msh",
+    "map/resource/mesh/equip_object_snow.msh",
+    "map/resource/mesh/equip_object_stone.msh",
+    "map/resource/mesh/equip_object_tube.msh",
+    "map/resource/mesh/flag_nor.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/reaper_body_02.msh",
+    "map/resource/mesh/reaper_hand_02.msh",
+    "map/resource/mesh/reaper_hat_02.msh",
+    "map/resource/mesh/reaper_scroll_02.msh",
+    "map/resource/mesh/reaper_scythe_02.msh"
+   ],
+   "nMeshes": 33,
+   "skeletonCandidates": [
+    "developer_k.skl",
+    "gangsi_fig_2.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Psychometry_ad_action.ani",
+    "Psychometry_ad_delay.ani",
+    "award_motion_bad_01.ani",
+    "battlemode_intrusion_jumping.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_04.ani",
+    "detecting_dig.ani",
+    "detecting_dig_01.ani",
+    "detecting_dig_start.ani",
+    "detecting_dig_start_01.ani",
+    "detecting_end.ani",
+    "detecting_fail.ani",
+    "detecting_jump_end.ani",
+    "detecting_loop.ani",
+    "detecting_loop_move.ani",
+    "detecting_ready.ani",
+    "detecting_success.ani",
+    "detector_flying.ani",
+    "dev_k.ani",
+    "evy_asd_floating.ani",
+    "fire_hat_special_action01.ani",
+    "fire_hat_special_action02.ani",
+    "fire_hat_special_delay.ani",
+    "forcrane_char_start.ani",
+    "forkcrane_char_action.ani",
+    "forkcrane_char_branch.ani",
+    "forkcrane_char_delay.ani",
+    "forkcrane_char_end.ani",
+    "forkcrane_char_fail.ani",
+    "forkcrane_char_fly.ani",
+    "forkcrane_char_jump.ani"
+   ],
+   "nAnimRefs": 113
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 2,
+ "name": "Human Man",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "hero_human-man",
+ "mesh": "human_body",
+ "controls": [
+  "J  Always Gigantic",
+  "K  NPC_whitereaper_asd"
+ ],
+ "gear": [
+  10000,
+  10001,
+  10002,
+  10003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "000-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": null,
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "000-skill10",
+   "kind": "melee",
+   "startup": 6,
+   "active": 66,
+   "recovery": 21,
+   "cooldown": 1,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "equip/211009/009_psyco_voice_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "equip/211009/009_psyco_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "equip/211009/009_psyco_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 60,
+     "type": "sfx",
+     "param": "equip/211009/009_psyco_effect_02.wav"
+    },
+    {
+     "tick": 71,
+     "type": "vfx",
+     "param": "psychometry_action.txt"
+    },
+    {
+     "tick": 72,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 78,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/psychometry_ad_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

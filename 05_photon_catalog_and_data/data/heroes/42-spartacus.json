@@ -1,0 +1,194 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "040",
+  "assetKey": "hero/040-spartacus",
+  "roleReason": "move_range 475 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 8,
+   "attributes": 33
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/gladiator_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/gladiator_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_gladiator_cap.msh",
+    "map/resource/mesh/drop_gladiator_cloak.msh",
+    "map/resource/mesh/drop_gladiator_upper.msh",
+    "map/resource/mesh/drop_gladiator_weapon.msh",
+    "map/resource/mesh/gladiator_cap.msh",
+    "map/resource/mesh/gladiator_cloak.msh",
+    "map/resource/mesh/gladiator_hand.msh",
+    "map/resource/mesh/gladiator_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "bladetop_as_action.ani",
+    "bladetop_as_delay.ani",
+    "catch_standstun_01.ani",
+    "gladiator_ad_action.ani",
+    "gladiator_ad_delay.ani",
+    "gladiator_ad_fail.ani",
+    "gladiator_ad_loop.ani",
+    "gladiator_as_delay.ani",
+    "gladiator_as_end.ani",
+    "gladiator_as_loop.ani",
+    "gladiator_asd_action.ani",
+    "gladiator_asd_delay.ani",
+    "gladiator_asd_end.ani",
+    "gladiator_branch_01.ani",
+    "gladiator_charge_attack_01.ani",
+    "gladiator_dash_att_02.ani",
+    "gladiator_dash_attack_01.ani",
+    "gladiator_dash_run.ani",
+    "gladiator_dash_stun.ani",
+    "gladiator_dash_stun_fr.ani",
+    "gladiator_defense.ani",
+    "gladiator_defense_critical_wounded.ani",
+    "gladiator_defense_dash.ani",
+    "gladiator_defense_jump.ani",
+    "gladiator_defense_jump_critical_wounded.ani",
+    "gladiator_defense_jump_land.ani",
+    "gladiator_defense_jump_normal_wounded.ani",
+    "gladiator_defense_normal_wounded.ani",
+    "gladiator_delay.ani",
+    "gladiator_jump_attack_01.ani",
+    "gladiator_normal_attack_01.ani"
+   ],
+   "nAnimRefs": 66
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 42,
+ "name": "Spartacus",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "gladiator_body",
+ "mesh": "gladiator_body",
+ "controls": [
+  "J  040MS_SD",
+  "K  040MS_ASD"
+ ],
+ "gear": [
+  14000,
+  14001,
+  14002,
+  14003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.75,
+  "attackRange2": 4.75,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "040-skill1",
+   "kind": "melee",
+   "startup": 15,
+   "active": 30,
+   "recovery": 15,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "gladiator_sd_protect.txt"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/015/as_voice_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "defence_face.dds 900 all"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/gladiator_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "040-skill2",
+   "kind": "melee",
+   "startup": 14,
+   "active": 27,
+   "recovery": 13,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "tiger_jump.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "gladiator_protect.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 900 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/gladiator_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

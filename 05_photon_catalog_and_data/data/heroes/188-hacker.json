@@ -1,0 +1,204 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "186",
+  "assetKey": "hero/186-hacker",
+  "roleReason": "move_range 600 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 37
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/hacker_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/hacker_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_hacker_cap.msh",
+    "map/resource/mesh/drop_hacker_cloak.msh",
+    "map/resource/mesh/drop_hacker_upper.msh",
+    "map/resource/mesh/drop_hacker_weapon.msh",
+    "map/resource/mesh/hacker_cap.msh",
+    "map/resource/mesh/hacker_cloak.msh",
+    "map/resource/mesh/hacker_hand.msh",
+    "map/resource/mesh/hacker_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak02.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_03.ani",
+    "eva_ad_action.ani",
+    "eva_ad_delay.ani",
+    "eva_ad_loop.ani",
+    "hacker_ad_action.ani",
+    "hacker_ad_delay.ani",
+    "hacker_as_action.ani",
+    "hacker_as_delay.ani",
+    "hacker_as_end.ani",
+    "hacker_as_loop.ani",
+    "hacker_asd_action.ani",
+    "hacker_asd_delay.ani",
+    "hacker_asd_loop.ani",
+    "hacker_branch_01.ani",
+    "hacker_branch_02.ani",
+    "hacker_branch_03.ani",
+    "hacker_charge_att_01.ani",
+    "hacker_charge_att_02.ani",
+    "hacker_charge_att_03.ani",
+    "hacker_charge_loop.ani",
+    "hacker_charge_warp.ani",
+    "hacker_charge_warp_catch.ani",
+    "hacker_dash_att_01.ani",
+    "hacker_dash_branch_01.ani",
+    "hacker_dash_charge_att_01.ani",
+    "hacker_dash_charge_att_02.ani",
+    "hacker_dash_charge_move_bk.ani",
+    "hacker_dash_charge_move_fr.ani",
+    "hacker_dash_charge_move_lt.ani",
+    "hacker_dash_charge_move_rt.ani"
+   ],
+   "nAnimRefs": 61
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 188,
+ "name": "Hacker",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "hacker_body",
+ "mesh": "hacker_body",
+ "controls": [
+  "J  186ES_kungfumaster_ASD",
+  "K  186MS_SD"
+ ],
+ "gear": [
+  28600,
+  28601,
+  28602,
+  28603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 4.0,
+  "attackRange2": 6.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "186-skill1",
+   "kind": "melee",
+   "startup": 24,
+   "active": 1,
+   "recovery": 23,
+   "cooldown": 25,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 80,
+   "knockback": 1,
+   "launchUp": 8,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "kungfumaster_asd_ready.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "r_hand 5.0 5.0 5.0 300"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/021/hammer_swing_02.wav"
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "kungfumaster_asd_boom.txt"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/021/sd_effect_01.wav"
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/kungfumaster_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "쿵푸 술사 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "186-skill3",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/019/as_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hacker_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

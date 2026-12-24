@@ -1,0 +1,275 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "088",
+  "assetKey": "hero/088-normal",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 40
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/kumiho_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/kumiho_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_kumiho_weapon.msh",
+    "map/resource/mesh/kumiho_cap.msh",
+    "map/resource/mesh/kumiho_cloak.msh",
+    "map/resource/mesh/kumiho_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Psychometry_floating.ani",
+    "award_motion_bad_01.ani",
+    "bubble_asd_action.ani",
+    "bubble_asd_delay.ani",
+    "bubble_asd_float.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "kumiho_branch_01.ani",
+    "kumiho_branch_02.ani",
+    "kumiho_branch_03.ani",
+    "kumiho_branch_04.ani",
+    "kumiho_charge_att_01.ani",
+    "kumiho_charge_att_02.ani",
+    "kumiho_charge_att_03.ani",
+    "kumiho_charge_start.ani",
+    "kumiho_dash_att_01.ani",
+    "kumiho_dash_att_02.ani",
+    "kumiho_dash_att_03.ani",
+    "kumiho_dash_branch.ani",
+    "kumiho_dash_run.ani",
+    "kumiho_defense.ani",
+    "kumiho_delay.ani",
+    "kumiho_double_jump.ani",
+    "kumiho_double_jump_bk.ani",
+    "kumiho_double_jump_lt.ani",
+    "kumiho_double_jump_rt.ani",
+    "kumiho_jump_att_01.ani",
+    "kumiho_jump_att_02.ani",
+    "kumiho_jump_branch.ani",
+    "kumiho_jump_charge_att_01.ani",
+    "kumiho_jump_end.ani"
+   ],
+   "nAnimRefs": 60
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 90,
+ "name": "Kumiho",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "kumiho_body",
+ "mesh": "kumiho_body",
+ "controls": [
+  "J  088MS_SD",
+  "K  088ES_lswc2k13_as"
+ ],
+ "gear": [
+  18800,
+  18801,
+  18802,
+  18803
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "088-skill1",
+   "kind": "melee",
+   "startup": 11,
+   "active": 19,
+   "recovery": 6,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 2,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 7,
+     "type": "expression",
+     "param": "defence_face.dds 490 all"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "kumiho_sd_action.txt"
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/kumiho_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "088-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 3,
+   "recovery": 6,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 8,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 9,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "r_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "lswc2k13_as_catch_att.txt"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": "asura_slide.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 19,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/lswc2k13_as_catch_att.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "089. ��������",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

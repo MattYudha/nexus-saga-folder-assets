@@ -1,0 +1,219 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "123",
+  "assetKey": "hero/123-normal",
+  "roleReason": "move_range 2000 cm >= 2000 cm (p90 korpus = 2500 cm)",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 56
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/dragonnest_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/dragonnest_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/dragonnest_cap.msh",
+    "map/resource/mesh/dragonnest_cloak.msh",
+    "map/resource/mesh/dragonnest_hand.msh",
+    "map/resource/mesh/dragonnest_weapon.msh",
+    "map/resource/mesh/drop_dragonnest_cap.msh",
+    "map/resource/mesh/drop_dragonnest_cloak.msh",
+    "map/resource/mesh/drop_dragonnest_upper.msh",
+    "map/resource/mesh/drop_dragonnest_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_02.ani",
+    "desp_ad_delay.ani",
+    "dragonnest_ad_action.ani",
+    "dragonnest_ad_delay.ani",
+    "dragonnest_ad_jump_action.ani",
+    "dragonnest_as_action.ani",
+    "dragonnest_as_delay.ani",
+    "dragonnest_as_end.ani",
+    "dragonnest_as_loop.ani",
+    "dragonnest_asd_action.ani",
+    "dragonnest_asd_delay.ani",
+    "dragonnest_branch_01.ani",
+    "dragonnest_branch_02.ani",
+    "dragonnest_branch_03.ani",
+    "dragonnest_branch_04.ani",
+    "dragonnest_charge_att.ani",
+    "dragonnest_charge_att_01.ani",
+    "dragonnest_charge_att_02.ani",
+    "dragonnest_charge_att_03_01.ani",
+    "dragonnest_charge_att_03_02.ani",
+    "dragonnest_charge_att_03_03.ani",
+    "dragonnest_charge_att_03_04.ani",
+    "dragonnest_charge_att_03_delay.ani",
+    "dragonnest_charge_att_03_end.ani",
+    "dragonnest_counter_att.ani",
+    "dragonnest_dash_att_01.ani",
+    "dragonnest_dash_att_02.ani",
+    "dragonnest_dash_att_03.ani",
+    "dragonnest_dash_branch_01.ani"
+   ],
+   "nAnimRefs": 72
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 125,
+ "name": "Dragonnest",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / ranged",
+ "portrait": "dragonnest_body",
+ "mesh": "dragonnest_body",
+ "controls": [
+  "J  123MS_SD",
+  "K  123MS_ASD"
+ ],
+ "gear": [
+  22300,
+  22301,
+  22302,
+  22303
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "123-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 12,
+   "knockback": 2,
+   "launchUp": 4,
+   "hitStun": 12,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_03.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dragonnest_sd_att_loop_delay.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "123-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 16,
+   "recovery": 9,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/movement_03.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "dragonnest_asd_action.txt"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/004/sd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "dragonnest_asd_action_02.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dragonnest_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

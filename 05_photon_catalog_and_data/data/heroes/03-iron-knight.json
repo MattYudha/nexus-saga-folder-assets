@@ -1,0 +1,272 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "001",
+  "assetKey": "hero/001-iron-knight",
+  "roleReason": "display_name contains 'knight'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 13,
+   "attributes": 76
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/knight_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/knight_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_knight_cloak.msh",
+    "map/resource/mesh/drop_knight_helmet.msh",
+    "map/resource/mesh/drop_knight_sword.msh",
+    "map/resource/mesh/drop_knight_upper.msh",
+    "map/resource/mesh/knight_cloak.msh",
+    "map/resource/mesh/knight_helmet.msh",
+    "map/resource/mesh/knight_sword.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "devil_as_action.ani",
+    "devil_as_action_powerup_jump.ani",
+    "devil_as_delay.ani",
+    "hwarang_dash_branch_01.ani",
+    "knight_branch.ani",
+    "knight_cap_special_action.ani",
+    "knight_cap_special_delay.ani",
+    "knight_charge_attack_01.ani",
+    "knight_charge_attack_04.ani",
+    "knight_cloak_special_delay.ani",
+    "knight_cloak_special_end.ani",
+    "knight_cloak_special_loop.ani",
+    "knight_cloak_special_start.ani",
+    "knight_counter_attack_01.ani",
+    "knight_dash_attack_01.ani",
+    "knight_dash_attack_02.ani",
+    "knight_dash_run.ani",
+    "knight_defense.ani",
+    "knight_delay.ani",
+    "knight_jump_attack_01.ani",
+    "knight_jump_branch.ani",
+    "knight_jump_charge_attack_01.ani",
+    "knight_jump_charge_attack_end.ani",
+    "knight_normal_attack_01.ani",
+    "knight_normal_attack_01_return.ani",
+    "knight_normal_attack_02.ani",
+    "knight_normal_attack_02_return.ani",
+    "knight_normal_attack_03.ani",
+    "knight_normal_attack_03_return.ani",
+    "knight_normal_attack_04.ani"
+   ],
+   "nAnimRefs": 58
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 3,
+ "name": "Iron Knight",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "knight_body",
+ "mesh": "knight_body",
+ "controls": [
+  "J  Triple_Bash",
+  "K  Reflex"
+ ],
+ "gear": [
+  10100,
+  10101,
+  10102,
+  10103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 4.8,
+  "attackRange2": 6.8,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "001-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 36,
+   "recovery": 21,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 12,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "r_weapon 1.25 1.0 1.25 50"
+    },
+    {
+     "tick": 5,
+     "type": "trail",
+     "param": "knight_trail5.dds add 60 80 weapon 100 true"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "attack_face.dds 100 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "sp2_hand_dash_dust.txt"
+    },
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/001/sword_swing_02.wav"
+    },
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 8,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 17,
+     "type": "trail",
+     "param": "knight_trail5.dds add 60 80 weapon 100 true"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "expression",
+     "param": "attack_face.dds 100 all"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "sp2_hand_dash_dust.txt"
+    },
+    {
+     "tick": 19,
+     "type": "sfx",
+     "param": "mercenary/001/sword_swing_02.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 22,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 26,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 34,
+     "type": "vfx",
+     "param": "00_knight_charge.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/knight_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "001-skill2",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

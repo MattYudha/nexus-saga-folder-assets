@@ -1,0 +1,353 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "021",
+  "assetKey": "hero/021-smile-joker",
+  "roleReason": "weapon 'Joker Toy Hammer' contains 'hammer'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 14,
+   "attributes": 40
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/joker_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/joker_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_joker_balloon.msh",
+    "map/resource/mesh/drop_joker_hammer.msh",
+    "map/resource/mesh/drop_joker_hat.msh",
+    "map/resource/mesh/drop_joker_upper.msh",
+    "map/resource/mesh/joker_balloon.msh",
+    "map/resource/mesh/joker_hammer.msh",
+    "map/resource/mesh/joker_hat.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Apostate_State.ani",
+    "apostate_asd_action.ani",
+    "apostate_asd_delay.ani",
+    "apostate_stun.ani",
+    "award_motion_bad_01.ani",
+    "bubble_asd_float.ani",
+    "catch_downstun_01.ani",
+    "elaim_ad_delay.ani",
+    "elaim_ad_fire.ani",
+    "elaim_ad_fire_2.ani",
+    "fire_wounded_weak.ani",
+    "gladiator_dash_stun_fr.ani",
+    "joker_ad_action.ani",
+    "joker_ad_delay.ani",
+    "joker_ad_down_delay.ani",
+    "joker_ad_standstun.ani",
+    "joker_as_action.ani",
+    "joker_as_action_01.ani",
+    "joker_as_balloon.ani",
+    "joker_as_balloon_catch.ani",
+    "joker_as_delay.ani",
+    "joker_asd_action.ani",
+    "joker_asd_delay.ani",
+    "joker_branch01.ani",
+    "joker_branch02.ani",
+    "joker_branch03.ani",
+    "joker_charge_att_03.ani",
+    "joker_charge_attack_01.ani",
+    "joker_dash_att_02.ani",
+    "joker_dash_attack_01.ani",
+    "joker_defense.ani",
+    "joker_defense_critical_wounded.ani"
+   ],
+   "nAnimRefs": 60
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 23,
+ "name": "Smile Joker",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "joker_body",
+ "mesh": "joker_body",
+ "controls": [
+  "J  BigHammer",
+  "K  021MS_PowerUp_SD"
+ ],
+ "gear": [
+  12100,
+  12101,
+  12102,
+  12103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "021-skill1",
+   "kind": "melee",
+   "startup": 24,
+   "active": 6,
+   "recovery": 30,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 1,
+   "launchUp": 8,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "joker_sd_ready.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 285 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "r_weapon 2.75 2.75 2.75 300"
+    },
+    {
+     "tick": 15,
+     "type": "trail",
+     "param": "joker_trail01.dds add 60 100 weapon 200 true"
+    },
+    {
+     "tick": 17,
+     "type": "expression",
+     "param": "attack_face.dds 500 all"
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 23,
+     "type": "sfx",
+     "param": "mercenary/021/hammer_swing_02.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "joker_sd.txt"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/021/sd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/021/sd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "11"
+    },
+    {
+     "tick": 24,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 47,
+     "type": "expression",
+     "param": "defence_face.dds 400all"
+    },
+    {
+     "tick": 54,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land2.wav"
+    },
+    {
+     "tick": 54,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/joker_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "021-skill14",
+   "kind": "melee",
+   "startup": 24,
+   "active": 6,
+   "recovery": 30,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 1,
+   "launchUp": 8,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "joker_sd_ready.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 285 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "r_weapon 2.75 2.75 2.75 300"
+    },
+    {
+     "tick": 15,
+     "type": "trail",
+     "param": "joker_pw_trail01.dds add 60 100 weapon 200 true"
+    },
+    {
+     "tick": 17,
+     "type": "expression",
+     "param": "attack_face.dds 500 all"
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 23,
+     "type": "sfx",
+     "param": "mercenary/021/hammer_swing_02.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/021/sd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/021/sd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "joker_power_sd.txt"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "11"
+    },
+    {
+     "tick": 24,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 47,
+     "type": "expression",
+     "param": "defence_face.dds 400all"
+    },
+    {
+     "tick": 54,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land2.wav"
+    },
+    {
+     "tick": 54,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/joker_powerup_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

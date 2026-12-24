@@ -1,0 +1,253 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "236",
+  "assetKey": "hero/236-normal",
+  "roleReason": "weapon 'Necromancer Wand' contains 'wand'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 34
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/medium_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/medium_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_medium_cap.msh",
+    "map/resource/mesh/drop_medium_cloak.msh",
+    "map/resource/mesh/drop_medium_upper.msh",
+    "map/resource/mesh/drop_medium_weapon.msh",
+    "map/resource/mesh/medium_cap.msh",
+    "map/resource/mesh/medium_cloak.msh",
+    "map/resource/mesh/medium_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "devil_as_action.ani",
+    "devil_as_delay.ani",
+    "guanyu_wounded_weak.ani",
+    "kurma_asd_action.ani",
+    "kurma_asd_delay.ani",
+    "medium_a_charge_branch_01.ani",
+    "medium_a_charge_delete.ani",
+    "medium_a_charge_loop.ani",
+    "medium_a_charge_summon.ani",
+    "medium_d_charge_action.ani",
+    "medium_d_charge_branch_01.ani",
+    "medium_d_charge_branch_02.ani",
+    "medium_d_charge_branch_03.ani",
+    "medium_d_charge_loop.ani",
+    "medium_d_charge_teleport_end.ani",
+    "medium_d_charge_teleport_start.ani",
+    "medium_dash_run_end.ani",
+    "medium_dash_run_start.ani",
+    "medium_defense.ani",
+    "medium_delay.ani",
+    "medium_jump_att_01.ani",
+    "medium_jump_att_02.ani",
+    "medium_jump_branch_01.ani",
+    "medium_jump_branch_02.ani",
+    "medium_jump_charge_att_01.ani",
+    "medium_jump_charge_att_ready.ani",
+    "medium_jump_end.ani",
+    "medium_jumpping.ani",
+    "medium_nor_att_01.ani",
+    "medium_nor_att_02.ani",
+    "medium_nor_att_03.ani"
+   ],
+   "nAnimRefs": 43
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 238,
+ "name": "Medium",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "medium_body01",
+ "mesh": "medium_body",
+ "controls": [
+  "J  236ES_kurma_asd",
+  "K  236MS_SD"
+ ],
+ "gear": [
+  33600,
+  33601,
+  33602,
+  33603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "236-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 3,
+   "recovery": 60,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 16,
+   "knockback": 10,
+   "launchUp": 10,
+   "hitStun": 48,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 800 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "kurma_asd_action.txt"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 60,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/kurma_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "쿠르마 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "236-skill2",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "medium_sd_action.txt"
+    },
+    {
+     "tick": 17,
+     "type": "sfx",
+     "param": "mercenary/004/staff_swing_01.wav"
+    },
+    {
+     "tick": 17,
+     "type": "sfx",
+     "param": "mercenary/004/staff_swing_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/medium_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

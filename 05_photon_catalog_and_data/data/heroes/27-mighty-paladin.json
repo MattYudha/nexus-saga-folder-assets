@@ -1,0 +1,295 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "025",
+  "assetKey": "hero/025-mighty-paladin",
+  "roleReason": "weapon 'Paladin Hammer' contains 'hammer'",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 4,
+   "skills": 12,
+   "attributes": 53
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/paladin_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/paladin_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_paladin_cloak.msh",
+    "map/resource/mesh/drop_paladin_hammer.msh",
+    "map/resource/mesh/drop_paladin_helmet.msh",
+    "map/resource/mesh/drop_paladin_upper.msh",
+    "map/resource/mesh/paladin_cloak.msh",
+    "map/resource/mesh/paladin_hammer.msh",
+    "map/resource/mesh/paladin_helmet.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "savage_giant.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "guanyu_wounded_weak.ani",
+    "hook_wounded_weak.ani",
+    "jumper_asd_action.ani",
+    "jumper_asd_delay.ani",
+    "jumper_asd_end.ani",
+    "jumper_asd_loop.ani",
+    "jumper_asd_stun.ani",
+    "jumper_asd_wound.ani",
+    "odin_as_action.ani",
+    "odin_as_action_down.ani",
+    "odin_as_action_up.ani",
+    "odin_as_delay.ani",
+    "odin_as_loop.ani",
+    "odin_as_loop_down.ani",
+    "odin_as_loop_up.ani",
+    "odin_as_stun.ani",
+    "odin_as_stun_catch.ani",
+    "odin_powerup_as_action_01.ani",
+    "odin_powerup_as_action_02.ani",
+    "odin_powerup_as_action_down_01.ani",
+    "odin_powerup_as_action_down_02.ani",
+    "odin_powerup_as_action_up_01.ani",
+    "odin_powerup_as_action_up_02.ani",
+    "paladin_ad_action.ani",
+    "paladin_ad_delay.ani",
+    "paladin_as_delay.ani",
+    "paladin_as_down_delay.ani",
+    "paladin_as_end.ani",
+    "paladin_as_loop.ani",
+    "paladin_as_start.ani",
+    "paladin_asd_action1.ani"
+   ],
+   "nAnimRefs": 67
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 27,
+ "name": "Mighty Paladin",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / ranged",
+ "portrait": "paladin_body",
+ "mesh": "paladin_body",
+ "controls": [
+  "J  WindMill",
+  "K  LeapAttack"
+ ],
+ "gear": [
+  12500,
+  12501,
+  12502,
+  12503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "025-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 162,
+   "recovery": 45,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 9,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "paladin_sd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 2500 all"
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 1,
+     "type": "trail",
+     "param": "ninja_trail_01.dds add 60 250 weapon 200"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 20,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 20,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 41,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 41,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 57,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 64,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 64,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 83,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 83,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 107,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 107,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 131,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 131,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 150,
+     "type": "expression",
+     "param": "damage_face.dds 800 all"
+    },
+    {
+     "tick": 155,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_swing_02.wav"
+    },
+    {
+     "tick": 155,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 162,
+     "type": "trail",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/paladin_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "025-skill2",
+   "kind": "lunge",
+   "startup": 15,
+   "active": 30,
+   "recovery": 15,
+   "cooldown": 28,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "paladin_asd_jump.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/015/as_voice_01.wav"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 200 all"
+    }
+   ],
+   "dashTicks": 30,
+   "invulnTicks": 30,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/paladin_asd_action1.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "name/ani contains 'leap'"
+   }
+  }
+ }
+}

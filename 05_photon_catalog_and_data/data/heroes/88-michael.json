@@ -1,0 +1,194 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "086",
+  "assetKey": "hero/086-michael",
+  "roleReason": "weapon 'Heavenly Sword' contains 'sword'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 19
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/michael_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/michael_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/angel_ring_01.msh",
+    "map/resource/mesh/drop_angel_ring_01.msh",
+    "map/resource/mesh/drop_michael_eff_wing.msh",
+    "map/resource/mesh/drop_michael_upper.msh",
+    "map/resource/mesh/drop_michael_weapon.msh",
+    "map/resource/mesh/michael_hand.msh",
+    "map/resource/mesh/michael_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "gangsi_fig_2.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2013santa_ad_action.ani",
+    "2013santa_ad_delay.ani",
+    "2013santa_ad_flying.ani",
+    "award_motion_bad_01.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "michael_as_flying.ani",
+    "michael_asd_action.ani",
+    "michael_asd_action_jump.ani",
+    "michael_asd_delay.ani",
+    "michael_asd_delay_jump.ani",
+    "michael_branch_01.ani",
+    "michael_branch_02.ani",
+    "michael_branch_03.ani",
+    "michael_charge_att_01.ani",
+    "michael_charge_att_02.ani",
+    "michael_charge_loop.ani",
+    "michael_charge_move_dir.ani",
+    "michael_charge_move_up.ani",
+    "michael_charge_start.ani",
+    "michael_charge_stun.ani",
+    "michael_dash_att_01.ani",
+    "michael_dash_att_02.ani",
+    "michael_dash_att_03.ani",
+    "michael_dash_att_04.ani",
+    "michael_dash_branch.ani",
+    "michael_dash_run.ani",
+    "michael_defense.ani",
+    "michael_delay.ani",
+    "michael_jump_att_01.ani",
+    "michael_jump_att_02.ani",
+    "michael_jump_att_03.ani"
+   ],
+   "nAnimRefs": 52
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 88,
+ "name": "Michael",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "michael_body01",
+ "mesh": "michael_body",
+ "controls": [
+  "J  086MS_SD",
+  "K  086MS_ASD"
+ ],
+ "gear": [
+  18600,
+  18601,
+  18602,
+  18603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "086-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 50,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 2,
+     "type": "vfx",
+     "param": "300"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/001/sword_swing_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/michael_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "086-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 2,
+     "type": "vfx",
+     "param": "300"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "equip/111001/asd_effect_03.wav"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/michael_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

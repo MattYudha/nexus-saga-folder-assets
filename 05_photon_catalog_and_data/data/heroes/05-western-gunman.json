@@ -1,0 +1,277 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "003",
+  "assetKey": "hero/003-western-gunman",
+  "roleReason": "display_name contains 'western gunman'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 16,
+   "attributes": 42
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/western_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/western_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_western_gun.msh",
+    "map/resource/mesh/drop_western_hat.msh",
+    "map/resource/mesh/drop_western_rope.msh",
+    "map/resource/mesh/drop_western_upper.msh",
+    "map/resource/mesh/western_gun.msh",
+    "map/resource/mesh/western_hat.msh",
+    "map/resource/mesh/western_rope.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "angel_ad_action.ani",
+    "angel_ad_delay.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "musa_as_action.ani",
+    "musa_as_delay.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_loop.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_01.ani",
+    "public_super_jump_ready.ani",
+    "shaolin_asd_delay.ani",
+    "shaolin_asd_end.ani",
+    "shaolin_asd_loop.ani",
+    "shaolin_asd_start.ani",
+    "western_aim_center.ani",
+    "western_aim_down.ani",
+    "western_aim_up.ani",
+    "western_attack_ready02.ani",
+    "western_counter_move.ani",
+    "western_dash_rolling.ani",
+    "western_delay.ani",
+    "western_fire_center.ani",
+    "western_fire_down.ani",
+    "western_fire_up.ani",
+    "western_hat_special_action.ani",
+    "western_hat_special_delay.ani",
+    "western_jean_special_action.ani",
+    "western_jean_special_delay.ani"
+   ],
+   "nAnimRefs": 52
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 5,
+ "name": "Western Gunman",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "western_body",
+ "mesh": "western_body",
+ "controls": [
+  "J  TripleShot",
+  "K  QuickShot"
+ ],
+ "gear": [
+  10300,
+  10301,
+  10302,
+  10303
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 6.5,
+  "attackRange2": 8.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "003-skill1",
+   "kind": "projectile",
+   "startup": 12,
+   "active": 24,
+   "recovery": 33,
+   "cooldown": 28,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 52,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 12,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 8,
+     "type": "expression",
+     "param": "defence_face.dds 900 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "sp2_pistol_fire_center.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "12"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "sp2_pistol_fire_center.txt"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "12"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": "sp2_pistol_fire_center.txt"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": "12"
+    },
+    {
+     "tick": 42,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 62,
+     "type": "expression",
+     "param": "win_face.dds 500 all"
+    }
+   ],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/western_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "name/ani contains 'shot'"
+   }
+  },
+  "skill": {
+   "moveId": "003-skill2",
+   "kind": "projectile",
+   "startup": 12,
+   "active": 2,
+   "recovery": 16,
+   "cooldown": 26,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "4"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "sp2_pistol_fire_center_left.txt"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "defence_face.dds 600 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 14,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/western_jean_special_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "name/ani contains 'shot'"
+   }
+  }
+ }
+}

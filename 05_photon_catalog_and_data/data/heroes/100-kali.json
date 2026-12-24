@@ -1,0 +1,157 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "098",
+  "assetKey": "hero/098-kali",
+  "roleReason": "weapon 'Kali Fan' contains 'bow'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 43
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/kali_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/kali_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_kali_cap.msh",
+    "map/resource/mesh/drop_kali_cloak.msh",
+    "map/resource/mesh/drop_kali_upper.msh",
+    "map/resource/mesh/drop_kali_weapon.msh",
+    "map/resource/mesh/kali_cap.msh",
+    "map/resource/mesh/kali_cloak.msh",
+    "map/resource/mesh/kali_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "blade_asd_action.ani",
+    "blade_asd_att.ani",
+    "blade_asd_delay.ani",
+    "blade_asd_loop.ani",
+    "card_dash_branch_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_03.ani",
+    "earthquake_as_action.ani",
+    "earthquake_as_delay.ani",
+    "earthquake_as_hide.ani",
+    "guanyu_wounded_weak.ani",
+    "kali_ad_delay.ani",
+    "kali_ad_end.ani",
+    "kali_ad_loop.ani",
+    "kali_ad_start.ani",
+    "kali_aim_center.ani",
+    "kali_aim_move_back.ani",
+    "kali_aim_move_front.ani",
+    "kali_aim_move_left.ani",
+    "kali_aim_move_right.ani",
+    "kali_as_action.ani",
+    "kali_as_delay.ani",
+    "kali_asd_action.ani",
+    "kali_asd_delay.ani",
+    "kali_asd_end.ani",
+    "kali_asd_loop.ani",
+    "kali_branch01.ani",
+    "kali_branch02.ani",
+    "kali_branch03.ani",
+    "kali_dash_att_01.ani",
+    "kali_dash_att_02.ani"
+   ],
+   "nAnimRefs": 67
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 100,
+ "name": "Kali",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "kali_body",
+ "mesh": "kali_body",
+ "controls": [
+  "J  098MS_SD",
+  "K  098MS_ASD"
+ ],
+ "gear": [
+  19800,
+  19801,
+  19802,
+  19803
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "098-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 24,
+   "recovery": 12,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/kali_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "098-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 24,
+   "recovery": 12,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/kali_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "024",
+  "assetKey": "hero/024-lightning-mage",
+  "roleReason": "display_name contains 'mage'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 13,
+   "attributes": 40
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/lightning_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/lightning_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_lightning_hat.msh",
+    "map/resource/mesh/drop_lightning_staff.msh",
+    "map/resource/mesh/drop_lightning_upper.msh",
+    "map/resource/mesh/lightning_hand.msh",
+    "map/resource/mesh/lightning_hat.msh",
+    "map/resource/mesh/lightning_staff.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "FShield_as_action.ani",
+    "FShield_as_delay.ani",
+    "FShield_powerup_as_action.ani",
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "fshield_as_stun.ani",
+    "ice_charge_end.ani",
+    "ice_charge_start.ani",
+    "ice_double_jump.ani",
+    "ice_double_jump_bk.ani",
+    "ice_double_jump_lt.ani",
+    "ice_double_jump_rt.ani",
+    "ice_wounded_weak.ani",
+    "ice_wounded_weak02.ani",
+    "lancer_dash_run.ani",
+    "lightning_ad_action.ani",
+    "lightning_ad_delay.ani",
+    "lightning_as_delay.ani",
+    "lightning_as_delay_01.ani",
+    "lightning_as_end.ani",
+    "lightning_as_loop.ani",
+    "lightning_as_start.ani",
+    "lightning_asd_delay.ani",
+    "lightning_asd_end.ani",
+    "lightning_asd_loop.ani",
+    "lightning_asd_start.ani",
+    "lightning_charge_loop.ani",
+    "lightning_dash_attack_01.ani",
+    "lightning_delay.ani",
+    "lightning_jump_att_01.ani",
+    "lightning_normal_attack_01.ani"
+   ],
+   "nAnimRefs": 67
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 26,
+ "name": "Lightning Mage",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "lightning_body",
+ "mesh": "lightning_body",
+ "controls": [
+  "J  ThunderStorm",
+  "K  Lightning"
+ ],
+ "gear": [
+  12400,
+  12401,
+  12402,
+  12403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "024-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 350 all"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/024/sd_effect_03.wav"
+    },
+    {
+     "tick": 21,
+     "type": "expression",
+     "param": "attack_face.dds 150 all"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/lightning_sd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "024-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 450 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "expression",
+     "param": "attack_face.dds 250 all"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/lightning_asd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

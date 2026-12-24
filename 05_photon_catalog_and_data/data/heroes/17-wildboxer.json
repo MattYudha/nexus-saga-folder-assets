@@ -1,0 +1,288 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "015",
+  "assetKey": "hero/015-wildboxer",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 9,
+   "attributes": 35
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/boxer_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/boxer_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/boxer_belt.msh",
+    "map/resource/mesh/boxer_glove.msh",
+    "map/resource/mesh/boxer_headgear.msh",
+    "map/resource/mesh/drop_boxer_belt.msh",
+    "map/resource/mesh/drop_boxer_glove.msh",
+    "map/resource/mesh/drop_boxer_headgear.msh",
+    "map/resource/mesh/drop_boxer_lower.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "boxer_AD_action.ani",
+    "boxer_ASD_action.ani",
+    "boxer_ASD_delay.ani",
+    "boxer_SD_action.ani",
+    "boxer_ad_delay.ani",
+    "boxer_as_delay.ani",
+    "boxer_as_end.ani",
+    "boxer_as_end_01.ani",
+    "boxer_as_loop.ani",
+    "boxer_as_loop_01.ani",
+    "boxer_as_start.ani",
+    "boxer_as_start_01.ani",
+    "boxer_branch.ani",
+    "boxer_charge_attack_01.ani",
+    "boxer_charge_attack_02.ani",
+    "boxer_charge_attack_03.ani",
+    "boxer_charge_attack_04.ani",
+    "boxer_charge_attack_05.ani",
+    "boxer_counter_attack_01.ani",
+    "boxer_dash_attack_01.ani",
+    "boxer_dash_attack_02.ani",
+    "boxer_dash_run.ani",
+    "boxer_delay.ani",
+    "boxer_jump_attack_01.ani",
+    "boxer_jump_attack_01_end.ani",
+    "boxer_normal_attack_01.ani",
+    "boxer_normal_attack_01_return.ani",
+    "boxer_normal_attack_02.ani",
+    "boxer_normal_attack_02_return.ani",
+    "boxer_normal_attack_03.ani",
+    "boxer_normal_attack_03_return.ani"
+   ],
+   "nAnimRefs": 61
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 17,
+ "name": "WildBoxer",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "boxer_body",
+ "mesh": "boxer_body",
+ "controls": [
+  "J  NuclearPunch",
+  "K  FlashPunch"
+ ],
+ "gear": [
+  11500,
+  11501,
+  11502,
+  11503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "015-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 7,
+   "recovery": 23,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 2,
+   "launchUp": 34,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "r_hand 2.5 2.5 2.5 250"
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "expression",
+     "param": "attack_face.dds 450 all"
+    },
+    {
+     "tick": 16,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 17,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "boxer_sd_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/015/sd_swing_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 25,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 25,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/boxer_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "015-skill2",
+   "kind": "melee",
+   "startup": 11,
+   "active": 7,
+   "recovery": 6,
+   "cooldown": 24,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 48,
+   "knockback": 2,
+   "launchUp": 17,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 4,
+     "type": "expression",
+     "param": "attack_face.dds 430 all"
+    },
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": "l_hand 2.0 2.0 4.0 50"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": "l_hand"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/015/glove_swing_02.wav"
+    },
+    {
+     "tick": 13,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 13,
+     "type": "vfx",
+     "param": "boxer_asd01.txt"
+    },
+    {
+     "tick": 13,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/boxer_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

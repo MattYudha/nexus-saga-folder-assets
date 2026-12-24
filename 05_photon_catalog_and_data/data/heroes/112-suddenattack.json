@@ -1,0 +1,170 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "110",
+  "assetKey": "hero/110-suddenattack",
+  "roleReason": "weapon 'Sudden Attack Rifle' contains 'rifle'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 7,
+   "attributes": 46
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/suddenattack_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/suddenattack_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_pirate_bomb.msh",
+    "map/resource/mesh/drop_suddenattack_cap.msh",
+    "map/resource/mesh/drop_suddenattack_cloak.msh",
+    "map/resource/mesh/drop_suddenattack_upper.msh",
+    "map/resource/mesh/drop_suddenattack_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/suddenattack_cap.msh",
+    "map/resource/mesh/suddenattack_cloak.msh",
+    "map/resource/mesh/suddenattack_hand.msh",
+    "map/resource/mesh/suddenattack_weapon.msh"
+   ],
+   "nMeshes": 11,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2014santa_asd_delay.ani",
+    "2014santa_asd_end.ani",
+    "2014santa_asd_move.ani",
+    "2014santa_asd_ready.ani",
+    "2014santa_asd_stun.ani",
+    "2014santa_asd_stun_move.ani",
+    "army_normal_run.ani",
+    "army_wounded_weak.ani",
+    "award_motion_bad_01.ani",
+    "badgangsi_as_action.ani",
+    "badgangsi_as_delay.ani",
+    "badgangsi_as_jump_action.ani",
+    "bomberman_ad_jump.ani",
+    "bomberman_ad_jump_throw.ani",
+    "brujo_ad_action.ani",
+    "catch_army_walk.ani",
+    "druid_asd_stun.ani",
+    "guanyu_wounded_weak.ani",
+    "metalgear_ad_generate.ani",
+    "object_stone_delay.ani",
+    "object_stone_run.ani",
+    "object_stone_throw.ani",
+    "pharaoh_asd_stun.ani",
+    "public_change_pose.ani",
+    "public_dash_fail_00.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_loop.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_06.ani",
+    "public_super_jump_ready.ani"
+   ],
+   "nAnimRefs": 99
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 112,
+ "name": "Suddenattack",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "suddenattack_body",
+ "mesh": "suddenattack_body",
+ "controls": [
+  "J  110MS_SD",
+  "K  110MS_ASD"
+ ],
+ "gear": [
+  21000,
+  21001,
+  21002,
+  21003
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "110-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 48,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "110-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "talk_face.dds 400 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "sudden_asd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "emotion/go_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/sudden_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "110. SUDDENATTACK ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

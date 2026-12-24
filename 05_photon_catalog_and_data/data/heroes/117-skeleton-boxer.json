@@ -1,0 +1,148 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "115",
+  "assetKey": "hero/115-skeleton-boxer",
+  "roleReason": "display_name contains 'boxer'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 39
+  },
+  "assembly": {
+   "bodyMesh": null,
+   "bodyMeshes": [],
+   "gearMeshes": [
+    "map/resource/mesh/boomerang.msh",
+    "map/resource/mesh/drop_timespace_weapon.msh",
+    "map/resource/mesh/jumper.msh",
+    "map/resource/mesh/jumper_hand.msh",
+    "map/resource/mesh/timespace.msh",
+    "map/resource/mesh/timespace_weapon.msh"
+   ],
+   "nMeshes": 6,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_wound_03_action.ani",
+    "savage_wounded_weak02.ani",
+    "timespace_branch_01.ani",
+    "timespace_charge_att.ani",
+    "timespace_charge_att_down.ani",
+    "timespace_charge_att_up.ani",
+    "timespace_count_att.ani",
+    "timespace_dash_att_01.ani",
+    "timespace_dash_att_02.ani",
+    "timespace_dash_branch_01.ani",
+    "timespace_dash_branch_02.ani",
+    "timespace_dash_charge_att_01.ani",
+    "timespace_dash_charge_att_02.ani",
+    "timespace_dash_run.ani",
+    "timespace_defence.ani",
+    "timespace_delay.ani",
+    "timespace_jump_att_01.ani",
+    "timespace_jump_att_02.ani",
+    "timespace_jump_att_03.ani",
+    "timespace_jump_brunch.ani",
+    "timespace_jump_charge_att.ani",
+    "timespace_jump_charge_att_down.ani",
+    "timespace_jump_charge_att_up.ani",
+    "timespace_jump_dash_att.ani",
+    "timespace_jump_dash_end.ani",
+    "timespace_jump_dash_loop.ani"
+   ],
+   "nAnimRefs": 46
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 117,
+ "name": "Skeleton Boxer",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "hero_skeleton-boxer",
+ "mesh": "npc_ske_body",
+ "controls": [
+  "J  115MS_SD",
+  "K  115ES_toreore_as"
+ ],
+ "gear": [
+  21500,
+  21501,
+  21502,
+  21503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "115-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/timespace_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "115. TIMESPACE",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "115-skill2",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "115. 또래오래 치킨윙",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

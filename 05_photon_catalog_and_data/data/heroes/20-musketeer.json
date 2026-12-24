@@ -1,0 +1,210 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "018",
+  "assetKey": "hero/018-musketeer",
+  "roleReason": "weapon 'Musket' contains 'musket'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 12,
+   "attributes": 37
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/musket_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/musket_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_musket_gun.msh",
+    "map/resource/mesh/drop_musket_hat.msh",
+    "map/resource/mesh/drop_musket_rapier.msh",
+    "map/resource/mesh/drop_musket_upper.msh",
+    "map/resource/mesh/musket_gun.msh",
+    "map/resource/mesh/musket_hat.msh",
+    "map/resource/mesh/musket_rapier.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Assaultboard_as_action1.ani",
+    "Assaultboard_as_delay.ani",
+    "Phoenix_ad_action.ani",
+    "Phoenix_ad_delay.ani",
+    "Phoenix_delay.ani",
+    "army_defense.ani",
+    "army_jump_end.ani",
+    "army_wounded_weak.ani",
+    "assaultboard_as_action2.ani",
+    "assaultboard_as_action2_powerup_no01.ani",
+    "assaultboard_as_action2_powerup_no02.ani",
+    "award_motion_bad_01.ani",
+    "brucelee_02_down_action.ani",
+    "brucelee_02_jump_action.ani",
+    "brucelee_02_stand_action.ani",
+    "brucelee_stand_delay.ani",
+    "musket_as_action.ani",
+    "musket_as_att_01.ani",
+    "musket_as_delay.ani",
+    "musket_asd_delay.ani",
+    "musket_asd_end.ani",
+    "musket_asd_loop.ani",
+    "musket_asd_start.ani",
+    "musket_attack_ready01.ani",
+    "musket_attack_ready02.ani",
+    "musket_dash_rolling.ani",
+    "musket_delay.ani",
+    "musket_jump_aim_center.ani",
+    "musket_jump_aim_down.ani",
+    "musket_jump_aim_up.ani",
+    "musket_jump_fire_center.ani",
+    "musket_jump_fire_down.ani"
+   ],
+   "nAnimRefs": 63
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 20,
+ "name": "Musketeer",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "musket_body",
+ "mesh": "musket_body",
+ "controls": [
+  "J  HeadShot",
+  "K  Canon"
+ ],
+ "gear": [
+  11800,
+  11801,
+  11802,
+  11803
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 8.0,
+  "attackRange2": 10.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "018-skill1",
+   "kind": "projectile",
+   "startup": 12,
+   "active": 12,
+   "recovery": 18,
+   "cooldown": 26,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 8,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 8.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 600 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "musket_fire_center.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/018/rifle_shot_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 13,
+     "type": "vfx",
+     "param": "2"
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/musket_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "name/ani contains 'shot'"
+   }
+  },
+  "skill": {
+   "moveId": "018-skill2",
+   "kind": "melee",
+   "startup": 7,
+   "active": 14,
+   "recovery": 6,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 450 all"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/002/asd_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/musket_asd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

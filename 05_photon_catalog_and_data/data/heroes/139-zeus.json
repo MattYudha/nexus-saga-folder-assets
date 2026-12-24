@@ -1,0 +1,228 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "137",
+  "assetKey": "hero/137-zeus",
+  "roleReason": "display_name contains 'zeus'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 24
+  },
+  "assembly": {
+   "bodyMesh": "rs/resource/mesh/zeus_body.msh",
+   "bodyMeshes": [
+    "rs/resource/mesh/zeus_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_zeus_cap.msh",
+    "map/resource/mesh/drop_zeus_cloak.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/zeus_cap.msh",
+    "map/resource/mesh/zeus_cloak.msh",
+    "rs/resource/mesh/drop_zeus_upper.msh",
+    "rs/resource/mesh/zeus_hand.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak.ani",
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "guanyu_wounded_weak02.ani",
+    "knight_wounded_weak.ani",
+    "lightning_stun_01.ani",
+    "public_change_pose.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_wound_03_action.ani",
+    "public_wound_06_action.ani",
+    "savage_wounded_weak.ani",
+    "savage_wounded_weak02.ani",
+    "win_motion_01.ani",
+    "zeus_as_action.ani",
+    "zeus_as_delay.ani",
+    "zeus_as_fly.ani",
+    "zeus_branch_01.ani",
+    "zeus_branch_02.ani",
+    "zeus_branch_03.ani",
+    "zeus_branch_04.ani",
+    "zeus_charge_att.ani",
+    "zeus_charge_dash.ani",
+    "zeus_charge_loop.ani",
+    "zeus_charge_loop_move.ani",
+    "zeus_counter_att.ani",
+    "zeus_dash_att.ani",
+    "zeus_dash_branch_01.ani",
+    "zeus_dash_run.ani",
+    "zeus_defence.ani",
+    "zeus_defence_crictical_wounded.ani",
+    "zeus_defence_normall_wounded.ani"
+   ],
+   "nAnimRefs": 48
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 139,
+ "name": "Zeus",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "zeus_body01",
+ "mesh": "zeus_body",
+ "controls": [
+  "J  137MS_SD",
+  "K  137MS_AS"
+ ],
+ "gear": [
+  23700,
+  23701,
+  23702,
+  23703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "137-skill1",
+   "kind": "melee",
+   "startup": 21,
+   "active": 27,
+   "recovery": 3,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 16,
+   "knockback": 8,
+   "launchUp": 1,
+   "hitStun": 28,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 239 all"
+    },
+    {
+     "tick": 14,
+     "type": "expression",
+     "param": "attack_face.dds 1100 all"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": "11"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/004/asd_effect_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/zeus_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "137-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "zeus_as_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/zeus_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "AS",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "089",
+  "assetKey": "hero/089-peterpan",
+  "roleReason": "weapon 'Peterpan Dagger' contains 'dagger'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 33
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/peterpan_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/peterpan_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_peterpan_cap.msh",
+    "map/resource/mesh/drop_peterpan_upper.msh",
+    "map/resource/mesh/drop_peterpan_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/peterpan_cap.msh",
+    "map/resource/mesh/peterpan_hand.msh",
+    "map/resource/mesh/peterpan_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2013santa_as_delay.ani",
+    "2013santa_as_end.ani",
+    "2013santa_as_move.ani",
+    "2013santa_as_stun.ani",
+    "alchemist_asd_action.ani",
+    "alchemist_asd_att.ani",
+    "alchemist_asd_delay.ani",
+    "alchemist_asd_end.ani",
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_03.ani",
+    "catch_standstun_04.ani",
+    "druid_asd_stun.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "knight_wounded_weak03.ani",
+    "korean_ad_action.ani",
+    "korean_ad_delay.ani",
+    "korean_ad_end.ani",
+    "korean_ad_loop.ani",
+    "peterpan_ad_action.ani",
+    "peterpan_ad_delay.ani",
+    "peterpan_ad_end.ani",
+    "peterpan_ad_loop.ani",
+    "peterpan_as_action.ani",
+    "peterpan_as_delay.ani",
+    "peterpan_asd_action.ani",
+    "peterpan_asd_delay.ani",
+    "peterpan_branch_01.ani",
+    "peterpan_branch_02.ani",
+    "peterpan_branch_03.ani"
+   ],
+   "nAnimRefs": 68
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 91,
+ "name": "PeterPan",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "peterpan_body",
+ "mesh": "peterpan_body",
+ "controls": [
+  "J  089MS_SD",
+  "K  089MS_ASD"
+ ],
+ "gear": [
+  18900,
+  18901,
+  18902,
+  18903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "089-skill1",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/peterpan_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "089-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/010/ad_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/peterpan_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

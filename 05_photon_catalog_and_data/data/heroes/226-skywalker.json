@@ -1,0 +1,203 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "224",
+  "assetKey": "hero/224-normal",
+  "roleReason": "move_range 1750 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 36
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/skywalker_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/skywalker_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_skywalker_cap.msh",
+    "map/resource/mesh/drop_skywalker_cloak.msh",
+    "map/resource/mesh/drop_skywalker_upper.msh",
+    "map/resource/mesh/drop_skywalker_weapon.msh",
+    "map/resource/mesh/skywalker_cap.msh",
+    "map/resource/mesh/skywalker_cloak.msh",
+    "map/resource/mesh/skywalker_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "energy_ad_action.ani",
+    "energy_ad_delay.ani",
+    "energy_ad_jump_end.ani",
+    "energy_ad_jumping.ani",
+    "energy_ad_loop.ani",
+    "energy_ad_run.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_wound_07_action_bk.ani",
+    "skywalker_charge.ani",
+    "skywalker_dash_att_01.ani",
+    "skywalker_dash_charge_att_01.ani",
+    "skywalker_dash_charge_att_02.ani",
+    "skywalker_defence.ani",
+    "skywalker_delay.ani",
+    "skywalker_double_jump_bk.ani",
+    "skywalker_double_jump_fr.ani",
+    "skywalker_double_jump_lt.ani",
+    "skywalker_double_jump_rt.ani",
+    "skywalker_jump_att_01.ani",
+    "skywalker_jump_att_02.ani",
+    "skywalker_jump_charge.ani",
+    "skywalker_jump_dash_att_01.ani",
+    "skywalker_jump_dash_att_02.ani",
+    "skywalker_jump_dash_att_03.ani",
+    "skywalker_jump_dash_att_04.ani",
+    "skywalker_jump_dash_att_05.ani",
+    "skywalker_jumpping.ani"
+   ],
+   "nAnimRefs": 48
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 226,
+ "name": "Skywalker",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "skywalker_body",
+ "mesh": "skywalker_body",
+ "controls": [
+  "J  224ES_nrg_ad",
+  "K  224MS_SD"
+ ],
+ "gear": [
+  32400,
+  32401,
+  32402,
+  32403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 15.5,
+  "attackRange2": 17.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "224-skill1",
+   "kind": "melee",
+   "startup": 24,
+   "active": 24,
+   "recovery": 24,
+   "cooldown": 18,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 100,
+   "knockback": 10,
+   "launchUp": 10,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "energy_ad_action.txt"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/004/sd_effect_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/energy_ad_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "NRG 술사 서클릿",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "224-skill2",
+   "kind": "melee",
+   "startup": 30,
+   "active": 60,
+   "recovery": 30,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 200 all"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/211093/skywalker_ad_action.wav"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "skywalker_sd_jump.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "11"
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/skywalker_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": null,
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

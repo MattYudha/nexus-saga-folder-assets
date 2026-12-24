@@ -1,0 +1,254 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "062",
+  "assetKey": "hero/062-rachel-alucard",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 38
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/rachel_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/rachel_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/rachel_cap.msh",
+    "map/resource/mesh/rachel_cloak.msh",
+    "map/resource/mesh/rachel_weapon.msh"
+   ],
+   "nMeshes": 4,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "catch_standstun_01.ani",
+    "catch_standstun_04.ani",
+    "galaxy_as_action.ani",
+    "galaxy_as_delay.ani",
+    "galaxy_as_end.ani",
+    "guanyu_wounded_weak.ani",
+    "megahat_ad_att_a.ani",
+    "megahat_ad_att_d.ani",
+    "megahat_ad_att_s.ani",
+    "megahat_ad_delay.ani",
+    "odin_as_stun.ani",
+    "odin_as_stun_catch.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_standstun_01.ani",
+    "public_standstun_07.ani",
+    "public_wound_03_action.ani",
+    "public_wound_06_action.ani",
+    "rachel_ad_action.ani",
+    "rachel_ad_action_jump.ani",
+    "rachel_ad_delay.ani",
+    "rachel_as_action.ani",
+    "rachel_as_delay.ani",
+    "rachel_asd_action.ani",
+    "rachel_asd_action_jump.ani",
+    "rachel_asd_delay.ani",
+    "rachel_asd_stun.ani",
+    "rachel_branch.ani",
+    "rachel_charge_att_01.ani",
+    "rachel_charge_att_02.ani",
+    "rachel_charge_loop.ani"
+   ],
+   "nAnimRefs": 68
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 64,
+ "name": "Rachel Alucard",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "rachel_body",
+ "mesh": "rachel_body",
+ "controls": [
+  "J  062MS_SD",
+  "K  062MS_ASD"
+ ],
+ "gear": [
+  16200,
+  16201,
+  16202,
+  16203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "062-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 1,
+   "recovery": 21,
+   "cooldown": 28,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 10,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "pickup_face.dds 100 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_03.wav"
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "attack_face.dds 370 all"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "rachel_sd_action.txt"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/062/062_sd_effect_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/rachel_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "062-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 1,
+   "recovery": 36,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "pickup_face.dds 100 all"
+    },
+    {
+     "tick": 2,
+     "type": "sfx",
+     "param": "mercenary/019/sd_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "300"
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "rachel_asd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/062/062_asd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/024/as_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/rachel_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

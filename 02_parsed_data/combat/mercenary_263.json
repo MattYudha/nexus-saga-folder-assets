@@ -1,0 +1,621 @@
+{
+ "mercenary": "263",
+ "display_name": null,
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\263\\263_attack.ini",
+   "bytes": 123,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 1,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\263\\263_skill.ini",
+   "bytes": 1425,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 40,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\263\\263_buff.ini",
+   "bytes": 5051,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 4,
+   "n_keys": 124,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\263\\263_growth.ini",
+   "bytes": 327,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 9,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 1,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "23601": {
+   "id": 23601,
+   "slot": "E-레이저 의상",
+   "identity": {},
+   "damage": {},
+   "force": {},
+   "range": {},
+   "timing": {},
+   "guard": {},
+   "hit": {},
+   "target_buffs": {},
+   "assets": {},
+   "raw": {},
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "E-레이저 의상",
+   "name": "263ES_ASD",
+   "desc_name": "Laser Area",
+   "desc": "Create a device that shoots lasers around you",
+   "type": 1,
+   "sub_type": 23,
+   "gauge": {
+    "need_gauge": 40.0
+   },
+   "motion": {
+    "ani": "elaser_asd_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 400,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "elaser_asd_delay.ani",
+    "pre_delay_effect": "skill_eff_purple.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack208#s263_armor",
+    "emoticon": "Ex2SkillIconPack208#s263_armor",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "263ES_ASD",
+    "desc_name": "Laser Area",
+    "desc": "Create a device that shoots lasers around you",
+    "type": 1,
+    "sub_type": 23,
+    "need_gauge": 40.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_purple.txt",
+    "pre_delay_animation": "elaser_asd_delay.ani",
+    "pre_delay_time": 400,
+    "skill_motion": "elaser_asd_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "enable_wound_skill": 1,
+    "dummy_char_cnt": 3,
+    "dummy_char1_name": "263ED_Elaser_ASD_dummy1",
+    "dummy_char1_offset": 50.0,
+    "dummy_char1_side_offset": 150.0,
+    "dummy_char2_name": "263ED_Elaser_ASD_dummy2",
+    "dummy_char2_offset": 50.0,
+    "dummy_char2_side_offset": -150.0,
+    "dummy_char3_name": "263ED_Elaser_ASD_dummy3",
+    "dummy_char3_offset": -100.0,
+    "dummy_char3_side_offset": 0.0,
+    "destroy_dummy_cnt": 3,
+    "destroy_dummy1_name": "263ED_Elaser_ASD_dummy1",
+    "destroy_dummy2_name": "263ED_Elaser_ASD_dummy2",
+    "destroy_dummy3_name": "263ED_Elaser_ASD_dummy3",
+    "use_item_mesh": 1,
+    "hand_mesh": "none_phy",
+    "icon": "Ex2SkillIconPack208#s263_armor",
+    "skill_emoticon": "Ex2SkillIconPack208#s263_armor"
+   },
+   "raw_notes": {
+    "enable_wound_skill": "피격시 사용 가능",
+    "dummy_char_cnt": "더미 설정"
+   }
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "E-레이저 의상",
+   "name": "263EB_elaser_ASD_Dot1",
+   "identity": {
+    "type": 10,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "000_Toxic_Slow",
+    "000_Toxic_DisableDash",
+    "038MB_Toxic_State",
+    "038_Toxic_Slow",
+    "038_Toxic_DisableDash",
+    "012_Toxic_10sec",
+    "012_Toxic_Slow",
+    "012_Toxic_Jump"
+   ],
+   "suicide_exc": [
+    "003_GODBless_State",
+    "000b_DetectKit_Novice",
+    "017EB_GODBless_State",
+    "057MB_Charge_Protect",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "051EB_Safety_AD_State",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "003MB_AD_State_Powerup_No2",
+    "318EB_AD_State",
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 17,
+    "suicide_exception_cnt": 13
+   },
+   "raw": {
+    "type": 10,
+    "name": "263EB_elaser_ASD_Dot1",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "poison_per_tick": -0.2,
+    "poison_tick_time": 100,
+    "buff_effect": "elaser_ad_damage.txt",
+    "loop_sound": "equip/211127/elaser_asd.wav",
+    "suicide_exception_cnt": 13,
+    "suicide_exception_buff1": "003_GODBless_State",
+    "suicide_exception_buff2": "000b_DetectKit_Novice",
+    "suicide_exception_buff3": "017EB_GODBless_State",
+    "suicide_exception_buff4": "057MB_Charge_Protect",
+    "suicide_exception_buff5": "034EB_kumiho_State",
+    "suicide_exception_buff6": "000_protect_State1",
+    "suicide_exception_buff7": "000_protect_State2",
+    "suicide_exception_buff8": "000_protect_State3",
+    "suicide_exception_buff9": "051EB_Safety_AD_State",
+    "suicide_exception_buff10": "npc_protection_state",
+    "suicide_exception_buff11": "052EB_druid_protect",
+    "suicide_exception_buff12": "003MB_AD_State_Powerup_No2",
+    "suicide_exception_buff13": "318EB_AD_State",
+    "killing_exception_cnt": 17,
+    "killing_buff1": "000_Toxic_Slow",
+    "killing_buff2": "000_Toxic_DisableDash",
+    "killing_buff3": "038MB_Toxic_State",
+    "killing_buff4": "038_Toxic_Slow",
+    "killing_buff5": "038_Toxic_DisableDash",
+    "killing_buff6": "012_Toxic_10sec",
+    "killing_buff7": "012_Toxic_Slow",
+    "killing_buff8": "012_Toxic_Jump",
+    "killing_buff9": "012_Toxic_DisableDash",
+    "killing_buff10": "322EB_AS_Toxic",
+    "killing_buff11": "322EB_AS_Slow",
+    "killing_buff12": "322EB_AS_Jump",
+    "killing_buff13": "322EB_AS_DisableDash",
+    "killing_buff14": "323ES_ASD_Toxic",
+    "killing_buff15": "323ES_ASD_Slow",
+    "killing_buff16": "323ES_ASD_Jump",
+    "killing_buff17": "323ES_ASD_DisableDash"
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "263EB_elaser_ASD_Dot2",
+   "identity": {
+    "type": 10,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "000_Toxic_Slow",
+    "000_Toxic_DisableDash",
+    "038MB_Toxic_State",
+    "038_Toxic_Slow",
+    "038_Toxic_DisableDash",
+    "012_Toxic_10sec",
+    "012_Toxic_Slow",
+    "012_Toxic_Jump"
+   ],
+   "suicide_exc": [
+    "003_GODBless_State",
+    "000b_DetectKit_Novice",
+    "017EB_GODBless_State",
+    "057MB_Charge_Protect",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "051EB_Safety_AD_State",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "003MB_AD_State_Powerup_No2",
+    "318EB_AD_State",
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 17,
+    "suicide_exception_cnt": 13
+   },
+   "raw": {
+    "type": 10,
+    "name": "263EB_elaser_ASD_Dot2",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "poison_per_tick": -0.2,
+    "poison_tick_time": 100,
+    "buff_effect": "elaser_ad_damage.txt",
+    "loop_sound": "equip/211127/elaser_asd.wav",
+    "suicide_exception_cnt": 13,
+    "suicide_exception_buff1": "003_GODBless_State",
+    "suicide_exception_buff2": "000b_DetectKit_Novice",
+    "suicide_exception_buff3": "017EB_GODBless_State",
+    "suicide_exception_buff4": "057MB_Charge_Protect",
+    "suicide_exception_buff5": "034EB_kumiho_State",
+    "suicide_exception_buff6": "000_protect_State1",
+    "suicide_exception_buff7": "000_protect_State2",
+    "suicide_exception_buff8": "000_protect_State3",
+    "suicide_exception_buff9": "051EB_Safety_AD_State",
+    "suicide_exception_buff10": "npc_protection_state",
+    "suicide_exception_buff11": "052EB_druid_protect",
+    "suicide_exception_buff12": "003MB_AD_State_Powerup_No2",
+    "suicide_exception_buff13": "318EB_AD_State",
+    "killing_exception_cnt": 17,
+    "killing_buff1": "000_Toxic_Slow",
+    "killing_buff2": "000_Toxic_DisableDash",
+    "killing_buff3": "038MB_Toxic_State",
+    "killing_buff4": "038_Toxic_Slow",
+    "killing_buff5": "038_Toxic_DisableDash",
+    "killing_buff6": "012_Toxic_10sec",
+    "killing_buff7": "012_Toxic_Slow",
+    "killing_buff8": "012_Toxic_Jump",
+    "killing_buff9": "012_Toxic_DisableDash",
+    "killing_buff10": "322EB_AS_Toxic",
+    "killing_buff11": "322EB_AS_Slow",
+    "killing_buff12": "322EB_AS_Jump",
+    "killing_buff13": "322EB_AS_DisableDash",
+    "killing_buff14": "323ES_ASD_Toxic",
+    "killing_buff15": "323ES_ASD_Slow",
+    "killing_buff16": "323ES_ASD_Jump",
+    "killing_buff17": "323ES_ASD_DisableDash"
+   }
+  },
+  "buff3": {
+   "slot": null,
+   "name": "263EB_elaser_ASD_Dot3",
+   "identity": {
+    "type": 10,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "000_Toxic_Slow",
+    "000_Toxic_DisableDash",
+    "038MB_Toxic_State",
+    "038_Toxic_Slow",
+    "038_Toxic_DisableDash",
+    "012_Toxic_10sec",
+    "012_Toxic_Slow",
+    "012_Toxic_Jump"
+   ],
+   "suicide_exc": [
+    "003_GODBless_State",
+    "000b_DetectKit_Novice",
+    "017EB_GODBless_State",
+    "057MB_Charge_Protect",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "051EB_Safety_AD_State",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "003MB_AD_State_Powerup_No2",
+    "318EB_AD_State",
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 17,
+    "suicide_exception_cnt": 13
+   },
+   "raw": {
+    "type": 10,
+    "name": "263EB_elaser_ASD_Dot3",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "poison_per_tick": -0.2,
+    "poison_tick_time": 100,
+    "buff_effect": "elaser_ad_damage.txt",
+    "loop_sound": "equip/211127/elaser_asd.wav",
+    "suicide_exception_cnt": 13,
+    "suicide_exception_buff1": "003_GODBless_State",
+    "suicide_exception_buff2": "000b_DetectKit_Novice",
+    "suicide_exception_buff3": "017EB_GODBless_State",
+    "suicide_exception_buff4": "057MB_Charge_Protect",
+    "suicide_exception_buff5": "034EB_kumiho_State",
+    "suicide_exception_buff6": "000_protect_State1",
+    "suicide_exception_buff7": "000_protect_State2",
+    "suicide_exception_buff8": "000_protect_State3",
+    "suicide_exception_buff9": "051EB_Safety_AD_State",
+    "suicide_exception_buff10": "npc_protection_state",
+    "suicide_exception_buff11": "052EB_druid_protect",
+    "suicide_exception_buff12": "003MB_AD_State_Powerup_No2",
+    "suicide_exception_buff13": "318EB_AD_State",
+    "killing_exception_cnt": 17,
+    "killing_buff1": "000_Toxic_Slow",
+    "killing_buff2": "000_Toxic_DisableDash",
+    "killing_buff3": "038MB_Toxic_State",
+    "killing_buff4": "038_Toxic_Slow",
+    "killing_buff5": "038_Toxic_DisableDash",
+    "killing_buff6": "012_Toxic_10sec",
+    "killing_buff7": "012_Toxic_Slow",
+    "killing_buff8": "012_Toxic_Jump",
+    "killing_buff9": "012_Toxic_DisableDash",
+    "killing_buff10": "322EB_AS_Toxic",
+    "killing_buff11": "322EB_AS_Slow",
+    "killing_buff12": "322EB_AS_Jump",
+    "killing_buff13": "322EB_AS_DisableDash",
+    "killing_buff14": "323ES_ASD_Toxic",
+    "killing_buff15": "323ES_ASD_Slow",
+    "killing_buff16": "323ES_ASD_Jump",
+    "killing_buff17": "323ES_ASD_DisableDash"
+   }
+  }
+ },
+ "items": null,
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "E-레이저 의상",
+   "growth_info_num": 11263,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {},
+ "assets_refs": {
+  ".ani": [
+   "elaser_asd_action.ani",
+   "elaser_asd_delay.ani"
+  ],
+  ".txt": [
+   "elaser_ad_damage.txt",
+   "skill_eff_purple.txt"
+  ],
+  ".wav": [
+   "equip/211127/elaser_asd.wav"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "elaser_asd_action.ani",
+    "found": [
+     "rs/resource/animation/elaser_asd_action.ani"
+    ]
+   },
+   {
+    "name": "elaser_asd_delay.ani",
+    "found": [
+     "rs/resource/animation/elaser_asd_delay.ani"
+    ]
+   }
+  ],
+  ".skl": [],
+  ".msh": [],
+  ".cms": [],
+  ".txt": [
+   {
+    "name": "elaser_ad_damage.txt",
+    "found": [
+     "rs/resource/effect/elaser_ad_damage.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_purple.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_purple.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "equip/211127/elaser_asd.wav",
+    "found": [
+     "map/resource/wave/equip/211127/elaser_asd.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

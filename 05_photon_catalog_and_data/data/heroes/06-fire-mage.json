@@ -1,0 +1,269 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "004",
+  "assetKey": "hero/004-fire-mage",
+  "roleReason": "display_name contains 'mage'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 12,
+   "attributes": 30
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/fire_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/fire_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_fire_cloak.msh",
+    "map/resource/mesh/drop_fire_hat.msh",
+    "map/resource/mesh/drop_fire_staff.msh",
+    "map/resource/mesh/drop_fire_upper.msh",
+    "map/resource/mesh/fire_cloak.msh",
+    "map/resource/mesh/fire_hand.msh",
+    "map/resource/mesh/fire_hat.msh",
+    "map/resource/mesh/fire_staff.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_04.ani",
+    "fire_ad_jump_delay.ani",
+    "fire_charge_end.ani",
+    "fire_charge_loop.ani",
+    "fire_charge_start.ani",
+    "fire_cloak_special_delay.ani",
+    "fire_cloak_special_end.ani",
+    "fire_cloak_special_loop.ani",
+    "fire_cloak_special_start.ani",
+    "fire_dash_attack_01.ani",
+    "fire_delay.ani",
+    "fire_double_jump.ani",
+    "fire_double_jump_bk.ani",
+    "fire_double_jump_lt.ani",
+    "fire_double_jump_rt.ani",
+    "fire_hat_special_action01.ani",
+    "fire_hat_special_action02.ani",
+    "fire_hat_special_delay.ani",
+    "fire_jump_att_01.ani",
+    "fire_normal_attack_01.ani",
+    "fire_normal_attack_01_return.ani",
+    "fire_normal_attack_02.ani",
+    "fire_normal_run.ani",
+    "fire_robe_special_action.ani",
+    "fire_robe_special_delay.ani",
+    "fire_shop_delay.ani",
+    "fire_special_attack_01.ani",
+    "fire_special_delay.ani",
+    "fire_wounded_weak.ani",
+    "mage_defense.ani",
+    "pharaoh_ad_delay.ani"
+   ],
+   "nAnimRefs": 58
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 6,
+ "name": "Fire Mage",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / close",
+ "portrait": "fire_body",
+ "mesh": "fire_body",
+ "controls": [
+  "J  Meteo",
+  "K  FlameWave"
+ ],
+ "gear": [
+  10400,
+  10401,
+  10402,
+  10403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "004-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 48,
+   "recovery": 11,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 100,
+   "knockback": 1,
+   "launchUp": 15,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 399 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/004/sd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "expression",
+     "param": "attack_face.dds 800 all"
+    },
+    {
+     "tick": 34,
+     "type": "vfx",
+     "param": "sp2_magic_fire.txt"
+    },
+    {
+     "tick": 36,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 38,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land2.wav"
+    },
+    {
+     "tick": 39,
+     "type": "vfx",
+     "param": "7"
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 55,
+     "type": "trail",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/fire_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "004-skill2",
+   "kind": "melee",
+   "startup": 21,
+   "active": 27,
+   "recovery": 31,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 1,
+   "launchUp": 14,
+   "hitStun": 24,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 239 all"
+    },
+    {
+     "tick": 14,
+     "type": "expression",
+     "param": "attack_face.dds 1100 all"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": "11"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/004/asd_effect_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/fire_robe_special_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

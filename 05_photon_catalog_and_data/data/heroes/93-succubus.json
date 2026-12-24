@@ -1,0 +1,192 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "091",
+  "assetKey": "hero/091-succubus",
+  "roleReason": "weapon 'Succubus Whip' contains 'whip'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 22
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/succu_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/succu_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_succu_cloak.msh",
+    "map/resource/mesh/drop_succu_weapon.msh",
+    "map/resource/mesh/succu_cap.msh",
+    "map/resource/mesh/succu_cloak.msh",
+    "map/resource/mesh/succu_hand.msh",
+    "map/resource/mesh/succu_weapon.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_army_walk.ani",
+    "catch_standstun_01.ani",
+    "deathknight_asd_stun_move.ani",
+    "guanyu_wounded_weak.ani",
+    "imperial_asd_att_01.ani",
+    "imperial_asd_att_02.ani",
+    "imperial_asd_att_03.ani",
+    "imperial_asd_delay.ani",
+    "imperial_asd_loop.ani",
+    "machinegunner_ad_att_lt.ani",
+    "machinegunner_ad_att_rt.ani",
+    "machinegunner_ad_delay.ani",
+    "machinegunner_ad_hold.ani",
+    "machinegunner_ad_move.ani",
+    "machinegunner_ad_move_att_lt.ani",
+    "machinegunner_ad_move_att_rt.ani",
+    "ninja_stun04.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_01.ani",
+    "public_standstun_06.ani",
+    "public_wound_05_action_fr.ani",
+    "public_wound_06_action.ani",
+    "rockstar_ad_stun_move.ani",
+    "savage_wounded_weak02.ani",
+    "succu_branch_01.ani",
+    "succu_charge_end.ani",
+    "succu_charge_fire.ani"
+   ],
+   "nAnimRefs": 61
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 93,
+ "name": "Succubus",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "succu_body",
+ "mesh": "succu_body",
+ "controls": [
+  "J  091MS_SD",
+  "K  091MS_AS"
+ ],
+ "gear": [
+  19100,
+  19101,
+  19102,
+  19103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.75,
+  "attackRange2": 4.75,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "091-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 12,
+   "recovery": 12,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "succu_sd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "equip/311023/ad_loop.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/succu_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "091-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 18,
+   "recovery": 18,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 32,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "pickup_face.dds 300 all"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "expression",
+     "param": "talk_face.dds 500 all"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "succu_wing_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/005/sd_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/succu_wing_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "AS",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

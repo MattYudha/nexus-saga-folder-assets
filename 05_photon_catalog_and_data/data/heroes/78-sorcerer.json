@@ -1,0 +1,190 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "076",
+  "assetKey": "hero/076-sorcerer",
+  "roleReason": "display_name contains 'sorcerer'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 36
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/sorcerer_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/sorcerer_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/sorcerer_cap.msh",
+    "map/resource/mesh/sorcerer_hand.msh",
+    "map/resource/mesh/sorcerer_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "bishop_asd_delay.ani",
+    "bishop_asd_end.ani",
+    "bishop_asd_loop.ani",
+    "bishop_asd_start.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "fenrir_as_action.ani",
+    "fenrir_as_delay.ani",
+    "forcer_ad_start.ani",
+    "galaxy_ad_action.ani",
+    "galaxy_ad_delay.ani",
+    "galaxy_ad_end.ani",
+    "galaxy_ad_loop.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "mage_defense.ani",
+    "medic_double_jump.ani",
+    "medic_double_jump_bk.ani",
+    "medic_double_jump_lt.ani",
+    "medic_double_jump_rt.ani",
+    "priest_floating.ani",
+    "public_change_pose.ani",
+    "public_dash_fail_00.ani",
+    "public_defense.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_01.ani"
+   ],
+   "nAnimRefs": 71
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 78,
+ "name": "Sorcerer",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "sorcerer_body",
+ "mesh": "sorcerer_body",
+ "controls": [
+  "J  076MS_SD",
+  "K  076MS_ASD"
+ ],
+ "gear": [
+  17600,
+  17601,
+  17602,
+  17603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "076-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 22,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 87,
+     "type": "vfx",
+     "param": "mercenary/000/movement_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/sorcerer_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "076-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 50,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/111006/E006_asd_effect_02.wav"
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/sorcerer_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

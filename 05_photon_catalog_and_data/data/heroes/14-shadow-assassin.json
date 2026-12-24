@@ -1,0 +1,258 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "012",
+  "assetKey": "hero/012-shadow-assassin",
+  "roleReason": "display_name contains 'assassin'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 10,
+   "attributes": 27
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/shadow_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/shadow_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/claw.msh",
+    "map/resource/mesh/drop_shadow_bottle.msh",
+    "map/resource/mesh/drop_shadow_claw.msh",
+    "map/resource/mesh/drop_shadow_hat.msh",
+    "map/resource/mesh/drop_shadow_upper.msh",
+    "map/resource/mesh/shadow_bottle.msh",
+    "map/resource/mesh/shadow_hat.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_03.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "public_change_pose.ani",
+    "public_dash_fail_00.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_loop.ani",
+    "public_defense_normal_wounded.ani",
+    "public_jump_end.ani",
+    "public_wound_03_action.ani",
+    "shadow_02_special_attack_01.ani",
+    "shadow_armor_special_action.ani",
+    "shadow_armor_special_delay.ani",
+    "shadow_armor_special_hide.ani",
+    "shadow_bottle_special_delay.ani",
+    "shadow_bottle_special_end.ani",
+    "shadow_bottle_special_loop.ani",
+    "shadow_bottle_special_start.ani",
+    "shadow_branch.ani",
+    "shadow_branch02.ani",
+    "shadow_branch03.ani",
+    "shadow_branch04.ani",
+    "shadow_charge_attack_01.ani",
+    "shadow_counter_attack_01.ani",
+    "shadow_dash_att_02.ani",
+    "shadow_dash_attack_01.ani",
+    "shadow_dash_run.ani",
+    "shadow_delay.ani",
+    "shadow_ex_att_01.ani",
+    "shadow_ex_loop.ani",
+    "shadow_hide_move.ani",
+    "shadow_jump_attack_01.ani"
+   ],
+   "nAnimRefs": 51
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 14,
+ "name": "Shadow Assassin",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / close",
+ "portrait": "shadow_body",
+ "mesh": "shadow_body",
+ "controls": [
+  "J  FlashAttack",
+  "K  012MS_Powerup_SD"
+ ],
+ "gear": [
+  11200,
+  11201,
+  11202,
+  11203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.5,
+  "attackRange2": 4.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "012-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 4,
+   "recovery": 10,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 4,
+   "launchUp": 2,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 13,
+     "type": "expression",
+     "param": "attack_face.dds 600 all"
+    },
+    {
+     "tick": 15,
+     "type": "trail",
+     "param": "shadow_3.dds add 60 100 weapon 200 true"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/012/claw_swing_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "trail",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/shadow_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "012-skill10",
+   "kind": "melee",
+   "startup": 18,
+   "active": 4,
+   "recovery": 10,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 4,
+   "launchUp": 2,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 13,
+     "type": "expression",
+     "param": "attack_face.dds 600 all"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/012/claw_swing_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": "shadow_powerup_special_attack_01.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/shadow_powerup_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

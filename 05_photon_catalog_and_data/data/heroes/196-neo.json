@@ -1,0 +1,178 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "194",
+  "assetKey": "hero/194-neo",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 5,
+   "attributes": 33
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/neo_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/neo_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_neo_cap.msh",
+    "map/resource/mesh/drop_neo_cloak.msh",
+    "map/resource/mesh/drop_neo_upper.msh",
+    "map/resource/mesh/drop_neo_weapon.msh",
+    "map/resource/mesh/neo_cloak.msh",
+    "map/resource/mesh/neo_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "fire_double_jump.ani",
+    "fire_double_jump_bk.ani",
+    "fire_double_jump_lt.ani",
+    "fire_double_jump_rt.ani",
+    "fire_hat_special_action01.ani",
+    "fire_hat_special_action02.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "lightning_stun_01.ani",
+    "neo_ad_action.ani",
+    "neo_ad_delay.ani",
+    "neo_ad_loop.ani",
+    "neo_asd_action.ani",
+    "neo_asd_delay.ani",
+    "neo_branch_01.ani",
+    "neo_branch_02.ani",
+    "neo_branch_03.ani",
+    "neo_charge_a_att_01.ani",
+    "neo_charge_a_att_02.ani",
+    "neo_charge_a_branch.ani",
+    "neo_charge_a_delay.ani",
+    "neo_charge_a_move_back.ani",
+    "neo_charge_a_move_front.ani",
+    "neo_charge_a_move_left.ani",
+    "neo_charge_a_move_right.ani",
+    "neo_charge_a_start.ani",
+    "neo_charge_action.ani",
+    "neo_charge_ready.ani",
+    "neo_dash_att_01.ani",
+    "neo_dash_branch.ani",
+    "neo_dash_run.ani"
+   ],
+   "nAnimRefs": 73
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 196,
+ "name": "Neo",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "neo_body",
+ "mesh": "neo_body",
+ "controls": [
+  "J  194ES_uriel_ad",
+  "K  194MS_SD"
+ ],
+ "gear": [
+  29400,
+  29401,
+  29402,
+  29403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "194-skill1",
+   "kind": "melee",
+   "startup": 2,
+   "active": 4,
+   "recovery": 3,
+   "cooldown": 48,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "npc/d02/npc_d02_ifrit_skill_03_action.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/uriel_ad_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "194. 우리엘 서클릿",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "194-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 2,
+   "launchUp": 20,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "neo_sd_bomb.txt"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/024/as_effect_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/neo_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

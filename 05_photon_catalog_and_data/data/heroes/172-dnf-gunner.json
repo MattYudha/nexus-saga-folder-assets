@@ -1,0 +1,205 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "170",
+  "assetKey": "hero/170-dnf-gunner",
+  "roleReason": "display_name contains 'gunner'",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 4,
+   "skills": 5,
+   "attributes": 58
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/gunner_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/gunner_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_gunner_cap.msh",
+    "map/resource/mesh/drop_gunner_cloak.msh",
+    "map/resource/mesh/drop_gunner_upper.msh",
+    "map/resource/mesh/drop_gunner_weapon.msh",
+    "map/resource/mesh/gunner_cap.msh",
+    "map/resource/mesh/gunner_cloak.msh",
+    "map/resource/mesh/gunner_hand.msh",
+    "map/resource/mesh/gunner_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "guanyu_wounded_weak.ani",
+    "gunner_ad_action.ani",
+    "gunner_ad_delay.ani",
+    "gunner_as_action.ani",
+    "gunner_as_delay.ani",
+    "gunner_asd_action.ani",
+    "gunner_asd_att_01.ani",
+    "gunner_asd_att_02.ani",
+    "gunner_asd_delay.ani",
+    "gunner_branch_01.ani",
+    "gunner_charge_att_01.ani",
+    "gunner_charge_att_02_1.ani",
+    "gunner_charge_att_02_2.ani",
+    "gunner_charge_att_02_3.ani",
+    "gunner_charge_att_02_loop.ani",
+    "gunner_charge_att_03.ani",
+    "gunner_cmd_01.ani",
+    "gunner_cmd_02.ani",
+    "gunner_cmd_03.ani",
+    "gunner_cmd_04.ani",
+    "gunner_cmd_04_01.ani",
+    "gunner_cmd_05.ani",
+    "gunner_cmd_06.ani",
+    "gunner_cmd_07.ani",
+    "gunner_cmd_07_end.ani",
+    "gunner_cmd_07_wounded.ani",
+    "gunner_cmd_08.ani",
+    "gunner_cmd_08_end.ani",
+    "gunner_cmd_08_wounded.ani",
+    "gunner_counter_att_01.ani",
+    "gunner_dash_att_01.ani"
+   ],
+   "nAnimRefs": 75
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 172,
+ "name": "DNF Gunner",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / ranged",
+ "portrait": "gunner_body01",
+ "mesh": "gunner_body",
+ "controls": [
+  "J  170EB_Avatar_AS",
+  "K  170MS_SD"
+ ],
+ "gear": [
+  27000,
+  27001,
+  27002,
+  27003
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "170-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "170. 분신술사 망토",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "170-skill2",
+   "kind": "projectile",
+   "startup": 10,
+   "active": 1,
+   "recovery": 26,
+   "cooldown": 40,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 10,
+   "knockback": 4,
+   "launchUp": 5,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 6.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "gunner_weapon_l.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "gunner_weapon_r.txt"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 10,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": "gunner_sd_fire.txt"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": "2"
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/170/170_Pistol_shot.wav"
+    },
+    {
+     "tick": 19,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 19,
+     "type": "vfx",
+     "param": "gunner_sd_fire.txt"
+    }
+   ],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/gunner_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "170. DNF GUNNER.",
+    "kindReason": "name/ani contains 'gun'"
+   }
+  }
+ }
+}

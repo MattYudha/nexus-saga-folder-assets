@@ -1,0 +1,194 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "009",
+  "assetKey": "hero/009-ice-mage",
+  "roleReason": "display_name contains 'mage'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 14,
+   "attributes": 42
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/ice_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/ice_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_ice_cloak.msh",
+    "map/resource/mesh/drop_ice_hat.msh",
+    "map/resource/mesh/drop_ice_staff.msh",
+    "map/resource/mesh/drop_ice_upper.msh",
+    "map/resource/mesh/ice_cloak.msh",
+    "map/resource/mesh/ice_hand.msh",
+    "map/resource/mesh/ice_hat.msh",
+    "map/resource/mesh/ice_staff.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Psychometry_ad_action.ani",
+    "Psychometry_ad_delay.ani",
+    "Psychometry_floating.ani",
+    "airbomber_as_action.ani",
+    "airbomber_as_flying.ani",
+    "airbomber_as_ready.ani",
+    "award_motion_bad_01.ani",
+    "brucelee_down_action.ani",
+    "brucelee_jump_action.ani",
+    "brucelee_stand_action.ani",
+    "brucelee_stand_delay.ani",
+    "ice_cap_special_action.ani",
+    "ice_cap_special_delay.ani",
+    "ice_charge_end.ani",
+    "ice_charge_loop.ani",
+    "ice_charge_start.ani",
+    "ice_cloak_special_delay.ani",
+    "ice_cloak_special_end.ani",
+    "ice_cloak_special_loop.ani",
+    "ice_cloak_special_start.ani",
+    "ice_dash_attack_01.ani",
+    "ice_delay.ani",
+    "ice_double_jump.ani",
+    "ice_double_jump_bk.ani",
+    "ice_double_jump_lt.ani",
+    "ice_double_jump_rt.ani",
+    "ice_jump_att_01.ani",
+    "ice_normal_attack_01.ani",
+    "ice_normal_attack_02.ani",
+    "ice_normal_attack_03.ani",
+    "ice_normal_run.ani",
+    "ice_robe_special_delay.ani"
+   ],
+   "nAnimRefs": 49
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 11,
+ "name": "Ice Mage",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "ice_body",
+ "mesh": "ice_body",
+ "controls": [
+  "J  Blizzard",
+  "K  009MS_Powerup_Blizzard"
+ ],
+ "gear": [
+  10900,
+  10901,
+  10902,
+  10903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "009-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 96,
+   "recovery": 144,
+   "cooldown": 4,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 28,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 4000 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 96,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 120,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ice_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "009-skill14",
+   "kind": "melee",
+   "startup": 0,
+   "active": 96,
+   "recovery": 144,
+   "cooldown": 4,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 32,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 4000 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 96,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 120,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ice_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

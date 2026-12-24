@@ -1,0 +1,215 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "126",
+  "assetKey": "hero/126-lee",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 33
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/brucelee_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/brucelee_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/brucelee_ex1_cloak.msh",
+    "map/resource/mesh/drop_brucelee_ex1_cloak.msh",
+    "map/resource/mesh/drop_brucelee_upper.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak.ani",
+    "award_motion_bad_01.ani",
+    "brucelee_branch_01.ani",
+    "brucelee_branch_02.ani",
+    "brucelee_branch_03.ani",
+    "brucelee_branch_04.ani",
+    "brucelee_charge_att_01.ani",
+    "brucelee_charge_att_02.ani",
+    "brucelee_charge_jumpping.ani",
+    "brucelee_charge_start.ani",
+    "brucelee_counter_att_01.ani",
+    "brucelee_counter_att_02.ani",
+    "brucelee_dash_att_01.ani",
+    "brucelee_dash_att_02.ani",
+    "brucelee_dash_att_03.ani",
+    "brucelee_dash_att_04.ani",
+    "brucelee_dash_branch_01.ani",
+    "brucelee_dash_branch_02.ani",
+    "brucelee_dash_branch_03.ani",
+    "brucelee_dash_branch_04.ani",
+    "brucelee_defence.ani",
+    "brucelee_delay.ani",
+    "brucelee_ex1_as_action.ani",
+    "brucelee_ex1_as_delay.ani",
+    "brucelee_jump_att_01.ani",
+    "brucelee_jump_att_02.ani",
+    "brucelee_jump_branch_01.ani",
+    "brucelee_jump_charge_att_01.ani",
+    "brucelee_jump_dash_att_01.ani",
+    "brucelee_jump_dash_att_02.ani",
+    "brucelee_jump_end.ani",
+    "brucelee_jumpping.ani"
+   ],
+   "nAnimRefs": 60
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 128,
+ "name": "Lee",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "brucelee_body",
+ "mesh": "brucelee_body",
+ "controls": [
+  "J  126MS_SD",
+  "K  126MS_AS"
+ ],
+ "gear": [
+  22600,
+  22601,
+  22602,
+  22603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "126-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "talk_face.dds 500 all"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/111009/asd_voice_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/brucelee_sd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "126-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 10,
+   "recovery": 20,
+   "cooldown": 35,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 2,
+   "launchUp": 31,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 60 all"
+    },
+    {
+     "tick": 4,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/054/hazama_effect_02.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/054/hazama_effect_03.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "brucelee_ex1_as_action.txt"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "special collision_brucelee_as_l.cms"
+    },
+    {
+     "tick": 15,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/brucelee_ex1_as_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "AS",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

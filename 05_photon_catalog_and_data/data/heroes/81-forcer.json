@@ -1,0 +1,169 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "079",
+  "assetKey": "hero/079-normal",
+  "roleReason": "weapon 'Force Bagua' contains 'bow'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 19
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/forcer_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/forcer_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_forcer_weapon.msh",
+    "map/resource/mesh/forcer_cap.msh",
+    "map/resource/mesh/forcer_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "forcer_aim_center.ani",
+    "forcer_aim_down.ani",
+    "forcer_aim_move_fr.ani",
+    "forcer_aim_up.ani",
+    "forcer_branch_01.ani",
+    "forcer_branch_02.ani",
+    "forcer_branch_03.ani",
+    "forcer_dash_att_01.ani",
+    "forcer_dash_att_02.ani",
+    "forcer_dash_run.ani",
+    "forcer_defense.ani",
+    "forcer_delay.ani",
+    "forcer_fire_center.ani",
+    "forcer_fire_down.ani",
+    "forcer_fire_up.ani",
+    "forcer_jump_aim_center.ani",
+    "forcer_jump_aim_down.ani",
+    "forcer_jump_aim_up.ani",
+    "forcer_jump_dash.ani",
+    "forcer_jump_fire_center.ani",
+    "forcer_jump_fire_down.ani",
+    "forcer_jump_fire_up.ani",
+    "forcer_nor_att_01.ani",
+    "forcer_nor_att_02.ani",
+    "forcer_nor_att_03.ani",
+    "forcer_nor_run.ani",
+    "forcer_sd_action.ani",
+    "forcer_sd_delay.ani",
+    "forcer_sd_loop.ani",
+    "forcer_shop_delay.ani",
+    "knight_wounded_weak.ani"
+   ],
+   "nAnimRefs": 56
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 81,
+ "name": "Forcer",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "forcer_body",
+ "mesh": "forcer_body",
+ "controls": [
+  "J  079MS_SD",
+  "K  079ES_snowpiercer_as"
+ ],
+ "gear": [
+  17900,
+  17901,
+  17902,
+  17903
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 5.5,
+  "attackRange2": 7.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "079-skill1",
+   "kind": "melee",
+   "startup": 15,
+   "active": 24,
+   "recovery": 0,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 48,
+   "knockback": 1,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 39,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/forcer_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "079-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 54,
+   "recovery": 54,
+   "cooldown": 24,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 12,
+   "launchUp": 8,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/slasher_asd_hold.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "079. ����Ö�� 79Ȣ",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

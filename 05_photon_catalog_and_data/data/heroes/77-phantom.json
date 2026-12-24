@@ -1,0 +1,243 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "075",
+  "assetKey": "hero/075-phantom",
+  "roleReason": "display_name contains 'phantom'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 25
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/phantom_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/phantom_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/phantom_cap.msh",
+    "map/resource/mesh/phantom_weapon.msh"
+   ],
+   "nMeshes": 4,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "brucelee_as_action.ani",
+    "brucelee_as_delay.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "char_rope_move.ani",
+    "countermine_asd_action.ani",
+    "countermine_asd_delay.ani",
+    "gatotkaca_sd_loop_stun.ani",
+    "king_ad_action.ani",
+    "king_ad_delay.ani",
+    "king_ad_end.ani",
+    "king_ad_start.ani",
+    "king_ad_stun_ff.ani",
+    "king_ad_stun_fm.ani",
+    "king_ad_stun_mf.ani",
+    "king_ad_stun_mm.ani",
+    "paladin_wound_dash.ani",
+    "phantom_ad_action.ani",
+    "phantom_ad_delay.ani",
+    "phantom_as_action.ani",
+    "phantom_as_delay.ani",
+    "phantom_asd_action.ani",
+    "phantom_asd_delay.ani",
+    "phantom_asd_fly.ani",
+    "phantom_asd_stun_move.ani",
+    "phantom_branch_01.ani",
+    "phantom_branch_02.ani",
+    "phantom_branch_03.ani",
+    "phantom_charge_delay.ani",
+    "phantom_charge_move.ani",
+    "phantom_charge_possession.ani"
+   ],
+   "nAnimRefs": 72
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 77,
+ "name": "Phantom",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "phantom_body",
+ "mesh": "phantom_body",
+ "controls": [
+  "J  075MS_SD",
+  "K  075MS_ASD"
+ ],
+ "gear": [
+  17500,
+  17501,
+  17502,
+  17503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 5.0,
+  "attackRange2": 7.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "075-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 2,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "r_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "phantom_sd_slide.txt"
+    },
+    {
+     "tick": 10,
+     "type": "expression",
+     "param": "attack_face.dds 1000 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "phantom_sd_action.txt"
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/phantom_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "075-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 18,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/phantom_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

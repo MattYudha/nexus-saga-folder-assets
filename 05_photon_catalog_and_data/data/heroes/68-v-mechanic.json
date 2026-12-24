@@ -1,0 +1,204 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "066",
+  "assetKey": "hero/066-v-mechanic",
+  "roleReason": "move_range 1000 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 6,
+   "skills": 10,
+   "attributes": 25
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/mechanic_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/mechanic_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/chemical_cloak_hand.msh",
+    "map/resource/mesh/drop_mafia_dualgun.msh",
+    "map/resource/mesh/drop_pirate_bomb.msh",
+    "map/resource/mesh/mechanic_cap.msh",
+    "map/resource/mesh/mechanic_cloak.msh",
+    "map/resource/mesh/mechanic_hand.msh",
+    "map/resource/mesh/mechanic_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "chemical_as_fire.ani",
+    "chemical_as_fire_delay.ani",
+    "chemical_as_fire_end.ani",
+    "chemical_as_loop.ani",
+    "chemical_as_start.ani",
+    "crasher_extend_jump_end.ani",
+    "crasher_jump_end.ani",
+    "doggaebi_dash_branch.ani",
+    "doggaebi_delay.ani",
+    "earthquake_asd_att.ani",
+    "earthquake_asd_att_jump.ani",
+    "earthquake_asd_delay.ani",
+    "earthquake_asd_end.ani",
+    "earthquake_asd_hold.ani",
+    "earthquake_asd_jumping.ani",
+    "earthquake_asd_land_ready.ani",
+    "earthquake_asd_loop.ani",
+    "earthquake_asd_run.ani",
+    "earthquake_asd_start.ani",
+    "earthquake_nor_run.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "knight_branch.ani",
+    "knight_dash_run.ani",
+    "mechanic_ad_action.ani",
+    "mechanic_ad_delay.ani",
+    "mechanic_as_action.ani",
+    "mechanic_as_delay.ani",
+    "mechanic_as_loop.ani",
+    "mechanic_asd_action.ani"
+   ],
+   "nAnimRefs": 91
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 68,
+ "name": "V-Mechanic",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "mechanic_body01",
+ "mesh": "mechanic_body",
+ "controls": [
+  "J  066MS_SD",
+  "K  066MS_ASD"
+ ],
+ "gear": [
+  16600,
+  16601,
+  16602,
+  16603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 8.0,
+  "attackRange2": 10.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "066-skill1",
+   "kind": "melee",
+   "startup": 30,
+   "active": 60,
+   "recovery": 30,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "mechanic_charge_move.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "mercenary/066/066_boost_effect_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "mercenary/066/066_run_effect_02.wav"
+    },
+    {
+     "tick": 120,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/mechanic_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "066-skill3",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/026/026_reload_03.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/054/hazama_voice_01.wav"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "mercenary/066/066_run_effect_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/mechanic_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

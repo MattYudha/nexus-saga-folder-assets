@@ -1,0 +1,172 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "078",
+  "assetKey": "hero/078-normal",
+  "roleReason": "weapon 'Zhuge Fan' contains 'fan'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 5,
+   "attributes": 22
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/wind_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/wind_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_wind_hat.msh",
+    "map/resource/mesh/drop_wind_upper.msh",
+    "map/resource/mesh/drop_wind_weapon.msh",
+    "map/resource/mesh/wind_cloak.msh",
+    "map/resource/mesh/wind_hat.msh",
+    "map/resource/mesh/wind_weapon.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "arabian_as_stun.ani",
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "darksith_asd_action.ani",
+    "darksith_asd_att.ani",
+    "darksith_asd_delay.ani",
+    "darksith_asd_loop.ani",
+    "guanyu_wounded_str.ani",
+    "guanyu_wounded_weak.ani",
+    "infinity_as_action.ani",
+    "infinity_as_att.ani",
+    "infinity_as_delay.ani",
+    "infinity_as_delay_jump.ani",
+    "infinity_as_land.ani",
+    "infinity_as_loop.ani",
+    "lightning_stun_01.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_01.ani",
+    "public_wound_01_down_bk.ani",
+    "public_wound_01_down_fr.ani",
+    "soulmaster_ad_action.ani",
+    "win_motion_02.ani",
+    "wind_asd_stun.ani",
+    "wind_charge_att_01.ani",
+    "wind_charge_loop.ani",
+    "wind_charge_start.ani",
+    "wind_counter_att_01.ani"
+   ],
+   "nAnimRefs": 46
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 80,
+ "name": "Wind",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "wind_body",
+ "mesh": "wind_body",
+ "controls": [
+  "J  078MS_sd",
+  "K  078ES_infinity_as"
+ ],
+ "gear": [
+  17800,
+  17801,
+  17802,
+  17803
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "078-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/wind_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "078-skill2",
+   "kind": "melee",
+   "startup": 33,
+   "active": 66,
+   "recovery": 33,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "infinity_asd_delay.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/311018/Assaultboard_ad_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/infinity_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "078. ���Ǵ�Ƽ ��Ƽ�� ����",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

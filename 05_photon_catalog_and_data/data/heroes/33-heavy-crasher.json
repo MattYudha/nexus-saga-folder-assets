@@ -1,0 +1,364 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "031",
+  "assetKey": "hero/031-heavy-crasher",
+  "roleReason": "display_name contains 'crasher'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 14,
+   "attributes": 35
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/crasher_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/crasher_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/crasher_cloak.msh",
+    "map/resource/mesh/crasher_hand.msh",
+    "map/resource/mesh/crasher_helmet.msh",
+    "map/resource/mesh/crasher_weapon.msh",
+    "map/resource/mesh/drop_crasher_cloak.msh",
+    "map/resource/mesh/drop_crasher_helmet.msh",
+    "map/resource/mesh/drop_crasher_upper.msh",
+    "map/resource/mesh/drop_crasher_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_02.ani",
+    "catch_standstun_03.ani",
+    "catch_standstun_09.ani",
+    "crasher_ad_action.ani",
+    "crasher_ad_delay.ani",
+    "crasher_as_action.ani",
+    "crasher_as_action_01.ani",
+    "crasher_as_delay.ani",
+    "crasher_asd_action.ani",
+    "crasher_asd_delay.ani",
+    "crasher_branch.ani",
+    "crasher_charge_delay.ani",
+    "crasher_charge_end.ani",
+    "crasher_charge_fire_lt.ani",
+    "crasher_charge_fire_rt.ani",
+    "crasher_charge_move_bk.ani",
+    "crasher_charge_move_fr.ani",
+    "crasher_charge_move_lt.ani",
+    "crasher_charge_move_rt.ani",
+    "crasher_dash_action_01.ani",
+    "crasher_dash_att_01.ani",
+    "crasher_defense.ani",
+    "crasher_delay.ani",
+    "crasher_extend_jump_end.ani",
+    "crasher_jump_end.ani",
+    "crasher_jumping.ani",
+    "crasher_land_attack_01.ani",
+    "crasher_land_ready.ani",
+    "crasher_normal_attack_01.ani"
+   ],
+   "nAnimRefs": 75
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 33,
+ "name": "Heavy Crasher",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "crasher_body",
+ "mesh": "crasher_body",
+ "controls": [
+  "J  031MS_SD",
+  "K  031MS_ASD"
+ ],
+ "gear": [
+  13100,
+  13101,
+  13102,
+  13103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "031-skill1",
+   "kind": "melee",
+   "startup": 60,
+   "active": 120,
+   "recovery": 60,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "crasher_weapon"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "crasher_weapon_set.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/311002/as_effect_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "win_face.dds 3500 all"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "crasher_sp_r_fire.txt"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/031/031_bomb_shot_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/031/031_robot_effect_03.wav"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "equip/311002/as_effect_02.wav"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": "crasher_sp_l_fire.txt"
+    },
+    {
+     "tick": 42,
+     "type": "sfx",
+     "param": "mercenary/031/031_bomb_shot_01.wav"
+    },
+    {
+     "tick": 45,
+     "type": "sfx",
+     "param": "mercenary/031/031_robot_effect_03.wav"
+    },
+    {
+     "tick": 60,
+     "type": "sfx",
+     "param": "equip/311002/as_effect_02.wav"
+    },
+    {
+     "tick": 66,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 66,
+     "type": "vfx",
+     "param": "crasher_sp_r_fire.txt"
+    },
+    {
+     "tick": 66,
+     "type": "sfx",
+     "param": "mercenary/031/031_bomb_shot_01.wav"
+    },
+    {
+     "tick": 69,
+     "type": "sfx",
+     "param": "mercenary/031/031_robot_effect_03.wav"
+    },
+    {
+     "tick": 90,
+     "type": "sfx",
+     "param": "equip/311002/as_effect_02.wav"
+    },
+    {
+     "tick": 90,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 90,
+     "type": "vfx",
+     "param": "crasher_sp_l_fire.txt"
+    },
+    {
+     "tick": 90,
+     "type": "sfx",
+     "param": "mercenary/031/031_bomb_shot_01.wav"
+    },
+    {
+     "tick": 93,
+     "type": "sfx",
+     "param": "mercenary/031/031_robot_effect_03.wav"
+    },
+    {
+     "tick": 96,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/crasher_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "031-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 9,
+   "recovery": 18,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 72,
+   "knockback": 11,
+   "launchUp": 8,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 200 all"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "200"
+    },
+    {
+     "tick": 14,
+     "type": "expression",
+     "param": "attack_face.dds 420 all"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "crash_runner.txt"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/031/031_robot_effect_02.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "l_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "crasher_slide.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "l_hand"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 39,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/crasher_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

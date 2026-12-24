@@ -1,0 +1,151 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "143",
+  "assetKey": "hero/143-nata",
+  "roleReason": "move_range 1700 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 34
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/nata_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/nata_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_nata_cap.msh",
+    "map/resource/mesh/drop_nata_cloak.msh",
+    "map/resource/mesh/drop_nata_upper.msh",
+    "map/resource/mesh/drop_nata_weapon.msh",
+    "map/resource/mesh/nata_cap.msh",
+    "map/resource/mesh/nata_cloak.msh",
+    "map/resource/mesh/nata_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "chainmagician_as_action.ani",
+    "chainmagician_as_delay.ani",
+    "chainmagician_as_end.ani",
+    "chainmagician_as_loop.ani",
+    "chainmagician_asd_stun.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "knight_wounded_weak.ani",
+    "madboy_asd_action.ani",
+    "madboy_asd_att.ani",
+    "madboy_asd_delay.ani",
+    "madboy_asd_loop.ani",
+    "nata_ad_action.ani",
+    "nata_ad_delay.ani",
+    "nata_ad_end.ani",
+    "nata_ad_loop.ani",
+    "nata_as_action.ani",
+    "nata_as_att_end.ani",
+    "nata_as_delay.ani",
+    "nata_as_fire.ani",
+    "nata_asd_action.ani",
+    "nata_asd_delay.ani",
+    "nata_asd_fly.ani",
+    "nata_branch_01.ani",
+    "nata_branch_02.ani",
+    "nata_branch_03.ani",
+    "nata_branch_04.ani",
+    "nata_charge_att_01.ani",
+    "nata_charge_att_01_return.ani",
+    "nata_charge_att_02.ani"
+   ],
+   "nAnimRefs": 90
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 145,
+ "name": "Nata",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "nata_body",
+ "mesh": "nata_body",
+ "controls": [
+  "J  143MS_SD",
+  "K  143MS_ASD"
+ ],
+ "gear": [
+  24300,
+  24301,
+  24302,
+  24303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 15.0,
+  "attackRange2": 17.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "143-skill1",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nata_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "143-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 22,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nata_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

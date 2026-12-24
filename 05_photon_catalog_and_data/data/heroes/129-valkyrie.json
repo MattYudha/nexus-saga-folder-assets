@@ -1,0 +1,162 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "127",
+  "assetKey": "hero/127-valkyrie",
+  "roleReason": "move_range 1500 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 25
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/valkyrie_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/valkyrie_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_valkyrie_cap.msh",
+    "map/resource/mesh/drop_valkyrie_cloak.msh",
+    "map/resource/mesh/drop_valkyrie_upper.msh",
+    "map/resource/mesh/drop_valkyrie_weapon.msh",
+    "map/resource/mesh/valkyrie_cap.msh",
+    "map/resource/mesh/valkyrie_cloak.msh",
+    "map/resource/mesh/valkyrie_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2015_korean_as_action.ani",
+    "2015_korean_as_delay.ani",
+    "award_motion_bad_02.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "paladin_wound_dash.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_wound_03_action.ani",
+    "savage_wounded_weak02.ani",
+    "valkyrie_ad_action.ani",
+    "valkyrie_ad_delay.ani",
+    "valkyrie_ad_end.ani",
+    "valkyrie_ad_loop.ani",
+    "valkyrie_as_action_01.ani",
+    "valkyrie_as_action_02.ani",
+    "valkyrie_as_delay.ani",
+    "valkyrie_as_loop.ani",
+    "valkyrie_asd_action.ani",
+    "valkyrie_asd_delay.ani",
+    "valkyrie_asd_end.ani",
+    "valkyrie_asd_loop.ani",
+    "valkyrie_branch_01.ani",
+    "valkyrie_branch_02.ani",
+    "valkyrie_branch_03.ani",
+    "valkyrie_branch_04.ani",
+    "valkyrie_charge_down_fly.ani",
+    "valkyrie_charge_end.ani",
+    "valkyrie_charge_fly_ready.ani",
+    "valkyrie_charge_re_up_fly.ani"
+   ],
+   "nAnimRefs": 65
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 129,
+ "name": "Valkyrie",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "valkyrie_body",
+ "mesh": "valkyrie_body",
+ "controls": [
+  "J  127MS_SD",
+  "K  127MS_ASD"
+ ],
+ "gear": [
+  22700,
+  22701,
+  22702,
+  22703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 13.0,
+  "attackRange2": 15.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "127-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 19,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "127-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 46,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/014/asd_effect_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/valkyrie_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

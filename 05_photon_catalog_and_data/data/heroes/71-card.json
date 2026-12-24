@@ -1,0 +1,266 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "069",
+  "assetKey": "hero/069-card",
+  "roleReason": "move_range 525 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 7,
+   "attributes": 65
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/card_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/card_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/card_cap.msh",
+    "map/resource/mesh/card_cloak.msh",
+    "map/resource/mesh/card_weapon.msh",
+    "map/resource/mesh/drop_mafia_dualgun.msh",
+    "map/resource/mesh/powered_ad_gun.msh"
+   ],
+   "nMeshes": 6,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Phoenix_delay.ani",
+    "award_motion_bad_02.ani",
+    "boxer_charge_attack_01.ani",
+    "card_ad_action.ani",
+    "card_ad_delay.ani",
+    "card_ad_stun_move.ani",
+    "card_asd_action.ani",
+    "card_asd_delay.ani",
+    "card_asd_stun.ani",
+    "card_charge_att_02.ani",
+    "card_charge_att_03.ani",
+    "card_charge_att_04.ani",
+    "card_charge_att_05.ani",
+    "card_charge_branch_01.ani",
+    "card_charge_branch_02.ani",
+    "card_charge_branch_03.ani",
+    "card_charge_branch_04.ani",
+    "card_charge_loop.ani",
+    "card_charge_loop_move.ani",
+    "card_counter_move.ani",
+    "card_dash_att_01.ani",
+    "card_dash_att_02.ani",
+    "card_dash_att_extend.ani",
+    "card_dash_att_extend_01.ani",
+    "card_dash_branch_01.ani",
+    "card_dash_branch_02.ani",
+    "card_dash_run.ani",
+    "card_defence.ani",
+    "card_delay.ani",
+    "card_ext_jump_end.ani",
+    "card_jump_att_01.ani",
+    "card_jump_att_02.ani"
+   ],
+   "nAnimRefs": 81
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 71,
+ "name": "Card",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "card_body",
+ "mesh": "card_body",
+ "controls": [
+  "J  069MS_SD",
+  "K  069MS_ASD"
+ ],
+ "gear": [
+  16900,
+  16901,
+  16902,
+  16903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.25,
+  "attackRange2": 5.25,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "069-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 27,
+   "recovery": 27,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 4,
+   "launchUp": 5,
+   "hitStun": 36,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 300 all"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "expression",
+     "param": "pickup_face.dds 500 all"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/017/asd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 26,
+     "type": "sfx",
+     "param": "mercenary/017/asd_effect_01.wav"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/017/asd_effect_01.wav"
+    },
+    {
+     "tick": 28,
+     "type": "sfx",
+     "param": "mercenary/017/asd_effect_01.wav"
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/card_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "069. CARD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "069-skill2",
+   "kind": "melee",
+   "startup": 15,
+   "active": 30,
+   "recovery": 15,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "card_asd_delay.txt"
+    },
+    {
+     "tick": 14,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 53,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/card_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

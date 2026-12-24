@@ -1,0 +1,333 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "016",
+  "assetKey": "hero/016-viking-sven",
+  "roleReason": "display_name contains 'viking'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 8,
+   "attributes": 55
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/viking_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/viking_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_viking_axe.msh",
+    "map/resource/mesh/drop_viking_cap.msh",
+    "map/resource/mesh/drop_viking_shield.msh",
+    "map/resource/mesh/drop_viking_upper.msh",
+    "map/resource/mesh/viking_axe.msh",
+    "map/resource/mesh/viking_cap.msh",
+    "map/resource/mesh/viking_shield.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "knight_dash_run.ani",
+    "public_attack_canceal_01.ani",
+    "public_change_pose.ani",
+    "public_jump_end.ani",
+    "public_wound_03_action.ani",
+    "public_wound_05_action.ani",
+    "santa_as_action.ani",
+    "santa_as_delay.ani",
+    "santa_as_stun.ani",
+    "savage_jump_attack_01_end.ani",
+    "viking_ad_action.ani",
+    "viking_ad_delay.ani",
+    "viking_asd_action.ani",
+    "viking_asd_delay.ani",
+    "viking_branch01.ani",
+    "viking_branch02.ani",
+    "viking_branch03.ani",
+    "viking_charge_attack_01.ani",
+    "viking_dash_attack_01.ani",
+    "viking_dash_attack_02.ani",
+    "viking_defense.ani",
+    "viking_defense_critical_wounded.ani",
+    "viking_defense_normal_wounded.ani",
+    "viking_delay.ani",
+    "viking_jump_attack_01.ani",
+    "viking_normal_attack_01.ani",
+    "viking_normal_attack_01_return.ani",
+    "viking_normal_attack_02.ani",
+    "viking_normal_attack_02_return.ani",
+    "viking_normal_attack_03.ani",
+    "viking_normal_run.ani"
+   ],
+   "nAnimRefs": 41
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 18,
+ "name": "Viking Sven",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "viking_body",
+ "mesh": "viking_body",
+ "controls": [
+  "J  AxeDance",
+  "K  BodyCheck"
+ ],
+ "gear": [
+  11600,
+  11601,
+  11602,
+  11603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "016-skill1",
+   "kind": "melee",
+   "startup": 15,
+   "active": 33,
+   "recovery": 27,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 72,
+   "knockback": 10,
+   "launchUp": 6,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 2,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/016/sd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon 1.0 1.0 1.5 50"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 180 all"
+    },
+    {
+     "tick": 13,
+     "type": "trail",
+     "param": "viking_3.dds add 60 250 weapon 200 true"
+    },
+    {
+     "tick": 14,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 14,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 14,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_02.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": "viking_sd.txt"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 28,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 29,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/016/sd_effect_01.wav"
+    },
+    {
+     "tick": 41,
+     "type": "trail",
+     "param": "viking_3.dds add 60 250 weapon 200 true"
+    },
+    {
+     "tick": 41,
+     "type": "expression",
+     "param": "attack_face.dds 450 all"
+    },
+    {
+     "tick": 41,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_02.wav"
+    },
+    {
+     "tick": 41,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 43,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/viking_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "016-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 5,
+   "recovery": 13,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 14,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 200 all"
+    },
+    {
+     "tick": 10,
+     "type": "expression",
+     "param": "attack_face.dds 420 all"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "l_hand"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 14,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "viking_asd.txt"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 22,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/viking_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

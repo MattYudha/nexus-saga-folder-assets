@@ -1,0 +1,324 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "093",
+  "assetKey": "hero/093-trinity",
+  "roleReason": "move_range 500 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 8,
+   "attributes": 51
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/trinity_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/trinity_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_trinity_cap.msh",
+    "map/resource/mesh/drop_trinity_cloak.msh",
+    "map/resource/mesh/drop_trinity_upper.msh",
+    "map/resource/mesh/drop_trinity_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/trinity_cap.msh",
+    "map/resource/mesh/trinity_cloak.msh",
+    "map/resource/mesh/trinity_hand.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "catch_standstun_03.ani",
+    "ghost_as_action.ani",
+    "ghost_as_delay.ani",
+    "ghost_as_end.ani",
+    "ghost_as_loop.ani",
+    "ghost_as_move.ani",
+    "knight_wounded_weak02.ani",
+    "nuada_asd_att_01.ani",
+    "nuada_asd_att_02.ani",
+    "nuada_asd_delay.ani",
+    "nuada_asd_jump.ani",
+    "paladin_wound_dash.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_standstun_08.ani",
+    "public_standstun_09.ani",
+    "public_wound_03_action.ani",
+    "public_wound_06_action.ani",
+    "skywalker_ad_action.ani",
+    "skywalker_ad_delay.ani",
+    "skywalker_ad_jump.ani",
+    "sorcerer_asd_warp.ani",
+    "sorcerer_asd_warp_catch.ani",
+    "trinity_ad_action.ani",
+    "trinity_ad_delay.ani",
+    "trinity_ad_jump_action.ani",
+    "trinity_as_action.ani"
+   ],
+   "nAnimRefs": 85
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 95,
+ "name": "Trinity",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "trinity_body",
+ "mesh": "trinity_body",
+ "controls": [
+  "J  093MS_SD",
+  "K  093MS_ASD"
+ ],
+ "gear": [
+  19300,
+  19301,
+  19302,
+  19303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.0,
+  "attackRange2": 5.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "093-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 174,
+   "recovery": 3,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 14,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "pickup_face.dds 3000 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "trinity_sd_loop.txt"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "special collision_gladiator_as.cms"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 39,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 39,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 57,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 57,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 75,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 75,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 78,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 90,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 93,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 93,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 96,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 111,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 111,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/trinity_sd_loop.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "093-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 4,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "trinity_asd_action.txt"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "4"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "eff_trinity_asd_action.txt"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "equip/211019/ad_action_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "equip/211019/ad_action_02.wav"
+    },
+    {
+     "tick": 19,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/trinity_asd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

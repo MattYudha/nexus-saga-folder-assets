@@ -1,0 +1,199 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "221",
+  "assetKey": "hero/221-normal",
+  "roleReason": "weapon 'Nuclear Laser Gun' contains 'gun'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 30
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/nuclearsoldier_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/nuclearsoldier_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_nuclearsoldier_cap.msh",
+    "map/resource/mesh/drop_nuclearsoldier_cloak.msh",
+    "map/resource/mesh/drop_nuclearsoldier_upper.msh",
+    "map/resource/mesh/drop_nuclearsoldier_weapon.msh",
+    "map/resource/mesh/nuclearsoldier_cap.msh",
+    "map/resource/mesh/nuclearsoldier_cloak.msh",
+    "map/resource/mesh/nuclearsoldier_hand.msh",
+    "map/resource/mesh/nuclearsoldier_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "ice_charge_loop.ani",
+    "iceman_asd_delay.ani",
+    "iceman_asd_fire.ani",
+    "iceman_asd_loop.ani",
+    "mulim_asd_fire.ani",
+    "musket_asd_delay.ani",
+    "nuclearsoldier_branch_01.ani",
+    "nuclearsoldier_charge_end.ani",
+    "nuclearsoldier_charge_fire_01.ani",
+    "nuclearsoldier_charge_fire_02.ani",
+    "nuclearsoldier_charge_fire_03.ani",
+    "nuclearsoldier_charge_loop.ani",
+    "nuclearsoldier_charge_start.ani",
+    "nuclearsoldier_dalay.ani",
+    "nuclearsoldier_dash_run.ani",
+    "nuclearsoldier_defence.ani",
+    "nuclearsoldier_jump_aim_center.ani",
+    "nuclearsoldier_jump_aim_down.ani",
+    "nuclearsoldier_jump_aim_up.ani",
+    "nuclearsoldier_jump_att_01.ani",
+    "nuclearsoldier_jump_att_02.ani",
+    "nuclearsoldier_jump_branch.ani",
+    "nuclearsoldier_jump_dash_att.ani",
+    "nuclearsoldier_jump_fire_center.ani",
+    "nuclearsoldier_jump_fire_down.ani",
+    "nuclearsoldier_jump_fire_up.ani",
+    "nuclearsoldier_nor_att_01.ani",
+    "nuclearsoldier_nor_run.ani",
+    "nuclearsoldier_sd_delay.ani",
+    "nuclearsoldier_sd_end.ani",
+    "nuclearsoldier_sd_loop.ani"
+   ],
+   "nAnimRefs": 45
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 223,
+ "name": "Nuclearsoldier",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "nuclearsoldier_body01",
+ "mesh": "nuclearsoldier_body",
+ "controls": [
+  "J  221ES_iceman_asd",
+  "K  221MS_SD"
+ ],
+ "gear": [
+  32100,
+  32101,
+  32102,
+  32103
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "221-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 12,
+   "recovery": 0,
+   "cooldown": 8,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/009/ice_hit_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/iceman_asd_fire.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "아이스맨 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "221-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 35,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/031/031_as_effect_03.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "equip/211032/warp_swing_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "equip/211032/warp_swing_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "equip/211032/warp_swing_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nuclearsoldier_sd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "211. 뉴클리어솔져",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

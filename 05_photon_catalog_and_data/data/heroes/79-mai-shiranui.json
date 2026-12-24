@@ -1,0 +1,323 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "077",
+  "assetKey": "hero/077-mai-shiranui",
+  "roleReason": "weapon 'Mai Fan' contains 'fan'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 44
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/mai_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/mai_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_mai_cap.msh",
+    "map/resource/mesh/drop_mai_cloak.msh",
+    "map/resource/mesh/drop_mai_upper.msh",
+    "map/resource/mesh/drop_mai_weapon.msh",
+    "map/resource/mesh/mai_cap.msh",
+    "map/resource/mesh/mai_cloak.msh",
+    "map/resource/mesh/mai_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "bboy_asd_action.ani",
+    "bboy_asd_delay.ani",
+    "bboy_asd_end.ani",
+    "bboy_asd_start.ani",
+    "catch_standstun_04.ani",
+    "demigod_ad_action.ani",
+    "demigod_ad_delay.ani",
+    "demigod_ad_loop.ani",
+    "desperado_as_delay.ani",
+    "desperado_as_fire_a.ani",
+    "desperado_as_fire_d.ani",
+    "desperado_as_fire_s.ani",
+    "desperado_as_loop.ani",
+    "forcer_ad_start.ani",
+    "knight_wounded_weak.ani",
+    "mai_ad_action.ani",
+    "mai_ad_delay.ani",
+    "mai_ad_end.ani",
+    "mai_ad_loop.ani",
+    "mai_ad_stun.ani",
+    "mai_as_action.ani",
+    "mai_as_att_01.ani",
+    "mai_as_delay.ani",
+    "mai_as_jump_action.ani",
+    "mai_asd_action.ani",
+    "mai_asd_att_01.ani",
+    "mai_asd_att_02.ani",
+    "mai_asd_delay.ani",
+    "mai_asd_jump_action.ani",
+    "mai_asd_loop.ani",
+    "mai_asd_loop_stun.ani"
+   ],
+   "nAnimRefs": 88
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 79,
+ "name": "Mai Shiranui",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "mai_body",
+ "mesh": "mai_body",
+ "controls": [
+  "J  077MS_SD",
+  "K  077MS_ASD"
+ ],
+ "gear": [
+  17700,
+  17701,
+  17702,
+  17703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "077-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 15,
+   "recovery": 3,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 24,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 12,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/movement_03.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "r_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "mai_sd_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 19,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": "r_foot 1.25 1.25 1.25 25"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": "l_foot 1.25 1.25 1.25 25"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "r_foot"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "l_foot"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "mai_sd_action.txt"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land.wav"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/mai_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "077-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "1750"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_03.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/071/071_skill_eff_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "mai_asd_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "mai_as_att_01.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "special collision_mai_head.cms"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/mai_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

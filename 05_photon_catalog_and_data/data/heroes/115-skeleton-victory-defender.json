@@ -1,0 +1,170 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "113",
+  "assetKey": "hero/113-skeleton-victory-defender",
+  "roleReason": "weapon 'Earth Mage Wand' contains 'wand'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 33
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/earthmage_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/earthmage_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_earthmage_weapon.msh",
+    "map/resource/mesh/earthmage_cap.msh",
+    "map/resource/mesh/earthmage_cloak.msh",
+    "map/resource/mesh/earthmage_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2014_stick_as_action.ani",
+    "2014_stick_as_att.ani",
+    "2014_stick_as_charge.ani",
+    "2014_stick_as_charge_move.ani",
+    "2014_stick_as_delay.ani",
+    "2014_stick_as_loop.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_04.ani",
+    "earthmage_charge_att.ani",
+    "earthmage_charge_end.ani",
+    "earthmage_charge_loop.ani",
+    "earthmage_charge_move.ani",
+    "earthmage_charge_start.ani",
+    "earthmage_dash_att_01.ani",
+    "earthmage_dash_att_02.ani",
+    "earthmage_delay.ani",
+    "earthmage_jump_att_01.ani",
+    "earthmage_jump_end.ani",
+    "earthmage_jumpping.ani",
+    "earthmage_nor_att_01.ani",
+    "earthmage_nor_att_01_return.ani",
+    "earthmage_nor_att_02.ani",
+    "earthmage_nor_att_02_return.ani",
+    "earthmage_nor_att_03.ani",
+    "earthmage_nor_run.ani",
+    "earthmage_sd_action.ani",
+    "earthmage_sd_delay.ani",
+    "earthmage_shop_delay.ani",
+    "guanyu_wounded_weak.ani",
+    "ice_wounded_weak.ani",
+    "ice_wounded_weak02.ani",
+    "mage_defense.ani"
+   ],
+   "nAnimRefs": 55
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 115,
+ "name": "Skeleton Victory Defender",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "earthmage_body",
+ "mesh": "earthmage_body",
+ "controls": [
+  "J  113MS_SD",
+  "K  113ES_2014_stick_as"
+ ],
+ "gear": [
+  21300,
+  21301,
+  21302,
+  21303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "113-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/004/sd_effect_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/earthmage_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "113-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 20,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "2014_stick_as_att.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/2014_stick_as_att.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "113. 2014 막대과자",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "144",
+  "assetKey": "hero/144-yi-sun-sin",
+  "roleReason": "move_range 3000 cm >= 2000 cm (p90 korpus = 2500 cm)",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 4,
+   "skills": 5,
+   "attributes": 46
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/yisunsin_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/yisunsin_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_yisunsin_cap.msh",
+    "map/resource/mesh/drop_yisunsin_cloak.msh",
+    "map/resource/mesh/drop_yisunsin_upper.msh",
+    "map/resource/mesh/drop_yisunsin_weapon.msh",
+    "map/resource/mesh/yisunsin_cap.msh",
+    "map/resource/mesh/yisunsin_cloak.msh",
+    "map/resource/mesh/yisunsin_hand.msh",
+    "map/resource/mesh/yisunsin_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "public_change_pose.ani",
+    "public_getup_01_fr.ani",
+    "public_standstun_01.ani",
+    "public_wound_03_action.ani",
+    "public_wound_05_action.ani",
+    "public_wound_06_action.ani",
+    "shadowranger_branch_01.ani",
+    "strider_asd_action.ani",
+    "strider_asd_delay.ani",
+    "strider_asd_end.ani",
+    "strider_asd_loop.ani",
+    "strider_asd_loop_down.ani",
+    "strider_asd_loop_up.ani",
+    "strider_asd_start.ani",
+    "win_motion_02.ani",
+    "wind_as_end.ani",
+    "yisunsin_ad_action.ani",
+    "yisunsin_ad_delay.ani",
+    "yisunsin_as_action.ani",
+    "yisunsin_as_att.ani",
+    "yisunsin_as_delay.ani",
+    "yisunsin_as_loop.ani",
+    "yisunsin_asd_action.ani",
+    "yisunsin_asd_delay.ani",
+    "yisunsin_branch_01.ani",
+    "yisunsin_charge_att_01.ani"
+   ],
+   "nAnimRefs": 69
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 146,
+ "name": "Yi Sun-Sin",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / ranged",
+ "portrait": "yisunsin_body01",
+ "mesh": "yisunsin_body",
+ "controls": [
+  "J  144MS_SD",
+  "K  144MS_ASD"
+ ],
+ "gear": [
+  24400,
+  24401,
+  24402,
+  24403
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "144-skill1",
+   "kind": "melee",
+   "startup": 24,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 28,
+   "knockback": 12,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "yisunsin_sd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/006/sd_effect_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/yisunsin_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "144-skill2",
+   "kind": "melee",
+   "startup": 30,
+   "active": 60,
+   "recovery": 30,
+   "cooldown": 27,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/yisunsin_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

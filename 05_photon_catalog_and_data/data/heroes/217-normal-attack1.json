@@ -1,0 +1,183 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "215",
+  "assetKey": "hero/215-normal-attack1",
+  "roleReason": "weapon 'Phantom Thief Staff' contains 'thief'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 28
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/lupin_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/lupin_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_lupin_cap.msh",
+    "map/resource/mesh/drop_lupin_cloak.msh",
+    "map/resource/mesh/drop_lupin_upper.msh",
+    "map/resource/mesh/drop_lupin_weapon.msh",
+    "map/resource/mesh/lupin_cap.msh",
+    "map/resource/mesh/lupin_cloak.msh",
+    "map/resource/mesh/lupin_hand.msh",
+    "map/resource/mesh/lupin_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "daliah_hide_run.ani",
+    "galaxy_as_action.ani",
+    "hakumen_jump_branch.ani",
+    "lupin_ad_action.ani",
+    "lupin_ad_loop.ani",
+    "lupin_as_att.ani",
+    "lupin_branch_01.ani",
+    "lupin_branch_02.ani",
+    "lupin_charge.ani",
+    "lupin_charge_d.ani",
+    "lupin_charge_delay.ani",
+    "lupin_charge_loop.ani",
+    "lupin_dash_move.ani",
+    "lupin_defence.ani",
+    "lupin_delay.ani",
+    "lupin_jump_att.ani",
+    "lupin_jump_dash.ani",
+    "lupin_jump_end.ani",
+    "lupin_jumpping.ani",
+    "lupin_nor_att_01.ani",
+    "lupin_nor_att_02.ani",
+    "lupin_nor_run.ani",
+    "lupin_sd_action.ani",
+    "lupin_sd_delay.ani",
+    "lupin_shop_delay.ani",
+    "omen_as_fly.ani",
+    "public_change_pose.ani",
+    "public_standstun_01.ani",
+    "public_wound_05_action.ani",
+    "puppet_defense_critical_wounded.ani"
+   ],
+   "nAnimRefs": 34
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 217,
+ "name": "Normal Attack1",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "lupin_body",
+ "mesh": "lupin_body",
+ "controls": [
+  "J  215ES_omen_AS",
+  "K  215MS_SD"
+ ],
+ "gear": [
+  31500,
+  31501,
+  31502,
+  31503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "215-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "오멘의 망토",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "215-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 3,
+   "recovery": 6,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 48,
+   "knockback": 1,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 4,
+     "type": "sfx",
+     "param": "mercenary/017/dagger_swing_01.wav"
+    },
+    {
+     "tick": 4,
+     "type": "sfx",
+     "param": "mercenary/009/staff_swing_01.wav"
+    },
+    {
+     "tick": 5,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "lupin_sd_action.txt"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/lupin_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "215. 괴도",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

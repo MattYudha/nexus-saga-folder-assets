@@ -1,0 +1,275 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "203",
+  "assetKey": "hero/203-bubble",
+  "roleReason": "weapon 'Bubble Wand' contains 'wand'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 2,
+   "attributes": 19
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/bubble_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/bubble_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/bubble_cap.msh",
+    "map/resource/mesh/bubble_cloak.msh",
+    "map/resource/mesh/bubble_hand.msh",
+    "map/resource/mesh/bubble_weapon.msh",
+    "map/resource/mesh/drop_bubble_cap.msh",
+    "map/resource/mesh/drop_bubble_cloak.msh",
+    "map/resource/mesh/drop_bubble_upper.msh",
+    "map/resource/mesh/drop_bubble_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 10,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2015_korean_jump_end.ani",
+    "2015_korean_jumpping.ani",
+    "award_motion_bad_01.ani",
+    "bubble_branch_01.ani",
+    "bubble_branch_02.ani",
+    "bubble_branch_03.ani",
+    "bubble_charge.ani",
+    "bubble_charge_att_01.ani",
+    "bubble_charge_att_02.ani",
+    "bubble_charge_att_02_ready.ani",
+    "bubble_charge_delay.ani",
+    "bubble_charge_jump.ani",
+    "bubble_charge_jump_end.ani",
+    "bubble_charge_move.ani",
+    "bubble_dash_att_01.ani",
+    "bubble_dash_charge_att_01.ani",
+    "bubble_dash_run.ani",
+    "bubble_delay.ani",
+    "bubble_double_jump.ani",
+    "bubble_double_jump_bk.ani",
+    "bubble_double_jump_lt.ani",
+    "bubble_double_jump_rt.ani",
+    "bubble_jump_att_01.ani",
+    "bubble_jump_att_02.ani",
+    "bubble_jump_charge_att_01.ani",
+    "bubble_jump_charge_att_01_end.ani",
+    "bubble_jump_dash_att_01.ani",
+    "bubble_nor_att_01.ani",
+    "bubble_nor_att_02.ani",
+    "bubble_nor_att_03.ani",
+    "bubble_nor_run.ani",
+    "bubble_sd_action.ani"
+   ],
+   "nAnimRefs": 53
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 205,
+ "name": "Bubble",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "bubble_body",
+ "mesh": "bubble_body",
+ "controls": [
+  "J  203ES_giant_as",
+  "K  203MS_SD"
+ ],
+ "gear": [
+  30300,
+  30301,
+  30302,
+  30303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "203-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 8,
+   "recovery": 27,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 500 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "giant_as_weapon_eff.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "giant_as_att.txt"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "special collision_giant_as_r.cms"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "special collision_giant_as_l.cms"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/030/sword_swing_01.wav"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 19,
+     "type": "sfx",
+     "param": "mercenary/030/sword_swing_01.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/giant_as_att.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "073. 고대 정령 장신구",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "203-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 37,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "bubble_sd_action.txt"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/058/058_fish_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/bubble_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "203. SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

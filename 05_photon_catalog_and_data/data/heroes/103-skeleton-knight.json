@@ -1,0 +1,223 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "101",
+  "assetKey": "hero/101-skeleton-knight",
+  "roleReason": "display_name contains 'knight'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 8,
+   "attributes": 68
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/jinmori_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/jinmori_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_jinmori_cap.msh",
+    "map/resource/mesh/drop_jinmori_cloak.msh",
+    "map/resource/mesh/drop_jinmori_upper.msh",
+    "map/resource/mesh/jinmori_bong.msh",
+    "map/resource/mesh/jinmori_cap.msh",
+    "map/resource/mesh/jinmori_cloak.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "chemical_asd_run.ani",
+    "chemical_asd_stun.ani",
+    "dragonewt_ad_action.ani",
+    "dragonewt_ad_delay.ani",
+    "dragonewt_ad_end.ani",
+    "dragonewt_ad_loop.ani",
+    "fighter_dash_run.ani",
+    "fighter_normal_run.ani",
+    "guanyu_wounded_weak.ani",
+    "helicopter_as_action.ani",
+    "helicopter_as_delay.ani",
+    "hermit_asd_action.ani",
+    "hermit_asd_att_01.ani",
+    "hermit_asd_att_02.ani",
+    "hermit_asd_delay.ani",
+    "hermit_asd_fail_wound.ani",
+    "iori_asd_wound.ani",
+    "jinmori_ad_action.ani",
+    "jinmori_ad_delay.ani",
+    "jinmori_ad_stun.ani",
+    "jinmori_as_delay.ani",
+    "jinmori_as_end.ani",
+    "jinmori_as_loop.ani",
+    "jinmori_as_start.ani",
+    "jinmori_asd_action.ani",
+    "jinmori_asd_delay.ani",
+    "jinmori_asd_end.ani",
+    "jinmori_asd_loop.ani",
+    "jinmori_asd_wound.ani",
+    "jinmori_branch_01.ani",
+    "jinmori_branch_02.ani"
+   ],
+   "nAnimRefs": 104
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 103,
+ "name": "Skeleton Knight",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "jinmori_body",
+ "mesh": "jinmori_body",
+ "controls": [
+  "J  101MS_SD",
+  "K  101MS_SD_EX"
+ ],
+ "gear": [
+  20100,
+  20101,
+  20102,
+  20103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 5.0,
+  "attackRange2": 7.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "101-skill1",
+   "kind": "melee",
+   "startup": 36,
+   "active": 13,
+   "recovery": 23,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 20,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 24,
+     "type": "expression",
+     "param": "defence_face.dds 199 all"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "equip/311020/020_as_effect_02.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "jinmori_sd_speech.txt"
+    },
+    {
+     "tick": 49,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 54,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/jinmori_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "101-skill2",
+   "kind": "melee",
+   "startup": 36,
+   "active": 13,
+   "recovery": 23,
+   "cooldown": 56,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 24,
+     "type": "expression",
+     "param": "defence_face.dds 199 all"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "equip/311020/020_as_effect_02.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "jinmori_sd_ex_speech.txt"
+    },
+    {
+     "tick": 40,
+     "type": "sfx",
+     "param": "equip/311020/020_as_effect_02.wav"
+    },
+    {
+     "tick": 49,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 54,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/jinmori_sd_ex_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

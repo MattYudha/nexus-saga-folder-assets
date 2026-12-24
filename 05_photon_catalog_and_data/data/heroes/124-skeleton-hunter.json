@@ -1,0 +1,223 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "122",
+  "assetKey": "hero/122-skeleton-hunter",
+  "roleReason": "display_name contains 'hunter'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 30
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/donquixote_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/donquixote_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/donquixote_cap.msh",
+    "map/resource/mesh/donquixote_cloak.msh",
+    "map/resource/mesh/donquixote_weapon.msh",
+    "map/resource/mesh/drop_donquixote_cap.msh",
+    "map/resource/mesh/drop_donquixote_cloak.msh",
+    "map/resource/mesh/drop_donquixote_upper.msh",
+    "map/resource/mesh/drop_donquixote_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "savage_giant.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "bishop_ad_action.ani",
+    "bishop_ad_delay.ani",
+    "catch_standstun_03.ani",
+    "catch_standstun_04.ani",
+    "donquixote_ad_action.ani",
+    "donquixote_ad_delay.ani",
+    "donquixote_as_att.ani",
+    "donquixote_as_delay.ani",
+    "donquixote_asd_att.ani",
+    "donquixote_asd_delay.ani",
+    "donquixote_asd_loop.ani",
+    "donquixote_asd_stun.ani",
+    "donquixote_asd_stun_catch.ani",
+    "donquixote_asd_stun_move.ani",
+    "donquixote_asd_stun_move_catch.ani",
+    "donquixote_charge_att.ani",
+    "donquixote_charge_branch.ani",
+    "donquixote_charge_end.ani",
+    "donquixote_charge_jump.ani",
+    "donquixote_charge_ready.ani",
+    "donquixote_charge_run.ani",
+    "donquixote_charge_start.ani",
+    "donquixote_charge_wound.ani",
+    "donquixote_dash_att_01.ani",
+    "donquixote_dash_att_02.ani",
+    "donquixote_dash_run.ani",
+    "donquixote_defence.ani",
+    "donquixote_delay.ani",
+    "donquixote_double_jump_bk.ani",
+    "donquixote_double_jump_fr.ani",
+    "donquixote_double_jump_lt.ani"
+   ],
+   "nAnimRefs": 65
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 124,
+ "name": "Skeleton Hunter",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "donquixote_body01",
+ "mesh": "donquixote_body",
+ "controls": [
+  "J  122MS_SD",
+  "K  122MS_ASD"
+ ],
+ "gear": [
+  22200,
+  22201,
+  22202,
+  22203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "122-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 18,
+   "recovery": 18,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 20,
+   "knockback": 8,
+   "launchUp": 11,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "special collision_nfl_head.cms"
+    },
+    {
+     "tick": 1,
+     "type": "expression",
+     "param": "win_face.dds 1800 all"
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "donquixote_sd_horse.txt"
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "donquixote_sd_running.txt"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "donquixote_sd_running.txt"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "donquixote_sd_running.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/donquixote_sd_running.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "122-skill2",
+   "kind": "melee",
+   "startup": 15,
+   "active": 30,
+   "recovery": 15,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "donquixote_asd_loop.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/donquixote_asd_loop.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

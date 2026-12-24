@@ -1,0 +1,29 @@
+# Semua biner — JANGAN biarkan git menyentuh baris barunya.
+# Tanpa ini, `core.autocrlf=input` (setelan global user) akan mencoba mengubah
+# akhir baris berkas biner dan merusaknya.
+*.glb   binary
+*.gltf  -text
+*.bin   binary
+*.obj   -text
+*.mtl   -text
+*.png   binary
+*.dds   binary
+*.jpg   binary
+*.jpeg  binary
+*.json  -text
+*.csv   -text
+*.ani   binary
+*.skl   binary
+*.msh   binary
+*.pdb   binary
+*.dll   binary
+*.cms   binary
+
+# Teks — biarkan git yang mengurus, tapi jangan diubah saat checkout.
+*.md    text
+*.sh    text eol=lf
+*.cs    text
+*.py    text
+*.uss   text
+*.uxml  text
+*.shader text

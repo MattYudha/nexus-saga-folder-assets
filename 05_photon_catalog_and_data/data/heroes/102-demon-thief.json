@@ -1,0 +1,178 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "100",
+  "assetKey": "hero/100-demon-thief",
+  "roleReason": "display_name contains 'thief'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 43
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/demonthief_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/demonthief_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/demonthief_cap.msh",
+    "map/resource/mesh/demonthief_cloak.msh",
+    "map/resource/mesh/demonthief_weapon.msh",
+    "map/resource/mesh/drop_demonthief_cap.msh",
+    "map/resource/mesh/drop_demonthief_cloak.msh",
+    "map/resource/mesh/drop_demonthief_upper.msh",
+    "map/resource/mesh/drop_demonthief_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "catch_standstun_04.ani",
+    "chainmagician_ad_att.ani",
+    "chainmagician_ad_delay.ani",
+    "chainmagician_ad_end.ani",
+    "chainmagician_ad_loop.ani",
+    "chainmagician_ad_start.ani",
+    "chainmagician_asd_stun.ani",
+    "demonthief_ad_delay.ani",
+    "demonthief_ad_end.ani",
+    "demonthief_ad_loop.ani",
+    "demonthief_ad_start.ani",
+    "demonthief_ad_stun.ani",
+    "demonthief_as_action.ani",
+    "demonthief_as_delay.ani",
+    "demonthief_asd_action.ani",
+    "demonthief_asd_catch.ani",
+    "demonthief_asd_delay.ani",
+    "demonthief_branch_01.ani",
+    "demonthief_branch_02.ani",
+    "demonthief_branch_03.ani",
+    "demonthief_charge_att.ani",
+    "demonthief_charge_att_a.ani",
+    "demonthief_charge_att_d.ani",
+    "demonthief_counter_att_01.ani",
+    "demonthief_dash_att_01.ani",
+    "demonthief_defense.ani",
+    "demonthief_delay.ani",
+    "demonthief_jump_att_01.ani",
+    "demonthief_jump_att_02.ani"
+   ],
+   "nAnimRefs": 66
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 102,
+ "name": "Demon Thief",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "demonthief_body",
+ "mesh": "demonthief_body",
+ "controls": [
+  "J  100MS_SD",
+  "K  100MS_ASD"
+ ],
+ "gear": [
+  20000,
+  20001,
+  20002,
+  20003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 8.0,
+  "attackRange2": 10.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "100-skill1",
+   "kind": "melee",
+   "startup": 15,
+   "active": 30,
+   "recovery": 15,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 600 all"
+    },
+    {
+     "tick": 22,
+     "type": "sfx",
+     "param": "voice/as_voice_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/029/as_effect_03.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/demonthief_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "100. DEMON THIEF.",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "100-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/004/sd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/demonthief_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

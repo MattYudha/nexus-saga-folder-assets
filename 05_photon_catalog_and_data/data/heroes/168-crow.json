@@ -1,0 +1,168 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "166",
+  "assetKey": "hero/166-crow",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 5,
+   "attributes": 34
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/crow_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/crow_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/crow_cap.msh",
+    "map/resource/mesh/crow_cloak.msh",
+    "map/resource/mesh/drop_crow_cap.msh",
+    "map/resource/mesh/drop_crow_cloak.msh",
+    "map/resource/mesh/drop_crow_upper.msh",
+    "map/resource/mesh/drop_crow_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2014santa_ad_stun.ani",
+    "army_wounded_weak03.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "crow_ad_action.ani",
+    "crow_ad_delay.ani",
+    "crow_as_action.ani",
+    "crow_as_delay.ani",
+    "crow_asd_action.ani",
+    "crow_asd_delay.ani",
+    "crow_asd_end.ani",
+    "crow_asd_loop.ani",
+    "crow_branch_01.ani",
+    "crow_branch_02.ani",
+    "crow_branch_03.ani",
+    "crow_charge_blink.ani",
+    "crow_charge_fly.ani",
+    "crow_charge_start.ani",
+    "crow_counter_att_01.ani",
+    "crow_counter_att_02.ani",
+    "crow_dash_att_01.ani",
+    "crow_dash_att_02.ani",
+    "crow_dash_charge_blink.ani",
+    "crow_dash_charge_loop.ani",
+    "crow_dash_charge_start.ani",
+    "crow_dash_run.ani",
+    "crow_defence.ani",
+    "crow_defence_crictical_wounded.ani",
+    "crow_defence_normal_wounded.ani",
+    "crow_delay.ani",
+    "crow_double_jump_bk.ani",
+    "crow_double_jump_fr.ani"
+   ],
+   "nAnimRefs": 65
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 168,
+ "name": "Crow",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "crow_body01",
+ "mesh": "crow_body",
+ "controls": [
+  "J  166ES_windgod_as",
+  "K  166MS_SD"
+ ],
+ "gear": [
+  26600,
+  26601,
+  26602,
+  26603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "166-skill1",
+   "kind": "melee",
+   "startup": 4,
+   "active": 9,
+   "recovery": 5,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "pungsin_as_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/211007/007_ad_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/pungsin_ass_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "166. 풍신 망토",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "166-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 20,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/crow_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

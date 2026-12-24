@@ -1,0 +1,173 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "175",
+  "assetKey": "hero/175-surfer",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 18
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/surfing_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/surfing_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_surfing_cap.msh",
+    "map/resource/mesh/drop_surfing_cloak.msh",
+    "map/resource/mesh/drop_surfing_upper.msh",
+    "map/resource/mesh/drop_surfing_weapon.msh",
+    "map/resource/mesh/surfing_cap.msh",
+    "map/resource/mesh/surfing_cloak.msh",
+    "map/resource/mesh/surfing_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "savage_giant.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "blade_branch_01.ani",
+    "blade_branch_02.ani",
+    "blade_branch_03.ani",
+    "catch_standstun_04.ani",
+    "guanyu_wounded_weak.ani",
+    "hwarang_as_stun.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "map_wave_stun.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "skadi_defence.ani",
+    "surfing_as_action.ani",
+    "surfing_as_action_hw.ani",
+    "surfing_as_delay.ani",
+    "surfing_as_delay_hw.ani",
+    "surfing_charge_att.ani",
+    "surfing_charge_loop.ani",
+    "surfing_charge_start.ani",
+    "surfing_dash_att_01.ani",
+    "surfing_dash_run.ani",
+    "surfing_delay.ani",
+    "surfing_double_jump_bk.ani",
+    "surfing_double_jump_fr.ani",
+    "surfing_double_jump_lt.ani",
+    "surfing_double_jump_rt.ani",
+    "surfing_jump_att_01.ani",
+    "surfing_jump_att_02.ani",
+    "surfing_jump_end.ani",
+    "surfing_jumpping.ani"
+   ],
+   "nAnimRefs": 46
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 177,
+ "name": "Surfer",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "surfing_body",
+ "mesh": "surfing_body",
+ "controls": [
+  "J  175ES_warmachine_ASD",
+  "K  175MS_SD"
+ ],
+ "gear": [
+  27500,
+  27501,
+  27502,
+  27503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "175-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/002/asd_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/warmachine_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "전투 공병 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "175-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 24,
+   "recovery": 12,
+   "cooldown": 52,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "surfing_sd_delay.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/111100/surfing_asd_move.wav"
+    },
+    {
+     "tick": 15,
+     "type": "expression",
+     "param": "defence_face.dds 700 all"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/surfing_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

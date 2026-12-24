@@ -1,0 +1,204 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "250",
+  "assetKey": "hero/250-normal",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 26
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/nuada_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/nuada_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_nuada_cap.msh",
+    "map/resource/mesh/drop_nuada_cloak.msh",
+    "map/resource/mesh/drop_nuada_upper.msh",
+    "map/resource/mesh/drop_nuada_weapon.msh",
+    "map/resource/mesh/nuada_cap.msh",
+    "map/resource/mesh/nuada_cloak.msh",
+    "map/resource/mesh/nuada_hand.msh",
+    "map/resource/mesh/nuada_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "botanist_asd_action.ani",
+    "botanist_asd_delay.ani",
+    "botanist_asd_jump_action.ani",
+    "botanist_asd_jump_delay.ani",
+    "deathknight_asd_stun_move.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "kyo_sd_stun.ani",
+    "nuada_branch_01.ani",
+    "nuada_branch_02.ani",
+    "nuada_branch_03.ani",
+    "nuada_branch_04.ani",
+    "nuada_change.ani",
+    "nuada_charge_Start.ani",
+    "nuada_charge_att_01.ani",
+    "nuada_charge_att_02.ani",
+    "nuada_charge_loop_01.ani",
+    "nuada_charge_loop_02.ani",
+    "nuada_counter_att_01.ani",
+    "nuada_dash_att_01.ani",
+    "nuada_dash_att_02.ani",
+    "nuada_dash_att_03.ani",
+    "nuada_dash_run.ani",
+    "nuada_defence.ani",
+    "nuada_delay.ani",
+    "nuada_jump_att_01.ani",
+    "nuada_jump_att_02.ani",
+    "nuada_jump_att_03.ani",
+    "nuada_jump_att_04.ani",
+    "nuada_jump_branch_01.ani",
+    "nuada_jump_branch_02.ani"
+   ],
+   "nAnimRefs": 55
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 252,
+ "name": "Nuada",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "nuada_body",
+ "mesh": "nuada_body",
+ "controls": [
+  "J  250ES_botanist_asd",
+  "K  250MS_SD"
+ ],
+ "gear": [
+  35000,
+  35001,
+  35002,
+  35003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "250-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 22,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 150 all"
+    },
+    {
+     "tick": 8,
+     "type": "expression",
+     "param": "attack_face.dds 650 all"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land2.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "botanist_asd_action.txt"
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/botanist_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "바터니스트 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "250-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "nuada_sd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/250/whoosh2.wav"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "nuada_sd_state.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nuada_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

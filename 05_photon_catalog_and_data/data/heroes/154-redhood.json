@@ -1,0 +1,203 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "152",
+  "assetKey": "hero/152-redhood",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 77
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/redhood_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/redhood_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_redhood_cap.msh",
+    "map/resource/mesh/drop_redhood_cloak.msh",
+    "map/resource/mesh/drop_redhood_upper.msh",
+    "map/resource/mesh/drop_redhood_weapon.msh",
+    "map/resource/mesh/redhood_cap.msh",
+    "map/resource/mesh/redhood_cloak.msh",
+    "map/resource/mesh/redhood_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "deathknight_asd_stun_move.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "public_change_pose.ani",
+    "public_wound_03_action.ani",
+    "redhood_ad_action.ani",
+    "redhood_ad_att_01.ani",
+    "redhood_ad_delay.ani",
+    "redhood_ad_grap.ani",
+    "redhood_ad_loop.ani",
+    "redhood_as_action.ani",
+    "redhood_as_att_01.ani",
+    "redhood_as_delay.ani",
+    "redhood_as_wound.ani",
+    "redhood_asd_action.ani",
+    "redhood_asd_delay.ani",
+    "redhood_asd_end.ani",
+    "redhood_asd_loop.ani",
+    "redhood_branch_01.ani",
+    "redhood_branch_02.ani",
+    "redhood_branch_03.ani",
+    "redhood_branch_04.ani",
+    "redhood_charge_att_01.ani",
+    "redhood_charge_att_02.ani",
+    "redhood_charge_att_03.ani",
+    "redhood_charge_att_04.ani",
+    "redhood_counter_att_01.ani",
+    "redhood_counter_att_02.ani",
+    "redhood_counter_att_03.ani"
+   ],
+   "nAnimRefs": 94
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 154,
+ "name": "RedHood",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "redhood_body",
+ "mesh": "redhood_body",
+ "controls": [
+  "J  152MS_SD",
+  "K  152MS_ASD"
+ ],
+ "gear": [
+  25200,
+  25201,
+  25202,
+  25203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "152-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 9,
+   "recovery": 18,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 80,
+   "knockback": 1,
+   "launchUp": 15,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 750 all"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 10,
+     "type": "expression",
+     "param": "attack_face.dds 650 all"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/redhood_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "152-skill2",
+   "kind": "melee",
+   "startup": 5,
+   "active": 10,
+   "recovery": 6,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "alice_charge_fire.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "alice_sd_loop.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/011/warp_swing_01.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/011/warp_swing_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/redhood_asd_loop.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

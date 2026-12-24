@@ -1,0 +1,329 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "036",
+  "assetKey": "hero/036-zorro",
+  "roleReason": "display_name contains 'zorro'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 13,
+   "attributes": 52
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/zorro_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/zorro_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_zorro_cap.msh",
+    "map/resource/mesh/drop_zorro_cloak.msh",
+    "map/resource/mesh/drop_zorro_upper.msh",
+    "map/resource/mesh/drop_zorro_weapon.msh",
+    "map/resource/mesh/zorro_cap.msh",
+    "map/resource/mesh/zorro_cloak.msh",
+    "map/resource/mesh/zorro_hand.msh",
+    "map/resource/mesh/zorro_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "werewolf_hw.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "asura_ad_action.ani",
+    "asura_ad_att_01.ani",
+    "asura_ad_att_02.ani",
+    "asura_ad_att_03.ani",
+    "asura_ad_att_04.ani",
+    "asura_ad_att_fin.ani",
+    "asura_ad_att_land.ani",
+    "asura_ad_delay.ani",
+    "asura_ad_move.ani",
+    "asura_ad_wait.ani",
+    "asura_attack_01.ani",
+    "asura_attack_01_end.ani",
+    "award_motion_bad_01.ani",
+    "clone_as_action.ani",
+    "clone_as_delay.ani",
+    "devil_asd_delay.ani",
+    "devil_asd_end.ani",
+    "devil_asd_flying.ani",
+    "devil_asd_loop.ani",
+    "devil_asd_start.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "joker_double_jump.ani",
+    "joker_double_jump_bk.ani",
+    "joker_double_jump_lt.ani",
+    "joker_double_jump_rt.ani",
+    "knight_dash_run.ani",
+    "public_jump_end.ani",
+    "public_wound_03_action.ani",
+    "public_wound_05_action.ani",
+    "samurai_asd_stun.ani",
+    "savage_defense.ani"
+   ],
+   "nAnimRefs": 75
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 38,
+ "name": "Zorro",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "zorro_body",
+ "mesh": "zorro_body",
+ "controls": [
+  "J  036MS_SD",
+  "K  036MS_ASD"
+ ],
+ "gear": [
+  13600,
+  13601,
+  13602,
+  13603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "036-skill1",
+   "kind": "melee",
+   "startup": 24,
+   "active": 30,
+   "recovery": 30,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 28,
+   "knockback": 12,
+   "launchUp": 1,
+   "hitStun": 12,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "samurai_slide.txt"
+    },
+    {
+     "tick": 21,
+     "type": "expression",
+     "param": "defence_face.dds 800 all"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "zorro_z_trail_01.txt"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/028/arabian_sword_swing_04.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "zorro_z_trail_02.txt"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/028/arabian_sword_swing_04.wav"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 39,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 45,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": "zorro_z_trail_03.txt"
+    },
+    {
+     "tick": 48,
+     "type": "sfx",
+     "param": "mercenary/028/arabian_sword_swing_04.wav"
+    },
+    {
+     "tick": 48,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 51,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 54,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 54,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/zorro_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "036-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 18,
+   "recovery": 19,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 6,
+   "launchUp": 14,
+   "hitStun": 20,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "pickup_face.dds 330 all"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "1250"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/007/as_shot_00.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "expression",
+     "param": "attack_face.dds 340 all"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/zorro_asd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

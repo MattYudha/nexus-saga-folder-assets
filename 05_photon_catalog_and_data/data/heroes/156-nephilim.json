@@ -1,0 +1,162 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "154",
+  "assetKey": "hero/154-nephilim",
+  "roleReason": "weapon 'Heavenly Hammer' contains 'hammer'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 38
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/nephilim_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/nephilim_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_nephilim_cap.msh",
+    "map/resource/mesh/drop_nephilim_cloak.msh",
+    "map/resource/mesh/drop_nephilim_upper.msh",
+    "map/resource/mesh/drop_nephilim_weapon.msh",
+    "map/resource/mesh/nephilim_cap.msh",
+    "map/resource/mesh/nephilim_cloak.msh",
+    "map/resource/mesh/nephilim_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "savage_giant.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Psychometry_floating.ani",
+    "arthur_asd_stun.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_04.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "nephilim_ad_action.ani",
+    "nephilim_ad_delay.ani",
+    "nephilim_as_action.ani",
+    "nephilim_as_delay.ani",
+    "nephilim_asd_action.ani",
+    "nephilim_asd_att.ani",
+    "nephilim_asd_delay.ani",
+    "nephilim_asd_loop.ani",
+    "nephilim_branch_01.ani",
+    "nephilim_branch_02.ani",
+    "nephilim_branch_03.ani",
+    "nephilim_charge_att_01.ani",
+    "nephilim_charge_att_02.ani",
+    "nephilim_charge_jump_att.ani",
+    "nephilim_dash_att_01.ani",
+    "nephilim_dash_att_02.ani",
+    "nephilim_dash_branch_01.ani",
+    "nephilim_dash_branch_02.ani",
+    "nephilim_dash_charge_att_01.ani",
+    "nephilim_dash_run.ani",
+    "nephilim_defence.ani",
+    "nephilim_defence_critical_wounded.ani",
+    "nephilim_defence_normal_wounded.ani",
+    "nephilim_delay.ani",
+    "nephilim_jump_att_01.ani",
+    "nephilim_jump_att_02.ani"
+   ],
+   "nAnimRefs": 62
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 156,
+ "name": "Nephilim",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "nephilim_body",
+ "mesh": "nephilim_body",
+ "controls": [
+  "J  154MS_SD",
+  "K  154MS_ASD"
+ ],
+ "gear": [
+  25400,
+  25401,
+  25402,
+  25403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "154-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "154-skill2",
+   "kind": "melee",
+   "startup": 11,
+   "active": 22,
+   "recovery": 12,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "equip/211001/ad_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nephilim_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

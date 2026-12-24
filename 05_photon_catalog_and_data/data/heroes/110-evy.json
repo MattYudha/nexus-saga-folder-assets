@@ -1,0 +1,204 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "108",
+  "assetKey": "hero/108-normal",
+  "roleReason": "weapon 'Evie Scythe' contains 'scythe'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 42
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/evy_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/evy_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_evy_cap.msh",
+    "map/resource/mesh/drop_evy_cloak.msh",
+    "map/resource/mesh/drop_evy_upper.msh",
+    "map/resource/mesh/drop_evy_weapon.msh",
+    "map/resource/mesh/evy_cap.msh",
+    "map/resource/mesh/evy_cloak.msh",
+    "map/resource/mesh/evy_hand.msh",
+    "map/resource/mesh/evy_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "blade_ad_action.ani",
+    "blade_ad_delay.ani",
+    "catch_standstun_01.ani",
+    "evy_as_action.ani",
+    "evy_as_delay.ani",
+    "evy_as_end.ani",
+    "evy_as_loop.ani",
+    "evy_as_stun.ani",
+    "evy_asd_action.ani",
+    "evy_asd_delay.ani",
+    "evy_asd_floating.ani",
+    "evy_blink_end.ani",
+    "evy_blink_start.ani",
+    "evy_branch_01.ani",
+    "evy_branch_02.ani",
+    "evy_branch_03.ani",
+    "evy_branch_04.ani",
+    "evy_charge_att_01.ani",
+    "evy_charge_att_02.ani",
+    "evy_charge_att_03.ani",
+    "evy_charge_att_04.ani",
+    "evy_charge_branch_01.ani",
+    "evy_charge_branch_02.ani",
+    "evy_charge_branch_03.ani",
+    "evy_charge_branch_04.ani",
+    "evy_dash_branch_01.ani",
+    "evy_dash_branch_02.ani",
+    "evy_dash_run.ani",
+    "evy_defence.ani",
+    "evy_delay.ani",
+    "evy_jump_att_01.ani"
+   ],
+   "nAnimRefs": 63
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 110,
+ "name": "Evy",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "evy_body01",
+ "mesh": "evy_body",
+ "controls": [
+  "J  108MS_SD",
+  "K  108MS_ASD"
+ ],
+ "gear": [
+  20800,
+  20801,
+  20802,
+  20803
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "108-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "evy_sd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/002/asd_effect_02.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 500"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/041/exorcist_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/evy_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "108-skill2",
+   "kind": "melee",
+   "startup": 22,
+   "active": 45,
+   "recovery": 23,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/111029/asd_delay.wav"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "evy_weapon_eff.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 1500"
+    },
+    {
+     "tick": 78,
+     "type": "sfx",
+     "param": "mercenary/004/sd_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/evy_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

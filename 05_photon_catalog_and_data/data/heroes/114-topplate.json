@@ -1,0 +1,263 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "112",
+  "assetKey": "hero/112-topplate",
+  "roleReason": "move_range 1500 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 52
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/topplate_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/topplate_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_topplate_cloak.msh",
+    "map/resource/mesh/drop_topplate_upper.msh",
+    "map/resource/mesh/drop_topplate_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/topplate_cloak.msh",
+    "map/resource/mesh/topplate_hand.msh",
+    "map/resource/mesh/topplate_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "elaim_as_stun.ani",
+    "figureskating_asd_delay.ani",
+    "figureskating_asd_jump_att_ready.ani",
+    "giant_ad_stun.ani",
+    "grappler_ad_action.ani",
+    "grappler_ad_delay.ani",
+    "grappler_ad_grap.ani",
+    "grappler_ad_grap_end.ani",
+    "grappler_ad_grap_stun.ani",
+    "grappler_ad_throw.ani",
+    "guanyu_wounded_weak.ani",
+    "pierrot_as_action.ani",
+    "pierrot_as_att_01.ani",
+    "pierrot_as_att_02.ani",
+    "pierrot_as_delay.ani",
+    "pierrot_as_loop.ani",
+    "pierrot_as_stun.ani",
+    "pierrot_as_wound.ani",
+    "public_change_pose.ani",
+    "public_dash_run.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_jumpping.ani",
+    "public_normal_run.ani",
+    "public_standstun_09.ani",
+    "public_wound_01_down_fr.ani",
+    "public_wound_03_action.ani",
+    "topplate_ad_action.ani",
+    "topplate_ad_delay.ani"
+   ],
+   "nAnimRefs": 63
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 114,
+ "name": "Topplate",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "topplate_body",
+ "mesh": "topplate_body",
+ "controls": [
+  "J  112MS_SD",
+  "K  112MS_AD"
+ ],
+ "gear": [
+  21200,
+  21201,
+  21202,
+  21203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 13.0,
+  "attackRange2": 15.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "112-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 1,
+   "recovery": 30,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "lancer_ad_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "topplate_sd_bow.txt"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "voice/attack_22.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/017/ad_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 6,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 17,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/112/112_skill_effect_01.wav"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/112/112_sd_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/topplate_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "112-skill2",
+   "kind": "melee",
+   "startup": 23,
+   "active": 6,
+   "recovery": 7,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 4,
+   "launchUp": 18,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 18,
+     "type": "expression",
+     "param": "attack_face.dds 550 all"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 22,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 23,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "sfx",
+     "param": "mercenary/112/112_skill_effect_01.wav"
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "equip/311019/as_effect_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/topplate_ad_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "AD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

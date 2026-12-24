@@ -1,0 +1,164 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "176",
+  "assetKey": "hero/176-bubble-fighter",
+  "roleReason": "display_name contains 'fighter'",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 29
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/bf_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/bf_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/bf_cap.msh",
+    "map/resource/mesh/bf_cloak.msh",
+    "map/resource/mesh/bf_hand.msh",
+    "map/resource/mesh/bf_weapon.msh",
+    "map/resource/mesh/drop_bf_cap.msh",
+    "map/resource/mesh/drop_bf_cloak.msh",
+    "map/resource/mesh/drop_bf_upper.msh",
+    "map/resource/mesh/drop_bf_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "bubblefighter_ad_action.ani",
+    "bubblefighter_ad_delay.ani",
+    "bubblefighter_ad_end.ani",
+    "bubblefighter_ad_loop.ani",
+    "bubblefighter_as_action.ani",
+    "bubblefighter_as_delay.ani",
+    "bubblefighter_as_loop.ani",
+    "bubblefighter_asd_action.ani",
+    "bubblefighter_asd_delay.ani",
+    "bubblefighter_branch_01.ani",
+    "bubblefighter_branch_02.ani",
+    "bubblefighter_charge_att_01_center.ani",
+    "bubblefighter_charge_att_01_down.ani",
+    "bubblefighter_charge_att_01_up.ani",
+    "bubblefighter_charge_att_03.ani",
+    "bubblefighter_charge_dash_bk.ani",
+    "bubblefighter_charge_dash_fr.ani",
+    "bubblefighter_charge_dash_lt.ani",
+    "bubblefighter_charge_dash_rt.ani",
+    "bubblefighter_charge_move_bk.ani",
+    "bubblefighter_charge_move_fr.ani",
+    "bubblefighter_charge_move_lt.ani",
+    "bubblefighter_charge_move_rt.ani",
+    "bubblefighter_dash_att_01.ani",
+    "bubblefighter_dash_att_02.ani",
+    "bubblefighter_dash_att_03.ani",
+    "bubblefighter_dash_branch_02.ani",
+    "bubblefighter_dash_branch_03.ani",
+    "bubblefighter_dash_run.ani",
+    "bubblefighter_delay.ani",
+    "bubblefighter_jump_att_01.ani"
+   ],
+   "nAnimRefs": 64
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 178,
+ "name": "Bubble Fighter",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / ranged",
+ "portrait": "bf_body",
+ "mesh": "bf_body",
+ "controls": [
+  "J  176MS_SD",
+  "K  176MS_ASD"
+ ],
+ "gear": [
+  27600,
+  27601,
+  27602,
+  27603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "176-skill1",
+   "kind": "melee",
+   "startup": 24,
+   "active": 3,
+   "recovery": 3,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 48,
+   "knockback": 10,
+   "launchUp": 1,
+   "hitStun": 36,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 5,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/bubblefighter_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "176-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": "bf_asd_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/bubblefighter_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

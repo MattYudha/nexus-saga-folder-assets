@@ -1,0 +1,273 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "087",
+  "assetKey": "hero/087-doggeabi",
+  "roleReason": "weapon 'Dokkaebi Mace' contains 'mace'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 34
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/doggaebi_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/doggaebi_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/doggaebi_cap.msh",
+    "map/resource/mesh/doggaebi_hand.msh",
+    "map/resource/mesh/doggaebi_weapon.msh",
+    "map/resource/mesh/drop_doggaebi_cap.msh",
+    "map/resource/mesh/drop_doggaebi_upper.msh",
+    "map/resource/mesh/drop_doggaebi_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "doggaebi_ad_action.ani",
+    "doggaebi_ad_delay.ani",
+    "doggaebi_as_action.ani",
+    "doggaebi_as_att_01.ani",
+    "doggaebi_as_att_02.ani",
+    "doggaebi_as_delay.ani",
+    "doggaebi_asd_action.ani",
+    "doggaebi_asd_delay.ani",
+    "doggaebi_branch_01.ani",
+    "doggaebi_branch_02.ani",
+    "doggaebi_branch_03.ani",
+    "doggaebi_branch_04.ani",
+    "doggaebi_charge_end.ani",
+    "doggaebi_charge_loop.ani",
+    "doggaebi_dash_att_01.ani",
+    "doggaebi_dash_att_02.ani",
+    "doggaebi_dash_branch.ani",
+    "doggaebi_defense.ani",
+    "doggaebi_delay.ani",
+    "doggaebi_double_jump.ani",
+    "doggaebi_double_jump_bk.ani",
+    "doggaebi_double_jump_lt.ani",
+    "doggaebi_double_jump_rt.ani",
+    "doggaebi_jump_att_01.ani",
+    "doggaebi_jump_att_02.ani",
+    "doggaebi_jump_att_02_end.ani",
+    "doggaebi_jump_branch.ani",
+    "doggaebi_jump_end.ani",
+    "doggaebi_jumpping.ani",
+    "doggaebi_nor_att_01.ani",
+    "doggaebi_nor_att_02.ani"
+   ],
+   "nAnimRefs": 67
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 89,
+ "name": "Doggeabi",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "doggaebi_body",
+ "mesh": "doggaebi_body",
+ "controls": [
+  "J  087MS_SD",
+  "K  087MS_ASD"
+ ],
+ "gear": [
+  18700,
+  18701,
+  18702,
+  18703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "087-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 84,
+   "recovery": 3,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 16,
+   "knockback": 8,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "doggaebi_sd_action.txt"
+    },
+    {
+     "tick": 2,
+     "type": "vfx",
+     "param": "r_weapon 1.5 1.25 1.5 25"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 39,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 39,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 57,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 57,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 75,
+     "type": "sfx",
+     "param": "mercenary/029/sword_swing_01.wav"
+    },
+    {
+     "tick": 75,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 78,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 87,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 87,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/doggaebi_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "087-skill2",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/038/lich_effect_03.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/038/lich_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/doggaebi_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

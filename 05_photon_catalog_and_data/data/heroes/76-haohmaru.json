@@ -1,0 +1,339 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "074",
+  "assetKey": "hero/074-haohmaru",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 41
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/haohmaru_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/haohmaru_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/haohmaru_cap.msh",
+    "map/resource/mesh/haohmaru_cloak.msh",
+    "map/resource/mesh/haohmaru_weapon.msh"
+   ],
+   "nMeshes": 4,
+   "skeletonCandidates": [
+    "gangsi_fig_2.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "crescendo_asd_delay.ani",
+    "crescendo_asd_loop.ani",
+    "guanyu_wounded_weak.ani",
+    "haohmaru_ad_action.ani",
+    "haohmaru_ad_att_01.ani",
+    "haohmaru_ad_att_02.ani",
+    "haohmaru_ad_delay.ani",
+    "haohmaru_ad_loop.ani",
+    "haohmaru_as_action.ani",
+    "haohmaru_as_delay.ani",
+    "haohmaru_asd_action.ani",
+    "haohmaru_asd_delay.ani",
+    "haohmaru_branch_01.ani",
+    "haohmaru_branch_02.ani",
+    "haohmaru_branch_03.ani",
+    "haohmaru_charge_att_01.ani",
+    "haohmaru_cmd_att_01_1.ani",
+    "haohmaru_cmd_att_02_1.ani",
+    "haohmaru_cmd_att_03_1.ani",
+    "haohmaru_cmd_att_04_1.ani",
+    "haohmaru_cmd_att_04_2.ani",
+    "haohmaru_cmd_att_05_1.ani",
+    "haohmaru_cmd_att_05_2.ani",
+    "haohmaru_cmd_att_06_1.ani",
+    "haohmaru_counter_att_01.ani",
+    "haohmaru_counter_att_02.ani",
+    "haohmaru_counter_att_03.ani",
+    "haohmaru_counter_att_04.ani",
+    "haohmaru_counter_att_05.ani",
+    "haohmaru_dash_att_01.ani",
+    "haohmaru_dash_att_02.ani"
+   ],
+   "nAnimRefs": 58
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 76,
+ "name": "Haohmaru",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "haohmaru_body",
+ "mesh": "haohmaru_body",
+ "controls": [
+  "J  074MS_SD",
+  "K  074MS_ASD"
+ ],
+ "gear": [
+  17400,
+  17401,
+  17402,
+  17403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "074-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 65,
+   "recovery": 19,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 2,
+   "launchUp": 21,
+   "hitStun": 20,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 70 all"
+    },
+    {
+     "tick": 4,
+     "type": "expression",
+     "param": "talk_face.dds 200 all"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": "haohmaru_dash_ext_att_01_1.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/074/074_weapon_eff_01.wav"
+    },
+    {
+     "tick": 13,
+     "type": "vfx",
+     "param": "haohmaru_slide.txt"
+    },
+    {
+     "tick": 16,
+     "type": "expression",
+     "param": "defence_face.dds 830 all"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": "haohmaru_dash_ext_att_01_1.txt"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/074/074_weapon_eff_01.wav"
+    },
+    {
+     "tick": 25,
+     "type": "vfx",
+     "param": "haohmaru_slide.txt"
+    },
+    {
+     "tick": 29,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 34,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 35,
+     "type": "vfx",
+     "param": "haohmaru_dash_ext_att_01_1.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/haohmaru_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "074-skill2",
+   "kind": "melee",
+   "startup": 17,
+   "active": 13,
+   "recovery": 12,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 80,
+   "knockback": 16,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 150 all"
+    },
+    {
+     "tick": 9,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "haohmaru_asd_eff.txt"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": "special collision_musket_rapier.cms"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/074/074_weapon_eff_02.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/054/hazama_voice_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/019/as_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/haohmaru_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

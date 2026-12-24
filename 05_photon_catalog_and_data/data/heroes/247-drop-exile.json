@@ -1,0 +1,264 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "245",
+  "assetKey": "hero/245-normal",
+  "roleReason": "weapon 'Exile Dimensional Sword' contains 'sword'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 32
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/drop_exile_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/drop_exile_body.msh",
+    "map/resource/mesh/exile_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_exile_cap.msh",
+    "map/resource/mesh/drop_exile_cloak.msh",
+    "map/resource/mesh/drop_exile_weapon.msh",
+    "map/resource/mesh/exile_cap.msh",
+    "map/resource/mesh/exile_cloak.msh",
+    "map/resource/mesh/exile_hand.msh",
+    "map/resource/mesh/exile_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "azazel_ad_action.ani",
+    "azazel_ad_delay.ani",
+    "azazel_ad_end.ani",
+    "azazel_ad_jump_delay.ani",
+    "catch_standstun_03.ani",
+    "exile_branch_01.ani",
+    "exile_branch_02.ani",
+    "exile_branch_03.ani",
+    "exile_branch_04.ani",
+    "exile_cancel_dash_att_01.ani",
+    "exile_cancel_dash_att_02.ani",
+    "exile_cancel_dash_att_03.ani",
+    "exile_charge_att_01.ani",
+    "exile_charge_end.ani",
+    "exile_charge_loop.ani",
+    "exile_charge_start.ani",
+    "exile_counter_att_01.ani",
+    "exile_dash_att_01.ani",
+    "exile_dash_att_02.ani",
+    "exile_dash_att_03.ani",
+    "exile_dash_att_04.ani",
+    "exile_dash_branch_01.ani",
+    "exile_dash_branch_02.ani",
+    "exile_dash_branch_03.ani",
+    "exile_dash_branch_04.ani",
+    "exile_dash_charge_move.ani",
+    "exile_dash_run.ani",
+    "exile_defence.ani",
+    "exile_defence_crictical_wounded.ani",
+    "exile_defence_dash.ani",
+    "exile_defence_normal_wounded.ani"
+   ],
+   "nAnimRefs": 63
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 247,
+ "name": "Drop Exile",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "exile_body",
+ "mesh": "drop_exile_body",
+ "controls": [
+  "J  245ES_impact_asd",
+  "K  245MS_SD"
+ ],
+ "gear": [
+  34500,
+  34501,
+  34502,
+  34503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "245-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 3,
+   "recovery": 21,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 8,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "impact_asd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "l_foot"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "l_foot"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 22,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/impact_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": null,
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "245-skill3",
+   "kind": "melee",
+   "startup": 6,
+   "active": 30,
+   "recovery": 12,
+   "cooldown": 35,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 48,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 650 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "exile_sd_action_01.txt"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "equip/311003/katana_swing_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 7,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 7,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "exile_sd_action_02.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/exile_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

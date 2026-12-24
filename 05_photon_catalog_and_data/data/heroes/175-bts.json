@@ -1,0 +1,193 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "173",
+  "assetKey": "hero/173-bts",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 57
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/bangtan_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/bangtan_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/bangtan_cap.msh",
+    "map/resource/mesh/bangtan_cloak.msh",
+    "map/resource/mesh/bangtan_weapon.msh",
+    "map/resource/mesh/drop_bangtan_cap.msh",
+    "map/resource/mesh/drop_bangtan_cloak.msh",
+    "map/resource/mesh/drop_bangtan_upper.msh",
+    "map/resource/mesh/drop_bangtan_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "bts_ad_action.ani",
+    "bts_ad_delay.ani",
+    "bts_as_action.ani",
+    "bts_as_att.ani",
+    "bts_as_delay.ani",
+    "bts_asd_action.ani",
+    "bts_asd_delay.ani",
+    "bts_branch_01.ani",
+    "bts_branch_02.ani",
+    "bts_branch_03.ani",
+    "bts_branch_04.ani",
+    "bts_charge_att_01.ani",
+    "bts_charge_delay.ani",
+    "bts_charge_move.ani",
+    "bts_dash_att_01.ani",
+    "bts_dash_att_02.ani",
+    "bts_dash_att_03.ani",
+    "bts_dash_att_04.ani",
+    "bts_dash_charge_att_01.ani",
+    "bts_dash_charge_combo_att_01.ani",
+    "bts_dash_charge_combo_att_02.ani",
+    "bts_dash_charge_combo_att_03.ani",
+    "bts_dash_charge_combo_att_04.ani",
+    "bts_dash_run.ani",
+    "bts_defence.ani",
+    "bts_delay.ani",
+    "bts_jump_att_01.ani",
+    "bts_jump_att_02.ani",
+    "bts_jump_att_03.ani",
+    "bts_jump_att_04.ani",
+    "bts_jump_branch_01.ani"
+   ],
+   "nAnimRefs": 59
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 175,
+ "name": "BTS",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "bangtan_body",
+ "mesh": "bangtan_body",
+ "controls": [
+  "J  173MS_SD",
+  "K  173MS_ASD"
+ ],
+ "gear": [
+  27300,
+  27301,
+  27302,
+  27303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "173-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 2,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/006/sd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "bangtan_sd_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/bts_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "173-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 3,
+   "recovery": 3,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "sfx",
+     "param": "mercenary/006/sd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "bangtan_asd_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/bts_asd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

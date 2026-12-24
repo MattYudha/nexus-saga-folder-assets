@@ -1,0 +1,239 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "032",
+  "assetKey": "hero/032-normal",
+  "roleReason": "weapon 'Spo Sword-Gun' contains 'gun'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 15,
+   "attributes": 39
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/ksf_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/ksf_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_ksf_cloak.msh",
+    "map/resource/mesh/drop_ksf_hat.msh",
+    "map/resource/mesh/drop_ksf_upper.msh",
+    "map/resource/mesh/drop_ksf_weapon.msh",
+    "map/resource/mesh/ksf_cloak.msh",
+    "map/resource/mesh/ksf_hand.msh",
+    "map/resource/mesh/ksf_hat.msh",
+    "map/resource/mesh/ksf_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_02.ani",
+    "catch_standstun_03.ani",
+    "guanyu_wounded_weak.ani",
+    "ksf_ad_getup.ani",
+    "ksf_ad_rolling.ani",
+    "ksf_aim_center.ani",
+    "ksf_aim_down.ani",
+    "ksf_aim_move_bk.ani",
+    "ksf_aim_move_fr.ani",
+    "ksf_aim_move_lt.ani",
+    "ksf_aim_move_rt.ani",
+    "ksf_aim_up.ani",
+    "ksf_as_action.ani",
+    "ksf_as_action_01.ani",
+    "ksf_as_delay.ani",
+    "ksf_asd_delay.ani",
+    "ksf_asd_end.ani",
+    "ksf_asd_loop.ani",
+    "ksf_asd_start.ani",
+    "ksf_dash_attack_01.ani",
+    "ksf_delay.ani",
+    "ksf_fire_center.ani",
+    "ksf_fire_down.ani",
+    "ksf_fire_up.ani",
+    "ksf_jump_aim_center.ani",
+    "ksf_jump_aim_down.ani",
+    "ksf_jump_aim_up.ani",
+    "ksf_jump_fire_center.ani",
+    "ksf_jump_fire_down.ani"
+   ],
+   "nAnimRefs": 81
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 34,
+ "name": "Ksf",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "ksf_body",
+ "mesh": "ksf_body",
+ "controls": [
+  "J  032MS_SD",
+  "K  032MS_ASD"
+ ],
+ "gear": [
+  13200,
+  13201,
+  13202,
+  13203
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 4.0,
+  "attackRange2": 6.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "032-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 3,
+   "recovery": 24,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 48,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 6.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "ksf_weapon"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "ksf_sd_knife_eff.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 200 all"
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/026/026_as_effect_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/001/sword_swing_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/032/ksf_knife_effect_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ksf_sd_stand_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "032-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 100,
+   "knockback": 6,
+   "launchUp": 11,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/031/031_robot_effect_04.wav"
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "defence_face.dds 150 all"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/032/asd_effect_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ksf_asd_start.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

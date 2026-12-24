@@ -1,0 +1,208 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "232",
+  "assetKey": "hero/232-taoist",
+  "roleReason": "move_range 1000 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 47
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/taoist_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/taoist_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_taoist_cap.msh",
+    "map/resource/mesh/drop_taoist_cloak.msh",
+    "map/resource/mesh/drop_taoist_upper.msh",
+    "map/resource/mesh/drop_taoist_weapon.msh",
+    "map/resource/mesh/taoist_cap.msh",
+    "map/resource/mesh/taoist_cloak.msh",
+    "map/resource/mesh/taoist_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "card_asd_stun.ani",
+    "catch_standstun_01.ani",
+    "guanyu_wounded_weak.ani",
+    "hermit_ad_action.ani",
+    "hermit_ad_delay.ani",
+    "medic_wounded_weak.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_01.ani",
+    "public_wound_05_action.ani",
+    "samurai_asd_stun.ani",
+    "savage_wounded_weak02.ani",
+    "taoist_branch_01.ani",
+    "taoist_branch_02.ani",
+    "taoist_branch_03.ani",
+    "taoist_cancel_dash_a_att.ani",
+    "taoist_cancel_dash_att.ani",
+    "taoist_cancel_dash_d_att.ani",
+    "taoist_cancel_dash_loop.ani",
+    "taoist_cancel_dash_s_att.ani",
+    "taoist_charge_att_01.ani",
+    "taoist_charge_att_02.ani",
+    "taoist_charge_end.ani",
+    "taoist_charge_loop.ani",
+    "taoist_charge_s.ani",
+    "taoist_dash_att_01.ani",
+    "taoist_dash_att_02.ani",
+    "taoist_dash_att_03.ani"
+   ],
+   "nAnimRefs": 57
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 234,
+ "name": "Taoist",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "taoist_body",
+ "mesh": "taoist_body",
+ "controls": [
+  "J  232ES_AD",
+  "K  232MS_SD"
+ ],
+ "gear": [
+  33200,
+  33201,
+  33202,
+  33203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 8.0,
+  "attackRange2": 10.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "232-skill1",
+   "kind": "melee",
+   "startup": 5,
+   "active": 8,
+   "recovery": 6,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 8,
+   "knockback": 16,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 410 all"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 5,
+     "type": "sfx",
+     "param": "mercenary/004/sd_effect_01.wav"
+    },
+    {
+     "tick": 5,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 5,
+     "type": "vfx",
+     "param": "4"
+    },
+    {
+     "tick": 5,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 5,
+     "type": "sfx",
+     "param": "mercenary/019/as_effect_01.wav"
+    },
+    {
+     "tick": 13,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 13,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hermit_ad_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "AD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "232-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 16,
+   "recovery": 9,
+   "cooldown": 46,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "taoist_sd_circle_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/taoist_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

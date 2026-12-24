@@ -1,0 +1,288 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "014",
+  "assetKey": "hero/014-guanyu",
+  "roleReason": "move_range 200 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 10,
+   "attributes": 60
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/guanwoo_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/guanwoo_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_guanwoo_hat.msh",
+    "map/resource/mesh/drop_guanwoo_paper.msh",
+    "map/resource/mesh/drop_guanwoo_spear.msh",
+    "map/resource/mesh/drop_guanwoo_upper.msh",
+    "map/resource/mesh/guanwoo_hat.msh",
+    "map/resource/mesh/guanwoo_paper.msh",
+    "map/resource/mesh/guanwoo_spear.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Idol_asd_action.ani",
+    "Idol_asd_delay.ani",
+    "Idol_attack_01.ani",
+    "Idol_attack_02.ani",
+    "Idol_attack_03.ani",
+    "Idol_attack_04.ani",
+    "Idol_attack_05.ani",
+    "Idol_attack_06.ani",
+    "Idol_attack_07.ani",
+    "Idol_attack_08.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "devk_ad_delay.ani",
+    "devk_ad_end.ani",
+    "devk_ad_loop.ani",
+    "devk_ad_start.ani",
+    "exorcist_jump_branch.ani",
+    "guanyu_armor_special_delay.ani",
+    "guanyu_armor_special_end.ani",
+    "guanyu_armor_special_loop.ani",
+    "guanyu_armor_special_start.ani",
+    "guanyu_branch.ani",
+    "guanyu_charge_attack_01.ani",
+    "guanyu_dash_att_02.ani",
+    "guanyu_dash_att_03.ani",
+    "guanyu_dash_attack_01.ani",
+    "guanyu_dash_branch.ani",
+    "guanyu_dash_run.ani",
+    "guanyu_defense.ani",
+    "guanyu_delay.ani",
+    "guanyu_hat_special_attack01.ani",
+    "guanyu_hat_special_delay.ani"
+   ],
+   "nAnimRefs": 61
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 16,
+ "name": "Guanyu",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "guanwoo_body",
+ "mesh": "guanwoo_body",
+ "controls": [
+  "J  WhirlDragon",
+  "K  DragonStump"
+ ],
+ "gear": [
+  11400,
+  11401,
+  11402,
+  11403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 0,
+  "attackRange2": 2.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "014-skill1",
+   "kind": "melee",
+   "startup": 24,
+   "active": 55,
+   "recovery": 40,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 72,
+   "knockback": 10,
+   "launchUp": 8,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "expression",
+     "param": "defence_face.dds 342 all"
+    },
+    {
+     "tick": 5,
+     "type": "trail",
+     "param": "guanyu_3.dds add 300 300 weapon 200 false"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/014/sd_effect_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "expression",
+     "param": "attack_face.dds 200 all"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 25,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 26,
+     "type": "vfx",
+     "param": "guanyu_charge02.txt"
+    },
+    {
+     "tick": 26,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 28,
+     "type": "sfx",
+     "param": "mercenary/014/spear_swing_02.wav"
+    },
+    {
+     "tick": 35,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 36,
+     "type": "expression",
+     "param": "defence_face.dds 584 all"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 57,
+     "type": "sfx",
+     "param": "mercenary/014/sd_effect_01.wav"
+    },
+    {
+     "tick": 65,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 66,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 66,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 66,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 70,
+     "type": "vfx",
+     "param": "guanyu_charge02-2.txt"
+    },
+    {
+     "tick": 71,
+     "type": "expression",
+     "param": "attack_face.dds 750 all"
+    },
+    {
+     "tick": 72,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 72,
+     "type": "sfx",
+     "param": "mercenary/014/spear_swing_03.wav"
+    },
+    {
+     "tick": 73,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/guanyu_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "014-skill2",
+   "kind": "melee",
+   "startup": 24,
+   "active": 3,
+   "recovery": 3,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 2,
+   "launchUp": 34,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 349 all"
+    },
+    {
+     "tick": 21,
+     "type": "expression",
+     "param": "attack_face.dds 600 all"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/guanyu_armor_special_start.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

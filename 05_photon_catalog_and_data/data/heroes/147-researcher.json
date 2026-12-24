@@ -1,0 +1,173 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "145",
+  "assetKey": "hero/145-researcher",
+  "roleReason": "weapon 'Energy Researcher Laser Rifle' contains 'rifle'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 5,
+   "attributes": 36
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/researcher_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/researcher_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_researcher_cap.msh",
+    "map/resource/mesh/drop_researcher_cloak.msh",
+    "map/resource/mesh/drop_researcher_upper.msh",
+    "map/resource/mesh/drop_researcher_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/researcher_cloak.msh",
+    "map/resource/mesh/researcher_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_03.ani",
+    "genesis_asd_action.ani",
+    "genesis_asd_att.ani",
+    "genesis_asd_delay.ani",
+    "genesis_asd_end.ani",
+    "genesis_asd_loop.ani",
+    "lightning_stun_01.ani",
+    "lupin_asd_stun.ani",
+    "pierrot_ad_jumping.ani",
+    "public_change_pose.ani",
+    "public_wound_03_action.ani",
+    "public_wound_05_action.ani",
+    "researcher_ad_action.ani",
+    "researcher_ad_delay.ani",
+    "researcher_as_action.ani",
+    "researcher_as_delay.ani",
+    "researcher_as_down_delay.ani",
+    "researcher_asd_action_electric.ani",
+    "researcher_asd_action_fire.ani",
+    "researcher_asd_action_ice.ani",
+    "researcher_asd_action_physics.ani",
+    "researcher_asd_delay.ani",
+    "researcher_asd_loop.ani",
+    "researcher_charge_aim_center.ani",
+    "researcher_charge_aim_down.ani",
+    "researcher_charge_aim_up.ani",
+    "researcher_charge_att.ani",
+    "researcher_charge_fire_center_01.ani",
+    "researcher_charge_fire_center_02.ani",
+    "researcher_charge_fire_center_03.ani",
+    "researcher_charge_fire_center_04.ani"
+   ],
+   "nAnimRefs": 67
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 147,
+ "name": "Researcher",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "researcher_body01",
+ "mesh": "researcher_body",
+ "controls": [
+  "J  145MS_SD",
+  "K  145MS_ASD"
+ ],
+ "gear": [
+  24500,
+  24501,
+  24502,
+  24503
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "145-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 28,
+   "recovery": 29,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 12,
+   "knockback": 10,
+   "launchUp": 1,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 63,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/researcher_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "145-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 2,
+   "recovery": 1,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 80,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/311006/as_effect_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/researcher_asd_action_fire.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

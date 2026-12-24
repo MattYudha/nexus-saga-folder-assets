@@ -1,0 +1,203 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "094",
+  "assetKey": "hero/094-hwarang",
+  "roleReason": "weapon 'Hwarang Sword' contains 'sword'",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 4,
+   "skills": 8,
+   "attributes": 42
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/hwarang_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/hwarang_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_hwarang_cap.msh",
+    "map/resource/mesh/drop_hwarang_cloak.msh",
+    "map/resource/mesh/drop_hwarang_upper.msh",
+    "map/resource/mesh/drop_hwarang_weapon.msh",
+    "map/resource/mesh/hwarang_cap.msh",
+    "map/resource/mesh/hwarang_cloak.msh",
+    "map/resource/mesh/hwarang_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2014_red_soccer_asd_action.ani",
+    "2014_red_soccer_asd_loop.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "guanyu_wounded_weak.ani",
+    "hwarang_ad_action.ani",
+    "hwarang_ad_delay.ani",
+    "hwarang_as_action.ani",
+    "hwarang_as_delay.ani",
+    "hwarang_as_loop.ani",
+    "hwarang_as_stun.ani",
+    "hwarang_asd_action.ani",
+    "hwarang_asd_delay.ani",
+    "hwarang_asd_end.ani",
+    "hwarang_asd_loop.ani",
+    "hwarang_branch_01.ani",
+    "hwarang_branch_02.ani",
+    "hwarang_branch_03.ani",
+    "hwarang_branch_04.ani",
+    "hwarang_charge_att_01.ani",
+    "hwarang_charge_att_02.ani",
+    "hwarang_charge_att_03.ani",
+    "hwarang_charge_att_04.ani",
+    "hwarang_charge_att_05.ani",
+    "hwarang_charge_extend.ani",
+    "hwarang_charge_gathering.ani",
+    "hwarang_charge_move.ani",
+    "hwarang_charge_move_att.ani",
+    "hwarang_charge_move_d.ani",
+    "hwarang_charge_move_end.ani",
+    "hwarang_charge_move_s.ani",
+    "hwarang_counter_att_01.ani"
+   ],
+   "nAnimRefs": 87
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 96,
+ "name": "Hwarang",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / ranged",
+ "portrait": "hwarang_body",
+ "mesh": "hwarang_body",
+ "controls": [
+  "J  094MS_SD",
+  "K  094MS_ASD"
+ ],
+ "gear": [
+  19400,
+  19401,
+  19402,
+  19403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "094-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 10,
+   "recovery": 11,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 16,
+   "knockback": 8,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "hwarang_sd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_swing_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hwarang_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "094-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 3.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "equip/111006/E006_asd_effect_04.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hwarang_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,1605 @@
+{
+ "mercenary": "320",
+ "display_name": null,
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\320\\320_attack.ini",
+   "bytes": 2972,
+   "codec": "utf-8",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 92,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\320\\320_skill.ini",
+   "bytes": 4852,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 4,
+   "n_keys": 134,
+   "dup_keys": 0,
+   "n_disabled_keys": 1,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\320\\320_buff.ini",
+   "bytes": 4153,
+   "codec": "utf-8",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 8,
+   "n_keys": 120,
+   "dup_keys": 1,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\320\\320_growth.ini",
+   "bytes": 931,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 4,
+   "n_keys": 25,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 2,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "32001": {
+   "id": 32001,
+   "slot": "320. 체크메이트 의상",
+   "identity": {
+    "type": 7,
+    "element_type": 1
+   },
+   "damage": {
+    "damage_rate": 15.0,
+    "char_piercing": 1
+   },
+   "force": {
+    "push_power": 0.0,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 2,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 750,
+    "ball_blow_power": 500,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 500
+   },
+   "range": {
+    "explosion_range": 125.0,
+    "map_collisionbox_rate": 0.65
+   },
+   "timing": {
+    "move_speed": 2250.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 70,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 3,
+    "team_attack_no_damage_enable": 0
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "320EB_ASD_Delay",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "320EB_ASD_Delay",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "320EB_ASD_Delay"
+   },
+   "assets": {
+    "explosion_effect": "",
+    "extra_explosion_effect": "",
+    "weapon_effect": "checkmate_asd_rook.txt",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 7,
+    "element_type": 1,
+    "shake_camera": 3,
+    "push_power_linear": 1,
+    "push_power": 0.0,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 2,
+    "attack_direction_type": 1,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "team_attack_no_damage_enable": 0,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "damage_rate": 15.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 70,
+    "char_piercing": 1,
+    "map_collisionbox_rate": 0.65,
+    "explosion_range": 125.0,
+    "start_height": 1000.0,
+    "move_speed": 2250.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "320EB_ASD_Delay",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "320EB_ASD_Delay",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "320EB_ASD_Delay",
+    "dead_call_area_weapon_name_max": 1,
+    "dead_call_area_weapon1_name": "320EA_ASD",
+    "dead_call_area_weapon1_time": 0,
+    "weapon_effect": "checkmate_asd_rook.txt",
+    "boom_effect": "none.txt",
+    "explosion_effect": "",
+    "extra_explosion_effect": "",
+    "explosion_sound": "mercenary/002/bomb_exp_03.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 750,
+    "ball_blow_power": 500,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 500,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "32002": {
+   "id": 32002,
+   "slot": null,
+   "identity": {
+    "type": 16,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 10.0
+   },
+   "force": {
+    "push_power": 1.2,
+    "push_power_linear": 1,
+    "blow_power": 2.75,
+    "air_push_power": 1.2,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 0.5,
+    "blow_target": 1,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1500,
+    "ball_blow_power": 2000,
+    "ball_air_push_power": 1500,
+    "ball_air_blow_power": 2000
+   },
+   "range": {
+    "explosion_range": 200.0,
+    "map_collisionbox_rate": 0.0
+   },
+   "timing": {},
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 70,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 7,
+    "team_attack_no_damage_enable": 0
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "",
+    "extra_explosion_effect": "",
+    "weapon_effect": "none.txt",
+    "defensed_sound": "mercenary/004/ad_effect_01.wav"
+   },
+   "raw": {
+    "type": 16,
+    "element_type": 0,
+    "shake_camera": 7,
+    "push_power_linear": 1,
+    "push_power": 1.2,
+    "blow_power": 2.75,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.2,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 0.5,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6,
+    "team_attack_no_damage_enable": 0,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "damage_rate": 10.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 70,
+    "explosion_range": 200.0,
+    "explosion_duration": 0,
+    "map_collisionbox_rate": 0.0,
+    "weapon_effect": "none.txt",
+    "explosion_effect": "",
+    "explosion_boom_effect": "checkmate_asd_rook_exp.txt",
+    "extra_explosion_effect": "",
+    "explosion_sound": "mercenary/004/ad_effect_01.wav",
+    "defensed_sound": "mercenary/004/ad_effect_01.wav",
+    "ball_push_power": 1500,
+    "ball_blow_power": 2000,
+    "ball_air_push_power": 1500,
+    "ball_air_blow_power": 2000,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "320. 2019 L104 엘리오 슬링",
+   "name": "320ES_AS",
+   "desc_name": "Belay On",
+   "desc": "Moves centered around the front of the character (A: Forward, S: Backward)",
+   "type": 7,
+   "sub_type": 3,
+   "gauge": {
+    "skill_gauge_inc_rate": 0.8
+   },
+   "motion": {
+    "ani": "giant_as_att.ani",
+    "time_rate": 1.0,
+    "end_delay": null,
+    "end_animation": "giant_as_end.ani",
+    "end_ani_rate": 0.1,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 10,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "2019christmas_as_delay.ani",
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": 1050.0,
+    "end_next_land_rate": 0.1,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": 1,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": 1,
+    "max_height": 5000.0,
+    "dir_rot": 1,
+    "ani": "giant_as_att.ani",
+    "time_rate": 1.0,
+    "end_delay": null,
+    "pre_delay_time": 10,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": 1
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack409#s320_cloak",
+    "emoticon": "Ex2SkillIconPack409#s320_cloak",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "320ES_AS",
+    "desc_name": "Belay On",
+    "desc": "Moves centered around the front of the character (A: Forward, S: Backward)",
+    "type": 7,
+    "sub_type": 3,
+    "max_use_count": 66,
+    "need_count": 33,
+    "default_recovery_count": 1.0,
+    "delayrun_recovery_count_rate": 1.0,
+    "etc_recovery_count_rate": 0.0,
+    "default_recovery_count_tic": 125,
+    "reduce_gauge_on_parent": 1,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_animation": "2019christmas_as_delay.ani",
+    "pre_delay_time": 10,
+    "init_jump_power": 1,
+    "enable_dir_rot_jump_skill": 1,
+    "enable_jumping_skill": 1,
+    "enable_jumping_skill_max_height": 5000.0,
+    "jump_pre_delay_protect": 1,
+    "jump_pre_delay_effect": "skill_eff_blue.txt",
+    "jump_pre_delay_animation": "2019christmas_as_delay.ani",
+    "jump_pre_delay_time": 10,
+    "normal_glide_delay_animation": "2019christmas_as_delay.ani",
+    "normal_glide_delay_ani_rate": 1.0,
+    "normal_glide_delay_duration": 1500,
+    "jump_glide_delay_animation": "2019christmas_as_delay.ani",
+    "jump_glide_delay_ani_rate": 1.0,
+    "jump_glide_delay_duration": 1500,
+    "no_change_fall_state": 1,
+    "skill_end_next_jump_amt": 1050.0,
+    "skill_end_next_land_rate": 0.1,
+    "skill_motion": "giant_as_att.ani",
+    "animation_time_rate": 1.0,
+    "jump_skill_motion": "giant_as_att.ani",
+    "jump_animation_time_rate": 1.0,
+    "end_animation": "giant_as_end.ani",
+    "end_ani_rate": 0.1,
+    "skill_gauge_inc_rate": 0.8,
+    "land_forward_force": 3300.0,
+    "land_forward_friction": 10.0,
+    "land_backward_force": 3300.0,
+    "land_backward_friction": 10.0,
+    "jump_forward_force": 1800.0,
+    "jump_forward_friction": 1.5,
+    "jump_backward_force": 1800.0,
+    "jump_backward_friction": 1.5,
+    "move_effect": "2019christmas_as_circle.txt",
+    "move_effect_pos_range": 400.0,
+    "move_ani": "2019christmas_as_move.ani",
+    "move_ani_rate": 0.4,
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "icon": "Ex2SkillIconPack409#s320_cloak",
+    "skill_emoticon": "Ex2SkillIconPack409#s320_cloak"
+   },
+   "raw_notes": {
+    "reduce_gauge_on_parent": "스킬 동작 시 바로 게이지를 깎을 지 여부"
+   }
+  },
+  "skill2": {
+   "section": "skill2",
+   "slot": "320. 체크메이트 의상",
+   "name": "320ES_ASD",
+   "desc_name": "Castling",
+   "desc": "Attack with Rook and bring allies",
+   "type": 3,
+   "sub_type": 60,
+   "gauge": {
+    "need_gauge": 37.0
+   },
+   "motion": {
+    "ani": "checkmate_asd_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": "checkmate_asd_loop.ani",
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 300,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "checkmate_asd_delay.ani",
+    "pre_delay_effect": "skill_eff_white.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": 1500.0,
+    "magic_view": null,
+    "magic_speed": 1500.0,
+    "magic_offset": 200.0,
+    "ready_circle": null,
+    "blud_guid": "checkmate_asd_drop_circle_blue.txt",
+    "red_guid": "checkmate_asd_drop_circle_red.txt"
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack209#s320_armor",
+    "emoticon": "Ex2SkillIconPack209#s320_armor",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "320ES_ASD",
+    "desc_name": "Castling",
+    "desc": "Attack with Rook and bring allies",
+    "type": 3,
+    "sub_type": 60,
+    "need_gauge": 37.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_white.txt",
+    "pre_delay_animation": "checkmate_asd_delay.ani",
+    "pre_delay_time": 300,
+    "loop_animation": "checkmate_asd_loop.ani",
+    "skill_motion": "checkmate_asd_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "skill_end_motion": "checkmate_asd_end.ani",
+    "end_motion_rate": 1.0,
+    "max_attack_cnt": 1,
+    "normal_circle_attack_type": 32001,
+    "normal_circle_duration": 1000,
+    "normal_circle": "checkmate_asd_circle.txt",
+    "normal_fix_circle": "none.txt",
+    "red_guid_circle": "checkmate_asd_drop_circle_red.txt",
+    "blud_guid_circle": "checkmate_asd_drop_circle_blue.txt",
+    "magic_circle_range": 1500.0,
+    "magic_circle_offset": 200.0,
+    "magic_circle_move_speed": 1500.0,
+    "magic_circle_height_gap": 1000.0,
+    "switch_skill": 200,
+    "use_item_mesh": 1,
+    "hand_mesh": "checkmate_asd_rook_hand",
+    "icon": "Ex2SkillIconPack209#s320_armor",
+    "skill_emoticon": "Ex2SkillIconPack209#s320_armor"
+   },
+   "raw_notes": {
+    "normal_circle": "magic circle",
+    "red_guid_circle": "drop point"
+   }
+  },
+  "skill3": {
+   "section": "skill3",
+   "slot": "320. 헤라클레스의 투구",
+   "name": "320ES_AD",
+   "desc_name": "Savior's Grace",
+   "desc": "Becomes able to evade while being hit (directional keys when down, S,A input while being hit in the air)",
+   "type": 2,
+   "sub_type": 0,
+   "gauge": {
+    "need_gauge": 10.0
+   },
+   "motion": {
+    "ani": "heracles_ad_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 200,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "heracles_ad_delay.ani",
+    "pre_delay_effect": "skill_eff_yellow.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": 1,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": 4,
+    "owner": [
+     "320EB_AD_Shield",
+     "320EB_AD_Shield_Support"
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack309#s320_cap",
+    "emoticon": "Ex2SkillIconPack309#s320_cap",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "320ES_AD",
+    "desc_name": "Savior's Grace",
+    "desc": "Becomes able to evade while being hit (directional keys when down, S,A input while being hit in the air)",
+    "type": 2,
+    "sub_type": 0,
+    "need_gauge": 10.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "skill_cancel_by_buff": 1,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_yellow.txt",
+    "pre_delay_animation": "heracles_ad_delay.ani",
+    "pre_delay_time": 200,
+    "skill_motion": "heracles_ad_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "on_off_enable": 1,
+    "use_buff_motion_end": 0,
+    "owner_buff_cnt": 4,
+    "owner_buff1": "320EB_AD_Shield",
+    "owner_buff2": "320EB_AD_Shield_Support",
+    "owner_buff3": "320EB_AD_BreakFall",
+    "owner_buff4": "320EB_AD_Rolling",
+    "enable_wound_skill": 1,
+    "icon": "Ex2SkillIconPack309#s320_cap",
+    "skill_emoticon": "Ex2SkillIconPack309#s320_cap"
+   },
+   "raw_notes": {}
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "320. 체크메이트 의상",
+   "name": "320EB_ASD",
+   "identity": {
+    "type": 33,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 0
+   },
+   "damage": {},
+   "force": {},
+   "move": {
+    "extra_height": 300.0
+   },
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    "009_Ice_FrozenState",
+    "009MB_AD_Frozen",
+    "001_Ascension_State",
+    "003_GODBless_State",
+    "004_Stone_State",
+    "017EB_GODBless_State",
+    "057MB_Charge_Protect",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "051EB_Safety_AD_State",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "003MB_AD_State_Powerup_No2",
+    "318EB_AD_State"
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "change_dummy_state": 0,
+    "check_drop_zone": 1,
+    "enable_warp_position_cnt": 360,
+    "enable_warp_position_range": 140.0,
+    "warp_position_type": 1,
+    "suicide_exception_cnt": 16
+   },
+   "raw": {
+    "type": 33,
+    "name": "320EB_ASD",
+    "operation_type": 1,
+    "duration": 0,
+    "good_bad_type": 1,
+    "buff_effect": "skill_eff_blue_other.txt",
+    "buff_end_effect": "checkmate_asd_warp.txt",
+    "creator_look": 1,
+    "warp_position_type": 1,
+    "check_drop_zone": 1,
+    "extra_height": 300.0,
+    "change_dummy_state": 0,
+    "enable_warp_position_cnt": 360,
+    "enable_warp_position_range": 140.0,
+    "suicide_exception_cnt": 16,
+    "suicide_exception_buff1": "009_Ice_FrozenState",
+    "suicide_exception_buff2": "009MB_AD_Frozen",
+    "suicide_exception_buff3": "001_Ascension_State",
+    "suicide_exception_buff4": "003_GODBless_State",
+    "suicide_exception_buff5": "004_Stone_State",
+    "suicide_exception_buff6": "017EB_GODBless_State",
+    "suicide_exception_buff7": "057MB_Charge_Protect",
+    "suicide_exception_buff8": "034EB_kumiho_State",
+    "suicide_exception_buff9": "000_protect_State1",
+    "suicide_exception_buff10": "000_protect_State2",
+    "suicide_exception_buff11": "000_protect_State3",
+    "suicide_exception_buff12": "051EB_Safety_AD_State",
+    "suicide_exception_buff13": "npc_protection_state",
+    "suicide_exception_buff14": "052EB_druid_protect",
+    "suicide_exception_buff15": "003MB_AD_State_Powerup_No2",
+    "suicide_exception_buff16": "318EB_AD_State"
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "320EB_ASD_Delay",
+   "identity": {
+    "type": 7,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 2500,
+    "duration_npc": 1250
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "004_Fire_BurnState_Meteo",
+    "004_Fire_BurnState_FlameWave",
+    "051EB_powered_BurnState",
+    "062EB_galaxy_as_burn",
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    "003_GODBless_State",
+    "017EB_GODBless_State",
+    "057MB_Charge_Protect",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "051EB_Safety_AD_State",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "003MB_AD_State_Powerup_No2",
+    "318EB_AD_State",
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 4,
+    "suicide_exception_cnt": 12
+   },
+   "raw": {
+    "type": 7,
+    "name": "320EB_ASD_Delay",
+    "bad_state_buff": 1,
+    "operation_type": 1,
+    "duration": 2500,
+    "duration_npc": 1250,
+    "good_bad_type": 1,
+    "min_time": 2500,
+    "max_time": 2500,
+    "min_time_npc": 2000,
+    "max_time_npc": 2000,
+    "min_time_boss_npc": 1200,
+    "max_time_boss_npc": 1200,
+    "team_min_time": 0,
+    "team_max_time": 0,
+    "suicide_exception_cnt": 12,
+    "suicide_exception_buff1": "003_GODBless_State",
+    "suicide_exception_buff2": "017EB_GODBless_State",
+    "suicide_exception_buff3": "057MB_Charge_Protect",
+    "suicide_exception_buff4": "034EB_kumiho_State",
+    "suicide_exception_buff5": "000_protect_State1",
+    "suicide_exception_buff6": "000_protect_State2",
+    "suicide_exception_buff7": "000_protect_State3",
+    "suicide_exception_buff8": "051EB_Safety_AD_State",
+    "suicide_exception_buff9": "npc_protection_state",
+    "suicide_exception_buff10": "052EB_druid_protect",
+    "suicide_exception_buff11": "003MB_AD_State_Powerup_No2",
+    "suicide_exception_buff12": "318EB_AD_State",
+    "killing_exception_cnt": 4,
+    "killing_buff1": "004_Fire_BurnState_Meteo",
+    "killing_buff2": "004_Fire_BurnState_FlameWave",
+    "killing_buff3": "051EB_powered_BurnState",
+    "killing_buff4": "062EB_galaxy_as_burn"
+   }
+  },
+  "buff3": {
+   "slot": "320. 헤라클레스의 투구",
+   "name": "320EB_AD_Shield",
+   "identity": {
+    "type": 32,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 10000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 32,
+    "name": "320EB_AD_Shield",
+    "operation_type": 1,
+    "duration": 10000,
+    "good_bad_type": 2,
+    "disable_down_state": 0,
+    "buff_effect": "heracles_ad_state.txt",
+    "buff_end_effect": "heracles_ad_state_end.txt",
+    "buff_end_buff": "320EB_AD_End"
+   }
+  },
+  "buff4": {
+   "slot": null,
+   "name": "320EB_AD_Shield_Support",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 2,
+    "operation_type": 0
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "320EB_AD_Shield_Support",
+    "operation_type": 0,
+    "good_bad_type": 2,
+    "wounded_cnt": 0,
+    "wounded_rate": 0.5,
+    "disable_down_state": 0
+   }
+  },
+  "buff5": {
+   "slot": null,
+   "name": "320EB_AD_BreakFall",
+   "identity": {
+    "type": 41,
+    "good_bad_type": 2,
+    "operation_type": 0
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 41,
+    "name": "320EB_AD_BreakFall",
+    "operation_type": 0,
+    "good_bad_type": 2,
+    "enable_height_min": 25.0,
+    "enable_height_max": 125.0,
+    "break_fall_type": 0,
+    "buff_need_gauge": 1.0,
+    "break_fall_attack": "heracles_ad_breakfall.ani",
+    "break_fall_attack_time_rate": 0.8,
+    "break_fall_attack_type_count": 0,
+    "break_fall_attack_type1": "",
+    "break_fall_land_ani": "heracles_ad_landing.ani",
+    "break_fall_ani_land_rate": 0.5,
+    "break_fall_protect": 1
+   }
+  },
+  "buff6": {
+   "slot": null,
+   "name": "320EB_AD_Rolling",
+   "identity": {
+    "type": 66,
+    "good_bad_type": 2,
+    "operation_type": 0
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 66,
+    "name": "320EB_AD_Rolling",
+    "operation_type": 0,
+    "good_bad_type": 2,
+    "enable_check_time": 500,
+    "buff_need_gauge": 1.0,
+    "rolling_action": "heracles_ad_rolling.ani",
+    "rolling_action_rate": 0.8,
+    "getup_action": "heracles_ad_getup.ani",
+    "getup_action_rate": 0.6,
+    "rolling_protect": 1,
+    "rolling_force_cnt": 1,
+    "rolling_force_move1": 1000.0,
+    "rolling_force_friction1": 1.5
+   }
+  },
+  "buff7": {
+   "slot": null,
+   "name": "320EB_AD_End",
+   "identity": {
+    "type": 74,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 50
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "320EB_AD_Shield_Support",
+    "320EB_AD_BreakFall",
+    "320EB_AD_Rolling",
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 3
+   },
+   "raw": {
+    "type": 74,
+    "name": "320EB_AD_End",
+    "operation_type": 1,
+    "duration": 50,
+    "good_bad_type": 1,
+    "killing_exception_cnt": 3,
+    "killing_buff1": "320EB_AD_Shield_Support",
+    "killing_buff2": "320EB_AD_BreakFall",
+    "killing_buff3": "320EB_AD_Rolling"
+   }
+  }
+ },
+ "items": null,
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "320. 엘리오 슬링",
+   "growth_info_num": 31320,
+   "type": 36,
+   "name": "이동 속도",
+   "max_value": {
+    "max_value_section1": 22.5,
+    "max_value_section2": 17.5,
+    "max_value_section3": 12.5
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_2",
+   "slot": "320. 체크메이트 의상",
+   "growth_info_num": 11320,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_3",
+   "slot": "320. 헤라클레스의 투구",
+   "growth_info_num": 21320,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {},
+ "assets_refs": {
+  ".ani": [
+   "2019christmas_as_delay.ani",
+   "2019christmas_as_move.ani",
+   "checkmate_asd_action.ani",
+   "checkmate_asd_delay.ani",
+   "checkmate_asd_end.ani",
+   "checkmate_asd_loop.ani",
+   "giant_as_att.ani",
+   "giant_as_end.ani",
+   "heracles_ad_action.ani",
+   "heracles_ad_breakfall.ani",
+   "heracles_ad_delay.ani",
+   "heracles_ad_getup.ani",
+   "heracles_ad_landing.ani",
+   "heracles_ad_rolling.ani"
+  ],
+  ".txt": [
+   "2019christmas_as_circle.txt",
+   "checkmate_asd_circle.txt",
+   "checkmate_asd_drop_circle_blue.txt",
+   "checkmate_asd_drop_circle_red.txt",
+   "checkmate_asd_rook.txt",
+   "checkmate_asd_rook_exp.txt",
+   "checkmate_asd_warp.txt",
+   "heracles_ad_state.txt",
+   "heracles_ad_state_end.txt",
+   "none.txt",
+   "skill_eff_blue.txt",
+   "skill_eff_blue_other.txt",
+   "skill_eff_white.txt",
+   "skill_eff_yellow.txt"
+  ],
+  ".wav": [
+   "mercenary/000/foot_def_01.wav",
+   "mercenary/002/bomb_exp_03.wav",
+   "mercenary/004/ad_effect_01.wav"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "2019christmas_as_delay.ani",
+    "found": [
+     "rs/resource/animation/2019christmas_as_delay.ani"
+    ]
+   },
+   {
+    "name": "2019christmas_as_move.ani",
+    "found": [
+     "rs/resource/animation/2019christmas_as_move.ani"
+    ]
+   },
+   {
+    "name": "checkmate_asd_action.ani",
+    "found": [
+     "rs/resource/animation/checkmate_asd_action.ani"
+    ]
+   },
+   {
+    "name": "checkmate_asd_delay.ani",
+    "found": [
+     "rs/resource/animation/checkmate_asd_delay.ani"
+    ]
+   },
+   {
+    "name": "checkmate_asd_end.ani",
+    "found": [
+     "rs/resource/animation/checkmate_asd_end.ani"
+    ]
+   },
+   {
+    "name": "checkmate_asd_loop.ani",
+    "found": [
+     "rs/resource/animation/checkmate_asd_loop.ani"
+    ]
+   },
+   {
+    "name": "giant_as_att.ani",
+    "found": [
+     "rs/resource/animation/giant_as_att.ani"
+    ]
+   },
+   {
+    "name": "giant_as_end.ani",
+    "found": [
+     "rs/resource/animation/giant_as_end.ani"
+    ]
+   },
+   {
+    "name": "heracles_ad_action.ani",
+    "found": [
+     "rs/resource/animation/heracles_ad_action.ani"
+    ]
+   },
+   {
+    "name": "heracles_ad_breakfall.ani",
+    "found": [
+     "rs/resource/animation/heracles_ad_breakfall.ani"
+    ]
+   },
+   {
+    "name": "heracles_ad_delay.ani",
+    "found": [
+     "rs/resource/animation/heracles_ad_delay.ani"
+    ]
+   },
+   {
+    "name": "heracles_ad_getup.ani",
+    "found": [
+     "rs/resource/animation/heracles_ad_getup.ani"
+    ]
+   },
+   {
+    "name": "heracles_ad_landing.ani",
+    "found": [
+     "rs/resource/animation/heracles_ad_landing.ani"
+    ]
+   },
+   {
+    "name": "heracles_ad_rolling.ani",
+    "found": [
+     "rs/resource/animation/heracles_ad_rolling.ani"
+    ]
+   }
+  ],
+  ".skl": [],
+  ".msh": [],
+  ".cms": [],
+  ".txt": [
+   {
+    "name": "2019christmas_as_circle.txt",
+    "found": [
+     "rs/resource/effect/2019christmas_as_circle.txt"
+    ]
+   },
+   {
+    "name": "checkmate_asd_circle.txt",
+    "found": [
+     "rs/resource/effect/checkmate_asd_circle.txt"
+    ]
+   },
+   {
+    "name": "checkmate_asd_drop_circle_blue.txt",
+    "found": [
+     "rs/resource/effect/checkmate_asd_drop_circle_blue.txt"
+    ]
+   },
+   {
+    "name": "checkmate_asd_drop_circle_red.txt",
+    "found": [
+     "rs/resource/effect/checkmate_asd_drop_circle_red.txt"
+    ]
+   },
+   {
+    "name": "checkmate_asd_rook.txt",
+    "found": [
+     "rs/resource/effect/checkmate_asd_rook.txt",
+     "rs/resource/material/checkmate_asd_rook.txt"
+    ]
+   },
+   {
+    "name": "checkmate_asd_rook_exp.txt",
+    "found": [
+     "rs/resource/effect/checkmate_asd_rook_exp.txt"
+    ]
+   },
+   {
+    "name": "checkmate_asd_warp.txt",
+    "found": [
+     "rs/resource/effect/checkmate_asd_warp.txt"
+    ]
+   },
+   {
+    "name": "heracles_ad_state.txt",
+    "found": [
+     "rs/resource/effect/heracles_ad_state.txt"
+    ]
+   },
+   {
+    "name": "heracles_ad_state_end.txt",
+    "found": [
+     "rs/resource/effect/heracles_ad_state_end.txt"
+    ]
+   },
+   {
+    "name": "none.txt",
+    "found": [
+     "rs/resource/effect/none.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_blue.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_blue_other.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_blue_other.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_white.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_white.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_yellow.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_yellow.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "mercenary/000/foot_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/002/bomb_exp_03.wav",
+    "found": [
+     "map/resource/wave/mercenary/002/bomb_exp_03.wav"
+    ]
+   },
+   {
+    "name": "mercenary/004/ad_effect_01.wav",
+    "found": [
+     "map/resource/wave/equip/211001/ad_effect_01.wav",
+     "map/resource/wave/equip/211003/ad_effect_01.wav",
+     "map/resource/wave/equip/211004/ad_effect_01.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

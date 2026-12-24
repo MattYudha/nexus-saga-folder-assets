@@ -1,0 +1,330 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "058",
+  "assetKey": "hero/058-may",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 25
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/may_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/may_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/may_cap.msh",
+    "map/resource/mesh/may_cloak.msh",
+    "map/resource/mesh/may_hand.msh",
+    "map/resource/mesh/may_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "apostate_as_action.ani",
+    "apostate_as_att.ani",
+    "apostate_as_delay.ani",
+    "apostate_as_fail.ani",
+    "apostate_as_loop.ani",
+    "apostate_as_stun.ani",
+    "apostate_as_stun_att.ani",
+    "apostate_as_stun_move.ani",
+    "award_motion_bad_01.ani",
+    "beast_ad_action.ani",
+    "beast_ad_delay.ani",
+    "catch_army_walk.ani",
+    "guanyu_wounded_weak.ani",
+    "hook_wounded_weak.ani",
+    "joker_as_balloon.ani",
+    "may_ad_action.ani",
+    "may_ad_att_01.ani",
+    "may_ad_delay.ani",
+    "may_ad_loop.ani",
+    "may_ad_loop_stun.ani",
+    "may_as_action.ani",
+    "may_as_delay.ani",
+    "may_asd_action.ani",
+    "may_asd_att_01.ani",
+    "may_asd_delay.ani",
+    "may_asd_jump_action.ani",
+    "may_branch_01.ani",
+    "may_charge_att_01.ani",
+    "may_charge_end.ani",
+    "may_charge_loop.ani",
+    "may_charge_move.ani",
+    "may_dash_att_01.ani"
+   ],
+   "nAnimRefs": 70
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 60,
+ "name": "May",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "may_body",
+ "mesh": "may_body",
+ "controls": [
+  "J  058MS_SD",
+  "K  058MS_ASD"
+ ],
+ "gear": [
+  15800,
+  15801,
+  15802,
+  15803
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "058-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 69,
+   "recovery": 72,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 24,
+   "knockback": 10,
+   "launchUp": 8,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 2400 all"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "may_sd_action.txt"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 39,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 39,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 51,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 51,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 63,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 63,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 72,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 75,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 75,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/may_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "058-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 33,
+   "recovery": 3,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 24,
+   "knockback": 1,
+   "launchUp": 9,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 150 all"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 9,
+     "type": "expression",
+     "param": "attack_face.dds 650 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "special collision_may_weapon02.cms"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "may_asd_att.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "1200"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/016/axe_swing_01.wav"
+    },
+    {
+     "tick": 45,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 46,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 46,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/may_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

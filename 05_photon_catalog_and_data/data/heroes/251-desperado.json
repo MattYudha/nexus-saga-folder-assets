@@ -1,0 +1,282 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "249",
+  "assetKey": "hero/249-normal",
+  "roleReason": "weapon 'Outlaw Shotgun' contains 'shotgun'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 98
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/desperado_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/desperado_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/desperado_cap.msh",
+    "map/resource/mesh/desperado_cloak.msh",
+    "map/resource/mesh/desperado_hand.msh",
+    "map/resource/mesh/desperado_weapon.msh",
+    "map/resource/mesh/drop_desperado_cloak.msh",
+    "map/resource/mesh/drop_desperado_weapon.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "desperado_01_sd_att_01.ani",
+    "desperado_01_sd_att_02.ani",
+    "desperado_01_sd_att_03.ani",
+    "desperado_01_sd_att_04.ani",
+    "desperado_aim_center.ani",
+    "desperado_aim_down.ani",
+    "desperado_aim_up.ani",
+    "desperado_branch_01.ani",
+    "desperado_branch_02.ani",
+    "desperado_branch_03.ani",
+    "desperado_charge_dash.ani",
+    "desperado_charge_dash_wounded.ani",
+    "desperado_charge_delay.ani",
+    "desperado_charge_fire_center.ani",
+    "desperado_charge_fire_down.ani",
+    "desperado_charge_fire_up.ani",
+    "desperado_charge_run.ani",
+    "desperado_counter_att_01.ani",
+    "desperado_dash_att_01.ani",
+    "desperado_dash_att_02.ani",
+    "desperado_dash_branch_01.ani",
+    "desperado_dash_branch_02.ani",
+    "desperado_dash_run.ani",
+    "desperado_defence.ani",
+    "desperado_delay.ani",
+    "desperado_fire_center_lt.ani",
+    "desperado_fire_center_rt.ani",
+    "desperado_fire_down_lt.ani",
+    "desperado_fire_down_rt.ani",
+    "desperado_fire_up_lt.ani",
+    "desperado_fire_up_rt.ani"
+   ],
+   "nAnimRefs": 67
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 251,
+ "name": "Desperado",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / close",
+ "portrait": "desperado_body",
+ "mesh": "desperado_body",
+ "controls": [
+  "J  249MS_SD",
+  "K  249MS_01_SD"
+ ],
+ "gear": [
+  34900,
+  34901,
+  34902,
+  34903
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "249-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 1,
+   "recovery": 27,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 20,
+   "knockback": 36,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 350 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust_02.txt"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/desperado_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "249-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 1,
+   "recovery": 27,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 36,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 350 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust_02.txt"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/desperado_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

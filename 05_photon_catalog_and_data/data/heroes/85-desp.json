@@ -1,0 +1,318 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "083",
+  "assetKey": "hero/083-normal",
+  "roleReason": "move_range 1000 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 84
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/desp_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/desp_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/desp_cap.msh",
+    "map/resource/mesh/desp_cloak.msh",
+    "map/resource/mesh/desp_hand.msh",
+    "map/resource/mesh/desp_weapon.msh",
+    "map/resource/mesh/drop_desp_cap.msh",
+    "map/resource/mesh/drop_desp_cloak.msh",
+    "map/resource/mesh/drop_desp_upper.msh",
+    "map/resource/mesh/drop_desp_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "gangsi_fig_2.skl",
+    "npc_d03_brownie.skl",
+    "npc_d03_littlerudolph.skl",
+    "npc_d03_matchgirl.skl",
+    "npc_d03_xmasbox.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2013santa_asd_action.ani",
+    "2013santa_asd_delay.ani",
+    "2013santa_asd_end.ani",
+    "2013santa_asd_loop.ani",
+    "2013santa_asd_stun_move.ani",
+    "award_motion_bad_01.ani",
+    "blackdragon_ad_breath_move.ani",
+    "blackdragon_ad_charge.ani",
+    "blackdragon_ad_charge_move.ani",
+    "blackdragon_ad_delay.ani",
+    "blackdragon_ad_end.ani",
+    "blackdragon_ad_flame.ani",
+    "catch_standstun_01.ani",
+    "desp_ad_action.ani",
+    "desp_ad_delay.ani",
+    "desp_ad_end.ani",
+    "desp_ad_loop.ani",
+    "desp_ad_start.ani",
+    "desp_aim_center.ani",
+    "desp_aim_down.ani",
+    "desp_aim_up.ani",
+    "desp_as_action.ani",
+    "desp_as_att_01.ani",
+    "desp_as_delay.ani",
+    "desp_as_loop.ani",
+    "desp_as_stun.ani",
+    "desp_as_stun_move.ani",
+    "desp_asd_action.ani",
+    "desp_asd_delay.ani",
+    "desp_asd_jump_action.ani",
+    "desp_asd_jump_delay.ani",
+    "desp_branch_01.ani"
+   ],
+   "nAnimRefs": 115
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 85,
+ "name": "Desp",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "desp_body",
+ "mesh": "desp_body",
+ "controls": [
+  "J  083MS_SD",
+  "K  083MS_ASD"
+ ],
+ "gear": [
+  18300,
+  18301,
+  18302,
+  18303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 8.0,
+  "attackRange2": 10.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "083-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 1,
+   "recovery": 24,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 16,
+   "knockback": 2,
+   "launchUp": 10,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 6.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "desp_fire_center_lt.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "44"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/desp_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "083-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 51,
+   "recovery": 51,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 60,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "desp_fire_center_rt.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "desp_fire_center_lt.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "desp_fire_center_rt.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "desp_fire_center_lt.txt"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "desp_fire_center_rt.txt"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "desp_fire_center_lt.txt"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": "desp_fire_center_rt.txt"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": "desp_fire_center_lt.txt"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "desp_fire_center_rt.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/desp_asd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

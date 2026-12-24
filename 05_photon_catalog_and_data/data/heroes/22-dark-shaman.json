@@ -1,0 +1,203 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "020",
+  "assetKey": "hero/020-dark-shaman",
+  "roleReason": "display_name contains 'shaman'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 11,
+   "attributes": 30
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/shaman_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/shaman_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_shaman_doll.msh",
+    "map/resource/mesh/drop_shaman_hat.msh",
+    "map/resource/mesh/drop_shaman_staff.msh",
+    "map/resource/mesh/drop_shaman_upper.msh",
+    "map/resource/mesh/shaman_doll.msh",
+    "map/resource/mesh/shaman_hat.msh",
+    "map/resource/mesh/shaman_staff.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "acer_ad_action.ani",
+    "acer_ad_charge.ani",
+    "acer_ad_delay.ani",
+    "award_motion_bad_01.ani",
+    "catch_army_walk.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "hook_wounded_weak02.ani",
+    "korean_asd_delay.ani",
+    "korean_asd_end.ani",
+    "korean_asd_floating.ani",
+    "korean_asd_floating_catch.ani",
+    "korean_asd_loop.ani",
+    "korean_asd_start.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_01.ani",
+    "public_standstun_02.ani",
+    "public_standstun_06.ani",
+    "public_wound_06_action.ani",
+    "shaman_ad_action.ani",
+    "shaman_ad_delay.ani",
+    "shaman_as_delay.ani",
+    "shaman_as_delay_01.ani",
+    "shaman_as_end.ani",
+    "shaman_as_loop.ani",
+    "shaman_as_start.ani"
+   ],
+   "nAnimRefs": 64
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 22,
+ "name": "Dark Shaman",
+ "archetype": "Support",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Support / mid-or-unknown",
+ "portrait": "shaman_body",
+ "mesh": "shaman_body",
+ "controls": [
+  "J  MindContral",
+  "K  020MS_Powerup_SD"
+ ],
+ "gear": [
+  12000,
+  12001,
+  12002,
+  12003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 10.0,
+  "attackRange2": 12.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "020-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 318 all"
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "attack_face.dds 450 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/020/sd_effect_02.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/shaman_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "020-skill11",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 318 all"
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "attack_face.dds 450 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/020/sd_effect_02.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/shaman_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

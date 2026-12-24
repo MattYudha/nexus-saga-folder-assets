@@ -1,0 +1,310 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "010",
+  "assetKey": "hero/010-normal",
+  "roleReason": "weapon 'Infantryman Rifle' contains 'rifle'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 11,
+   "attributes": 66
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/army_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/army_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/army_backpack.msh",
+    "map/resource/mesh/army_helmet.msh",
+    "map/resource/mesh/army_m16.msh",
+    "map/resource/mesh/drop_army_backpack.msh",
+    "map/resource/mesh/drop_army_ironcap.msh",
+    "map/resource/mesh/drop_army_m16.msh",
+    "map/resource/mesh/drop_army_upper.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_ad_delay.ani",
+    "army_ad_end.ani",
+    "army_ad_loop.ani",
+    "army_ad_start.ani",
+    "army_ad_stun.ani",
+    "army_ad_walk.ani",
+    "army_aim_center.ani",
+    "army_aim_down.ani",
+    "army_aim_up.ani",
+    "army_as_delay.ani",
+    "army_as_end.ani",
+    "army_as_loop.ani",
+    "army_as_start.ani",
+    "army_asd_action.ani",
+    "army_asd_delay.ani",
+    "army_asd_jump_action.ani",
+    "army_attack_ready01.ani",
+    "army_attack_ready02.ani",
+    "army_dash_rolling.ani",
+    "army_defense.ani",
+    "army_delay.ani",
+    "army_fire_center.ani",
+    "army_fire_down.ani",
+    "army_fire_up.ani",
+    "army_jump_aim_center.ani",
+    "army_jump_aim_down.ani",
+    "army_jump_aim_up.ani",
+    "army_jump_end.ani",
+    "army_jump_fire_center.ani",
+    "army_jump_fire_down.ani",
+    "army_jump_fire_up.ani",
+    "army_normal_attack_01.ani"
+   ],
+   "nAnimRefs": 64
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 12,
+ "name": "Army",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "army_body",
+ "mesh": "army_body",
+ "controls": [
+  "J  RandomShot",
+  "K  Grenade"
+ ],
+ "gear": [
+  11000,
+  11001,
+  11002,
+  11003
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 6.5,
+  "attackRange2": 8.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "010-skill1",
+   "kind": "projectile",
+   "startup": 24,
+   "active": 6,
+   "recovery": 33,
+   "cooldown": 24,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 48,
+   "knockback": 10,
+   "launchUp": 6,
+   "hitStun": 24,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 599 all"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/010/m16_reload_02.wav"
+    },
+    {
+     "tick": 21,
+     "type": "expression",
+     "param": "attack_face.dds 1000 all"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "41"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "sp2_m16_fire_center.txt"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_00.wav"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "41"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "sp2_m16_fire_center.txt"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_01.wav"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_00.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": "41"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": "sp2_m16_fire_center.txt"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_01.wav"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_00.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": "41"
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": "sp2_m16_fire_center.txt"
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_01.wav"
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_00.wav"
+    }
+   ],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/army_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "name/ani contains 'shot'"
+   }
+  },
+  "skill": {
+   "moveId": "010-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 15,
+   "recovery": 15,
+   "cooldown": 24,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 80,
+   "knockback": 1,
+   "launchUp": 18,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 175 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/010/asd_effect_01.wav"
+    },
+    {
+     "tick": 16,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "expression",
+     "param": "attack_face.dds 650 all"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/army_asd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

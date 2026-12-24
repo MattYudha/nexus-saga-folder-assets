@@ -1,0 +1,290 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "043",
+  "assetKey": "hero/043-magic-lancer",
+  "roleReason": "display_name contains 'magic'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 30
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/lancer_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/lancer_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/lancer_cap.msh",
+    "map/resource/mesh/lancer_cloak.msh",
+    "map/resource/mesh/lancer_hand.msh",
+    "map/resource/mesh/lancer_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "gangsi_fig_2.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "acer_asd_action.ani",
+    "acer_asd_action_zero.ani",
+    "acer_asd_delay.ani",
+    "asura_as_action.ani",
+    "asura_as_att.ani",
+    "asura_as_charge.ani",
+    "asura_as_delay.ani",
+    "award_motion_bad_01.ani",
+    "badgangsi_ad_action.ani",
+    "badgangsi_ad_delay.ani",
+    "char_rope_move.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "lancer_ad_action.ani",
+    "lancer_ad_delay.ani",
+    "lancer_as_action.ani",
+    "lancer_as_delay.ani",
+    "lancer_asd_action.ani",
+    "lancer_asd_delay.ani",
+    "lancer_branch_01.ani",
+    "lancer_charge_att_01.ani",
+    "lancer_charge_att_01_end.ani",
+    "lancer_charge_att_02.ani",
+    "lancer_charge_att_02_end.ani",
+    "lancer_charge_att_03.ani",
+    "lancer_dash_att_01.ani",
+    "lancer_dash_run.ani",
+    "lancer_defense.ani",
+    "lancer_delay.ani",
+    "lancer_jump_att_01.ani",
+    "lancer_normal_att_01.ani",
+    "lancer_normal_att_01_return.ani"
+   ],
+   "nAnimRefs": 54
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 45,
+ "name": "Magic Lancer",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "lancer_body",
+ "mesh": "lancer_body",
+ "controls": [
+  "J  043MS_SD",
+  "K  043MS_ASD"
+ ],
+ "gear": [
+  14300,
+  14301,
+  14302,
+  14303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "043-skill1",
+   "kind": "melee",
+   "startup": 15,
+   "active": 29,
+   "recovery": 10,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 8,
+   "launchUp": 8,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 3.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 200 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_03.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 250 all"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": "lancer_sd_action.txt"
+    },
+    {
+     "tick": 16,
+     "type": "sfx",
+     "param": "mercenary/043/lancer_effect_02.wav"
+    },
+    {
+     "tick": 16,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 20,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 21,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "expression",
+     "param": "defence_face.dds 150 all"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/000/movement_03.wav"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 36,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 39,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 39,
+     "type": "sfx",
+     "param": "mercenary/043/lancer_effect_02.wav"
+    },
+    {
+     "tick": 40,
+     "type": "vfx",
+     "param": "lancer_sd_action.txt"
+    },
+    {
+     "tick": 40,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 45,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/lancer_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "043-skill2",
+   "kind": "melee",
+   "startup": 4,
+   "active": 9,
+   "recovery": 5,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 9,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/lancer_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

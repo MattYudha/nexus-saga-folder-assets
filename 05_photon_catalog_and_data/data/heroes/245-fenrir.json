@@ -1,0 +1,183 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "243",
+  "assetKey": "hero/243-normal",
+  "roleReason": "weapon 'Fenrir Claw' contains 'claw'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 27
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/fenrir_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/fenrir_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_fenrir_cap.msh",
+    "map/resource/mesh/drop_fenrir_cloak.msh",
+    "map/resource/mesh/drop_fenrir_upper.msh",
+    "map/resource/mesh/drop_fenrir_weapon.msh",
+    "map/resource/mesh/fenrir_cap.msh",
+    "map/resource/mesh/fenrir_cloak.msh",
+    "map/resource/mesh/fenrir_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "savage_giant.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "fenrir_branch_01.ani",
+    "fenrir_branch_02.ani",
+    "fenrir_branch_03.ani",
+    "fenrir_charge_att.ani",
+    "fenrir_charge_d.ani",
+    "fenrir_charge_end.ani",
+    "fenrir_charge_jump.ani",
+    "fenrir_charge_jump_d.ani",
+    "fenrir_charge_jump_end.ani",
+    "fenrir_charge_loop.ani",
+    "fenrir_charge_run.ani",
+    "fenrir_charge_start.ani",
+    "fenrir_counter_att_01.ani",
+    "fenrir_dash_att_01.ani",
+    "fenrir_dash_att_02.ani",
+    "fenrir_dash_att_03.ani",
+    "fenrir_dash_att_04.ani",
+    "fenrir_dash_branch_01.ani",
+    "fenrir_dash_branch_02.ani",
+    "fenrir_dash_branch_03.ani",
+    "fenrir_dash_branch_04.ani",
+    "fenrir_dash_charge_att_01.ani",
+    "fenrir_dash_run.ani",
+    "fenrir_defence.ani",
+    "fenrir_delay.ani",
+    "fenrir_jump_att_01.ani",
+    "fenrir_jump_att_02.ani",
+    "fenrir_jump_end.ani",
+    "fenrir_jumpping.ani",
+    "fenrir_nor_att_01.ani",
+    "fenrir_nor_att_02.ani"
+   ],
+   "nAnimRefs": 56
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 245,
+ "name": "Fenrir",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "fenrir_body",
+ "mesh": "fenrir_body",
+ "controls": [
+  "J  243ES_stranger_as",
+  "K  243MS_SD"
+ ],
+ "gear": [
+  34300,
+  34301,
+  34302,
+  34303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 5.5,
+  "attackRange2": 7.5,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "243-skill1",
+   "kind": "melee",
+   "startup": 20,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 4,
+   "knockback": 2,
+   "launchUp": 32,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/004/ad_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/stranger_as_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "스트레인져의 망토",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "243-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 24,
+   "recovery": 3,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 68,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "fenrir_sd_att_01_move.txt"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/057/057_wolf_effect_01.wav"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/fenrir_sd_att_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

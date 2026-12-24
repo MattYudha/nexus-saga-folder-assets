@@ -1,0 +1,1755 @@
+{
+ "mercenary": "360",
+ "display_name": null,
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\360\\360_attack.ini",
+   "bytes": 6743,
+   "codec": "utf-8",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 6,
+   "n_keys": 215,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\360\\360_skill.ini",
+   "bytes": 5564,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 153,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\360\\360_buff.ini",
+   "bytes": 2009,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 12,
+   "n_keys": 80,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\360\\360_growth.ini",
+   "bytes": 334,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 9,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 5,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "36001": {
+   "id": 36001,
+   "slot": "360. 글라키에스 결정",
+   "identity": {
+    "type": 29,
+    "element_type": 2
+   },
+   "damage": {
+    "damage_rate": 3.0,
+    "collision_delay": 0,
+    "char_piercing": 0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 300,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 300
+   },
+   "range": {
+    "map_collisionbox_rate": 0.25
+   },
+   "timing": {},
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 100,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "009_Ice_FrozenState",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "009_Ice_FrozenState",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "009_Ice_FrozenState"
+   },
+   "assets": {
+    "explosion_effect": "sp2_ice_explosion.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/009/ice_hit_01.wav",
+    "defensed_sound": "mercenary/009/ice_hit_01.wav"
+   },
+   "raw": {
+    "type": 29,
+    "element_type": 2,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "damage_rate": 3.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 100,
+    "char_piercing": 0,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.25,
+    "target_buff_cnt": 1,
+    "target_buff1": "009_Ice_FrozenState",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "009_Ice_FrozenState",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "009_Ice_FrozenState",
+    "explosion_effect": "sp2_ice_explosion.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/009/ice_hit_01.wav",
+    "defensed_sound": "mercenary/009/ice_hit_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 300,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 300,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "36002": {
+   "id": 36002,
+   "slot": null,
+   "identity": {
+    "type": 43,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 3.0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 0.25,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.25,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 1,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "009_Ice_FrozenState",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "009_Ice_FrozenState",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "009_Ice_FrozenState"
+   },
+   "assets": {
+    "explosion_effect": "ice_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/037/jin_effect_01.wav",
+    "defensed_sound": "mercenary/037/jin_effect_01.wav"
+   },
+   "raw": {
+    "type": 43,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 0.25,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 1,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1,
+    "damage_rate": 3.0,
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "target_buff_cnt": 1,
+    "target_buff1": "009_Ice_FrozenState",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "009_Ice_FrozenState",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "009_Ice_FrozenState",
+    "explosion_effect": "ice_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/037/jin_effect_01.wav",
+    "defensed_sound": "mercenary/037/jin_effect_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "36003": {
+   "id": 36003,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 1,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "ice_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/037/jin_effect_03.wav",
+    "defensed_sound": "mercenary/037/jin_effect_03.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 1,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1,
+    "damage_rate": 6.0,
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "explosion_effect": "ice_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/037/jin_effect_03.wav",
+    "defensed_sound": "mercenary/037/jin_effect_03.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "36004": {
+   "id": 36004,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 15.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 6,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1200,
+    "ball_blow_power": 300,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 300
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 1,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "ice_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/037/jin_effect_03.wav",
+    "defensed_sound": "mercenary/037/jin_effect_03.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 6,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 1,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1,
+    "damage_rate": 15.0,
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 100,
+    "FC_blocking_rate": 100,
+    "explosion_effect": "ice_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/037/jin_effect_03.wav",
+    "defensed_sound": "mercenary/037/jin_effect_03.wav",
+    "ball_push_power": 1200,
+    "ball_blow_power": 300,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 300,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "36005": {
+   "id": 36005,
+   "slot": null,
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 15.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {
+    "move_range": 700.0,
+    "change_range1": 0.0,
+    "change_angle_h1": 0.0,
+    "change_angle_v1": 25.0,
+    "map_collisionbox_rate": 0.25
+   },
+   "timing": {
+    "move_speed": 1500.0
+   },
+   "guard": {
+    "blocking_rate": 92,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 1,
+    "change_dir_cnt": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "009_Ice_FrozenState",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "009_Ice_FrozenState",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "009_Ice_FrozenState"
+   },
+   "assets": {
+    "explosion_effect": "glacies_as_arrow_exp.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "weapon_effect": "glacies_as_arrow.txt",
+    "wounded_sound": "mercenary/037/jin_effect_01.wav",
+    "defensed_sound": "mercenary/037/jin_effect_02.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "damage_rate": 15.0,
+    "blocking_rate": 92,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.25,
+    "change_dir_cnt": 1,
+    "change_range1": 0.0,
+    "change_angle_v1": 25.0,
+    "change_angle_h1": 0.0,
+    "move_speed": 1500.0,
+    "move_range": 700.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "009_Ice_FrozenState",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "009_Ice_FrozenState",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "009_Ice_FrozenState",
+    "weapon_effect": "glacies_as_arrow.txt",
+    "explosion_effect": "glacies_as_arrow_exp.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/037/jin_effect_01.wav",
+    "defensed_sound": "mercenary/037/jin_effect_02.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "360. 글라키에스 결정",
+   "name": "360ES_AS",
+   "desc_name": "Frost's Protection",
+   "desc": "After defending, creates ice weapons to attack (D: Twin Swords, S: Shield, A: Bow)",
+   "type": 1,
+   "sub_type": 174,
+   "gauge": {
+    "need_gauge": 40.0
+   },
+   "motion": {
+    "ani": "glacies_as_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 300,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "glacies_as_delay.ani",
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": 500.0,
+    "autotarget_min_angle": 0.0,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": 1,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": 1
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack410#s360_cloak",
+    "emoticon": "Ex2SkillIconPack410#s360_cloak",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "360ES_AS",
+    "desc_name": "Frost's Protection",
+    "desc": "After defending, creates ice weapons to attack (D: Twin Swords, S: Shield, A: Bow)",
+    "type": 1,
+    "sub_type": 174,
+    "need_gauge": 40.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "use_auto_target_value": 1,
+    "autotarget_range": 500.0,
+    "autotarget_min_angle": 0.0,
+    "autotatget_max_angle": 120.0,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_animation": "glacies_as_delay.ani",
+    "pre_delay_time": 300,
+    "skill_motion": "glacies_as_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "attack_type_count": 0,
+    "attack_type1": "",
+    "defense_loop_ani": "glacies_as_action.ani",
+    "defense_loop_ani_rate": 2.0,
+    "defense_loop_duration": 3000,
+    "attack_D_cnt": 7,
+    "attack_D1": "glacies_as_att_01.ani",
+    "attack_D1_time_rate": 1.0,
+    "attack_D1_delay": 0,
+    "attack_D1_type_count": 2,
+    "attack_D1_type1": 36002,
+    "attack_D1_type2": 36002,
+    "attack_D1_force_cnt": 1,
+    "attack_D1_force_move1": 1000,
+    "attack_D1_force_friction1": 5.0,
+    "attack_D1_type1_wounded": "guanyu_wounded_weak.ani",
+    "attack_D1_type1_wounded_time": 100,
+    "attack_D1_type2_wounded": "guanyu_wounded_weak.ani",
+    "attack_D1_type2_wounded_time": 100,
+    "attack_D2": "glacies_as_att_02.ani",
+    "attack_D2_time_rate": 1.0,
+    "attack_D2_delay": 0,
+    "attack_D2_type_count": 2,
+    "attack_D2_type1": 36002,
+    "attack_D2_type2": 36002,
+    "attack_D2_force_cnt": 1,
+    "attack_D2_force_move1": 1000,
+    "attack_D2_force_friction1": 5.0,
+    "attack_D2_type1_wounded": "guanyu_wounded_weak.ani",
+    "attack_D2_type1_wounded_time": 100,
+    "attack_D2_type2_wounded": "guanyu_wounded_weak.ani",
+    "attack_D2_type2_wounded_time": 100,
+    "attack_D3": "glacies_as_att_03.ani",
+    "attack_D3_time_rate": 1.0,
+    "attack_D3_delay": 0,
+    "attack_D3_type_count": 2,
+    "attack_D3_type1": 36002,
+    "attack_D3_type2": 36002,
+    "attack_D3_force_cnt": 1,
+    "attack_D3_force_move1": 1000,
+    "attack_D3_force_friction1": 5.0,
+    "attack_D3_type1_wounded": "guanyu_wounded_weak.ani",
+    "attack_D3_type1_wounded_time": 100,
+    "attack_D3_type2_wounded": "guanyu_wounded_weak.ani",
+    "attack_D3_type2_wounded_time": 100,
+    "attack_D4": "glacies_as_att_04.ani",
+    "attack_D4_time_rate": 1.0,
+    "attack_D4_delay": 0,
+    "attack_D4_type_count": 1,
+    "attack_D4_type1": 36002,
+    "attack_D4_force_cnt": 1,
+    "attack_D4_force_move1": 1000,
+    "attack_D4_force_friction1": 5.0,
+    "attack_D4_type1_wounded": "guanyu_wounded_weak.ani",
+    "attack_D4_type1_wounded_time": 100,
+    "attack_D5": "glacies_as_att_05.ani",
+    "attack_D5_time_rate": 1.0,
+    "attack_D5_delay": 0,
+    "attack_D5_type_count": 1,
+    "attack_D5_type1": 36002,
+    "attack_D5_force_cnt": 1,
+    "attack_D5_force_move1": 1000,
+    "attack_D5_force_friction1": 5.0,
+    "attack_D5_type1_wounded": "guanyu_wounded_weak.ani",
+    "attack_D5_type1_wounded_time": 100,
+    "attack_D6": "glacies_as_att_06.ani",
+    "attack_D6_time_rate": 1.0,
+    "attack_D6_delay": 0,
+    "attack_D6_type_count": 1,
+    "attack_D6_type1": 36002,
+    "attack_D6_force_cnt": 1,
+    "attack_D6_force_move1": 1000,
+    "attack_D6_force_friction1": 5.0,
+    "attack_D6_type1_wounded": "guanyu_wounded_weak.ani",
+    "attack_D6_type1_wounded_time": 100,
+    "attack_D7": "glacies_as_att_07.ani",
+    "attack_D7_time_rate": 1.0,
+    "attack_D7_delay": 0,
+    "attack_D7_type_count": 2,
+    "attack_D7_type1": 36003,
+    "attack_D7_type2": 36003,
+    "attack_D7_force_cnt": 1,
+    "attack_D7_force_move1": 1500,
+    "attack_D7_force_friction1": 5.0,
+    "attack_S": "glacies_as_att_08.ani",
+    "attack_S_time_rate": 1.0,
+    "attack_S_delay": 0,
+    "attack_S_type_count": 1,
+    "attack_S_type1": 36004,
+    "attack_S_force_cnt": 1,
+    "attack_S_force_move1": 7000,
+    "attack_S_force_friction1": 30.0,
+    "attack_A": "glacies_as_att_09.ani",
+    "attack_A_time_rate": 1.0,
+    "attack_A_delay": 0,
+    "attack_A_type_count": 1,
+    "attack_A_type1": 36005,
+    "attack_A_force_cnt": 2,
+    "attack_A_force_move1": 3800,
+    "attack_A_force_friction1": 20.0,
+    "attack_A_force_angle1": 180.0,
+    "attack_A_force_move2": 850,
+    "attack_A_force_friction2": 5.0,
+    "attack_A_force_angle2": 180.0,
+    "attack_A_type1_wounded": "guanyu_wounded_weak.ani",
+    "attack_A_type1_wounded_time": 100,
+    "jump_power_after_a_attack": 700.0,
+    "owner_buff_attack_skill_cnt": 10,
+    "owner_buff_attack_skill1": "360EB_AS_Wound_01",
+    "owner_buff_attack_skill2": "360EB_AS_Wound_02",
+    "owner_buff_attack_skill3": "360EB_AS_Wound_03",
+    "owner_buff_attack_skill4": "360EB_AS_Wound_04",
+    "owner_buff_attack_skill5": "360EB_AS_Wound_05",
+    "owner_buff_attack_skill6": "360EB_AS_Wound_06",
+    "owner_buff_attack_skill7": "360EB_AS_Wound_07",
+    "owner_buff_attack_skill8": "360EB_AS_Wound_08",
+    "owner_buff_attack_skill9": "360EB_AS_Wound_09",
+    "owner_buff_attack_skill10": "360EB_AS_Wound_10",
+    "no_change_fall_state": 1,
+    "enable_char_collision_skip": 2,
+    "enable_wound_skill": 1,
+    "state_escape_on_stand": 1,
+    "skill_protect_time": 5000,
+    "skill_sound": "",
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "icon": "Ex2SkillIconPack410#s360_cloak",
+    "skill_emoticon": "Ex2SkillIconPack410#s360_cloak"
+   },
+   "raw_notes": {
+    "defense_loop_ani": "공격 대기 애니 설정",
+    "attack_D_cnt": "+D",
+    "attack_S": "+S",
+    "attack_A": "+A",
+    "jump_power_after_a_attack": "점프키 공격 후 점프 설정",
+    "owner_buff_attack_skill_cnt": "스킬 시작 시 오너 버프 설정(type이 1인 스킬 모두 사용 가능)"
+   }
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "360. 글라키에스 결정",
+   "name": "360EB_AS_Wound_01",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_01",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "360EB_AS_Wound_02",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_02",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff3": {
+   "slot": null,
+   "name": "360EB_AS_Wound_03",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_03",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff4": {
+   "slot": null,
+   "name": "360EB_AS_Wound_04",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_04",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff5": {
+   "slot": null,
+   "name": "360EB_AS_Wound_05",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_05",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff6": {
+   "slot": null,
+   "name": "360EB_AS_Wound_06",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_06",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff7": {
+   "slot": null,
+   "name": "360EB_AS_Wound_07",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_07",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff8": {
+   "slot": null,
+   "name": "360EB_AS_Wound_08",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_08",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff9": {
+   "slot": null,
+   "name": "360EB_AS_Wound_09",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_09",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff10": {
+   "slot": null,
+   "name": "360EB_AS_Wound_10",
+   "identity": {
+    "type": 192,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 192,
+    "name": "360EB_AS_Wound_10",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "add_buff_cnt": 1,
+    "add_buff1": "360ES_AS_Stun_Att"
+   }
+  },
+  "buff11": {
+   "slot": null,
+   "name": "360ES_AS_Stun_Att",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 50
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 36001,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "360ES_AS_Stun_Att",
+    "operation_type": 1,
+    "duration": 50,
+    "good_bad_type": 1,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 36001,
+    "call_attribute1_time": 0
+   }
+  }
+ },
+ "items": null,
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "360. 글라키에스 결정",
+   "growth_info_num": 31360,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {},
+ "assets_refs": {
+  ".ani": [
+   "glacies_as_action.ani",
+   "glacies_as_att_01.ani",
+   "glacies_as_att_02.ani",
+   "glacies_as_att_03.ani",
+   "glacies_as_att_04.ani",
+   "glacies_as_att_05.ani",
+   "glacies_as_att_06.ani",
+   "glacies_as_att_07.ani",
+   "glacies_as_att_08.ani",
+   "glacies_as_att_09.ani",
+   "glacies_as_delay.ani",
+   "guanyu_wounded_weak.ani"
+  ],
+  ".txt": [
+   "attack_eff_blue.txt",
+   "glacies_as_arrow.txt",
+   "glacies_as_arrow_exp.txt",
+   "ice_exp01.txt",
+   "ice_exp03.txt",
+   "skill_eff_blue.txt",
+   "sp2_ice_explosion.txt"
+  ],
+  ".wav": [
+   "mercenary/009/ice_hit_01.wav",
+   "mercenary/037/jin_effect_01.wav",
+   "mercenary/037/jin_effect_02.wav",
+   "mercenary/037/jin_effect_03.wav"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "glacies_as_action.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_action.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_att_01.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_att_01.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_att_02.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_att_02.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_att_03.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_att_03.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_att_04.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_att_04.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_att_05.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_att_05.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_att_06.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_att_06.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_att_07.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_att_07.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_att_08.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_att_08.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_att_09.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_att_09.ani"
+    ]
+   },
+   {
+    "name": "glacies_as_delay.ani",
+    "found": [
+     "rs/resource/animation/glacies_as_delay.ani"
+    ]
+   },
+   {
+    "name": "guanyu_wounded_weak.ani",
+    "found": []
+   }
+  ],
+  ".skl": [],
+  ".msh": [],
+  ".cms": [],
+  ".txt": [
+   {
+    "name": "attack_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_blue.txt"
+    ]
+   },
+   {
+    "name": "glacies_as_arrow.txt",
+    "found": [
+     "rs/resource/effect/glacies_as_arrow.txt"
+    ]
+   },
+   {
+    "name": "glacies_as_arrow_exp.txt",
+    "found": [
+     "rs/resource/effect/glacies_as_arrow_exp.txt"
+    ]
+   },
+   {
+    "name": "ice_exp01.txt",
+    "found": [
+     "rs/resource/effect/ice_exp01.txt"
+    ]
+   },
+   {
+    "name": "ice_exp03.txt",
+    "found": [
+     "rs/resource/effect/ice_exp03.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_blue.txt"
+    ]
+   },
+   {
+    "name": "sp2_ice_explosion.txt",
+    "found": [
+     "rs/resource/effect/sp2_ice_explosion.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "mercenary/009/ice_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/009/ice_hit_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/037/jin_effect_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/037/jin_effect_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/037/jin_effect_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/037/jin_effect_02.wav"
+    ]
+   },
+   {
+    "name": "mercenary/037/jin_effect_03.wav",
+    "found": [
+     "map/resource/wave/mercenary/037/jin_effect_03.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

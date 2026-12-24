@@ -1,0 +1,348 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "034",
+  "assetKey": "hero/034-running-back",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 9,
+   "attributes": 20
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/nfl_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/nfl_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_nfl_cloak.msh",
+    "map/resource/mesh/drop_nfl_helmet.msh",
+    "map/resource/mesh/drop_nfl_upper.msh",
+    "map/resource/mesh/drop_nfl_weapon.msh",
+    "map/resource/mesh/nfl_cloak.msh",
+    "map/resource/mesh/nfl_helmet.msh",
+    "map/resource/mesh/nfl_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "savage_giant.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "guanyu_wounded_weak.ani",
+    "kumiho_as_action.ani",
+    "kumiho_as_delay.ani",
+    "metal_ad_action.ani",
+    "metal_ad_delay.ani",
+    "nfl_as_action.ani",
+    "nfl_as_delay.ani",
+    "nfl_asd_action.ani",
+    "nfl_asd_delay.ani",
+    "nfl_branch_01.ani",
+    "nfl_charge_crash.ani",
+    "nfl_charge_delay.ani",
+    "nfl_charge_end.ani",
+    "nfl_charge_loop.ani",
+    "nfl_charge_move_bk.ani",
+    "nfl_charge_move_fr.ani",
+    "nfl_charge_move_lt.ani",
+    "nfl_charge_move_rt.ani",
+    "nfl_charge_run.ani",
+    "nfl_charge_stun.ani",
+    "nfl_dash_att_02.ani",
+    "nfl_dash_attack_01.ani",
+    "nfl_dash_run.ani",
+    "nfl_defense.ani",
+    "nfl_delay.ani",
+    "nfl_land_attack_01.ani",
+    "nfl_land_ready.ani",
+    "nfl_normal_attack_01.ani",
+    "nfl_normal_attack_02.ani",
+    "nfl_normal_attack_03.ani",
+    "nfl_normal_run.ani"
+   ],
+   "nAnimRefs": 46
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 36,
+ "name": "Running Back",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "nfl_body",
+ "mesh": "nfl_body",
+ "controls": [
+  "J  034MS_SD",
+  "K  034MS_ASD"
+ ],
+ "gear": [
+  13400,
+  13401,
+  13402,
+  13403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "034-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 108,
+   "recovery": 0,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 10,
+   "launchUp": 11,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "nfl_charge_run.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "special collision_nfl_head.cms"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "win_face.dds 1800 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "nfl_charge_run.txt"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "nfl_charge_run.txt"
+    },
+    {
+     "tick": 48,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 48,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 54,
+     "type": "vfx",
+     "param": "nfl_charge_run.txt"
+    },
+    {
+     "tick": 54,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 66,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 66,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 72,
+     "type": "vfx",
+     "param": "nfl_charge_run.txt"
+    },
+    {
+     "tick": 84,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 84,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 90,
+     "type": "vfx",
+     "param": "nfl_charge_run.txt"
+    },
+    {
+     "tick": 108,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nfl_sd_loop.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "034-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 24,
+   "recovery": 36,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 180 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "r_foot 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 11,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_foot"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "nfl_asd_exp.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 35,
+     "type": "expression",
+     "param": "pickup_face.dds 600 all"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 48,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/nfl_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

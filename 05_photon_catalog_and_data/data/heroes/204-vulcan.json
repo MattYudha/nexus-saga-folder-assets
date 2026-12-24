@@ -1,0 +1,168 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "202",
+  "assetKey": "hero/202-vulcan",
+  "roleReason": "weapon 'Vulcan Machine Gun' contains 'gun'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 52
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/cross_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/cross_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/cross_cap.msh",
+    "map/resource/mesh/cross_cloak.msh",
+    "map/resource/mesh/cross_hand.msh",
+    "map/resource/mesh/cross_weapon.msh",
+    "map/resource/mesh/drop_cross_cap.msh",
+    "map/resource/mesh/drop_cross_cloak.msh",
+    "map/resource/mesh/drop_cross_upper.msh",
+    "map/resource/mesh/drop_cross_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "alchemist_ad_action.ani",
+    "alchemist_ad_delay.ani",
+    "award_motion_bad_02.ani",
+    "cross_ad_action.ani",
+    "cross_ad_delay.ani",
+    "cross_as_action.ani",
+    "cross_as_delay.ani",
+    "cross_asd_delay.ani",
+    "cross_asd_end.ani",
+    "cross_asd_loop.ani",
+    "cross_asd_ready.ani",
+    "cross_branch_01.ani",
+    "cross_branch_02.ani",
+    "cross_branch_03.ani",
+    "cross_charge_end.ani",
+    "cross_charge_loop_center.ani",
+    "cross_charge_loop_down.ani",
+    "cross_charge_loop_move.ani",
+    "cross_charge_loop_up.ani",
+    "cross_charge_start.ani",
+    "cross_dash_att_01.ani",
+    "cross_dash_run.ani",
+    "cross_defence.ani",
+    "cross_delay.ani",
+    "cross_jump_att_01.ani",
+    "cross_jump_branch.ani",
+    "cross_jump_charge_att.ani",
+    "cross_jump_charge_att_land.ani",
+    "cross_jump_end.ani",
+    "cross_jumpping.ani",
+    "cross_nor_att_01.ani",
+    "cross_nor_att_02.ani"
+   ],
+   "nAnimRefs": 47
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 204,
+ "name": "Vulcan",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "cross_body",
+ "mesh": "cross_body",
+ "controls": [
+  "J  202ES_deathangel_asd",
+  "K  202MS_SD"
+ ],
+ "gear": [
+  30200,
+  30201,
+  30202,
+  30203
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "202-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "061. 강림도령 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "202-skill3",
+   "kind": "melee",
+   "startup": 5,
+   "active": 10,
+   "recovery": 6,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/014/as_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/014/spear_hit_01.wav"
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/071/071_voice_eff_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/cross_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,3803 @@
+{
+ "mercenary": "256",
+ "display_name": "Normal",
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\256\\256_attack.ini",
+   "bytes": 14538,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 13,
+   "n_keys": 479,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\256\\256_skill.ini",
+   "bytes": 1010,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 29,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\256\\256_buff.ini",
+   "bytes": 5593,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 18,
+   "n_keys": 186,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "item": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\256\\256_item.ini",
+   "bytes": 9830,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 5,
+   "n_keys": 256,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\256\\256_growth.ini",
+   "bytes": 1094,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 5,
+   "n_keys": 33,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 12,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "25601": {
+   "id": 25601,
+   "slot": "256. 신성 사제; Normal",
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 7.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 3.2,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1000,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 1000,
+    "ball_air_blow_power": 300
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "256MB_Nor_Att_01"
+   },
+   "assets": {
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_01.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 3.2,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6,
+    "damage_rate": 7.0,
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 100,
+    "FC_blocking_rate": 100,
+    "target_buff_cnt": 1,
+    "target_buff1": "256MB_Nor_Att_01",
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_01.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 1000,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 1000,
+    "ball_air_blow_power": 300,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25602": {
+   "id": 25602,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 11.0
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 1.0,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 6,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1200,
+    "ball_blow_power": 600,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 600
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.0,
+    "blow_target": 6,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 11.0,
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 100,
+    "FC_blocking_rate": 100,
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 1200,
+    "ball_blow_power": 600,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 600,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25603": {
+   "id": 25603,
+   "slot": null,
+   "identity": {
+    "type": 29,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 0.0,
+    "disable_hit_count": 1
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 0
+   },
+   "target_buffs": {
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "256MB_Nor_Att_02"
+   },
+   "assets": {
+    "no_item_drop": 1
+   },
+   "raw": {
+    "type": 29,
+    "element_type": 0,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6,
+    "frozen_break": 1,
+    "no_item_drop": 1,
+    "disable_hit_count": 1,
+    "damage_rate": 0.0,
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "256MB_Nor_Att_02"
+   },
+   "raw_notes": {}
+  },
+  "25604": {
+   "id": 25604,
+   "slot": null,
+   "identity": {
+    "type": 29,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 0.0,
+    "disable_hit_count": 1
+   },
+   "force": {
+    "push_power": 0.0,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 0.1,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.8,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 0
+   },
+   "target_buffs": {},
+   "assets": {
+    "no_item_drop": 1
+   },
+   "raw": {
+    "type": 29,
+    "element_type": 0,
+    "push_power_linear": 1,
+    "push_power": 0.0,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.1,
+    "air_blow_power": 2.8,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1,
+    "no_item_drop": 1,
+    "disable_hit_count": 1,
+    "damage_rate": 0.0,
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0
+   },
+   "raw_notes": {}
+  },
+  "25605": {
+   "id": 25605,
+   "slot": "Dash",
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 11.0,
+    "collision_delay": 0,
+    "char_piercing": 2
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 1.0,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.25,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1250,
+    "ball_blow_power": 1750,
+    "ball_air_push_power": 1250,
+    "ball_air_blow_power": 1750
+   },
+   "range": {
+    "move_range": 525.0,
+    "map_collisionbox_rate": 0.25
+   },
+   "timing": {
+    "move_speed": 1100.0
+   },
+   "guard": {
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 2,
+    "target_buff1": "000_Fast_Getup",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "000_Fast_Getup",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "000_Fast_Getup"
+   },
+   "assets": {
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "weapon_effect": "priest_dash_fire.txt",
+    "wounded_sound": "mercenary/004/fire_hit_01.wav",
+    "defensed_sound": "mercenary/004/fire_hit_01.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 1.25,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "defense_success_ani_type": 0,
+    "damage_rate": 11.0,
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "char_piercing": 2,
+    "piercing_live_time": 75,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.25,
+    "move_speed": 1100.0,
+    "move_range": 525.0,
+    "target_buff_cnt": 2,
+    "target_buff1": "000_Fast_Getup",
+    "target_buff2": "256MB_Dash_State",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "000_Fast_Getup",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "000_Fast_Getup",
+    "weapon_effect": "priest_dash_fire.txt",
+    "boom_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/004/fire_hit_01.wav",
+    "defensed_sound": "mercenary/004/fire_hit_01.wav",
+    "ball_push_power": 1250,
+    "ball_blow_power": 1750,
+    "ball_air_push_power": 1250,
+    "ball_air_blow_power": 1750,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25606": {
+   "id": 25606,
+   "slot": "Jump",
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0,
+    "char_piercing": 2
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 1.25,
+    "air_push_power": 0.75,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {
+    "move_range": 525.0,
+    "change_range1": 0.0,
+    "change_angle_h1": 0.0,
+    "change_angle_v1": 0.0,
+    "map_collisionbox_rate": 0.25
+   },
+   "timing": {
+    "move_speed": 1100.0
+   },
+   "guard": {
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "change_dir_cnt": 1,
+    "shake_camera": 10
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "weapon_effect": "priest_jump_fire.txt",
+    "wounded_sound": "mercenary/004/fire_hit_01.wav",
+    "defensed_sound": "mercenary/004/fire_hit_01.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 10,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 1.25,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.75,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 6.0,
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "char_piercing": 2,
+    "piercing_live_time": 75,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.25,
+    "move_speed": 1100.0,
+    "move_range": 525.0,
+    "change_dir_cnt": 1,
+    "change_range1": 0.0,
+    "change_angle_v1": 0.0,
+    "change_angle_h1": 0.0,
+    "start_offset_x": 0.0,
+    "start_offset_y": 0.0,
+    "start_offset_z": 0.0,
+    "weapon_effect": "priest_jump_fire.txt",
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/004/fire_hit_01.wav",
+    "defensed_sound": "mercenary/004/fire_hit_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25607": {
+   "id": 25607,
+   "slot": null,
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0,
+    "char_piercing": 2
+   },
+   "force": {
+    "push_power": 1.25,
+    "push_power_linear": 1,
+    "blow_power": 1.25,
+    "air_push_power": 0.75,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {
+    "move_range": 525.0,
+    "change_range1": 0.0,
+    "change_angle_h1": 0.0,
+    "change_angle_v1": 0.0,
+    "map_collisionbox_rate": 0.25
+   },
+   "timing": {
+    "move_speed": 1100.0
+   },
+   "guard": {
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "change_dir_cnt": 1,
+    "shake_camera": 10
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "weapon_effect": "priest_jump_fire.txt",
+    "wounded_sound": "mercenary/004/fire_hit_01.wav",
+    "defensed_sound": "mercenary/004/fire_hit_01.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 10,
+    "push_power_linear": 1,
+    "push_power": 1.25,
+    "blow_power": 1.25,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.75,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 6.0,
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "char_piercing": 2,
+    "piercing_live_time": 75,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.25,
+    "move_speed": 1100.0,
+    "move_range": 525.0,
+    "change_dir_cnt": 1,
+    "change_range1": 0.0,
+    "change_angle_v1": 0.0,
+    "change_angle_h1": 0.0,
+    "start_offset_x": 0.0,
+    "start_offset_y": 0.0,
+    "start_offset_z": 0.0,
+    "weapon_effect": "priest_jump_fire.txt",
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/004/fire_hit_01.wav",
+    "defensed_sound": "mercenary/004/fire_hit_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25608": {
+   "id": 25608,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 11.0,
+    "bound_blow_damage_rate": 0.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 9,
+    "bound_blow_force_power": 0.25,
+    "bound_blow_gravity_rate": 2.5,
+    "bound_blow_jump_power": 3.2,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 500,
+    "ball_blow_power": 1500,
+    "ball_air_push_power": 500,
+    "ball_air_blow_power": 1500
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 2,
+    "target_buff1": "256MB_Jump_Charge_Att_Cnt",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "256MB_Jump_Charge_Att_Cnt",
+    "target_air_buff2": "000_Fast_Getup",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "256MB_Jump_Charge_Att_Cnt"
+   },
+   "assets": {
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 9,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 11.0,
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 85,
+    "target_buff_cnt": 2,
+    "target_buff1": "256MB_Jump_Charge_Att_Cnt",
+    "target_buff2": "000_Fast_Getup",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "256MB_Jump_Charge_Att_Cnt",
+    "target_air_buff2": "000_Fast_Getup",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "256MB_Jump_Charge_Att_Cnt",
+    "target_down_buff2": "000_Fast_Getup",
+    "bound_blow_jump_power": 3.2,
+    "bound_blow_force_power": 0.25,
+    "bound_blow_gravity_rate": 2.5,
+    "bound_blow_damage_rate": 0.0,
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 500,
+    "ball_blow_power": 1500,
+    "ball_air_push_power": 500,
+    "ball_air_blow_power": 1500,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25609": {
+   "id": 25609,
+   "slot": null,
+   "identity": {
+    "type": 29,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 0.0,
+    "bound_blow_damage_rate": 0.0,
+    "disable_hit_count": 1
+   },
+   "force": {
+    "push_power": 0.25,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 9,
+    "bound_blow_force_power": 0.5,
+    "bound_blow_gravity_rate": 2.5,
+    "bound_blow_jump_power": 1.0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 0,
+    "enable_down_attack": 1
+   },
+   "target_buffs": {},
+   "assets": {
+    "no_item_drop": 1
+   },
+   "raw": {
+    "type": 29,
+    "element_type": 0,
+    "push_power_linear": 1,
+    "push_power": 0.25,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 9,
+    "attack_direction_type": 0,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "no_item_drop": 1,
+    "disable_hit_count": 1,
+    "damage_rate": 0.0,
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "bound_blow_jump_power": 1.0,
+    "bound_blow_force_power": 0.5,
+    "bound_blow_gravity_rate": 2.5,
+    "bound_blow_damage_rate": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25610": {
+   "id": 25610,
+   "slot": "Charge",
+   "identity": {
+    "type": 8,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 7.0
+   },
+   "force": {
+    "push_power": 0.0,
+    "push_power_linear": 1,
+    "blow_power": 4.0,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 4.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 300,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 1200
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 75,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "weapon_effect": "none.txt",
+    "wounded_sound": "",
+    "defensed_sound": ""
+   },
+   "raw": {
+    "type": 8,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.0,
+    "blow_power": 4.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 4.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_defense_sound": 1,
+    "enable_protect_col": 1,
+    "damage_rate": 7.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 75,
+    "zone_collision_type": 2,
+    "zone_wound_type": 1,
+    "zone_live_time": 45,
+    "zone_offset": 0.0,
+    "zone_height_offset": 0.0,
+    "zone_range": 110.0,
+    "zone_angle": 360.0,
+    "zone_up_height": 1500.0,
+    "zone_under_height": 0.0,
+    "weapon_effect": "none.txt",
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "",
+    "defensed_sound": "",
+    "ball_push_power": 300,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 1200,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25611": {
+   "id": 25611,
+   "slot": null,
+   "identity": {
+    "type": 8,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 11.0
+   },
+   "force": {
+    "push_power": 0.0,
+    "push_power_linear": 1,
+    "blow_power": 4.4,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 4.4,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 300,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 1200
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 75,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "weapon_effect": "none.txt",
+    "wounded_sound": "",
+    "defensed_sound": ""
+   },
+   "raw": {
+    "type": 8,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.0,
+    "blow_power": 4.4,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 4.4,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_defense_sound": 1,
+    "enable_protect_col": 1,
+    "damage_rate": 11.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 75,
+    "zone_collision_type": 2,
+    "zone_wound_type": 1,
+    "zone_live_time": 45,
+    "zone_offset": 0.0,
+    "zone_height_offset": 0.0,
+    "zone_range": 110.0,
+    "zone_angle": 360.0,
+    "zone_up_height": 1500.0,
+    "zone_under_height": 0.0,
+    "weapon_effect": "none.txt",
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "",
+    "defensed_sound": "",
+    "ball_push_power": 300,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 1200,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "25612": {
+   "id": 25612,
+   "slot": "SD",
+   "identity": {
+    "type": 26,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 11.0
+   },
+   "force": {
+    "push_power": 0.0,
+    "push_power_linear": 1,
+    "blow_power": 4.4,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 4.4,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 300,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 1200
+   },
+   "range": {},
+   "timing": {
+    "weapon_ignore_time": 0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 75,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 0,
+    "enable_down_attack": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "",
+    "defensed_sound": ""
+   },
+   "raw": {
+    "type": 26,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.0,
+    "blow_power": 4.4,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 4.4,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "attack_direction_type": 0,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "weapon_ignore_time": 0,
+    "enable_protect_col": 1,
+    "damage_rate": 11.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 75,
+    "explosion_effect": "knight_exp03.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "",
+    "defensed_sound": "",
+    "ball_push_power": 300,
+    "ball_blow_power": 1200,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 1200,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "256. 신성 사제; SD",
+   "name": "256MS_SD",
+   "desc_name": "Sanctification",
+   "desc": "Creates an area to protect allies",
+   "type": 3,
+   "sub_type": 5,
+   "gauge": {
+    "need_gauge": 54.0
+   },
+   "motion": {
+    "ani": "priest_sd_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 1100,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "priest_sd_delay.ani",
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": 1,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "SkillIconPack107#s256_weapon",
+    "emoticon": "SkillIconPack107#s256_weapon",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "256MS_SD",
+    "desc_name": "Sanctification",
+    "desc": "Creates an area to protect allies",
+    "type": 3,
+    "sub_type": 5,
+    "need_gauge": 54.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "skill_cancel_by_buff": 1,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_animation": "priest_sd_delay.ani",
+    "pre_delay_time": 1100,
+    "skill_motion": "priest_sd_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "area_weapon_name": "256MA_SD_Area",
+    "circle_duration": 1500,
+    "circle_offset": 175.0,
+    "red_team_circle": "priest_sd_circle_red.txt",
+    "blue_team_circle": "priest_sd_circle_blue.txt",
+    "icon": "SkillIconPack107#s256_weapon",
+    "skill_emoticon": "SkillIconPack107#s256_weapon"
+   },
+   "raw_notes": {}
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "256. 신성 사제; Normal",
+   "name": "256MB_Nor_Att_01",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 50
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25603,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "256MB_Nor_Att_01",
+    "operation_type": 1,
+    "duration": 50,
+    "good_bad_type": 1,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25603,
+    "call_attribute1_time": 0,
+    "call_attribute1_wound_ani": "knight_wounded_weak03.ani",
+    "call_attribute1_wound_duration": 405
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "256MB_Nor_Att_02",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 50
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25604,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "256MB_Nor_Att_02",
+    "good_bad_type": 1,
+    "operation_type": 1,
+    "duration": 50,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25604,
+    "call_attribute1_time": 0,
+    "call_attribute1_wound_ani": "knight_wounded_weak03.ani",
+    "call_attribute1_wound_duration": 405
+   }
+  },
+  "buff3": {
+   "slot": "Dash",
+   "name": "256MB_Dash_State",
+   "identity": {
+    "type": 36,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 600
+   },
+   "damage": {
+    "enable_damage": 1
+   },
+   "force": {},
+   "move": {
+    "float_friction_amt": 1250.0,
+    "float_gravity_amt": 75.0,
+    "float_jump_power": 500.0,
+    "float_off_height": 0.0,
+    "float_blow_rate": 1.0
+   },
+   "hp_gauge": {},
+   "anim": {
+    "float_animation": "priest_floating.ani",
+    "float_catch_animation": "priest_floating.ani"
+   },
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    "003_GODBless_State",
+    "017EB_GODBless_State",
+    "057MB_Charge_Protect",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "024_Lightning_Resist",
+    "000_protect_State3",
+    "051EB_Safety_AD_State",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "003MB_AD_State_Powerup_No2",
+    "318EB_AD_State",
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "cancel_type": 2,
+    "suicide_exception_cnt": 13
+   },
+   "raw": {
+    "type": 36,
+    "name": "256MB_Dash_State",
+    "operation_type": 1,
+    "duration": 600,
+    "good_bad_type": 1,
+    "float_min_time": 600,
+    "float_max_time": 600,
+    "float_jump_power": 500.0,
+    "float_gravity_amt": 75.0,
+    "float_friction_amt": 1250.0,
+    "float_off_height": 0.0,
+    "float_blow_rate": 1.0,
+    "float_animation": "priest_floating.ani",
+    "float_catch_animation": "priest_floating.ani",
+    "cancel_type": 2,
+    "enable_damage": 1,
+    "creator_look": 1,
+    "buff_effect": "priest_floating.txt",
+    "buff_end_effect": "priest_floating_close.txt",
+    "buff_end_buff": "000_Fast_Getup",
+    "suicide_exception_cnt": 13,
+    "suicide_exception_buff1": "003_GODBless_State",
+    "suicide_exception_buff2": "017EB_GODBless_State",
+    "suicide_exception_buff3": "057MB_Charge_Protect",
+    "suicide_exception_buff4": "034EB_kumiho_State",
+    "suicide_exception_buff5": "000_protect_State1",
+    "suicide_exception_buff6": "000_protect_State2",
+    "suicide_exception_buff7": "024_Lightning_Resist",
+    "suicide_exception_buff8": "000_protect_State3",
+    "suicide_exception_buff9": "051EB_Safety_AD_State",
+    "suicide_exception_buff10": "npc_protection_state",
+    "suicide_exception_buff11": "052EB_druid_protect",
+    "suicide_exception_buff12": "003MB_AD_State_Powerup_No2",
+    "suicide_exception_buff13": "318EB_AD_State"
+   }
+  },
+  "buff4": {
+   "slot": "Jump",
+   "name": "256MB_Jump_Charge_Att_Cnt",
+   "identity": {
+    "type": 57,
+    "good_bad_type": 0,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 8000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    "256MB_Jump_Charge_Att_Balance"
+   ],
+   "misc": {
+    "immune_cnt": 1
+   },
+   "raw": {
+    "type": 57,
+    "name": "256MB_Jump_Charge_Att_Cnt",
+    "operation_type": 1,
+    "duration": 8000,
+    "good_bad_type": 0,
+    "get_up_state_force_end": 1,
+    "immune_cnt": 1,
+    "immune_buff": "256MB_Jump_Charge_Att_Balance"
+   }
+  },
+  "buff5": {
+   "slot": null,
+   "name": "256MB_Jump_Charge_Att_Balance",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 50
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25609,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "256MB_Jump_Charge_Att_Balance",
+    "operation_type": 1,
+    "duration": 50,
+    "good_bad_type": 1,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 25609,
+    "call_attribute1_time": 0
+   }
+  },
+  "buff6": {
+   "slot": "Charge",
+   "name": "256MB_Charge_State",
+   "identity": {
+    "type": 3,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    "256MB_Charge_State",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "suicide_exception_cnt": 1
+   },
+   "raw": {
+    "type": 3,
+    "name": "256MB_Charge_State",
+    "operation_type": 1,
+    "duration": 5000,
+    "call_buff_cnt": 4,
+    "call_buff1_name": "256MB_Charge_Def",
+    "call_buff1_time": 0,
+    "call_buff2_name": "256MB_Charge_Sys",
+    "call_buff2_time": 0,
+    "suicide_exception_cnt": 1,
+    "suicide_exception_buff1": "256MB_Charge_State"
+   }
+  },
+  "buff7": {
+   "slot": null,
+   "name": "256MB_Max_Charge_State",
+   "identity": {
+    "type": 3,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    "256MB_Max_Charge_State",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "suicide_exception_cnt": 1
+   },
+   "raw": {
+    "type": 3,
+    "name": "256MB_Max_Charge_State",
+    "operation_type": 1,
+    "duration": 5000,
+    "call_buff_cnt": 4,
+    "call_buff1_name": "256MB_Charge_Def",
+    "call_buff1_time": 0,
+    "call_buff2_name": "256MB_Charge_Sys",
+    "call_buff2_time": 0,
+    "call_buff3_name": "256MB_Charge_Protect",
+    "call_buff3_time": 0,
+    "call_buff4_name": "256MB_Charge_Dispel_Team",
+    "call_buff4_time": 0,
+    "suicide_exception_cnt": 1,
+    "suicide_exception_buff1": "256MB_Max_Charge_State"
+   }
+  },
+  "buff8": {
+   "slot": null,
+   "name": "256MB_Charge_Def",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "256MB_Charge_Def",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 2,
+    "wounded_cnt": 0,
+    "wounded_rate": 0.8,
+    "buff_effect": "priest_charge_state_team.txt"
+   }
+  },
+  "buff9": {
+   "slot": null,
+   "name": "256MB_Charge_Sys",
+   "identity": {
+    "type": 46,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 46,
+    "name": "256MB_Charge_Sys",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 2,
+    "system_damage_rate": 0.8
+   }
+  },
+  "buff10": {
+   "slot": null,
+   "name": "256MB_Charge_Protect",
+   "identity": {
+    "type": 35,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 2000
+   },
+   "damage": {
+    "damage_rate": 0.0
+   },
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 35,
+    "name": "256MB_Charge_Protect",
+    "operation_type": 1,
+    "duration": 2000,
+    "good_bad_type": 2,
+    "damage_rate": 0.0,
+    "buff_effect": "angel_protect.txt",
+    "buff_end_effect": "angel_protect_end.txt",
+    "outline_enable": 1,
+    "outline_thickness": 2.0,
+    "outline_color_red": 0.5,
+    "outline_color_green": 0.7,
+    "outline_color_blue": 1.0,
+    "outline_color_alpha": 0.5
+   }
+  },
+  "buff11": {
+   "slot": null,
+   "name": "256MB_Charge_Dispel_Team",
+   "identity": {
+    "type": 135,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 1000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 135,
+    "name": "256MB_Charge_Dispel_Team",
+    "operation_type": 1,
+    "duration": 1000,
+    "good_bad_type": 2,
+    "dispel_type": 1,
+    "escape_catch_state": 1,
+    "buff_effect": "priest_as_team.txt"
+   }
+  },
+  "buff12": {
+   "slot": null,
+   "name": "256MB_Charge_Dispel_Enemy",
+   "identity": {
+    "type": 135,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 1000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 135,
+    "name": "256MB_Charge_Dispel_Enemy",
+    "operation_type": 1,
+    "duration": 1000,
+    "good_bad_type": 1,
+    "dispel_type": 2,
+    "buff_effect": "priest_as_enemy.txt"
+   }
+  },
+  "buff13": {
+   "slot": "SD",
+   "name": "256MB_SD_Def",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 4950
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "256MB_SD_Def",
+    "operation_type": 1,
+    "duration": 4950,
+    "good_bad_type": 2,
+    "wounded_cnt": 0,
+    "wounded_rate": 0.8,
+    "buff_effect": "priest_charge_state_team.txt"
+   }
+  },
+  "buff14": {
+   "slot": null,
+   "name": "256MB_SD_Sys",
+   "identity": {
+    "type": 46,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 4950
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 46,
+    "name": "256MB_SD_Sys",
+    "operation_type": 1,
+    "duration": 4950,
+    "good_bad_type": 2,
+    "system_damage_rate": 0.8
+   }
+  },
+  "buff15": {
+   "slot": null,
+   "name": "256MB_SD_Protect",
+   "identity": {
+    "type": 35,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 2000
+   },
+   "damage": {
+    "damage_rate": 0.0
+   },
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 35,
+    "name": "256MB_SD_Protect",
+    "operation_type": 1,
+    "duration": 2000,
+    "good_bad_type": 2,
+    "damage_rate": 0.0,
+    "buff_effect": "angel_protect.txt",
+    "buff_end_effect": "angel_protect_end.txt",
+    "outline_enable": 1,
+    "outline_thickness": 2.0,
+    "outline_color_red": 0.5,
+    "outline_color_green": 0.7,
+    "outline_color_blue": 1.0,
+    "outline_color_alpha": 0.5
+   }
+  },
+  "buff16": {
+   "slot": null,
+   "name": "256MB_SD_Dispel_Team",
+   "identity": {
+    "type": 135,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 1000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 135,
+    "name": "256MB_SD_Dispel_Team",
+    "operation_type": 1,
+    "duration": 1000,
+    "good_bad_type": 2,
+    "dispel_type": 1,
+    "escape_catch_state": 1,
+    "buff_effect": "priest_as_team.txt"
+   }
+  },
+  "buff17": {
+   "slot": null,
+   "name": "256MB_SD_Dispel_Enemy",
+   "identity": {
+    "type": 135,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 1000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 135,
+    "name": "256MB_SD_Dispel_Enemy",
+    "operation_type": 1,
+    "duration": 1000,
+    "good_bad_type": 1,
+    "dispel_type": 2,
+    "buff_effect": "priest_as_enemy.txt"
+   }
+  }
+ },
+ "items": {
+  "item1": {
+   "slot": "256. 신성사제; Weapon",
+   "name": "Priest Bible",
+   "item_type": "WEAPON",
+   "sub_type": "HOLY_PRIEST",
+   "armor_class": 7.5,
+   "speed_class": -2.5,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_priest_weapon.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     "priest_weapon",
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": "collision_priest_weapon.cms",
+    "collision_mesh_scale": 1.5
+   },
+   "camera": {
+    "item_cam": {
+     "item_cam_height": 540.0,
+     "item_cam_distance": 1200.0,
+     "item_cam_fov": 35.0,
+     "item_cam_zoom_time": 500
+    },
+    "run_cam": {
+     "run_cam_height": 540.0,
+     "run_cam_distance": 1200.0,
+     "run_cam_fov": 35.0
+    }
+   },
+   "raw": {
+    "name": "Priest Bible",
+    "code": 256,
+    "enable_class": 256,
+    "set_item_code": 700256,
+    "growth_info_num1": 2561,
+    "item_large_icon0": "ItemIconPack108#n256_weapon",
+    "grade_type": 3,
+    "item_type": "WEAPON",
+    "sub_type": "HOLY_PRIEST",
+    "armor_class": 7.5,
+    "speed_class": -2.5,
+    "priority_defense": 30.0,
+    "priority_dash": 30.0,
+    "priority_jump": 30.0,
+    "priority_getup": 30.0,
+    "priority_wounded": 30.0,
+    "priority_delay": 30.0,
+    "priority_run": 30.0,
+    "priority_attack": 30.0,
+    "priority_extend_attack": 30.0,
+    "delay_camera_buff": "000_Delay_Sight",
+    "item_cam_height": 540.0,
+    "item_cam_distance": 1200.0,
+    "item_cam_fov": 35.0,
+    "item_cam_zoom_time": 500,
+    "run_cam_height": 540.0,
+    "run_cam_distance": 1200.0,
+    "run_cam_fov": 35.0,
+    "run_cam_zoom_time": 500,
+    "charging_cam_height": 864.0,
+    "charging_cam_distance": 1920.0,
+    "charging_cam_fov": 35.0,
+    "charging_cam_zoom_distance": 500,
+    "field_mesh0": "staticmodel/drop_priest_weapon.txt",
+    "equip_mesh0": "priest_weapon",
+    "collision_mesh": "collision_priest_weapon.cms",
+    "collision_mesh_scale": 1.5,
+    "delay_animation": "priest_delay.ani",
+    "run_animation": "priest_nor_run.ani",
+    "start_motion": "public_change_pose.ani",
+    "shop_motion": "priest_shop_delay.ani",
+    "special_motion": "priest_shop_delay.ani",
+    "special_motion_camera": 8,
+    "win_motion": "win_motion_00.ani",
+    "lose_motion": "",
+    "award_motion_0": "win_motion_00.ani",
+    "award_motion_1": "award_motion_bad_01.ani",
+    "defense_animation": "priest_defence.ani",
+    "defense_weak_wounded_ani": "public_defense_normal_wounded.ani",
+    "defense_strong_wounded_ani": "public_defense_critical_wounded.ani",
+    "defense_skill_wounded_ani": "public_defense_critical_wounded.ani",
+    "defense_weak_wounded_rate": 0.45,
+    "defense_strong_wounded_rate": 0.6,
+    "defense_skill_wounded_rate": 1.0,
+    "defense_pre_duration": 0,
+    "defense_end_duration": 135,
+    "defense_duration": 200,
+    "defense_duration_extend": 1000,
+    "defense_damage_rate": 1.0,
+    "defense_effect": "priest_defense.txt",
+    "defense_backside": 1,
+    "disable_wound_defense": 0,
+    "autotarget_range": 300.0,
+    "autotarget_min_angle": 30.0,
+    "autotatget_max_angle": 120.0,
+    "max_combo": 2,
+    "normal_attack01": "priest_nor_att_01.ani",
+    "normal_attack02": "priest_nor_att_02.ani",
+    "normal_attack01_time_rate": 1.0,
+    "normal_attack02_time_rate": 1.0,
+    "normal_attack01_delay": 300,
+    "normal_attack02_delay": 0,
+    "normal_attack01_type_count": 1,
+    "normal_attack01_type1": 25601,
+    "normal_attack02_type_count": 1,
+    "normal_attack02_type1": 25602,
+    "normal_attack01_force_cnt": 1,
+    "normal_attack01_force_move1": 800,
+    "normal_attack01_force_friction1": 5.0,
+    "normal_attack02_force_cnt": 1,
+    "normal_attack02_force_move1": 1000,
+    "normal_attack02_force_friction1": 5.0,
+    "normal_attack01_type1_wounded": "knight_wounded_weak03.ani",
+    "normal_attack01_type1_wounded_time": 405,
+    "normal_attack02_type1_wounded": "public_wound_06_action.ani",
+    "normal_attack02_type1_wounded_time": 1500,
+    "dash_autotarget_range": 450.0,
+    "dash_autotarget_min_angle": 0.0,
+    "dash_autotarget_max_angle": 120.0,
+    "dash_type": "EXTEND_ASSAULT_DASH",
+    "dash_action_attack": "priest_dash_att_01.ani",
+    "dash_action_attack_time_rate": 1.0,
+    "dash_action_attack_delay": 0,
+    "dash_action_attack_type_count": 1,
+    "dash_action_attack_type1": 25605,
+    "dash_action_attack_force_cnt": 1,
+    "dash_action_attack_force_move1": 600,
+    "dash_action_attack_force_friction1": 5.0,
+    "jump_autotarget_range": 500.0,
+    "jump_autotarget_min_angle": 0.0,
+    "jump_autotarget_max_angle": 120.0,
+    "jump_type": "CHARGE_COMBO2",
+    "jump_power_rate": 1.0,
+    "enable_double_jump": 1,
+    "enable_jump_dash": 0,
+    "extend_jump_speed_rate_front": 0.6,
+    "extend_jump_speed_rate_side": 0.6,
+    "extend_jump_speed_rate_back": 0.6,
+    "max_jump_cnt": 2,
+    "double_jump_enable_time": 50,
+    "double_jump_enable_height": 50.0,
+    "double_jump_speed_rate_front": 0.8,
+    "double_jump_speed_rate_side": 0.8,
+    "double_jump_speed_rate_back": 0.8,
+    "double_jump_power": 1000.0,
+    "double_jump_force": 100.0,
+    "double_jump_animation_front": "priest_double_jump_fr.ani",
+    "double_jump_animation_right": "priest_double_jump_rt.ani",
+    "double_jump_animation_back": "priest_double_jump_bk.ani",
+    "double_jump_animation_left": "priest_double_jump_lt.ani",
+    "double_jump_ani_rate": 1.0,
+    "jump_attack_enable": 1,
+    "rotate_jump_attack_enable": 1,
+    "jump_air_power": 375.0,
+    "jump_air_force_power": 0.0,
+    "jump_max_combo": 2,
+    "jump_attack1": "priest_jump_att_01.ani",
+    "jump_attack1_time_rate": 1.0,
+    "jump_attack1_delay": 0,
+    "jump_attack1_type_count": 1,
+    "jump_attack1_type1": 25606,
+    "jump_attack2": "priest_jump_att_02.ani",
+    "jump_attack2_time_rate": 1.0,
+    "jump_attack2_delay": 0,
+    "jump_attack2_type_count": 1,
+    "jump_attack2_type1": 25607,
+    "jump_attack1_type1_wounded": "public_wound_03_action.ani",
+    "jump_attack1_type1_wounded_time": 800,
+    "jump_attack2_type1_wounded": "public_wound_03_action.ani",
+    "jump_attack2_type1_wounded_time": 800,
+    "charging_time": 100,
+    "charging_jump_ani_cnt": 2,
+    "charging_jump_ani1": "priest_jump_branch_01.ani",
+    "charging_jump_ani2": "priest_jump_branch_02.ani",
+    "jump_charge_jump_power": 100.0,
+    "jump_charge_gravity_rate": 1.5,
+    "jump_charge_base_range": 15.0,
+    "extend_jump_attack": "priest_jump_charge_att_01.ani",
+    "extend_jump_attack_time_rate": 1.0,
+    "extend_jump_attack_delay": 0,
+    "extend_jump_attack_type_count": 1,
+    "extend_jump_attack_type1": 25608,
+    "jump_charge_land": "priest_jump_end.ani",
+    "jump_charge_land_time_rate": 1.8,
+    "jumpping_animation": "priest_jumping.ani",
+    "jump_end_animation": "priest_jump_end.ani",
+    "jump_landing_rate": 0.4,
+    "extend_jumpping_animation": "priest_jumping.ani",
+    "extend_jump_end_animation": "priest_jump_end.ani",
+    "extend_landing_rate": 1.8,
+    "charge_time": 100,
+    "gauge_update_charge_attack": 1,
+    "skill_gauge_rate": 1.5,
+    "pre_gather_animation": "priest_branch_01.ani",
+    "gather_animation": "priest_charge_loop.ani",
+    "gather_effect": "priest_charge_gather.txt",
+    "magic_circle_offset": 175.0,
+    "magic_circle_radius": 125.0,
+    "magic_circle_range": 850.0,
+    "magic_circle_move_speed": 1250.0,
+    "magic_circle_height_gap": 1000.0,
+    "ready_circle": "priest_charge_circle_01.txt",
+    "enable_circle": "priest_charge_circle_02.txt",
+    "enable_charge_jump": 1,
+    "charge_attack": "priest_charge_att_01.ani",
+    "charge_attack_time_rate": 1.0,
+    "charge_attack_delay": 0,
+    "charge_attack_type_count": 1,
+    "charge_attack_type1": 25610,
+    "charge_attack_area_weapon": "256MA_Charge_Area_01",
+    "charge_attack_delay_time": 600,
+    "charge_attack_red_team_circle": "priest_charge_att_circle_01_red.txt",
+    "charge_attack_blue_team_circle": "priest_charge_att_circle_01_blue.txt",
+    "max_charge_attack": "priest_charge_att_02.ani",
+    "max_charge_attack_time_rate": 1.0,
+    "max_charge_attack_delay": 0,
+    "max_charge_attack_type_count": 1,
+    "max_charge_attack_type1": 25611,
+    "max_charge_attack_type1_wounded": "daliah_charge_stun.ani",
+    "max_charge_attack_type1_wounded_time": 400,
+    "max_charge_attack_area_weapon": "256MA_Charge_Area_02",
+    "max_charge_attack_delay_time": 600,
+    "max_charge_attack_red_team_circle": "priest_charge_att_circle_02_red.txt",
+    "max_charge_attack_blue_team_circle": "priest_charge_att_circle_02_blue.txt",
+    "max_bullet": 100,
+    "gathering_max_time": 1500,
+    "need_gauge": 30,
+    "skill0": "256MS_SD",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 54.0
+   }
+  },
+  "item2": {
+   "slot": "Normal; Dash; Jump; Charge; SD; Armor",
+   "name": "Priest Outfit",
+   "item_type": "ARMOR",
+   "sub_type": "DEFAULT",
+   "armor_class": 5.0,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_priest_upper.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     "priest_body",
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": null,
+    "collision_mesh_scale": null
+   },
+   "camera": {
+    "item_cam": {},
+    "run_cam": {}
+   },
+   "raw": {
+    "name": "Priest Outfit",
+    "code": 100256,
+    "set_item_code": 700256,
+    "growth_info_num1": 2562,
+    "item_large_icon0": "Ex2ItemIconPack201#n001_armor",
+    "grade_type": 3,
+    "item_type": "ARMOR",
+    "sub_type": "DEFAULT",
+    "armor_class": 5.0,
+    "speed_class": 0.0,
+    "priority_defense": 10.0,
+    "priority_dash": 10.0,
+    "priority_jump": 10.0,
+    "priority_getup": 10.0,
+    "priority_wounded": 10.0,
+    "priority_delay": 10.0,
+    "priority_run": 10.0,
+    "priority_attack": 10.0,
+    "priority_extend_attack": 10.0,
+    "field_mesh0": "staticmodel/drop_priest_upper.txt",
+    "body_mesh0": "priest_body",
+    "skill0": "Ascension",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 40.0
+   }
+  },
+  "item3": {
+   "slot": "ASD; Cap",
+   "name": "Priest Hat",
+   "item_type": "HELMET",
+   "sub_type": null,
+   "armor_class": 2.5,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_priest_biretta.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     "priest_biretta",
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": null,
+    "collision_mesh_scale": null
+   },
+   "camera": {
+    "item_cam": {},
+    "run_cam": {}
+   },
+   "raw": {
+    "name": "Priest Hat",
+    "code": 200256,
+    "set_item_code": 700256,
+    "growth_info_num1": 2563,
+    "item_large_icon0": "Ex2ItemIconPack301#n001_cap",
+    "grade_type": 3,
+    "item_type": "HELMET",
+    "armor_class": 2.5,
+    "speed_class": 0.0,
+    "field_mesh0": "staticmodel/drop_priest_biretta.txt",
+    "equip_mesh0": "priest_biretta",
+    "hair_change_all0_hm": 0,
+    "hair_change_all0_hw": 0,
+    "skill0": "GODCall",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 36.0
+   }
+  },
+  "item4": {
+   "slot": "AS; Cloak",
+   "name": "Priest Accessory",
+   "item_type": "CLOAK",
+   "sub_type": null,
+   "armor_class": 2.5,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_priest_cloak.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     "priest_cloak",
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": null,
+    "collision_mesh_scale": null
+   },
+   "camera": {
+    "item_cam": {},
+    "run_cam": {}
+   },
+   "raw": {
+    "name": "Priest Accessory",
+    "code": 300256,
+    "set_item_code": 700256,
+    "growth_info_num1": 2564,
+    "item_large_icon0": "Ex2ItemIconPack402#n038_cloak",
+    "grade_type": 3,
+    "item_type": "CLOAK",
+    "armor_class": 2.5,
+    "speed_class": 0.0,
+    "field_mesh0": "staticmodel/drop_priest_cloak.txt",
+    "equip_mesh0": "priest_cloak",
+    "item_equip_effect": "eq_priest_cloak.txt",
+    "skill0": "038ES_priest_as",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 44.0
+   }
+  }
+ },
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "256. 신성사제; SD",
+   "growth_info_num": 2561,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_2",
+   "slot": "ASD",
+   "growth_info_num": 2562,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_3",
+   "slot": "AD",
+   "growth_info_num": 2563,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_4",
+   "slot": "AS",
+   "growth_info_num": 2564,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {
+  "item1": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_priest_weapon.txt",
+    "mesh_name": "drop_priest_weapon",
+    "mesh": [
+     "map/resource/mesh/drop_priest_weapon.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_priest_weapon.txt",
+     "rs/resource/model/staticmodel/drop_priest_weapon.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "equip_mesh",
+    "source": "priest_weapon",
+    "mesh_name": "priest_weapon",
+    "mesh": [
+     "map/resource/mesh/priest_weapon.msh"
+    ],
+    "material": [
+     "rs/resource/material/priest_weapon.txt"
+    ],
+    "texture": [
+     "map/resource/texture/priest_weapon.dds"
+    ]
+   }
+  ],
+  "item2": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_priest_upper.txt",
+    "mesh_name": "drop_priest_upper",
+    "mesh": [
+     "map/resource/mesh/drop_priest_upper.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_priest_upper.txt",
+     "rs/resource/model/staticmodel/drop_priest_upper.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "body_mesh",
+    "source": "priest_body",
+    "mesh_name": "priest_body",
+    "mesh": [
+     "map/resource/mesh/priest_body.msh"
+    ],
+    "material": [
+     "rs/resource/material/priest_body.txt"
+    ],
+    "texture": [
+     "map/resource/texture/priest_body.dds"
+    ]
+   }
+  ],
+  "item3": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_priest_biretta.txt",
+    "mesh_name": "drop_priest_biretta",
+    "mesh": [
+     "map/resource/mesh/drop_priest_biretta.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_priest_biretta.txt",
+     "rs/resource/model/staticmodel/drop_priest_biretta.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "equip_mesh",
+    "source": "priest_biretta",
+    "mesh_name": "priest_biretta",
+    "mesh": [
+     "map/resource/mesh/priest_biretta.msh"
+    ],
+    "material": [
+     "rs/resource/material/priest_biretta.txt"
+    ],
+    "texture": [
+     "map/resource/texture/priest_biretta.dds"
+    ]
+   }
+  ],
+  "item4": [
+   {
+    "family": "equip_mesh",
+    "source": "priest_cloak",
+    "mesh_name": "priest_cloak",
+    "mesh": [
+     "map/resource/mesh/priest_cloak.msh"
+    ],
+    "material": [
+     "map/resource/material/priest_cloak.txt"
+    ],
+    "texture": [
+     "map/resource/texture/priest_cloak.dds"
+    ]
+   }
+  ]
+ },
+ "assets_refs": {
+  ".ani": [
+   "award_motion_bad_01.ani",
+   "daliah_charge_stun.ani",
+   "knight_wounded_weak03.ani",
+   "priest_branch_01.ani",
+   "priest_charge_att_01.ani",
+   "priest_charge_att_02.ani",
+   "priest_charge_loop.ani",
+   "priest_dash_att_01.ani",
+   "priest_defence.ani",
+   "priest_delay.ani",
+   "priest_double_jump_bk.ani",
+   "priest_double_jump_fr.ani",
+   "priest_double_jump_lt.ani",
+   "priest_double_jump_rt.ani",
+   "priest_floating.ani",
+   "priest_jump_att_01.ani",
+   "priest_jump_att_02.ani",
+   "priest_jump_branch_01.ani",
+   "priest_jump_branch_02.ani",
+   "priest_jump_charge_att_01.ani",
+   "priest_jump_end.ani",
+   "priest_jumping.ani",
+   "priest_nor_att_01.ani",
+   "priest_nor_att_02.ani",
+   "priest_nor_run.ani",
+   "priest_sd_action.ani",
+   "priest_sd_delay.ani",
+   "priest_shop_delay.ani",
+   "public_change_pose.ani",
+   "public_defense_critical_wounded.ani",
+   "public_defense_normal_wounded.ani",
+   "public_wound_03_action.ani",
+   "public_wound_06_action.ani",
+   "win_motion_00.ani"
+  ],
+  ".msh": [
+   "map/resource/mesh/drop_priest_biretta.msh",
+   "map/resource/mesh/drop_priest_upper.msh",
+   "map/resource/mesh/drop_priest_weapon.msh",
+   "map/resource/mesh/priest_biretta.msh",
+   "map/resource/mesh/priest_body.msh",
+   "map/resource/mesh/priest_cloak.msh",
+   "map/resource/mesh/priest_weapon.msh"
+  ],
+  ".cms": [
+   "collision_priest_weapon.cms"
+  ],
+  ".txt": [
+   "angel_protect.txt",
+   "angel_protect_end.txt",
+   "attack_eff_blue.txt",
+   "eq_priest_cloak.txt",
+   "knight_exp01.txt",
+   "knight_exp03.txt",
+   "map/resource/material/priest_cloak.txt",
+   "none.txt",
+   "priest_as_enemy.txt",
+   "priest_as_team.txt",
+   "priest_charge_att_circle_01_blue.txt",
+   "priest_charge_att_circle_01_red.txt",
+   "priest_charge_att_circle_02_blue.txt",
+   "priest_charge_att_circle_02_red.txt",
+   "priest_charge_circle_01.txt",
+   "priest_charge_circle_02.txt",
+   "priest_charge_gather.txt",
+   "priest_charge_state_team.txt",
+   "priest_dash_fire.txt",
+   "priest_defense.txt",
+   "priest_floating.txt",
+   "priest_floating_close.txt",
+   "priest_jump_fire.txt",
+   "priest_sd_circle_blue.txt",
+   "priest_sd_circle_red.txt",
+   "rs/resource/material/drop_priest_biretta.txt",
+   "rs/resource/material/drop_priest_upper.txt",
+   "rs/resource/material/drop_priest_weapon.txt",
+   "rs/resource/material/priest_biretta.txt",
+   "rs/resource/material/priest_body.txt",
+   "rs/resource/material/priest_weapon.txt",
+   "rs/resource/model/staticmodel/drop_priest_biretta.txt",
+   "rs/resource/model/staticmodel/drop_priest_upper.txt",
+   "rs/resource/model/staticmodel/drop_priest_weapon.txt",
+   "skill_eff_blue.txt",
+   "staticmodel/drop_priest_biretta.txt",
+   "staticmodel/drop_priest_cloak.txt",
+   "staticmodel/drop_priest_upper.txt",
+   "staticmodel/drop_priest_weapon.txt"
+  ],
+  ".wav": [
+   "mercenary/000/foot_def_01.wav",
+   "mercenary/000/foot_hit_01.wav",
+   "mercenary/000/foot_hit_02.wav",
+   "mercenary/004/fire_hit_01.wav"
+  ],
+  ".dds": [
+   "map/resource/texture/priest_biretta.dds",
+   "map/resource/texture/priest_body.dds",
+   "map/resource/texture/priest_cloak.dds",
+   "map/resource/texture/priest_weapon.dds"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "award_motion_bad_01.ani",
+    "found": [
+     "rs/resource/animation/award_motion_bad_01.ani"
+    ]
+   },
+   {
+    "name": "daliah_charge_stun.ani",
+    "found": []
+   },
+   {
+    "name": "knight_wounded_weak03.ani",
+    "found": []
+   },
+   {
+    "name": "priest_branch_01.ani",
+    "found": [
+     "rs/resource/animation/priest_branch_01.ani"
+    ]
+   },
+   {
+    "name": "priest_charge_att_01.ani",
+    "found": [
+     "rs/resource/animation/priest_charge_att_01.ani"
+    ]
+   },
+   {
+    "name": "priest_charge_att_02.ani",
+    "found": [
+     "rs/resource/animation/priest_charge_att_02.ani"
+    ]
+   },
+   {
+    "name": "priest_charge_loop.ani",
+    "found": [
+     "rs/resource/animation/priest_charge_loop.ani"
+    ]
+   },
+   {
+    "name": "priest_dash_att_01.ani",
+    "found": [
+     "rs/resource/animation/priest_dash_att_01.ani"
+    ]
+   },
+   {
+    "name": "priest_defence.ani",
+    "found": [
+     "rs/resource/animation/priest_defence.ani"
+    ]
+   },
+   {
+    "name": "priest_delay.ani",
+    "found": [
+     "rs/resource/animation/priest_delay.ani"
+    ]
+   },
+   {
+    "name": "priest_double_jump_bk.ani",
+    "found": [
+     "rs/resource/animation/priest_double_jump_bk.ani"
+    ]
+   },
+   {
+    "name": "priest_double_jump_fr.ani",
+    "found": [
+     "rs/resource/animation/priest_double_jump_fr.ani"
+    ]
+   },
+   {
+    "name": "priest_double_jump_lt.ani",
+    "found": [
+     "rs/resource/animation/priest_double_jump_lt.ani"
+    ]
+   },
+   {
+    "name": "priest_double_jump_rt.ani",
+    "found": [
+     "rs/resource/animation/priest_double_jump_rt.ani"
+    ]
+   },
+   {
+    "name": "priest_floating.ani",
+    "found": [
+     "rs/resource/animation/priest_floating.ani"
+    ]
+   },
+   {
+    "name": "priest_jump_att_01.ani",
+    "found": [
+     "rs/resource/animation/priest_jump_att_01.ani"
+    ]
+   },
+   {
+    "name": "priest_jump_att_02.ani",
+    "found": [
+     "rs/resource/animation/priest_jump_att_02.ani"
+    ]
+   },
+   {
+    "name": "priest_jump_branch_01.ani",
+    "found": [
+     "rs/resource/animation/priest_jump_branch_01.ani"
+    ]
+   },
+   {
+    "name": "priest_jump_branch_02.ani",
+    "found": [
+     "rs/resource/animation/priest_jump_branch_02.ani"
+    ]
+   },
+   {
+    "name": "priest_jump_charge_att_01.ani",
+    "found": [
+     "rs/resource/animation/priest_jump_charge_att_01.ani"
+    ]
+   },
+   {
+    "name": "priest_jump_end.ani",
+    "found": [
+     "rs/resource/animation/priest_jump_end.ani"
+    ]
+   },
+   {
+    "name": "priest_jumping.ani",
+    "found": [
+     "rs/resource/animation/priest_jumping.ani"
+    ]
+   },
+   {
+    "name": "priest_nor_att_01.ani",
+    "found": [
+     "rs/resource/animation/priest_nor_att_01.ani"
+    ]
+   },
+   {
+    "name": "priest_nor_att_02.ani",
+    "found": [
+     "rs/resource/animation/priest_nor_att_02.ani"
+    ]
+   },
+   {
+    "name": "priest_nor_run.ani",
+    "found": [
+     "rs/resource/animation/priest_nor_run.ani"
+    ]
+   },
+   {
+    "name": "priest_sd_action.ani",
+    "found": [
+     "rs/resource/animation/priest_sd_action.ani"
+    ]
+   },
+   {
+    "name": "priest_sd_delay.ani",
+    "found": [
+     "rs/resource/animation/priest_sd_delay.ani"
+    ]
+   },
+   {
+    "name": "priest_shop_delay.ani",
+    "found": [
+     "rs/resource/animation/priest_shop_delay.ani"
+    ]
+   },
+   {
+    "name": "public_change_pose.ani",
+    "found": [
+     "rs/resource/animation/public_change_pose.ani"
+    ]
+   },
+   {
+    "name": "public_defense_critical_wounded.ani",
+    "found": [
+     "rs/resource/animation/public_defense_critical_wounded.ani"
+    ]
+   },
+   {
+    "name": "public_defense_normal_wounded.ani",
+    "found": [
+     "rs/resource/animation/public_defense_normal_wounded.ani"
+    ]
+   },
+   {
+    "name": "public_wound_03_action.ani",
+    "found": []
+   },
+   {
+    "name": "public_wound_06_action.ani",
+    "found": []
+   },
+   {
+    "name": "win_motion_00.ani",
+    "found": [
+     "rs/resource/animation/win_motion_00.ani"
+    ]
+   }
+  ],
+  ".skl": [],
+  ".msh": [
+   {
+    "name": "map/resource/mesh/drop_priest_biretta.msh",
+    "found": [
+     "map/resource/mesh/drop_priest_biretta.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/drop_priest_upper.msh",
+    "found": [
+     "map/resource/mesh/drop_priest_upper.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/drop_priest_weapon.msh",
+    "found": [
+     "map/resource/mesh/drop_priest_weapon.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/priest_biretta.msh",
+    "found": [
+     "map/resource/mesh/priest_biretta.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/priest_body.msh",
+    "found": [
+     "map/resource/mesh/priest_body.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/priest_cloak.msh",
+    "found": [
+     "map/resource/mesh/priest_cloak.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/priest_weapon.msh",
+    "found": [
+     "map/resource/mesh/priest_weapon.msh"
+    ]
+   }
+  ],
+  ".cms": [
+   {
+    "name": "collision_priest_weapon.cms",
+    "found": [
+     "map/resource/mesh/collision_priest_weapon.cms"
+    ]
+   }
+  ],
+  ".txt": [
+   {
+    "name": "angel_protect.txt",
+    "found": [
+     "rs/resource/effect/angel_protect.txt"
+    ]
+   },
+   {
+    "name": "angel_protect_end.txt",
+    "found": [
+     "rs/resource/effect/angel_protect_end.txt"
+    ]
+   },
+   {
+    "name": "attack_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_blue.txt"
+    ]
+   },
+   {
+    "name": "eq_priest_cloak.txt",
+    "found": [
+     "map/resource/effect/eq_priest_cloak.txt"
+    ]
+   },
+   {
+    "name": "knight_exp01.txt",
+    "found": [
+     "rs/resource/effect/knight_exp01.txt"
+    ]
+   },
+   {
+    "name": "knight_exp03.txt",
+    "found": [
+     "rs/resource/effect/knight_exp03.txt"
+    ]
+   },
+   {
+    "name": "map/resource/material/priest_cloak.txt",
+    "found": [
+     "map/resource/material/priest_cloak.txt"
+    ]
+   },
+   {
+    "name": "none.txt",
+    "found": [
+     "rs/resource/effect/none.txt"
+    ]
+   },
+   {
+    "name": "priest_as_enemy.txt",
+    "found": [
+     "map/resource/effect/priest_as_enemy.txt"
+    ]
+   },
+   {
+    "name": "priest_as_team.txt",
+    "found": [
+     "map/resource/effect/priest_as_team.txt"
+    ]
+   },
+   {
+    "name": "priest_charge_att_circle_01_blue.txt",
+    "found": [
+     "rs/resource/effect/priest_charge_att_circle_01_blue.txt"
+    ]
+   },
+   {
+    "name": "priest_charge_att_circle_01_red.txt",
+    "found": [
+     "rs/resource/effect/priest_charge_att_circle_01_red.txt"
+    ]
+   },
+   {
+    "name": "priest_charge_att_circle_02_blue.txt",
+    "found": [
+     "rs/resource/effect/priest_charge_att_circle_02_blue.txt"
+    ]
+   },
+   {
+    "name": "priest_charge_att_circle_02_red.txt",
+    "found": [
+     "rs/resource/effect/priest_charge_att_circle_02_red.txt"
+    ]
+   },
+   {
+    "name": "priest_charge_circle_01.txt",
+    "found": [
+     "rs/resource/effect/priest_charge_circle_01.txt"
+    ]
+   },
+   {
+    "name": "priest_charge_circle_02.txt",
+    "found": [
+     "rs/resource/effect/priest_charge_circle_02.txt"
+    ]
+   },
+   {
+    "name": "priest_charge_gather.txt",
+    "found": [
+     "rs/resource/effect/priest_charge_gather.txt"
+    ]
+   },
+   {
+    "name": "priest_charge_state_team.txt",
+    "found": [
+     "rs/resource/effect/priest_charge_state_team.txt"
+    ]
+   },
+   {
+    "name": "priest_dash_fire.txt",
+    "found": [
+     "rs/resource/effect/priest_dash_fire.txt"
+    ]
+   },
+   {
+    "name": "priest_defense.txt",
+    "found": [
+     "rs/resource/effect/priest_defense.txt"
+    ]
+   },
+   {
+    "name": "priest_floating.txt",
+    "found": [
+     "rs/resource/effect/priest_floating.txt"
+    ]
+   },
+   {
+    "name": "priest_floating_close.txt",
+    "found": [
+     "rs/resource/effect/priest_floating_close.txt"
+    ]
+   },
+   {
+    "name": "priest_jump_fire.txt",
+    "found": [
+     "rs/resource/effect/priest_jump_fire.txt"
+    ]
+   },
+   {
+    "name": "priest_sd_circle_blue.txt",
+    "found": [
+     "rs/resource/effect/priest_sd_circle_blue.txt"
+    ]
+   },
+   {
+    "name": "priest_sd_circle_red.txt",
+    "found": [
+     "rs/resource/effect/priest_sd_circle_red.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_priest_biretta.txt",
+    "found": [
+     "rs/resource/material/drop_priest_biretta.txt",
+     "rs/resource/model/staticmodel/drop_priest_biretta.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_priest_upper.txt",
+    "found": [
+     "rs/resource/material/drop_priest_upper.txt",
+     "rs/resource/model/staticmodel/drop_priest_upper.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_priest_weapon.txt",
+    "found": [
+     "rs/resource/material/drop_priest_weapon.txt",
+     "rs/resource/model/staticmodel/drop_priest_weapon.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/priest_biretta.txt",
+    "found": [
+     "rs/resource/material/priest_biretta.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/priest_body.txt",
+    "found": [
+     "rs/resource/material/priest_body.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/priest_weapon.txt",
+    "found": [
+     "rs/resource/material/priest_weapon.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_priest_biretta.txt",
+    "found": [
+     "rs/resource/material/drop_priest_biretta.txt",
+     "rs/resource/model/staticmodel/drop_priest_biretta.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_priest_upper.txt",
+    "found": [
+     "rs/resource/material/drop_priest_upper.txt",
+     "rs/resource/model/staticmodel/drop_priest_upper.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_priest_weapon.txt",
+    "found": [
+     "rs/resource/material/drop_priest_weapon.txt",
+     "rs/resource/model/staticmodel/drop_priest_weapon.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_blue.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_priest_biretta.txt",
+    "found": [
+     "rs/resource/material/drop_priest_biretta.txt",
+     "rs/resource/model/staticmodel/drop_priest_biretta.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_priest_cloak.txt",
+    "found": [
+     "map/resource/material/drop_priest_cloak.txt",
+     "map/resource/model/staticmodel/drop_priest_cloak.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_priest_upper.txt",
+    "found": [
+     "rs/resource/material/drop_priest_upper.txt",
+     "rs/resource/model/staticmodel/drop_priest_upper.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_priest_weapon.txt",
+    "found": [
+     "rs/resource/material/drop_priest_weapon.txt",
+     "rs/resource/model/staticmodel/drop_priest_weapon.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "mercenary/000/foot_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/foot_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_hit_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/foot_hit_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_hit_02.wav"
+    ]
+   },
+   {
+    "name": "mercenary/004/fire_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/004/fire_hit_01.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [
+   {
+    "name": "map/resource/texture/priest_biretta.dds",
+    "found": [
+     "map/resource/texture/priest_biretta.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/priest_body.dds",
+    "found": [
+     "map/resource/texture/priest_body.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/priest_cloak.dds",
+    "found": [
+     "map/resource/texture/priest_cloak.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/priest_weapon.dds",
+    "found": [
+     "map/resource/texture/priest_weapon.dds"
+    ]
+   }
+  ],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

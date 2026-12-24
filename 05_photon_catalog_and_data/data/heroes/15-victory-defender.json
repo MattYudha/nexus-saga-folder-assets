@@ -1,0 +1,283 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "013",
+  "assetKey": "hero/013-victory-defender",
+  "roleReason": "weapon 'Victory Shield' contains 'shield'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 44
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/victory_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/victory_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_victory_booster.msh",
+    "map/resource/mesh/drop_victory_helmet.msh",
+    "map/resource/mesh/drop_victory_shield.msh",
+    "map/resource/mesh/drop_victory_upper.msh",
+    "map/resource/mesh/victory_booster.msh",
+    "map/resource/mesh/victory_helmet.msh",
+    "map/resource/mesh/victory_shield.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "booster.ani",
+    "booster02.ani",
+    "knight_dash_run.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_jump_end.ani",
+    "public_wound_03_action.ani",
+    "public_wound_05_action.ani",
+    "santa_ad_dash.ani",
+    "santa_asd_delay.ani",
+    "santa_asd_end.ani",
+    "santa_asd_loop.ani",
+    "santa_asd_start.ani",
+    "santa_asd_stun.ani",
+    "skateboarder_as_action.ani",
+    "skateboarder_as_delay.ani",
+    "skateboarder_as_jump.ani",
+    "skateboarder_as_jump_end.ani",
+    "skateboarder_as_jump_ready.ani",
+    "skateboarder_as_move.ani",
+    "skateboarder_as_move_delay.ani",
+    "space_rocket_special_action.ani",
+    "victory_ad_jump_action.ani",
+    "victory_ad_jump_delay.ani",
+    "victory_armor_special_action.ani",
+    "victory_armor_special_delay.ani",
+    "victory_branch01.ani",
+    "victory_branch02.ani",
+    "victory_branch03.ani",
+    "victory_branch04.ani"
+   ],
+   "nAnimRefs": 69
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 15,
+ "name": "Victory Defender",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "victory_body",
+ "mesh": "victory_body",
+ "controls": [
+  "J  WhirlShield",
+  "K  ProtectSkin"
+ ],
+ "gear": [
+  11300,
+  11301,
+  11302,
+  11303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 5.0,
+  "attackRange2": 7.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "013-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 41,
+   "recovery": 4,
+   "cooldown": 26,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 64,
+   "knockback": 4,
+   "launchUp": 15,
+   "hitStun": 12,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 350 all"
+    },
+    {
+     "tick": 0,
+     "type": "trail",
+     "param": "victory_2.dds add 60 100 weapon 200 true"
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "victory_special_action.txt"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 32,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 47,
+     "type": "trail",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/victory_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "013-skill2",
+   "kind": "melee",
+   "startup": 20,
+   "active": 39,
+   "recovery": 19,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "sp2_knock_down_dust.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "victory_armor_special_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 600 all"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/013/protect_swing_00.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 36,
+     "type": "expression",
+     "param": "defence_face.dds 500 all"
+    },
+    {
+     "tick": 54,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 54,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/victory_armor_special_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

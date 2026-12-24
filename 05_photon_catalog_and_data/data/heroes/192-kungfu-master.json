@@ -1,0 +1,178 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "190",
+  "assetKey": "hero/190-kungfu-master",
+  "roleReason": "display_name contains 'kungfu'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 36
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/kungfumaster_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/kungfumaster_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/dop_kungfumaster_weapon.msh",
+    "map/resource/mesh/drop_kungfumaster_cap.msh",
+    "map/resource/mesh/drop_kungfumaster_cloak.msh",
+    "map/resource/mesh/drop_kungfumaster_upper.msh",
+    "map/resource/mesh/kungfumaster_cap.msh",
+    "map/resource/mesh/kungfumaster_cloak.msh",
+    "map/resource/mesh/kungfumaster_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "apostate_as_stun.ani",
+    "award_motion_bad_02.ani",
+    "chainmagician_asd_stun.ani",
+    "guanyu_wounded_weak02.ani",
+    "gunner_defence.ani",
+    "hook_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "kungfumaster_branch_01.ani",
+    "kungfumaster_charge_loop.ani",
+    "kungfumaster_counter_att_01.ani",
+    "kungfumaster_crane_att_01.ani",
+    "kungfumaster_crane_att_02.ani",
+    "kungfumaster_crane_att_03.ani",
+    "kungfumaster_crane_att_04.ani",
+    "kungfumaster_crane_delay.ani",
+    "kungfumaster_crane_run.ani",
+    "kungfumaster_dash_att_01.ani",
+    "kungfumaster_dash_att_02.ani",
+    "kungfumaster_dash_run.ani",
+    "kungfumaster_defence.ani",
+    "kungfumaster_delay.ani",
+    "kungfumaster_hangover_att_01.ani",
+    "kungfumaster_hangover_dash.ani",
+    "kungfumaster_hangover_delay.ani",
+    "kungfumaster_hangover_end.ani",
+    "kungfumaster_hangover_start.ani",
+    "kungfumaster_jump_att_01.ani",
+    "kungfumaster_jump_dash_att_01.ani",
+    "kungfumaster_jump_end.ani",
+    "kungfumaster_jumpping.ani",
+    "kungfumaster_nor_att_01.ani",
+    "kungfumaster_nor_att_02.ani"
+   ],
+   "nAnimRefs": 68
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 192,
+ "name": "KungFu Master",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "kungfumaster_body01",
+ "mesh": "kungfumaster_body",
+ "controls": [
+  "J  190ES_technology_AS",
+  "K  190MS_SD"
+ ],
+ "gear": [
+  29000,
+  29001,
+  29002,
+  29003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "190-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 24,
+   "recovery": 12,
+   "cooldown": 12,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/211103/technology_ad_action.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/technology_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "기계공학자 장신구",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "190-skill3",
+   "kind": "melee",
+   "startup": 18,
+   "active": 21,
+   "recovery": 21,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 4,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/019/sd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/kungfumaster_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

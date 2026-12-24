@@ -1,0 +1,214 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "133",
+  "assetKey": "hero/133-dark-knight",
+  "roleReason": "display_name contains 'dark'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 5,
+   "attributes": 64
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/dark_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/dark_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/dark_cap.msh",
+    "map/resource/mesh/dark_cloak.msh",
+    "map/resource/mesh/dark_hand.msh",
+    "map/resource/mesh/drop_dark_cap.msh",
+    "map/resource/mesh/drop_dark_cloak.msh",
+    "map/resource/mesh/drop_dark_upper.msh",
+    "map/resource/mesh/drop_dragonslayer_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak.ani",
+    "avatar_asd_action.ani",
+    "avatar_asd_delay.ani",
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "dark_ad_action.ani",
+    "dark_ad_att.ani",
+    "dark_ad_delay.ani",
+    "dark_ad_loop.ani",
+    "dark_ad_stun.ani",
+    "dark_as_action.ani",
+    "dark_as_delay.ani",
+    "dark_asd_action.ani",
+    "dark_asd_delay.ani",
+    "dark_asd_loop.ani",
+    "dark_branch_01.ani",
+    "dark_branch_02.ani",
+    "dark_branch_03.ani",
+    "dark_change.ani",
+    "dark_charge_att.ani",
+    "dark_counter_att.ani",
+    "dark_dash_att_01.ani",
+    "dark_dash_att_02.ani",
+    "dark_dash_att_03.ani",
+    "dark_dash_branch_01.ani",
+    "dark_dash_branch_02.ani",
+    "dark_dash_branch_03.ani",
+    "dark_dash_charge_att.ani",
+    "dark_dash_run.ani",
+    "dark_defence.ani",
+    "dark_delay.ani"
+   ],
+   "nAnimRefs": 94
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 135,
+ "name": "Dark Knight",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "dark_body01",
+ "mesh": "dark_body",
+ "controls": [
+  "J  133MS_SD",
+  "K  133MS_ASD"
+ ],
+ "gear": [
+  23300,
+  23301,
+  23302,
+  23303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 8.0,
+  "attackRange2": 10.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "133-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 6,
+   "recovery": 24,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 28,
+   "knockback": 4,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 6.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_swing_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "dark_sd_action.txt"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dark_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "133-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/038/lich_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dark_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

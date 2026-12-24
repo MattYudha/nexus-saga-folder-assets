@@ -1,0 +1,194 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "230",
+  "assetKey": "hero/230-normal",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 17
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/eva_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/eva_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_eva_cap.msh",
+    "map/resource/mesh/drop_eva_cloak.msh",
+    "map/resource/mesh/drop_eva_upper.msh",
+    "map/resource/mesh/drop_eva_weapon.msh",
+    "map/resource/mesh/eva_cap.msh",
+    "map/resource/mesh/eva_cloak.msh",
+    "map/resource/mesh/eva_hand.msh",
+    "map/resource/mesh/eva_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "eva_branch_01.ani",
+    "eva_branch_02.ani",
+    "eva_branch_03.ani",
+    "eva_charge_center_aim.ani",
+    "eva_charge_center_att.ani",
+    "eva_charge_down_aim.ani",
+    "eva_charge_down_att.ani",
+    "eva_charge_up_aim.ani",
+    "eva_charge_up_att.ani",
+    "eva_dash_run.ani",
+    "eva_defense.ani",
+    "eva_delay.ani",
+    "eva_jump_att_01.ani",
+    "eva_jump_att_02.ani",
+    "eva_jump_charge_center_aim.ani",
+    "eva_jump_charge_center_att.ani",
+    "eva_jump_charge_down_aim.ani",
+    "eva_jump_charge_down_att.ani",
+    "eva_jump_charge_up_aim.ani",
+    "eva_jump_charge_up_att.ani",
+    "eva_jumpping.ani",
+    "eva_nor_att_01.ani",
+    "eva_nor_att_02.ani",
+    "eva_nor_att_03.ani",
+    "eva_nor_run.ani",
+    "eva_sd_action.ani",
+    "eva_sd_delay.ani",
+    "eva_sd_loop.ani",
+    "eva_shop_delay.ani",
+    "eva_teleport_end.ani",
+    "eva_teleport_start.ani"
+   ],
+   "nAnimRefs": 45
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 232,
+ "name": "Eva",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "eva_body",
+ "mesh": "eva_body",
+ "controls": [
+  "J  230ES_rainbow_ad",
+  "K  230MS_SD"
+ ],
+ "gear": [
+  33000,
+  33001,
+  33002,
+  33003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "230-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 24,
+   "recovery": 12,
+   "cooldown": 28,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "rainbow_ad_loop.txt"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "equip/211020/020_fire.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "equip/211032/sf_att_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/rainbow_ad_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "레인보우 서클릿",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "230-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 10,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "none.txt"
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/066/066_gun_effect_02.wav"
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/024/staff_swing_03.wav"
+    },
+    {
+     "tick": 1,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/eva_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "072",
+  "assetKey": "hero/072-dartagnan",
+  "roleReason": "move_range 500 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 9,
+   "attributes": 56
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/dartagnan_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/dartagnan_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/dartagnan_cap.msh",
+    "map/resource/mesh/dartagnan_cloak.msh",
+    "map/resource/mesh/dartagnan_weapon.msh"
+   ],
+   "nMeshes": 4,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_03.ani",
+    "dartagnan_as_action.ani",
+    "dartagnan_as_delay.ani",
+    "dartagnan_as_down_action.ani",
+    "dartagnan_as_down_delay.ani",
+    "dartagnan_asd_action.ani",
+    "dartagnan_asd_delay.ani",
+    "dartagnan_asd_down_action.ani",
+    "dartagnan_asd_up_action.ani",
+    "dartagnan_branch_01.ani",
+    "dartagnan_branch_02.ani",
+    "dartagnan_branch_03.ani",
+    "dartagnan_branch_04.ani",
+    "dartagnan_charge_att_01.ani",
+    "dartagnan_charge_att_02.ani",
+    "dartagnan_charge_move_bk.ani",
+    "dartagnan_charge_move_fr.ani",
+    "dartagnan_charge_move_lt.ani",
+    "dartagnan_charge_move_rt.ani",
+    "dartagnan_counter_att.ani",
+    "dartagnan_dash_att_01.ani",
+    "dartagnan_dash_att_02.ani",
+    "dartagnan_dash_loop.ani",
+    "dartagnan_dash_run.ani",
+    "dartagnan_dash_stun.ani",
+    "dartagnan_defence.ani",
+    "dartagnan_delay.ani",
+    "dartagnan_double_jump.ani",
+    "dartagnan_double_jump_bk.ani",
+    "dartagnan_double_jump_lt.ani",
+    "dartagnan_double_jump_rt.ani"
+   ],
+   "nAnimRefs": 79
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 74,
+ "name": "Dartagnan",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "dartagnan_body",
+ "mesh": "dartagnan_body",
+ "controls": [
+  "J  072MS_SD",
+  "K  072MS_ASD"
+ ],
+ "gear": [
+  17200,
+  17201,
+  17202,
+  17203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.0,
+  "attackRange2": 5.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "072-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 3,
+   "recovery": 12,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 12,
+   "knockback": 6,
+   "launchUp": 8,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 4,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 5,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/017/dagger_swing_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "dartagnan_sd_att.txt"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "special collision_dartagnan_sd.cms"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dartagnan_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "072-skill2",
+   "kind": "melee",
+   "startup": 0,
+   "active": 12,
+   "recovery": 12,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 10,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/048/ivan_effect_02.wav"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 1,
+     "type": "vfx",
+     "param": "2"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dartagnan_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

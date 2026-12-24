@@ -1,0 +1,194 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "159",
+  "assetKey": "hero/159-cuchulain",
+  "roleReason": "move_range 300 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 44
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/cuchulain_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/cuchulain_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/cuchulain_cap.msh",
+    "map/resource/mesh/cuchulain_cloak.msh",
+    "map/resource/mesh/cuchulain_hand.msh",
+    "map/resource/mesh/cuchulain_weapon.msh",
+    "map/resource/mesh/drop_cuchulain_cap.msh",
+    "map/resource/mesh/drop_cuchulain_cloak.msh",
+    "map/resource/mesh/drop_cuchulain_upper.msh",
+    "map/resource/mesh/drop_cuchulain_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "chainmagician_double_jump_bk.ani",
+    "chainmagician_double_jump_fr.ani",
+    "chainmagician_double_jump_lt.ani",
+    "chainmagician_double_jump_rt.ani",
+    "countermine_ad_action.ani",
+    "countermine_ad_delay.ani",
+    "countermine_ad_end.ani",
+    "countermine_ad_loop.ani",
+    "cuchulain_ad_action.ani",
+    "cuchulain_ad_delay.ani",
+    "cuchulain_ad_loop.ani",
+    "cuchulain_ad_move.ani",
+    "cuchulain_as_action.ani",
+    "cuchulain_as_att_01.ani",
+    "cuchulain_as_delay.ani",
+    "cuchulain_as_down_action.ani",
+    "cuchulain_asd_action.ani",
+    "cuchulain_asd_delay.ani",
+    "cuchulain_asd_jump_action.ani",
+    "cuchulain_branch_01.ani",
+    "cuchulain_branch_02.ani",
+    "cuchulain_branch_03.ani",
+    "cuchulain_charge_att_01.ani",
+    "cuchulain_charge_att_02.ani",
+    "cuchulain_charge_stun.ani",
+    "cuchulain_counter_att_01.ani",
+    "cuchulain_dash_att_01.ani",
+    "cuchulain_dash_att_02.ani",
+    "cuchulain_dash_att_03.ani",
+    "cuchulain_dash_att_04.ani"
+   ],
+   "nAnimRefs": 79
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 161,
+ "name": "Cuchulain",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "cuchulain_body",
+ "mesh": "cuchulain_body",
+ "controls": [
+  "J  159ES_Skywalker_AS",
+  "K  159MS_SD"
+ ],
+ "gear": [
+  25900,
+  25901,
+  25902,
+  25903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 1.0,
+  "attackRange2": 3.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "159-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 20,
+   "knockback": 4,
+   "launchUp": 22,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 500 all"
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 16,
+     "type": "sfx",
+     "param": "mercenary/014/asd_effect_02.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/skywalker_as_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "108. 스카이워커 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "159-skill3",
+   "kind": "melee",
+   "startup": 12,
+   "active": 18,
+   "recovery": 0,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "cuchulain_sd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/014/spear_swing_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/cuchulain_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

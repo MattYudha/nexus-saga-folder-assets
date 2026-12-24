@@ -1,0 +1,277 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "107",
+  "assetKey": "hero/107-skeleton-robin",
+  "roleReason": "display_name contains 'robin'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 42
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/flashman_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/flashman_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_flashman_upper.msh",
+    "map/resource/mesh/drop_flashman_weapon.msh",
+    "map/resource/mesh/flashman_cap.msh",
+    "map/resource/mesh/flashman_cloak.msh",
+    "map/resource/mesh/flashman_hand.msh",
+    "map/resource/mesh/flashman_weapon.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "botanist_ad_att_direction.ani",
+    "botanist_ad_att_neutral.ani",
+    "botanist_ad_delay.ani",
+    "botanist_ad_end.ani",
+    "botanist_ad_loop.ani",
+    "botanist_ad_start.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_03.ani",
+    "flash_charge_att.ani",
+    "flash_charge_delay.ani",
+    "flash_charge_end.ani",
+    "flash_charge_loop.ani",
+    "flash_charge_start.ani",
+    "flash_dash_att_01.ani",
+    "flash_dash_att_02.ani",
+    "flash_dash_att_03.ani",
+    "flash_dash_branch.ani",
+    "flash_dash_run.ani",
+    "flash_defence.ani",
+    "flash_delay.ani",
+    "flash_jump_att_01.ani",
+    "flash_jump_att_02.ani",
+    "flash_jump_dash.ani",
+    "flash_jump_end.ani",
+    "flash_jumpping.ani",
+    "flash_nor_att_01.ani",
+    "flash_nor_att_02.ani",
+    "flash_nor_att_03.ani",
+    "flash_sd_action.ani",
+    "flash_sd_att.ani",
+    "flash_sd_delay.ani"
+   ],
+   "nAnimRefs": 62
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 109,
+ "name": "Skeleton Robin",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / mid-or-unknown",
+ "portrait": "flashman_body",
+ "mesh": "flashman_body",
+ "controls": [
+  "J  107MS_SD",
+  "K  107ES_sling_as"
+ ],
+ "gear": [
+  20700,
+  20701,
+  20702,
+  20703
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "107-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 2,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "pickup_face.dds 1200 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "flash_sd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "special collision_michael_head.cms"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/flash_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "107-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 8,
+   "recovery": 27,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 500 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "giant_as_weapon_eff.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "giant_as_att.txt"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "special collision_giant_as_r.cms"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "special collision_giant_as_l.cms"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/030/sword_swing_01.wav"
+    },
+    {
+     "tick": 10,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 16,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 19,
+     "type": "sfx",
+     "param": "mercenary/030/sword_swing_01.wav"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/giant_as_att.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "107. L104 엘리오 슬링",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

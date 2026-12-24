@@ -1,0 +1,254 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "228",
+  "assetKey": "hero/228-heracles",
+  "roleReason": "move_range 700 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 40
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/heracles_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/heracles_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_heracles_cap.msh",
+    "map/resource/mesh/drop_heracles_cloak.msh",
+    "map/resource/mesh/drop_heracles_upper.msh",
+    "map/resource/mesh/drop_heracles_weapon.msh",
+    "map/resource/mesh/heracles_cap.msh",
+    "map/resource/mesh/heracles_cloak.msh",
+    "map/resource/mesh/heracles_hand.msh",
+    "map/resource/mesh/heracles_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "heracles_branch_01.ani",
+    "heracles_branch_02.ani",
+    "heracles_branch_03.ani",
+    "heracles_charge_att_01.ani",
+    "heracles_charge_att_02.ani",
+    "heracles_charge_att_03.ani",
+    "heracles_charge_att_04.ani",
+    "heracles_charge_att_04_fail.ani",
+    "heracles_charge_att_04_knock.ani",
+    "heracles_charge_att_04_loop.ani",
+    "heracles_charge_att_04_move.ani",
+    "heracles_charge_att_04_pull.ani",
+    "heracles_charge_att_04_stun.ani",
+    "heracles_charge_att_04_throw.ani",
+    "heracles_charge_loop.ani",
+    "heracles_charge_move.ani",
+    "heracles_counter.ani",
+    "heracles_dash_att_01.ani",
+    "heracles_dash_att_02.ani",
+    "heracles_dash_att_03.ani",
+    "heracles_dash_branch_01.ani",
+    "heracles_dash_branch_02.ani",
+    "heracles_dash_branch_03.ani",
+    "heracles_dash_charge_01.ani",
+    "heracles_dash_charge_end.ani",
+    "heracles_dash_run.ani",
+    "heracles_defense.ani",
+    "heracles_delay.ani",
+    "heracles_extend_jumpping.ani",
+    "heracles_jump_att_01.ani"
+   ],
+   "nAnimRefs": 64
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 230,
+ "name": "Heracles",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "heracles_body",
+ "mesh": "heracles_body",
+ "controls": [
+  "J  228ES_liquid_asd",
+  "K  228MS_SD"
+ ],
+ "gear": [
+  32800,
+  32801,
+  32802,
+  32803
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 5.0,
+  "attackRange2": 7.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "228-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 18,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "liquid_asd_action.txt"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/005/sd_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/liquid_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "리퀴드 의상",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "228-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 8,
+   "launchUp": 10,
+   "hitStun": 36,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_land2.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/025/hammer_hit_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 500 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "heracles_sd_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/heracles_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "228. HERACLES",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "216",
+  "assetKey": "hero/216-normal",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 6,
+   "skills": 2,
+   "attributes": 62
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/midnight_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/midnight_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_midnight_cap.msh",
+    "map/resource/mesh/drop_midnight_cloak.msh",
+    "map/resource/mesh/drop_midnight_upper.msh",
+    "map/resource/mesh/drop_midnight_weapon.msh",
+    "map/resource/mesh/midnight_cap.msh",
+    "map/resource/mesh/midnight_change1_weapon.msh",
+    "map/resource/mesh/midnight_change2_weapon.msh",
+    "map/resource/mesh/midnight_cloak.msh",
+    "map/resource/mesh/midnight_hand.msh",
+    "map/resource/mesh/midnight_weapon.msh"
+   ],
+   "nMeshes": 11,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "Nightday_sd_stun.ani",
+    "alice_defence.ani",
+    "award_motion_bad_01.ani",
+    "deathknight_asd_stun_move.ani",
+    "guardian_ad_delay.ani",
+    "guardian_ad_end.ani",
+    "guardian_ad_loop.ani",
+    "guardian_ad_start.ani",
+    "gwimusa_defence.ani",
+    "jinmori_gp_branch_01.ani",
+    "jinmori_gp_branch_02.ani",
+    "jinmori_gp_branch_03.ani",
+    "jinmori_gp_dash_charge_branch.ani",
+    "jinmori_gp_jump_branch.ani",
+    "jowoon_ad_stun.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "medic_asd_stun.ani",
+    "medic_asd_stun_catch.ani",
+    "megabat_charge_stun.ani",
+    "midnight_branch.ani",
+    "midnight_change1_cmd_01.ani",
+    "midnight_change1_cmd_02.ani",
+    "midnight_change1_cmd_03.ani",
+    "midnight_change1_dash_att_01.ani",
+    "midnight_change1_dash_run.ani",
+    "midnight_change1_delay.ani",
+    "midnight_change1_jump_att_01.ani",
+    "midnight_change1_jump_att_02.ani",
+    "midnight_change1_jump_att_05.ani",
+    "midnight_change1_jump_end.ani",
+    "midnight_change1_jumpping.ani"
+   ],
+   "nAnimRefs": 91
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 218,
+ "name": "Midnight",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "midnight_body",
+ "mesh": "midnight_body",
+ "controls": [
+  "J  216ES_guardian_ad",
+  "K  216MS_SD"
+ ],
+ "gear": [
+  31600,
+  31601,
+  31602,
+  31603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "216-skill1",
+   "kind": "melee",
+   "startup": 2,
+   "active": 4,
+   "recovery": 3,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/111096/guardian_asd_change_att_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/guardian_ad_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "가디언 투구",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "216-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 6.0,
+   "events": [
+    {
+     "tick": 2,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/midnight_sd_delay.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "216. 미드나잇",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,2295 @@
+{
+ "mercenary": "300",
+ "display_name": null,
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\300\\300_attack.ini",
+   "bytes": 6916,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 6,
+   "n_keys": 220,
+   "dup_keys": 1,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\300\\300_skill.ini",
+   "bytes": 2933,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 90,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\300\\300_buff.ini",
+   "bytes": 5622,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 16,
+   "n_keys": 207,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\300\\300_growth.ini",
+   "bytes": 621,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 17,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 5,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "30001": {
+   "id": 30001,
+   "slot": "요리사 의상",
+   "identity": {
+    "type": 8,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 10.0
+   },
+   "force": {
+    "push_power": 0.25,
+    "push_power_linear": 1,
+    "blow_power": 3.0,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 25,
+    "npc_blocking_rate": 25,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "300EB_ASD_Gravity2",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "300EB_ASD_Gravity2",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "300EB_ASD_Gravity2"
+   },
+   "assets": {
+    "extra_explosion_effect": "attack_eff_red.txt",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 8,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_angle": 180,
+    "push_power_linear": 1,
+    "push_power": 0.25,
+    "blow_power": 3.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 2.5,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "attack_direction_type": 1,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_defense_sound": 1,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "damage_rate": 10.0,
+    "blocking_rate": 25,
+    "npc_blocking_rate": 25,
+    "gangsi_blocking_rate": 25,
+    "zone_collision_type": 2,
+    "zone_wound_type": 1,
+    "zone_live_time": 100,
+    "zone_offset": 0.0,
+    "zone_height_offset": 0.0,
+    "zone_range": 150.0,
+    "zone_angle": 360.0,
+    "zone_up_height": 150.0,
+    "zone_under_height": 100.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "300EB_ASD_Gravity2",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "300EB_ASD_Gravity2",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "300EB_ASD_Gravity2",
+    "boom_effect": "chef_asd_action.txt",
+    "extra_explosion_effect": "attack_eff_red.txt",
+    "explosion_sound": "mercenary/000/foot_def_01.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "30002": {
+   "id": 30002,
+   "slot": null,
+   "identity": {
+    "type": 8,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 9.0
+   },
+   "force": {
+    "push_power": 0.25,
+    "push_power_linear": 1,
+    "blow_power": 2.25,
+    "air_push_power": 1.75,
+    "air_push_power_linear": 0,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 25,
+    "npc_blocking_rate": 25,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 0,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "300EB_ASD_Gravity",
+    "target_air_buff2": "300EB_ASD_Att_Cnt"
+   },
+   "assets": {
+    "extra_explosion_effect": "attack_eff_red.txt",
+    "wounded_sound": "mercenary/000/hand_hit_01.wav",
+    "defensed_sound": "mercenary/000/hand_def_01.wav"
+   },
+   "raw": {
+    "type": 8,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.25,
+    "blow_power": 2.25,
+    "air_push_power_linear": 0,
+    "air_push_power": 1.75,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "attack_direction_type": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 9.0,
+    "blocking_rate": 25,
+    "npc_blocking_rate": 25,
+    "gangsi_blocking_rate": 25,
+    "zone_attach_type": 1,
+    "zone_collision_type": 2,
+    "zone_wound_type": 6,
+    "zone_live_time": 100,
+    "zone_offset": 0.0,
+    "zone_height_offset": 125.0,
+    "zone_range": 150.0,
+    "zone_angle": 360.0,
+    "zone_up_height": 50.0,
+    "zone_under_height": 75.0,
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "300EB_ASD_Gravity",
+    "target_air_buff2": "300EB_ASD_Att_Cnt",
+    "boom_effect": "chef_asd_action.txt",
+    "extra_explosion_effect": "attack_eff_red.txt",
+    "explosion_sound": "mercenary/000/foot_def_01.wav",
+    "defensed_sound": "mercenary/000/hand_def_01.wav",
+    "wounded_sound": "mercenary/000/hand_hit_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "30003": {
+   "id": 30003,
+   "slot": null,
+   "identity": {
+    "type": 29,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 0.0,
+    "disable_hit_count": 1
+   },
+   "force": {
+    "push_power": 0.0,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 0.75,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 7
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6,
+    "frozen_break": 0
+   },
+   "hit": {
+    "attack_direction_type": 0
+   },
+   "target_buffs": {},
+   "assets": {
+    "no_item_drop": 0
+   },
+   "raw": {
+    "type": 29,
+    "element_type": 0,
+    "push_power_linear": 1,
+    "push_power": 0.0,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.75,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 7,
+    "attack_direction_type": 0,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6,
+    "frozen_break": 0,
+    "no_item_drop": 0,
+    "disable_hit_count": 1,
+    "damage_rate": 0.0,
+    "blocking_rate": 0,
+    "npc_blocking_rate": 0
+   },
+   "raw_notes": {}
+  },
+  "30004": {
+   "id": 30004,
+   "slot": "축구 헤드기어",
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 10.0
+   },
+   "force": {
+    "push_power": 0.25,
+    "push_power_linear": 0,
+    "blow_power": 0.75,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.75,
+    "down_state_push_power_rate": 0.2,
+    "down_state_blow_power_rate": 0.7,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1250,
+    "ball_blow_power": 1500,
+    "ball_air_push_power": 1250,
+    "ball_air_blow_power": 1500
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 25,
+    "npc_blocking_rate": 25,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 2,
+    "target_buff1": "300EB_AD_Push",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "300EB_AD_Push",
+    "target_air_buff2": "300EB_AD_BurnState",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "300EB_AD_Push"
+   },
+   "assets": {
+    "explosion_effect": "western_exp03.txt",
+    "extra_explosion_effect": "attack_eff_yellow.txt",
+    "wounded_sound": "interface/mode/soccer_hit_02.wav",
+    "defensed_sound": "interface/mode/soccer_hit_02.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 0,
+    "push_power": 0.25,
+    "blow_power": 0.75,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 0.75,
+    "down_state_push_power_rate": 0.2,
+    "down_state_blow_power_rate": 0.7,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "attack_direction_type": 1,
+    "defense_break_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "defense_success_ani_type": 0,
+    "frozen_break": 1,
+    "enable_down_attack": 1,
+    "skill_dependency": 1,
+    "damage_rate": 10.0,
+    "blocking_rate": 25,
+    "npc_blocking_rate": 25,
+    "gangsi_blocking_rate": 25,
+    "zone_attach_type": 1,
+    "zone_collision_type": 3,
+    "zone_wound_type": 1,
+    "zone_live_time": 150,
+    "zone_offset": 0.0,
+    "zone_range": 200.0,
+    "zone_width": 275.0,
+    "zone_up_height": 120.0,
+    "zone_under_height": 100.0,
+    "target_buff_cnt": 2,
+    "target_buff1": "300EB_AD_Push",
+    "target_buff2": "300EB_AD_BurnState",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "300EB_AD_Push",
+    "target_air_buff2": "300EB_AD_BurnState",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "300EB_AD_Push",
+    "target_down_buff2": "300EB_AD_BurnState",
+    "explosion_effect": "western_exp03.txt",
+    "extra_explosion_effect": "attack_eff_yellow.txt",
+    "wounded_sound": "interface/mode/soccer_hit_02.wav",
+    "defensed_sound": "interface/mode/soccer_hit_02.wav",
+    "ball_push_power": 1250,
+    "ball_blow_power": 1500,
+    "ball_air_push_power": 1250,
+    "ball_air_blow_power": 1500,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "30005": {
+   "id": 30005,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 5.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 1.0,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1500,
+    "ball_blow_power": 2000,
+    "ball_air_push_power": 1500,
+    "ball_air_blow_power": 2000
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 85,
+    "npc_blocking_rate": 100,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 2,
+    "target_buff1": "300EB_AD_att_Push",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "300EB_AD_att_Push",
+    "target_air_buff2": "300EB_AD_drop_Balance",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "300EB_AD_att_Push"
+   },
+   "assets": {
+    "explosion_effect": "miner_exp03.txt",
+    "extra_explosion_effect": "attack_eff_yellow.txt",
+    "wounded_sound": "interface/mode/soccer_hit_02.wav",
+    "defensed_sound": "interface/mode/soccer_hit_02.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 8,
+    "attack_direction_type": 1,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "enable_down_attack": 1,
+    "frozen_break": 1,
+    "damage_rate": 5.0,
+    "blocking_rate": 85,
+    "npc_blocking_rate": 100,
+    "target_buff_cnt": 2,
+    "target_buff1": "300EB_AD_att_Push",
+    "target_buff2": "300EB_AD_drop_Balance",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "300EB_AD_att_Push",
+    "target_air_buff2": "300EB_AD_drop_Balance",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "300EB_AD_att_Push",
+    "target_down_buff2": "300EB_AD_drop_Balance",
+    "explosion_effect": "miner_exp03.txt",
+    "extra_explosion_effect": "attack_eff_yellow.txt",
+    "wounded_sound": "interface/mode/soccer_hit_02.wav",
+    "defensed_sound": "interface/mode/soccer_hit_02.wav",
+    "ball_push_power": 1500,
+    "ball_blow_power": 2000,
+    "ball_air_push_power": 1500,
+    "ball_air_blow_power": 2000,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "요리사 의상",
+   "name": "300ES_ASD",
+   "desc_name": "Master of Dough",
+   "desc": "Puts the opponent on a Do and attacks (D: Launch)",
+   "type": 5,
+   "sub_type": 1,
+   "gauge": {
+    "need_gauge": 33.0
+   },
+   "motion": {
+    "ani": "chef_asd_action.ani",
+    "time_rate": 1.0,
+    "end_delay": null,
+    "end_animation": "chef_asd_end.ani",
+    "end_ani_rate": 1.0,
+    "loop_animation": "chef_asd_loop.ani",
+    "loop_duration": 100,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 200,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "chef_asd_delay.ani",
+    "pre_delay_effect": "skill_eff_red.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": 1,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": 225.0,
+    "apply_angle": 360.0,
+    "apply_up_height": 150.0,
+    "apply_under_height": 100.0,
+    "range_duration": null,
+    "target_collision_type": 2,
+    "target_wound_type": 1
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": 1,
+    "owner": [
+     "300EB_ASD_State",
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 1,
+    "apply_posiotion_offset": 0.0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack209#s300_armor",
+    "emoticon": "Ex2SkillIconPack309#s300_armor",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [
+    30001
+   ],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [
+    {
+     "hit": 1,
+     "attribute_id": 30001,
+     "slot": "요리사 의상",
+     "identity": {
+      "type": 8,
+      "element_type": 0
+     },
+     "damage": {
+      "damage_rate": 10.0
+     },
+     "force": {
+      "push_power": 0.25,
+      "push_power_linear": 1,
+      "blow_power": 3.0,
+      "air_push_power": 0.0,
+      "air_push_power_linear": 1,
+      "air_blow_power": 2.5,
+      "down_state_push_power_rate": 0.0,
+      "down_state_blow_power_rate": 1.0,
+      "defense_push_power": 1.0,
+      "blow_target": 8,
+      "gangsi_push_power": 550.0,
+      "gangsi_blow_power": 0.0,
+      "gangsi_air_push_power": 550.0,
+      "gangsi_air_blow_power": 0.0,
+      "ball_push_power": 900,
+      "ball_blow_power": 0,
+      "ball_air_push_power": 900,
+      "ball_air_blow_power": 0
+     },
+     "range": {},
+     "timing": {},
+     "guard": {
+      "blocking_rate": 25,
+      "npc_blocking_rate": 25,
+      "defense_break_type": 1,
+      "defense_success_ani_type": 0,
+      "wounded_defense_enable_rate": 1.0,
+      "frozen_break": 1
+     },
+     "hit_flags": {
+      "attack_direction_type": 1,
+      "enable_down_attack": 1,
+      "shake_camera": 44
+     },
+     "assets": {
+      "extra_explosion_effect": "attack_eff_red.txt",
+      "defensed_sound": "mercenary/000/foot_def_01.wav"
+     },
+     "wounded_variant": null,
+     "wounded_time": null
+    }
+   ],
+   "raw": {
+    "name": "300ES_ASD",
+    "desc_name": "Master of Dough",
+    "desc": "Puts the opponent on a Do and attacks (D: Launch)",
+    "type": 5,
+    "sub_type": 1,
+    "need_gauge": 33.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 1,
+    "skill_cancel_by_buff": 1,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_red.txt",
+    "pre_delay_animation": "chef_asd_delay.ani",
+    "pre_delay_time": 200,
+    "skill_motion": "chef_asd_action.ani",
+    "animation_time_rate": 1.0,
+    "attack_type_count": 1,
+    "attack_type1": 30001,
+    "loop_animation": "chef_asd_loop.ani",
+    "loop_duration": 100,
+    "end_animation": "chef_asd_end.ani",
+    "end_ani_rate": 1.0,
+    "target_collision_type": 2,
+    "target_wound_type": 1,
+    "apply_range": 225.0,
+    "apply_angle": 360.0,
+    "apply_posiotion_offset": 0.0,
+    "apply_up_height": 150.0,
+    "apply_under_height": 100.0,
+    "owner_buff_cnt": 1,
+    "owner_buff1": "300EB_ASD_State",
+    "skill_protect_time": 1500,
+    "use_item_mesh": 0,
+    "hand_mesh": "",
+    "icon": "Ex2SkillIconPack209#s300_armor",
+    "skill_emoticon": "Ex2SkillIconPack309#s300_armor"
+   },
+   "raw_notes": {}
+  },
+  "skill2": {
+   "section": "skill2",
+   "slot": "축구 헤드기어",
+   "name": "300ES_AD",
+   "desc_name": "Bang~ Soccer!",
+   "desc": "Slides into the opponent and kicks them into the air",
+   "type": 1,
+   "sub_type": 66,
+   "gauge": {
+    "need_gauge": 25.0
+   },
+   "motion": {
+    "ani": "2014_red_soccer_ad_att.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 250,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "2014_red_soccer_ad_delay.ani",
+    "pre_delay_effect": "skill_eff_red.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": 500.0,
+    "autotarget_min_angle": 0.0,
+    "autotarget_max_angle": 120.0,
+    "use_auto_target_value": 1,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": 1,
+    "move": [
+     400
+    ],
+    "friction": [
+     1.0
+    ],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": 0,
+    "owner": [
+     "",
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack309#s300_cap",
+    "emoticon": "Ex2SkillIconPack309#s300_cap",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [
+    30005
+   ],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [
+    {
+     "hit": 1,
+     "attribute_id": 30005,
+     "slot": null,
+     "identity": {
+      "type": 1,
+      "element_type": 0
+     },
+     "damage": {
+      "damage_rate": 5.0
+     },
+     "force": {
+      "push_power": 1.0,
+      "push_power_linear": 1,
+      "blow_power": 1.0,
+      "air_push_power": 1.0,
+      "air_push_power_linear": 1,
+      "air_blow_power": 1.0,
+      "down_state_push_power_rate": 1.0,
+      "down_state_blow_power_rate": 1.0,
+      "defense_push_power": 1.0,
+      "blow_target": 8,
+      "gangsi_push_power": 250.0,
+      "gangsi_blow_power": 0.0,
+      "gangsi_air_push_power": 250.0,
+      "gangsi_air_blow_power": 0.0,
+      "ball_push_power": 1500,
+      "ball_blow_power": 2000,
+      "ball_air_push_power": 1500,
+      "ball_air_blow_power": 2000
+     },
+     "range": {},
+     "timing": {},
+     "guard": {
+      "blocking_rate": 85,
+      "npc_blocking_rate": 100,
+      "defense_break_type": 1,
+      "defense_success_ani_type": 0,
+      "wounded_defense_enable_rate": 1.0,
+      "frozen_break": 1
+     },
+     "hit_flags": {
+      "attack_direction_type": 1,
+      "enable_down_attack": 1,
+      "shake_camera": 44
+     },
+     "assets": {
+      "explosion_effect": "miner_exp03.txt",
+      "extra_explosion_effect": "attack_eff_yellow.txt",
+      "wounded_sound": "interface/mode/soccer_hit_02.wav",
+      "defensed_sound": "interface/mode/soccer_hit_02.wav"
+     },
+     "wounded_variant": null,
+     "wounded_time": null
+    }
+   ],
+   "raw": {
+    "name": "300ES_AD",
+    "desc_name": "Bang~ Soccer!",
+    "desc": "Slides into the opponent and kicks them into the air",
+    "type": 1,
+    "sub_type": 66,
+    "need_gauge": 25.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "use_auto_target_value": 1,
+    "autotarget_range": 500.0,
+    "autotarget_min_angle": 0.0,
+    "autotarget_max_angle": 120.0,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_red.txt",
+    "pre_delay_animation": "2014_red_soccer_ad_delay.ani",
+    "pre_delay_time": 250,
+    "pre_attack": "2014_red_soccer_ad_action.ani",
+    "pre_attack_time_rate": 0.3,
+    "pre_attack_type_count": 1,
+    "pre_attack_type1": 30004,
+    "pre_attack_force_cnt": 1,
+    "pre_attack_force_move1": 5000,
+    "pre_attack_force_friction1": 20.0,
+    "skill_motion": "2014_red_soccer_ad_att.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "attack_type_count": 1,
+    "attack_type1": 30005,
+    "attack_force_cnt": 1,
+    "attack_force_move1": 400,
+    "attack_force_friction1": 1.0,
+    "delay_animation": "2014_red_soccer_ad_att_delay.ani",
+    "move_animation": "2014_red_soccer_ad_move.ani",
+    "skill_move_speed_rate": 1.6,
+    "not_use_active_count": 1,
+    "need_fire_guage": 10.0,
+    "bullet_cnt": 1,
+    "switch_skill": 5000,
+    "owner_buff_cnt": 0,
+    "owner_buff1": "",
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "icon": "Ex2SkillIconPack309#s300_cap",
+    "skill_emoticon": "Ex2SkillIconPack309#s300_cap"
+   },
+   "raw_notes": {
+    "skill_motion": "+D"
+   }
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "요리사 의상",
+   "name": "300EB_ASD_State",
+   "identity": {
+    "type": 74,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 74,
+    "name": "300EB_ASD_State",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 2,
+    "call_buff_cnt": 4,
+    "call_buff1_name": "300EB_ASD_Limit",
+    "call_buff1_time": 0,
+    "call_buff2_name": "300EB_ASD_Weapon",
+    "call_buff2_time": 0,
+    "call_buff3_name": "300EB_ASD_Motion",
+    "call_buff3_time": 0,
+    "call_buff4_name": "300EB_ASD_Protect",
+    "call_buff4_time": 0
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "300EB_ASD_Limit",
+   "identity": {
+    "type": 64,
+    "good_bad_type": 2,
+    "operation_type": 0
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 64,
+    "name": "300EB_ASD_Limit",
+    "operation_type": 0,
+    "good_bad_type": 2,
+    "limit_attack": 1,
+    "limit_defense": 1,
+    "limit_jump": 1,
+    "limit_skill": 1,
+    "limit_extend_jump": 1,
+    "limit_dash": 1,
+    "disable_change_char": 1,
+    "invisible_weapon": 1
+   }
+  },
+  "buff3": {
+   "slot": null,
+   "name": "300EB_ASD_Weapon",
+   "identity": {
+    "type": 182,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 182,
+    "name": "300EB_ASD_Weapon",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 2,
+    "enable_weapon_skill": 0,
+    "enable_armor_skill": 0,
+    "enable_helmet_skill": 0,
+    "enable_cloak_skill": 0,
+    "invisible_weapon": 1,
+    "enable_wound_cancel": 1,
+    "disable_down_state": 1,
+    "remove_buff_cnt": 4,
+    "remove_buff1_name": "300EB_ASD_State",
+    "remove_buff2_name": "300EB_ASD_Limit",
+    "remove_buff3_name": "300EB_ASD_Motion",
+    "remove_buff4_name": "300EB_ASD_Protect",
+    "start_jump_power": 500.0,
+    "end_jump_power": 1000.0,
+    "total_weapon_count": 4,
+    "normal_attack": "chef_asd_att_01.ani",
+    "normal_attack_time_rate": 1.0,
+    "normal_attack_type_count": 1,
+    "normal_attack_type1": 30002,
+    "normal_attack_force_cnt": 1,
+    "normal_attack_force_move1": 0,
+    "normal_attack_force_friction1": 0.0,
+    "max_enable_input_state": 6,
+    "enable_input_state1": 0,
+    "enable_input_state2": 1,
+    "enable_input_state3": 2,
+    "enable_input_state4": 3,
+    "enable_input_state5": 4,
+    "enable_input_state6": 18,
+    "max_buff_end_state": 17,
+    "buff_end_state1": 11,
+    "buff_end_state2": 12,
+    "buff_end_state3": 15,
+    "buff_end_state4": 23,
+    "buff_end_state5": 32,
+    "buff_end_state6": 33,
+    "buff_end_state7": 37,
+    "buff_end_state8": 49,
+    "buff_end_state9": 50,
+    "buff_end_state10": 64,
+    "buff_end_state11": 65,
+    "buff_end_state12": 67,
+    "buff_end_state13": 68,
+    "buff_end_state14": 72,
+    "buff_end_state15": 87,
+    "buff_end_state16": 79,
+    "buff_end_state17": 81
+   }
+  },
+  "buff4": {
+   "slot": null,
+   "name": "300EB_ASD_Motion",
+   "identity": {
+    "type": 58,
+    "good_bad_type": 2,
+    "operation_type": 0
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {
+    "speed_add_value": 250
+   },
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 58,
+    "name": "300EB_ASD_Motion",
+    "operation_type": 0,
+    "good_bad_type": 2,
+    "dont_check_use_buff": 1,
+    "char_collision_skip": 0,
+    "call_attribute_enable_height": 0.0,
+    "enable_delay_state": 0,
+    "speed_add_value": 250,
+    "delay_animation": "chef_asd_loop.ani",
+    "move_animation": "chef_asd_move.ani",
+    "jump_ready_animation": "public_jump_ready.ani",
+    "jump_animation": "frozen_ad_jump.ani",
+    "jump_end_animation": "public_jump_end.ani",
+    "jump_end_ani_rate": 1.0,
+    "loop_sound": "equip/311300/chef_asd_loop.wav",
+    "buff_effect": "chef_asd_loop.txt"
+   }
+  },
+  "buff5": {
+   "slot": null,
+   "name": "300EB_ASD_Gravity",
+   "identity": {
+    "type": 124,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 900
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 1
+   },
+   "raw": {
+    "type": 124,
+    "name": "300EB_ASD_Gravity",
+    "operation_type": 1,
+    "duration": 900,
+    "good_bad_type": 1,
+    "gravity_rate": 0.5,
+    "killing_exception_cnt": 1,
+    "killing_exception_buff1": "300EB_ASD_Gravity2"
+   }
+  },
+  "buff6": {
+   "slot": null,
+   "name": "300EB_ASD_Gravity2",
+   "identity": {
+    "type": 124,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 900
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 124,
+    "name": "300EB_ASD_Gravity2",
+    "operation_type": 1,
+    "duration": 900,
+    "good_bad_type": 1,
+    "gravity_rate": 0.8
+   }
+  },
+  "buff7": {
+   "slot": null,
+   "name": "300EB_ASD_Att_Cnt",
+   "identity": {
+    "type": 57,
+    "good_bad_type": 0,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 10000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    "300EB_ASD_Att"
+   ],
+   "misc": {
+    "immune_cnt": 3
+   },
+   "raw": {
+    "type": 57,
+    "name": "300EB_ASD_Att_Cnt",
+    "operation_type": 1,
+    "duration": 10000,
+    "good_bad_type": 0,
+    "disable_down_state": 1,
+    "immune_cnt": 3,
+    "immune_buff": "300EB_ASD_Att"
+   }
+  },
+  "buff8": {
+   "slot": null,
+   "name": "300EB_ASD_Att",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 50
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 30003,
+    "call_attribute1_time": 0,
+    "call_exist_attacker": 1
+   },
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 1
+   },
+   "raw": {
+    "type": 3,
+    "name": "300EB_ASD_Att",
+    "operation_type": 1,
+    "duration": 50,
+    "good_bad_type": 1,
+    "call_exist_attacker": 1,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 30003,
+    "call_attribute1_time": 0,
+    "killing_exception_cnt": 1,
+    "killing_exception_buff1": "300EB_ASD_Gravity"
+   }
+  },
+  "buff9": {
+   "slot": null,
+   "name": "300EB_ASD_Protect",
+   "identity": {
+    "type": 35,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 3000
+   },
+   "damage": {
+    "damage_rate": 0.0
+   },
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 35,
+    "name": "300EB_ASD_Protect",
+    "operation_type": 1,
+    "duration": 3000,
+    "good_bad_type": 2,
+    "damage_rate": 0.0
+   }
+  },
+  "buff10": {
+   "slot": "축구 헤드기어",
+   "name": "034EB_AD_Skip",
+   "identity": {
+    "type": 74,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 500
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 74,
+    "name": "034EB_AD_Skip",
+    "operation_type": 1,
+    "duration": 500,
+    "char_collision_skip": 1,
+    "buff_effect": "soccer_ad_loop.txt"
+   }
+  },
+  "buff11": {
+   "slot": null,
+   "name": "300EB_AD_Push",
+   "identity": {
+    "type": 42,
+    "good_bad_type": 1,
+    "operation_type": 0
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 42,
+    "name": "300EB_AD_Push",
+    "operation_type": 0,
+    "good_bad_type": 1,
+    "creator_look": 1,
+    "push_friction_linear": 1,
+    "push_power_friction": 1.0,
+    "push_power_cnt": 3,
+    "push_power1": 70.0,
+    "push_power2": 100.0,
+    "push_power3": 200.0,
+    "push_angle_cnt": 3,
+    "push_angle1": 180.0,
+    "push_angle2": 150.0,
+    "push_angle3": 210.0,
+    "blow_power_cnt": 3,
+    "blow_power1": 1300.0,
+    "blow_power2": 1500.0,
+    "blow_power3": 2000.0
+   }
+  },
+  "buff12": {
+   "slot": null,
+   "name": "300EB_AD_att_Push",
+   "identity": {
+    "type": 42,
+    "good_bad_type": 1,
+    "operation_type": 0
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 42,
+    "name": "300EB_AD_att_Push",
+    "operation_type": 0,
+    "good_bad_type": 1,
+    "creator_look": 1,
+    "push_friction_linear": 1,
+    "push_power_friction": 1.0,
+    "push_power_cnt": 3,
+    "push_power1": 1500.0,
+    "push_power2": 1900.0,
+    "push_power3": 2400.0,
+    "push_angle_cnt": 3,
+    "push_angle1": 180.0,
+    "push_angle2": 150.0,
+    "push_angle3": 210.0,
+    "blow_power_cnt": 3,
+    "blow_power1": 900.0,
+    "blow_power2": 1500.0,
+    "blow_power3": 2000.0
+   }
+  },
+  "buff13": {
+   "slot": null,
+   "name": "034EB_AD_att_Skip",
+   "identity": {
+    "type": 74,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 500
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 74,
+    "name": "034EB_AD_att_Skip",
+    "operation_type": 1,
+    "duration": 500,
+    "char_collision_skip": 1,
+    "buff_effect": "soccer_ad_loop.txt"
+   }
+  },
+  "buff14": {
+   "slot": null,
+   "name": "300EB_AD_drop_Balance",
+   "identity": {
+    "type": 46,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 46,
+    "name": "300EB_AD_drop_Balance",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "system_damage_rate": 0.6
+   }
+  },
+  "buff15": {
+   "slot": null,
+   "name": "300EB_AD_BurnState",
+   "identity": {
+    "type": 7,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 6000,
+    "duration_npc": 2000,
+    "duration_boss_npc": 1500
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 7,
+    "name": "300EB_AD_BurnState",
+    "operation_type": 1,
+    "duration": 6000,
+    "duration_npc": 2000,
+    "duration_boss_npc": 1500,
+    "good_bad_type": 1,
+    "min_time": 1350,
+    "max_time": 6000,
+    "min_time_npc": 2000,
+    "max_time_npc": 2000,
+    "min_time_boss_npc": 1500,
+    "max_time_boss_npc": 1500,
+    "team_min_time": 100,
+    "team_max_time": 100,
+    "buff_effect": "lancer_burn_state.txt"
+   }
+  }
+ },
+ "items": null,
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "요리사 의상",
+   "growth_info_num": 11300,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_2",
+   "slot": "축구 헤드기어",
+   "growth_info_num": 21300,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {},
+ "assets_refs": {
+  ".ani": [
+   "2014_red_soccer_ad_action.ani",
+   "2014_red_soccer_ad_att.ani",
+   "2014_red_soccer_ad_att_delay.ani",
+   "2014_red_soccer_ad_delay.ani",
+   "2014_red_soccer_ad_move.ani",
+   "chef_asd_action.ani",
+   "chef_asd_att_01.ani",
+   "chef_asd_delay.ani",
+   "chef_asd_end.ani",
+   "chef_asd_loop.ani",
+   "chef_asd_move.ani",
+   "frozen_ad_jump.ani",
+   "public_jump_end.ani",
+   "public_jump_ready.ani"
+  ],
+  ".txt": [
+   "attack_eff_red.txt",
+   "attack_eff_yellow.txt",
+   "chef_asd_action.txt",
+   "chef_asd_loop.txt",
+   "lancer_burn_state.txt",
+   "miner_exp03.txt",
+   "skill_eff_red.txt",
+   "soccer_ad_loop.txt",
+   "western_exp03.txt"
+  ],
+  ".wav": [
+   "equip/311300/chef_asd_loop.wav",
+   "interface/mode/soccer_hit_02.wav",
+   "mercenary/000/foot_def_01.wav",
+   "mercenary/000/hand_def_01.wav",
+   "mercenary/000/hand_hit_01.wav"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "2014_red_soccer_ad_action.ani",
+    "found": [
+     "rs/resource/animation/2014_red_soccer_ad_action.ani"
+    ]
+   },
+   {
+    "name": "2014_red_soccer_ad_att.ani",
+    "found": [
+     "rs/resource/animation/2014_red_soccer_ad_att.ani"
+    ]
+   },
+   {
+    "name": "2014_red_soccer_ad_att_delay.ani",
+    "found": [
+     "rs/resource/animation/2014_red_soccer_ad_att_delay.ani"
+    ]
+   },
+   {
+    "name": "2014_red_soccer_ad_delay.ani",
+    "found": [
+     "rs/resource/animation/2014_red_soccer_ad_delay.ani"
+    ]
+   },
+   {
+    "name": "2014_red_soccer_ad_move.ani",
+    "found": [
+     "rs/resource/animation/2014_red_soccer_ad_move.ani"
+    ]
+   },
+   {
+    "name": "chef_asd_action.ani",
+    "found": [
+     "rs/resource/animation/chef_asd_action.ani"
+    ]
+   },
+   {
+    "name": "chef_asd_att_01.ani",
+    "found": [
+     "rs/resource/animation/chef_asd_att_01.ani"
+    ]
+   },
+   {
+    "name": "chef_asd_delay.ani",
+    "found": [
+     "rs/resource/animation/chef_asd_delay.ani"
+    ]
+   },
+   {
+    "name": "chef_asd_end.ani",
+    "found": [
+     "rs/resource/animation/chef_asd_end.ani"
+    ]
+   },
+   {
+    "name": "chef_asd_loop.ani",
+    "found": [
+     "rs/resource/animation/chef_asd_loop.ani"
+    ]
+   },
+   {
+    "name": "chef_asd_move.ani",
+    "found": [
+     "rs/resource/animation/chef_asd_move.ani"
+    ]
+   },
+   {
+    "name": "frozen_ad_jump.ani",
+    "found": [
+     "rs/resource/animation/frozen_ad_jump.ani"
+    ]
+   },
+   {
+    "name": "public_jump_end.ani",
+    "found": [
+     "rs/resource/animation/public_jump_end.ani"
+    ]
+   },
+   {
+    "name": "public_jump_ready.ani",
+    "found": [
+     "rs/resource/animation/public_jump_ready.ani"
+    ]
+   }
+  ],
+  ".skl": [],
+  ".msh": [],
+  ".cms": [],
+  ".txt": [
+   {
+    "name": "attack_eff_red.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_red.txt"
+    ]
+   },
+   {
+    "name": "attack_eff_yellow.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_yellow.txt"
+    ]
+   },
+   {
+    "name": "chef_asd_action.txt",
+    "found": [
+     "rs/resource/effect/chef_asd_action.txt"
+    ]
+   },
+   {
+    "name": "chef_asd_loop.txt",
+    "found": [
+     "rs/resource/effect/chef_asd_loop.txt"
+    ]
+   },
+   {
+    "name": "lancer_burn_state.txt",
+    "found": [
+     "map/resource/effect/lancer_burn_state.txt"
+    ]
+   },
+   {
+    "name": "miner_exp03.txt",
+    "found": [
+     "rs/resource/effect/miner_exp03.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_red.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_red.txt"
+    ]
+   },
+   {
+    "name": "soccer_ad_loop.txt",
+    "found": [
+     "rs/resource/effect/soccer_ad_loop.txt"
+    ]
+   },
+   {
+    "name": "western_exp03.txt",
+    "found": [
+     "rs/resource/effect/western_exp03.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "equip/311300/chef_asd_loop.wav",
+    "found": [
+     "map/resource/wave/equip/311300/chef_asd_loop.wav"
+    ]
+   },
+   {
+    "name": "interface/mode/soccer_hit_02.wav",
+    "found": [
+     "map/resource/wave/interface/mode/soccer_hit_02.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/foot_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/hand_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/hand_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/hand_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/hand_hit_01.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

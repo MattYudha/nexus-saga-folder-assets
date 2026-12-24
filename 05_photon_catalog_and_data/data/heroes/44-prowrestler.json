@@ -1,0 +1,296 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "042",
+  "assetKey": "hero/042-prowrestler",
+  "roleReason": "item sub_type SMART_BOOM",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 8,
+   "attributes": 48
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/wrestler_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/wrestler_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_pirate_bomb.msh",
+    "map/resource/mesh/engineer_bomb.msh",
+    "map/resource/mesh/wrestler_cap.msh",
+    "map/resource/mesh/wrestler_cloak.msh",
+    "map/resource/mesh/wrestler_weapon.msh"
+   ],
+   "nMeshes": 6,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "chemical_asd_action.ani",
+    "chemical_asd_delay.ani",
+    "chemical_asd_run.ani",
+    "chemical_asd_stun.ani",
+    "explorer_asd_delay.ani",
+    "explorer_asd_end.ani",
+    "explorer_asd_loop.ani",
+    "explorer_asd_start.ani",
+    "ksf_sd_stun_bk.ani",
+    "ksf_sd_stun_fr.ani",
+    "nfl_charge_stun.ani",
+    "object_stone_delay.ani",
+    "object_stone_jump.ani",
+    "object_stone_jump_throw.ani",
+    "object_stone_run.ani",
+    "object_stone_throw.ani",
+    "public_change_pose.ani",
+    "public_dash_run.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_loop.ani",
+    "public_defense_normal_wounded.ani",
+    "public_delay.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_super_jump_ready.ani",
+    "public_wound_03_action.ani",
+    "victory_wounded_weak.ani",
+    "win_motion_02.ani",
+    "wrestler_ad_action.ani"
+   ],
+   "nAnimRefs": 81
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 44,
+ "name": "ProWrestler",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "wrestler_body",
+ "mesh": "wrestler_body",
+ "controls": [
+  "J  042MS_SD",
+  "K  042MS_ASD"
+ ],
+ "gear": [
+  14200,
+  14201,
+  14202,
+  14203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "042-skill1",
+   "kind": "melee",
+   "startup": 24,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 16,
+   "launchUp": 1,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 9,
+     "type": "expression",
+     "param": "defence_face.dds 450 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "l_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "r_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "l_hand"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/wrestler_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "042-skill2",
+   "kind": "melee",
+   "startup": 24,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 16,
+   "launchUp": 1,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 300 all"
+    },
+    {
+     "tick": 18,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "l_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "r_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "l_hand"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 27,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/wrestler_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

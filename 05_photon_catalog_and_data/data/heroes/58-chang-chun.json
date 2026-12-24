@@ -1,0 +1,345 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "056",
+  "assetKey": "hero/056-chang-chun",
+  "roleReason": "move_range 700 cm mid-band, no stronger signal",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 9,
+   "attributes": 37
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/changchun_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/changchun_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/changchun_cap.msh",
+    "map/resource/mesh/changchun_cloak.msh",
+    "map/resource/mesh/changchun_hand.msh",
+    "map/resource/mesh/changchun_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak02.ani",
+    "award_motion_bad_01.ani",
+    "bullfight_ad_delay.ani",
+    "bullfight_ad_end.ani",
+    "bullfight_ad_loop.ani",
+    "bullfight_ad_push.ani",
+    "bullfight_ad_start.ani",
+    "changchun_ad_delay.ani",
+    "changchun_ad_end.ani",
+    "changchun_ad_loop.ani",
+    "changchun_ad_start.ani",
+    "changchun_as_action.ani",
+    "changchun_as_delay.ani",
+    "changchun_as_end.ani",
+    "changchun_as_jump_action.ani",
+    "changchun_as_jump_delay.ani",
+    "changchun_asd_action.ani",
+    "changchun_asd_delay.ani",
+    "changchun_charge_att_01.ani",
+    "changchun_charge_att_02.ani",
+    "changchun_charge_att_03.ani",
+    "changchun_charge_att_04.ani",
+    "changchun_charge_branch.ani",
+    "changchun_charge_end_att.ani",
+    "changchun_dash_att_01.ani",
+    "changchun_dash_att_02.ani",
+    "changchun_dash_run.ani",
+    "changchun_defense.ani",
+    "changchun_delay.ani",
+    "changchun_jump_att_01.ani",
+    "changchun_jump_att_02.ani",
+    "changchun_jump_att_03.ani"
+   ],
+   "nAnimRefs": 68
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 58,
+ "name": "Chang Chun",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "changchun_body",
+ "mesh": "changchun_body",
+ "controls": [
+  "J  056MS_SD",
+  "K  056MS_ASD"
+ ],
+ "gear": [
+  15600,
+  15601,
+  15602,
+  15603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 5.0,
+  "attackRange2": 7.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "056-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 8,
+   "launchUp": 8,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "r_weapon 1.5 1.5 1.5 50"
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 10,
+     "type": "trail",
+     "param": "changchun_trail_01.dds add 60 100 weapon 200 true 0-0"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/001/sword_swing_01.wav"
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": "changchun_sd_att_01.txt"
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 17,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/changchun_sd_att_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "056-skill2",
+   "kind": "melee",
+   "startup": 49,
+   "active": 143,
+   "recovery": 45,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 8,
+   "launchUp": 1,
+   "hitStun": 12,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 614 all"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "5601"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 49,
+     "type": "vfx",
+     "param": "special collision_changchun_dummy_weapon.cms"
+    },
+    {
+     "tick": 49,
+     "type": "sfx",
+     "param": "mercenary/014/spear_swing_02.wav"
+    },
+    {
+     "tick": 52,
+     "type": "vfx",
+     "param": "changchun_asd_dust.txt"
+    },
+    {
+     "tick": 52,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 52,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 55,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 56,
+     "type": "expression",
+     "param": "attack_face.dds 1000 all"
+    },
+    {
+     "tick": 69,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 83,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 98,
+     "type": "expression",
+     "param": "attack_face.dds 1000 all"
+    },
+    {
+     "tick": 99,
+     "type": "vfx",
+     "param": "changchun_asd_dust.txt"
+    },
+    {
+     "tick": 99,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 99,
+     "type": "sfx",
+     "param": "mercenary/014/spear_swing_02.wav"
+    },
+    {
+     "tick": 99,
+     "type": "vfx",
+     "param": "special collision_changchun_dummy_weapon.cms"
+    },
+    {
+     "tick": 105,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 108,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 117,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 117,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 129,
+     "type": "expression",
+     "param": "defence_face.dds 1000 all"
+    },
+    {
+     "tick": 138,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 141,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/changchun_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

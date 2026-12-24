@@ -1,0 +1,214 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "104",
+  "assetKey": "hero/104-jump",
+  "roleReason": "move_range 500 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 8,
+   "attributes": 57
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/hakumen_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/hakumen_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_hakumen_cap.msh",
+    "map/resource/mesh/drop_hakumen_cloak.msh",
+    "map/resource/mesh/drop_hakumen_upper.msh",
+    "map/resource/mesh/drop_hakumen_weapon.msh",
+    "map/resource/mesh/hakumen_cap.msh",
+    "map/resource/mesh/hakumen_cloak.msh",
+    "map/resource/mesh/hakumen_hand.msh",
+    "map/resource/mesh/hakumen_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_03.ani",
+    "demonthief_sd_stun.ani",
+    "drill_ad_att.ani",
+    "drill_ad_att_hw.ani",
+    "drill_ad_delay.ani",
+    "drill_ad_flying.ani",
+    "hakumen_ad_action.ani",
+    "hakumen_ad_delay.ani",
+    "hakumen_as_action.ani",
+    "hakumen_as_delay.ani",
+    "hakumen_as_loop.ani",
+    "hakumen_asd_action.ani",
+    "hakumen_asd_att.ani",
+    "hakumen_charge_action.ani",
+    "hakumen_charge_delay.ani",
+    "hakumen_charge_loop.ani",
+    "hakumen_charge_start.ani",
+    "hakumen_dash_att_01.ani",
+    "hakumen_dash_att_02.ani",
+    "hakumen_dash_branch_01.ani",
+    "hakumen_dash_branch_02.ani",
+    "hakumen_dash_charge.ani",
+    "hakumen_dash_charge_att.ani",
+    "hakumen_dash_run.ani",
+    "hakumen_defence.ani",
+    "hakumen_delay.ani",
+    "hakumen_jump_att_01.ani",
+    "hakumen_jump_att_02.ani",
+    "hakumen_jump_branch.ani",
+    "hakumen_jump_charge_action.ani",
+    "hakumen_jump_charge_loop.ani"
+   ],
+   "nAnimRefs": 56
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 106,
+ "name": "Jump",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "hakumen_body01",
+ "mesh": "hakumen_body",
+ "controls": [
+  "J  104MS_SD",
+  "K  104MS_ASD"
+ ],
+ "gear": [
+  20400,
+  20401,
+  20402,
+  20403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.0,
+  "attackRange2": 5.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "104-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 10,
+   "recovery": 11,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 60,
+   "knockback": 8,
+   "launchUp": 10,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 8,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "hakumen_sd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/006/sword_swing_02.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/006/sword_hit_00.wav"
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hakumen_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "104-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 48,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "hakumen_asd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "hakumen_emb.txt"
+    },
+    {
+     "tick": 21,
+     "type": "sfx",
+     "param": "mercenary/019/as_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hakumen_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

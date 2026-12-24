@@ -1,0 +1,157 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "136",
+  "assetKey": "hero/136-geomje",
+  "roleReason": "weapon 'Geomji Divine Sword' contains 'sword'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 59
+  },
+  "assembly": {
+   "bodyMesh": "rs/resource/mesh/geomje_body.msh",
+   "bodyMeshes": [
+    "rs/resource/mesh/geomje_body.msh"
+   ],
+   "gearMeshes": [
+    "rs/resource/mesh/drop_geomje_cap.msh",
+    "rs/resource/mesh/drop_geomje_cloak.msh",
+    "rs/resource/mesh/drop_geomje_upper.msh",
+    "rs/resource/mesh/drop_geomje_weapon.msh",
+    "rs/resource/mesh/geomje_cap.msh",
+    "rs/resource/mesh/geomje_cloak.msh",
+    "rs/resource/mesh/geomje_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "chef_as_action.ani",
+    "chef_as_att.ani",
+    "chef_as_delay.ani",
+    "chef_as_loop.ani",
+    "chemical_asd_run.ani",
+    "geomje_ad_action.ani",
+    "geomje_ad_delay.ani",
+    "geomje_ad_end.ani",
+    "geomje_ad_loop.ani",
+    "geomje_as_action.ani",
+    "geomje_as_delay.ani",
+    "geomje_asd_action.ani",
+    "geomje_asd_delay.ani",
+    "geomje_asd_last_action.ani",
+    "geomje_branch.ani",
+    "geomje_branch_01.ani",
+    "geomje_branch_02.ani",
+    "geomje_branch_03.ani",
+    "geomje_change.ani",
+    "geomje_charge_att_00.ani",
+    "geomje_charge_att_01.ani",
+    "geomje_charge_att_02.ani",
+    "geomje_charge_att_03.ani",
+    "geomje_charge_att_04.ani",
+    "geomje_counter_att.ani",
+    "geomje_dash_att_01.ani",
+    "geomje_dash_att_02.ani",
+    "geomje_dash_branch_01.ani",
+    "geomje_dash_charge_att.ani",
+    "geomje_dash_run.ani"
+   ],
+   "nAnimRefs": 71
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 138,
+ "name": "Geomje",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "geomje_body",
+ "mesh": "geomje_body",
+ "controls": [
+  "J  136MS_SD",
+  "K  136MS_ASD"
+ ],
+ "gear": [
+  23600,
+  23601,
+  23602,
+  23603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 0,
+  "attackRange2": 1.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "136-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 84,
+   "recovery": 84,
+   "cooldown": 20,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 28,
+   "knockback": 8,
+   "launchUp": 4,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/geomje_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "136-skill2",
+   "kind": "melee",
+   "startup": 10,
+   "active": 21,
+   "recovery": 11,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "geomje_asd_delay.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/geomje_asd_delay.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

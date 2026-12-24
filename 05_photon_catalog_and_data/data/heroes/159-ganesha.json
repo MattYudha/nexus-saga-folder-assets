@@ -1,0 +1,197 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "157",
+  "assetKey": "hero/157-ganesha",
+  "roleReason": "weapon 'Ivory Sword' contains 'sword'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 45
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/ganesha_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/ganesha_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_ganesha_cap.msh",
+    "map/resource/mesh/drop_ganesha_cloak.msh",
+    "map/resource/mesh/drop_ganesha_upper.msh",
+    "map/resource/mesh/drop_ganesha_weapon.msh",
+    "map/resource/mesh/ganesha_cap.msh",
+    "map/resource/mesh/ganesha_cloak.msh",
+    "map/resource/mesh/ganesha_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_03.ani",
+    "ganesha_ad_action.ani",
+    "ganesha_ad_delay.ani",
+    "ganesha_as_action.ani",
+    "ganesha_as_delay.ani",
+    "ganesha_as_end.ani",
+    "ganesha_as_loop.ani",
+    "ganesha_branch_01.ani",
+    "ganesha_branch_02.ani",
+    "ganesha_branch_03.ani",
+    "ganesha_charge_att_01.ani",
+    "ganesha_cmd_att_01_01.ani",
+    "ganesha_cmd_att_01_02.ani",
+    "ganesha_cmd_att_02_01.ani",
+    "ganesha_cmd_att_02_02.ani",
+    "ganesha_dash_att_01.ani",
+    "ganesha_dash_branch_01.ani",
+    "ganesha_dash_charge_att_01.ani",
+    "ganesha_dash_run.ani",
+    "ganesha_defence.ani",
+    "ganesha_defence_crictical_wounded.ani",
+    "ganesha_defence_normal_wounded.ani",
+    "ganesha_delay.ani",
+    "ganesha_double_jump_bk.ani",
+    "ganesha_double_jump_fr.ani",
+    "ganesha_double_jump_lt.ani",
+    "ganesha_double_jump_rt.ani",
+    "ganesha_extend_jump_end.ani",
+    "ganesha_jump_att_01.ani",
+    "ganesha_jump_att_02.ani"
+   ],
+   "nAnimRefs": 69
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 159,
+ "name": "Ganesha",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "ganesha_body",
+ "mesh": "ganesha_body",
+ "controls": [
+  "J  157ES_skiller_as",
+  "K  157MS_SD"
+ ],
+ "gear": [
+  25700,
+  25701,
+  25702,
+  25703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "157-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "도술사 망토",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "157-skill3",
+   "kind": "melee",
+   "startup": 9,
+   "active": 3,
+   "recovery": 15,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 28,
+   "knockback": 4,
+   "launchUp": 1,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": "ivan_slide.txt"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "ganesha_sd_action.txt"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/012/claw_swing_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ganesha_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

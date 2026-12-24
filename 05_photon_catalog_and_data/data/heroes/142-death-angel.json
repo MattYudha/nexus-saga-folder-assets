@@ -1,0 +1,177 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "140",
+  "assetKey": "hero/140-death-angel",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 54
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/deathangel_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/deathangel_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/deathangel_cap.msh",
+    "map/resource/mesh/deathangel_cloak.msh",
+    "map/resource/mesh/deathangel_hand.msh",
+    "map/resource/mesh/deathangel_weapon.msh",
+    "map/resource/mesh/drop_deathangel_cloak.msh",
+    "map/resource/mesh/drop_deathangel_upper.msh",
+    "map/resource/mesh/drop_deathangel_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "blade_as_action.ani",
+    "blade_as_att.ani",
+    "blade_as_delay.ani",
+    "blade_as_loop.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_04.ani",
+    "deathangel_ad_stun.ani",
+    "deathangel_branch_01.ani",
+    "deathangel_branch_02.ani",
+    "deathangel_branch_03.ani",
+    "deathangel_charge_att_01.ani",
+    "deathangel_counter_att_01.ani",
+    "deathangel_counter_att_02.ani",
+    "deathangel_dash_att_01.ani",
+    "deathangel_dash_att_02.ani",
+    "deathangel_dash_att_03.ani",
+    "deathangel_dash_branch_01.ani",
+    "deathangel_dash_branch_02.ani",
+    "deathangel_dash_branch_03.ani",
+    "deathangel_dash_charge_att_01.ani",
+    "deathangel_dash_charge_att_02.ani",
+    "deathangel_dash_charge_att_03.ani",
+    "deathangel_dash_charge_att_04.ani",
+    "deathangel_dash_run.ani",
+    "deathangel_defence.ani",
+    "deathangel_defence_crictical_wounded.ani",
+    "deathangel_defence_normal_wounded.ani",
+    "deathangel_delay.ani",
+    "deathangel_double_jump_bk.ani",
+    "deathangel_double_jump_fr.ani",
+    "deathangel_double_jump_lt.ani"
+   ],
+   "nAnimRefs": 70
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 142,
+ "name": "Death Angel",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "deathangel_body",
+ "mesh": "deathangel_body",
+ "controls": [
+  "J  140MS_SD",
+  "K  140ES_blade_as"
+ ],
+ "gear": [
+  24000,
+  24001,
+  24002,
+  24003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "140-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "trail",
+     "param": "deathangel_trail_01.dds src_alpha 60 70 weapon 100 true 0-1"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/029/ad_effect_02.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "deathangel_sd_action.txt"
+    },
+    {
+     "tick": 20,
+     "type": "trail",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/deathangel_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "140-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/blade_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "140. 블레이드 장신구",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

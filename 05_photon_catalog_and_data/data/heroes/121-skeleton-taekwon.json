@@ -1,0 +1,189 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "119",
+  "assetKey": "hero/119-skeleton-taekwon",
+  "roleReason": "weapon 'Dragon Slayer Sword' contains 'sword'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 61
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/dragonslayer_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/dragonslayer_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/dragonslayer_cap.msh",
+    "map/resource/mesh/dragonslayer_cloak.msh",
+    "map/resource/mesh/dragonslayer_hand.msh",
+    "map/resource/mesh/dragonslayer_weapon.msh",
+    "map/resource/mesh/drop_dragonslayer_cap.msh",
+    "map/resource/mesh/drop_dragonslayer_cloak.msh",
+    "map/resource/mesh/drop_dragonslayer_upper.msh",
+    "map/resource/mesh/drop_dragonslayer_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2015_korean_ad_action.ani",
+    "2015_korean_ad_delay.ani",
+    "2015_korean_ad_end.ani",
+    "2015_korean_ad_loop.ani",
+    "arang_asd_action.ani",
+    "arang_asd_att.ani",
+    "arang_asd_delay.ani",
+    "arang_asd_hold.ani",
+    "arang_asd_move.ani",
+    "arang_asd_run.ani",
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_02.ani",
+    "char_rope_move.ani",
+    "devil_charge_fly_stun_move.ani",
+    "dragonslayer_ad_action.ani",
+    "dragonslayer_ad_delay.ani",
+    "dragonslayer_ad_end.ani",
+    "dragonslayer_ad_loop.ani",
+    "dragonslayer_as_action.ani",
+    "dragonslayer_as_delay.ani",
+    "dragonslayer_asd_action.ani",
+    "dragonslayer_asd_att.ani",
+    "dragonslayer_asd_delay.ani",
+    "dragonslayer_asd_end.ani",
+    "dragonslayer_asd_loop.ani",
+    "dragonslayer_branch_01.ani",
+    "dragonslayer_branch_02.ani",
+    "dragonslayer_branch_03.ani",
+    "dragonslayer_branch_04.ani",
+    "dragonslayer_charge_att_01.ani"
+   ],
+   "nAnimRefs": 92
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 121,
+ "name": "Skeleton Taekwon",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "dragonslayer_body",
+ "mesh": "dragonslayer_body",
+ "controls": [
+  "J  119MS_SD",
+  "K  119MS_ASD"
+ ],
+ "gear": [
+  21900,
+  21901,
+  21902,
+  21903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "119-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 12,
+   "recovery": 12,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 24,
+   "knockback": 12,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "eff_dragonslayer_sd_start.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/057/057_wolf_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dragonslayer_sd_start.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "119-skill2",
+   "kind": "melee",
+   "startup": 24,
+   "active": 3,
+   "recovery": 3,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "eff_dragonslayer_asd_att.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/006/sword_swing_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/012/012_poison_eff_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dragonslayer_asd_att.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

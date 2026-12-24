@@ -1,0 +1,254 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "073",
+  "assetKey": "hero/073-graffiti-artist",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 26
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/graffiti_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/graffiti_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/graffiti_cap.msh",
+    "map/resource/mesh/graffiti_cloak.msh",
+    "map/resource/mesh/graffiti_hand.msh",
+    "map/resource/mesh/graffiti_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_03.ani",
+    "barbarian_dash_run.ani",
+    "catch_downstun_01.ani",
+    "giant_ad_action.ani",
+    "giant_ad_delay.ani",
+    "giant_ad_stun.ani",
+    "giant_as_att.ani",
+    "giant_as_dash.ani",
+    "giant_as_end.ani",
+    "giant_as_loop.ani",
+    "giant_as_loop_jump.ani",
+    "graffiti_ad_action.ani",
+    "graffiti_ad_delay.ani",
+    "graffiti_ad_end.ani",
+    "graffiti_ad_stun.ani",
+    "graffiti_as_action.ani",
+    "graffiti_as_delay.ani",
+    "graffiti_asd_action.ani",
+    "graffiti_asd_delay.ani",
+    "graffiti_asd_down_delay.ani",
+    "graffiti_asd_getup.ani",
+    "graffiti_asd_rolling.ani",
+    "graffiti_branch_01.ani",
+    "graffiti_branch_02.ani",
+    "graffiti_branch_03.ani",
+    "graffiti_charge_att_01.ani",
+    "graffiti_dash_att_01.ani",
+    "graffiti_dash_att_02.ani",
+    "graffiti_dash_branch.ani",
+    "graffiti_delay.ani",
+    "graffiti_jump_att_01.ani",
+    "graffiti_jump_att_02.ani"
+   ],
+   "nAnimRefs": 58
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 75,
+ "name": "Graffiti Artist",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "graffiti_body",
+ "mesh": "graffiti_body",
+ "controls": [
+  "J  073MS_SD",
+  "K  073MS_ASD"
+ ],
+ "gear": [
+  17300,
+  17301,
+  17302,
+  17303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "073-skill1",
+   "kind": "melee",
+   "startup": 3,
+   "active": 114,
+   "recovery": 3,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 28,
+   "knockback": 14,
+   "launchUp": 5,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "graffiti_spray_both.txt"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "1"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "mercenary/073/sd_effect_01.wav"
+    },
+    {
+     "tick": 10,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "graffiti_spray_both.txt"
+    },
+    {
+     "tick": 28,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 39,
+     "type": "vfx",
+     "param": "graffiti_spray_both.txt"
+    },
+    {
+     "tick": 45,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 54,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 57,
+     "type": "vfx",
+     "param": "graffiti_spray_both.txt"
+    },
+    {
+     "tick": 63,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 75,
+     "type": "vfx",
+     "param": "graffiti_spray_both.txt"
+    },
+    {
+     "tick": 81,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 93,
+     "type": "vfx",
+     "param": "graffiti_spray_both.txt"
+    },
+    {
+     "tick": 102,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 117,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 117,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 117,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 118,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/graffiti_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "073-skill2",
+   "kind": "melee",
+   "startup": 45,
+   "active": 90,
+   "recovery": 45,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/graffiti_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

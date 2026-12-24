@@ -1,0 +1,218 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "022",
+  "assetKey": "hero/022-tresure-hunter",
+  "roleReason": "display_name contains 'hunter'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 9,
+   "attributes": 37
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/explorer_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/explorer_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_pirate_bomb.msh",
+    "map/resource/mesh/explorer_camera.msh",
+    "map/resource/mesh/explorer_hat.msh",
+    "map/resource/mesh/explorer_shotgun.msh",
+    "map/resource/mesh/torch.msh"
+   ],
+   "nMeshes": 6,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak.ani",
+    "asura_asd_delay.ani",
+    "asura_attack_01.ani",
+    "asura_attack_01_end.ani",
+    "asura_attack_02.ani",
+    "asura_attack_02_01.ani",
+    "asura_attack_02_02.ani",
+    "asura_attack_03.ani",
+    "asura_attack_04.ani",
+    "asura_attack_05.ani",
+    "award_motion_bad_01.ani",
+    "charm_as_action.ani",
+    "charm_as_att_a.ani",
+    "charm_as_att_a_stun.ani",
+    "charm_as_att_d.ani",
+    "charm_as_att_s.ani",
+    "charm_as_delay.ani",
+    "charm_as_end.ani",
+    "charm_as_exp_loop.ani",
+    "charm_as_loop.ani",
+    "explorer_ad_action.ani",
+    "explorer_ad_delay.ani",
+    "explorer_ad_getup.ani",
+    "explorer_ad_rolling.ani",
+    "explorer_aim_center.ani",
+    "explorer_aim_down.ani",
+    "explorer_aim_up.ani",
+    "explorer_as_delay.ani",
+    "explorer_as_end.ani",
+    "explorer_as_loop.ani",
+    "explorer_as_loop_01.ani",
+    "explorer_as_pose.ani"
+   ],
+   "nAnimRefs": 90
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 24,
+ "name": "Tresure Hunter",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "explorer_body",
+ "mesh": "explorer_body",
+ "controls": [
+  "J  PiercingShot",
+  "K  TorchLight"
+ ],
+ "gear": [
+  12200,
+  12201,
+  12202,
+  12203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 4.0,
+  "attackRange2": 6.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "022-skill1",
+   "kind": "projectile",
+   "startup": 6,
+   "active": 6,
+   "recovery": 36,
+   "cooldown": 28,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 80,
+   "knockback": 10,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "attack_face.dds 355 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/022/shotgun_shot_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/022/shotgun_shot_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "shotgun_fire_center02.txt"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "sp2_move_stop_dust.txt"
+    },
+    {
+     "tick": 7,
+     "type": "vfx",
+     "param": "2"
+    },
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "expression",
+     "param": "defence_face.dds 250 all"
+    },
+    {
+     "tick": 42,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/explorer_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "name/ani contains 'shot'"
+   }
+  },
+  "skill": {
+   "moveId": "022-skill2",
+   "kind": "melee",
+   "startup": 2,
+   "active": 3,
+   "recovery": 1,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/022/asd_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/explorer_asd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

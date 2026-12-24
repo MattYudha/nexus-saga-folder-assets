@@ -1,0 +1,338 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "033",
+  "assetKey": "hero/033-samurai",
+  "roleReason": "display_name contains 'samurai'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 13,
+   "attributes": 44
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/samurai_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/samurai_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_samurai_cap.msh",
+    "map/resource/mesh/drop_samurai_cloak.msh",
+    "map/resource/mesh/drop_samurai_upper.msh",
+    "map/resource/mesh/drop_samurai_weapon.msh",
+    "map/resource/mesh/samurai_cap.msh",
+    "map/resource/mesh/samurai_cloak.msh",
+    "map/resource/mesh/samurai_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_04.ani",
+    "explorer_asd_delay.ani",
+    "explorer_asd_end.ani",
+    "explorer_asd_loop.ani",
+    "explorer_asd_start.ani",
+    "gangsi_asd_action.ani",
+    "gangsi_asd_delay.ani",
+    "gangsi_powerup_asd_action02.ani",
+    "gangsi_powerup_asd_action03.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "ksf_ad_rolling.ani",
+    "phoenix_as_flying.ani",
+    "public_attack_canceal_01.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_07.ani",
+    "public_wound_02_action.ani",
+    "public_wound_03_action.ani",
+    "public_wound_04_action.ani",
+    "public_wound_04_action_fr.ani",
+    "public_wound_05_action.ani",
+    "samurai_ad_action.ani",
+    "samurai_ad_delay.ani",
+    "samurai_as_action.ani",
+    "samurai_as_delay.ani"
+   ],
+   "nAnimRefs": 64
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 35,
+ "name": "Samurai",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "samurai_body",
+ "mesh": "samurai_body",
+ "controls": [
+  "J  033MS_SD",
+  "K  033MS_ASD"
+ ],
+ "gear": [
+  13300,
+  13301,
+  13302,
+  13303
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "033-skill1",
+   "kind": "melee",
+   "startup": 36,
+   "active": 92,
+   "recovery": 34,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 4,
+   "launchUp": 22,
+   "hitStun": 40,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "samurai_attack_weapon.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "samurai_weapon"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_effect_01.wav"
+    },
+    {
+     "tick": 21,
+     "type": "expression",
+     "param": "defence_face.dds 1650 all"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "samurai_sd_attack_01.txt"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_swing_01.wav"
+    },
+    {
+     "tick": 39,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 45,
+     "type": "vfx",
+     "param": "samurai_sd_attack_02.txt"
+    },
+    {
+     "tick": 46,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 46,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_swing_01.wav"
+    },
+    {
+     "tick": 47,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 54,
+     "type": "vfx",
+     "param": "samurai_sd_attack_01.txt"
+    },
+    {
+     "tick": 55,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 55,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_swing_01.wav"
+    },
+    {
+     "tick": 57,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 63,
+     "type": "vfx",
+     "param": "samurai_sd_attack_02.txt"
+    },
+    {
+     "tick": 64,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 64,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_swing_01.wav"
+    },
+    {
+     "tick": 65,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 66,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/samurai_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "033-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 9,
+   "recovery": 13,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 64,
+   "knockback": 13,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 200 all"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "r_foot 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "r_foot"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "samurai_asd_01.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "samurai_asd_02.txt"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 19,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 27,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/samurai_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

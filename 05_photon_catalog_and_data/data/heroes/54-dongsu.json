@@ -1,0 +1,280 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "052",
+  "assetKey": "hero/052-normal",
+  "roleReason": "weapon 'Swordsman Baek Sword' contains 'sword'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 37
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/dongsu_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/dongsu_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/dongsu_cap.msh",
+    "map/resource/mesh/dongsu_cloak.msh",
+    "map/resource/mesh/dongsu_hand.msh",
+    "map/resource/mesh/dongsu_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "boomerang_stun.ani",
+    "catch_standstun_04.ani",
+    "deathknight_asd_stun_move.ani",
+    "dongsu_ad_att_01.ani",
+    "dongsu_as_action.ani",
+    "dongsu_as_att_01.ani",
+    "dongsu_as_att_02.ani",
+    "dongsu_as_att_03.ani",
+    "dongsu_as_att_04.ani",
+    "dongsu_as_delay.ani",
+    "dongsu_asd_att_01.ani",
+    "dongsu_asd_att_02.ani",
+    "dongsu_asd_att_03.ani",
+    "dongsu_asd_delay.ani",
+    "dongsu_branch_01.ani",
+    "dongsu_branch_02.ani",
+    "dongsu_branch_03.ani",
+    "dongsu_branch_04.ani",
+    "dongsu_charge_att_01.ani",
+    "dongsu_charge_loop.ani",
+    "dongsu_charge_move.ani",
+    "dongsu_counter_att_01.ani",
+    "dongsu_dash_att_01.ani",
+    "dongsu_dash_att_02.ani",
+    "dongsu_dash_run.ani",
+    "dongsu_defense.ani",
+    "dongsu_delay.ani",
+    "dongsu_jump_att_01.ani",
+    "dongsu_jump_att_02.ani",
+    "dongsu_nor_att_01.ani",
+    "dongsu_nor_att_02.ani"
+   ],
+   "nAnimRefs": 65
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 54,
+ "name": "Dongsu",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "dongsu_body",
+ "mesh": "dongsu_body",
+ "controls": [
+  "J  052MS_SD",
+  "K  052MS_ASD"
+ ],
+ "gear": [
+  15200,
+  15201,
+  15202,
+  15203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 5.0,
+  "attackRange2": 7.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "052-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 3,
+   "recovery": 21,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 72,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/032/ksf_voice_01.wav"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 450 all"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/052/dongsu_effect_03.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "arabian_slide_02.txt"
+    },
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": "dongsu_sd_action.txt"
+    },
+    {
+     "tick": 8,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 15,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dongsu_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "052-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 3,
+   "recovery": 9,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 24,
+   "knockback": 4,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 300 all"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "dongsu_asd_att_01.txt"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "special collision_dongsu_asd.cms "
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/014/spear_swing_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/dongsu_asd_att_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

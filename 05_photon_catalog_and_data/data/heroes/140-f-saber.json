@@ -1,0 +1,173 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "138",
+  "assetKey": "hero/138-f-saber",
+  "roleReason": "move_range 5000 cm >= 2000 cm (p90 korpus = 2500 cm)",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 43
+  },
+  "assembly": {
+   "bodyMesh": "rs/resource/mesh/saber_body.msh",
+   "bodyMeshes": [
+    "rs/resource/mesh/saber_body.msh"
+   ],
+   "gearMeshes": [
+    "rs/resource/mesh/drop_saber_cap.msh",
+    "rs/resource/mesh/drop_saber_cloak.msh",
+    "rs/resource/mesh/drop_saber_upper.msh",
+    "rs/resource/mesh/drop_saber_weapon.msh",
+    "rs/resource/mesh/saber_cap.msh",
+    "rs/resource/mesh/saber_cloak.msh",
+    "rs/resource/mesh/saber_hand.msh",
+    "rs/resource/mesh/saber_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "blackspear_asd_att.ani",
+    "blackspear_asd_delay.ani",
+    "blackspear_asd_fly.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_04.ani",
+    "deathknight_asd_stun_move.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "lightning_stun_01.ani",
+    "pharaoh_asd_stun.ani",
+    "public_change_pose.ani",
+    "public_standstun_01.ani",
+    "public_standstun_07.ani",
+    "public_wound_03_action.ani",
+    "public_wound_05_action.ani",
+    "public_wound_06_action.ani",
+    "saber_ad_action.ani",
+    "saber_ad_action_down.ani",
+    "saber_ad_action_up.ani",
+    "saber_ad_delay.ani",
+    "saber_ad_loop.ani",
+    "saber_ad_loop_down.ani",
+    "saber_ad_loop_up.ani",
+    "saber_as_action.ani",
+    "saber_as_delay.ani",
+    "saber_asd_delay.ani",
+    "saber_asd_fly_delay.ani",
+    "saber_asd_fly_move.ani",
+    "saber_asd_fly_up.ani",
+    "saber_branch_01.ani",
+    "saber_branch_02.ani"
+   ],
+   "nAnimRefs": 86
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 140,
+ "name": "F-Saber",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / ranged",
+ "portrait": "saber_body01",
+ "mesh": "saber_body",
+ "controls": [
+  "J  138MS_SD",
+  "K  138MS_ASD"
+ ],
+ "gear": [
+  23800,
+  23801,
+  23802,
+  23803
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "138-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "138-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 24,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/066/066_boost_effect_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/005/ad_effect_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "000_public_jump_dust.txt"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/saber_asd_fly_delay.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

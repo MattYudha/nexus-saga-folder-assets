@@ -1,0 +1,211 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "090",
+  "assetKey": "hero/090-dragon-rider",
+  "roleReason": "weapon 'Dragon Sword' contains 'sword'",
+  "reachBand": "close",
+  "counts": {
+   "items": 5,
+   "skills": 8,
+   "attributes": 32
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/rider_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/rider_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_rider_cap.msh",
+    "map/resource/mesh/drop_rider_cloak.msh",
+    "map/resource/mesh/drop_rider_upper.msh",
+    "map/resource/mesh/drop_rider_weapon.msh",
+    "map/resource/mesh/rider_cap.msh",
+    "map/resource/mesh/rider_cloak.msh",
+    "map/resource/mesh/rider_hand.msh",
+    "map/resource/mesh/rider_spear.msh",
+    "map/resource/mesh/rider_weapon.msh"
+   ],
+   "nMeshes": 10,
+   "skeletonCandidates": [
+    "human_man.skl",
+    "human_woman.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "award_motion_bad_03.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_01.ani",
+    "chainmagician_asd_action.ani",
+    "chainmagician_asd_att.ani",
+    "chainmagician_asd_delay.ani",
+    "chainmagician_asd_stun.ani",
+    "dongsu_dash_run.ani",
+    "dongsu_nor_run.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "lightning_stun_01.ani",
+    "nuclearsoldier_as_delay.ani",
+    "nuclearsoldier_as_fire.ani",
+    "nuclearsoldier_as_loop.ani",
+    "paladin_as_down_delay.ani",
+    "public_change_pose.ani",
+    "public_dash_fail_00.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_standstun_01.ani",
+    "public_wound_01_down_bk.ani",
+    "public_wound_01_down_fr.ani",
+    "public_wound_03_action.ani",
+    "public_wound_05_action.ani",
+    "public_wound_06_action.ani",
+    "rider_ad_action.ani",
+    "rider_ad_delay.ani"
+   ],
+   "nAnimRefs": 96
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 92,
+ "name": "Dragon Rider",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "rider_body",
+ "mesh": "rider_body",
+ "controls": [
+  "J  090MS_SD",
+  "K  090MS_ASD"
+ ],
+ "gear": [
+  19000,
+  19001,
+  19002,
+  19003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.0,
+  "attackRange2": 5.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "090-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 3,
+   "recovery": 12,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 20,
+   "knockback": 8,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/001/sword_swing_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "rider_sd_action.txt"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/rider_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "090-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 9,
+   "recovery": 9,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 10,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 500 all"
+    },
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 20,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/rider_asd_start.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

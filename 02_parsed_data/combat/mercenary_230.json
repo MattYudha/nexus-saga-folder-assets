@@ -1,0 +1,4312 @@
+{
+ "mercenary": "230",
+ "display_name": "Normal",
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\230\\230_attack.ini",
+   "bytes": 27296,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 18,
+   "n_keys": 879,
+   "dup_keys": 15,
+   "n_disabled_keys": 5,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\230\\230_skill.ini",
+   "bytes": 3321,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 96,
+   "dup_keys": 0,
+   "n_disabled_keys": 6,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\230\\230_buff.ini",
+   "bytes": 1070,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 5,
+   "n_keys": 36,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "item": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\230\\230_item.ini",
+   "bytes": 15538,
+   "codec": "utf-8",
+   "decode_errors": "strict",
+   "n_replacement": 313,
+   "n_sections": 5,
+   "n_keys": 362,
+   "dup_keys": 3,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\230\\230_growth.ini",
+   "bytes": 1384,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 6,
+   "n_keys": 41,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 17,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "23001": {
+   "id": 23001,
+   "slot": "레인보우 서클릿",
+   "identity": {
+    "type": 17,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 5.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 0.0,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.5,
+    "blow_target": 1,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1250,
+    "ball_blow_power": 1750,
+    "ball_air_push_power": 1250,
+    "ball_air_blow_power": 1750
+   },
+   "range": {
+    "move_range": 2000.0,
+    "explosion_range": 60.0,
+    "map_collisionbox_rate": 1.0
+   },
+   "timing": {},
+   "guard": {
+    "blocking_rate": 10,
+    "npc_blocking_rate": 10,
+    "FC_blocking_rate": 25,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 4
+   },
+   "target_buffs": {
+    "target_buff_cnt": 2,
+    "target_buff1": "230EB_rainbow_ad",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "230EB_rainbow_ad",
+    "target_air_buff2": "230EB_AD_Balance",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "230EB_rainbow_ad"
+   },
+   "assets": {
+    "extra_explosion_effect": "attack_eff_rainbow.txt",
+    "weapon_effect": "rainbow_ad_laser.txt",
+    "end_explosion": 1,
+    "defensed_sound": "mercenary/001/sword_def_01.wav"
+   },
+   "raw": {
+    "type": 17,
+    "element_type": 0,
+    "shake_camera": 4,
+    "push_power_linear": 1,
+    "push_power": 0.0,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.0,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 0.0,
+    "down_state_blow_power_rate": 0.0,
+    "defense_push_power": 1.5,
+    "blow_target": 1,
+    "defense_break_type": 1,
+    "attack_direction_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "defense_success_ani_type": 1,
+    "frozen_break": 1,
+    "enable_down_attack": 1,
+    "damage_rate": 5.0,
+    "blocking_rate": 10,
+    "npc_blocking_rate": 10,
+    "gangsi_blocking_rate": 50,
+    "FC_blocking_rate": 25,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 1.0,
+    "start_speed": 1850.0,
+    "max_speed": 2000.0,
+    "move_range": 2000.0,
+    "end_explosion": 1,
+    "explosion_range": 60.0,
+    "target_buff_cnt": 2,
+    "target_buff1": "230EB_rainbow_ad",
+    "target_buff2": "230EB_AD_Balance",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "230EB_rainbow_ad",
+    "target_air_buff2": "230EB_AD_Balance",
+    "target_down_buff_cnt": 2,
+    "target_down_buff1": "230EB_rainbow_ad",
+    "target_down_buff2": "230EB_AD_Balance",
+    "weapon_effect": "rainbow_ad_laser.txt",
+    "boom_effect": "rainbow_ad_laser_exp.txt",
+    "extra_explosion_effect": "attack_eff_rainbow.txt",
+    "explosion_sound": "mercenary/002/hook_hit_01.wav",
+    "defensed_sound": "mercenary/001/sword_def_01.wav",
+    "ball_push_power": 1250,
+    "ball_blow_power": 1750,
+    "ball_air_push_power": 1250,
+    "ball_air_blow_power": 1750,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23002": {
+   "id": 23002,
+   "slot": "230. 이브; Normal",
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 8.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 0.5,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "193MB_Nor_Att_02"
+   },
+   "assets": {
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_01.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 0.5,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "damage_rate": 8.0,
+    "blocking_rate": 91,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 100,
+    "FC_blocking_rate": 100,
+    "extra_gauge_type": 17,
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "193MB_Nor_Att_02",
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_01.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23003": {
+   "id": 23003,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 8.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.75,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 0.5,
+    "blow_target": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 79,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 130,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/hand_hit_01.wav",
+    "defensed_sound": "mercenary/000/hand_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.25,
+    "air_blow_power": 2.75,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 0.5,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "damage_rate": 8.0,
+    "blocking_rate": 79,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 130,
+    "extra_gauge_type": 17,
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/hand_hit_01.wav",
+    "defensed_sound": "mercenary/000/hand_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23004": {
+   "id": 23004,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 10.0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 1.25,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 0,
+    "ball_blow_power": 1000,
+    "ball_air_push_power": 0,
+    "ball_air_blow_power": 1000
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 81,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 115,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.25,
+    "air_blow_power": 1.5,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 10.0,
+    "blocking_rate": 81,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 115,
+    "extra_gauge_type": 17,
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 0,
+    "ball_blow_power": 1000,
+    "ball_air_push_power": 0,
+    "ball_air_blow_power": 1000,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23005": {
+   "id": 23005,
+   "slot": "Jump",
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 9.0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 0.75,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.8,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 900
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 91,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 115,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_01.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.75,
+    "air_blow_power": 1.8,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 9.0,
+    "blocking_rate": 91,
+    "npc_blocking_rate": 100,
+    "FC_blocking_rate": 115,
+    "extra_gauge_type": 17,
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/000/foot_hit_01.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 300,
+    "ball_air_blow_power": 900,
+    "gangsi_push_power": 550.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 550.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23006": {
+   "id": 23006,
+   "slot": null,
+   "identity": {
+    "type": 1,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 10.0
+   },
+   "force": {
+    "push_power": 0.75,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 1.7,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.25
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {},
+   "assets": {
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/039/kungfu_effect_04.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav"
+   },
+   "raw": {
+    "type": 1,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 0.75,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.7,
+    "air_blow_power": 1.0,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 3,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_break_buff_enable": 1,
+    "defense_break_buff": "030MB_Break_BurnState",
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.25,
+    "damage_rate": 10.0,
+    "blocking_rate": 93,
+    "npc_blocking_rate": 75,
+    "gangsi_blocking_rate": 75,
+    "FC_blocking_rate": 100,
+    "extra_gauge_type": 17,
+    "explosion_effect": "knight_exp01.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "wounded_sound": "mercenary/039/kungfu_effect_04.wav",
+    "defensed_sound": "mercenary/000/foot_def_01.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23007": {
+   "id": 23007,
+   "slot": null,
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {
+    "move_range": 470.0,
+    "map_collisionbox_rate": 0.5
+   },
+   "timing": {
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 0,
+    "shake_camera": 2
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att"
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "weapon_effect": "eva_charge_laser.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 2,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.1,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "enable_down_attack": 0,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.5,
+    "move_speed": 1200.0,
+    "move_range": 470.0,
+    "start_offset_x": 0.0,
+    "start_offset_y": 30.0,
+    "start_offset_z": -100.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_charge_laser.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23008": {
+   "id": 23008,
+   "slot": null,
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.35,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {
+    "move_range": 470.0,
+    "map_collisionbox_rate": 0.5
+   },
+   "timing": {
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 0,
+    "shake_camera": 2
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att"
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "weapon_effect": "eva_charge_laser.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 2,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.35,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "enable_down_attack": 0,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.5,
+    "move_speed": 1200.0,
+    "move_range": 470.0,
+    "start_offset_x": 0.0,
+    "start_offset_y": 30.0,
+    "start_offset_z": -100.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_charge_laser.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23009": {
+   "id": 23009,
+   "slot": null,
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.35,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {
+    "move_range": 470.0,
+    "map_collisionbox_rate": 0.5
+   },
+   "timing": {
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 0,
+    "shake_camera": 2
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att"
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "weapon_effect": "eva_charge_laser.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 2,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.35,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "enable_down_attack": 0,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.5,
+    "move_speed": 1200.0,
+    "move_range": 470.0,
+    "start_offset_x": 0.0,
+    "start_offset_y": 30.0,
+    "start_offset_z": -100.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_charge_laser.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23010": {
+   "id": 23010,
+   "slot": "Charge",
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.35,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {
+    "move_range": 470.0,
+    "map_collisionbox_rate": 0.5
+   },
+   "timing": {
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 0,
+    "shake_camera": 2
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att"
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "weapon_effect": "eva_charge_laser.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 2,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.35,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "enable_down_attack": 0,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.5,
+    "start_offset_x": 0.0,
+    "start_offset_y": 35.0,
+    "start_offset_z": -100.0,
+    "move_speed": 1200.0,
+    "move_range": 470.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_charge_laser.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23011": {
+   "id": 23011,
+   "slot": null,
+   "identity": {
+    "type": 2,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.25,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 0.1,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0
+   },
+   "range": {
+    "move_range": 470.0,
+    "map_collisionbox_rate": 0.5
+   },
+   "timing": {
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 0,
+    "shake_camera": 2
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att"
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "weapon_effect": "eva_charge_laser.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav"
+   },
+   "raw": {
+    "type": 2,
+    "element_type": 0,
+    "shake_camera": 2,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.25,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 0.1,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 1,
+    "wounded_defense_enable_rate": 0.6,
+    "enable_down_attack": 0,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 60,
+    "FC_blocking_rate": 130,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.5,
+    "move_speed": 1200.0,
+    "move_range": 470.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_charge_laser.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "wounded_sound": "mercenary/011/beamgun_hit_00.wav",
+    "defensed_sound": "mercenary/011/beamgun_def_00.wav",
+    "ball_push_power": 900,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 900,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 200.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 200.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "23012": {
+   "id": 23012,
+   "slot": "Sub Weapon",
+   "identity": {
+    "type": 20,
+    "element_type": 3
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0,
+    "char_piercing": 0
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.35,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250
+   },
+   "range": {
+    "explosion_range": 60.0,
+    "trace_range": 1500.0,
+    "map_collisionbox_rate": 0.0
+   },
+   "timing": {
+    "explosion_wait_time": 0,
+    "live_time": 2000,
+    "trace_duration": 2000,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6,
+    "frozen_break": 0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 4
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "target_wound_type": 3
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "end_explosion": 1,
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav"
+   },
+   "raw": {
+    "type": 20,
+    "element_type": 3,
+    "shake_camera": 4,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 2.25,
+    "down_state_push_power_rate": 0.35,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "attack_direction_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.6,
+    "frozen_break": 0,
+    "enable_down_attack": 1,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "ignore_map_collision": 1,
+    "char_piercing": 0,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.0,
+    "target_wound_type": 3,
+    "live_time": 2000,
+    "move_speed": 1200.0,
+    "weapon_offset_x": 0.0,
+    "weapon_offset_y": 0.0,
+    "weapon_offset_z": 0.0,
+    "set_force_trace": 1,
+    "trace_duration": 2000,
+    "trace_range": 1500.0,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "explosion_range": 60.0,
+    "explosion_wait_time": 0,
+    "end_explosion": 1,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "explosion_sound": "equip/311099/eva_as_wound_02.wav",
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav",
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {
+    "frozen_break": "적팀만 공격"
+   }
+  },
+  "23026": {
+   "id": 23026,
+   "slot": "SD",
+   "identity": {
+    "type": 20,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0,
+    "char_piercing": 0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.2,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250
+   },
+   "range": {
+    "change_range1": 0.0,
+    "change_angle_h1": -4.0,
+    "change_angle_v1": 0.0,
+    "explosion_range": 45.0,
+    "trace_range": 1500.0,
+    "sensing_range": 800.0,
+    "map_collisionbox_rate": 0.0
+   },
+   "timing": {
+    "explosion_wait_time": 0,
+    "live_time": 1200,
+    "trace_duration": 1000,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "sensing_duration": 1200,
+    "sensing_enable_time": 0,
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "change_dir_cnt": 1,
+    "shake_camera": 4
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "target_wound_type": 1
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "end_explosion": 1,
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav"
+   },
+   "raw": {
+    "type": 20,
+    "element_type": 0,
+    "shake_camera": 4,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.2,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1,
+    "enable_down_attack": 1,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "ignore_map_collision": 1,
+    "char_piercing": 0,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.0,
+    "target_wound_type": 1,
+    "live_time": 1200,
+    "move_speed": 1200.0,
+    "weapon_offset_x": 80.0,
+    "weapon_offset_y": 20.0,
+    "weapon_offset_z": 0.0,
+    "change_dir_cnt": 1,
+    "change_range1": 0.0,
+    "change_angle_v1": 0.0,
+    "change_angle_h1": -4.0,
+    "explosion_range": 45.0,
+    "explosion_wait_time": 0,
+    "end_explosion": 1,
+    "sensing_enable_time": 0,
+    "sensing_duration": 1200,
+    "sensing_range": 800.0,
+    "trace_enable_time": 250,
+    "trace_duration": 1000,
+    "trace_range": 1500.0,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "explosion_sound": "equip/311099/eva_as_wound_02.wav",
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav",
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {
+    "frozen_break": "적팀만 공격"
+   }
+  },
+  "23027": {
+   "id": 23027,
+   "slot": null,
+   "identity": {
+    "type": 20,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0,
+    "char_piercing": 0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.2,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250
+   },
+   "range": {
+    "change_range1": 0.0,
+    "change_angle_h1": 4.0,
+    "change_angle_v1": 0.0,
+    "explosion_range": 45.0,
+    "trace_range": 1500.0,
+    "sensing_range": 800.0,
+    "map_collisionbox_rate": 0.0
+   },
+   "timing": {
+    "explosion_wait_time": 0,
+    "live_time": 1200,
+    "trace_duration": 1000,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "sensing_duration": 1200,
+    "sensing_enable_time": 0,
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "change_dir_cnt": 1,
+    "shake_camera": 4
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "target_wound_type": 1
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "end_explosion": 1,
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav"
+   },
+   "raw": {
+    "type": 20,
+    "element_type": 0,
+    "shake_camera": 4,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.2,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1,
+    "enable_down_attack": 1,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "ignore_map_collision": 1,
+    "char_piercing": 0,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.0,
+    "target_wound_type": 1,
+    "live_time": 1200,
+    "move_speed": 1200.0,
+    "weapon_offset_x": -80.0,
+    "weapon_offset_y": 20.0,
+    "weapon_offset_z": 0.0,
+    "change_dir_cnt": 1,
+    "change_range1": 0.0,
+    "change_angle_v1": 0.0,
+    "change_angle_h1": 4.0,
+    "explosion_range": 45.0,
+    "explosion_wait_time": 0,
+    "end_explosion": 1,
+    "sensing_enable_time": 0,
+    "sensing_duration": 1200,
+    "sensing_range": 800.0,
+    "trace_enable_time": 250,
+    "trace_duration": 1000,
+    "trace_range": 1500.0,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "explosion_sound": "equip/311099/eva_as_wound_02.wav",
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav",
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {
+    "frozen_break": "적팀만 공격"
+   }
+  },
+  "23028": {
+   "id": 23028,
+   "slot": null,
+   "identity": {
+    "type": 20,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0,
+    "char_piercing": 0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.2,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250
+   },
+   "range": {
+    "change_range1": 0.0,
+    "change_angle_h1": -3.0,
+    "change_angle_v1": -3.0,
+    "explosion_range": 45.0,
+    "trace_range": 1500.0,
+    "sensing_range": 800.0,
+    "map_collisionbox_rate": 0.0
+   },
+   "timing": {
+    "explosion_wait_time": 0,
+    "live_time": 1200,
+    "trace_duration": 1000,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "sensing_duration": 1200,
+    "sensing_enable_time": 0,
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "change_dir_cnt": 1,
+    "shake_camera": 4
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "target_wound_type": 1
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "end_explosion": 1,
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav"
+   },
+   "raw": {
+    "type": 20,
+    "element_type": 0,
+    "shake_camera": 4,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.2,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1,
+    "enable_down_attack": 1,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "ignore_map_collision": 1,
+    "char_piercing": 0,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.0,
+    "target_wound_type": 1,
+    "live_time": 1200,
+    "move_speed": 1200.0,
+    "weapon_offset_x": 56.6,
+    "weapon_offset_y": 76.6,
+    "weapon_offset_z": 0.0,
+    "change_dir_cnt": 1,
+    "change_range1": 0.0,
+    "change_angle_v1": -3.0,
+    "change_angle_h1": -3.0,
+    "explosion_range": 45.0,
+    "explosion_wait_time": 0,
+    "end_explosion": 1,
+    "sensing_enable_time": 0,
+    "sensing_duration": 1200,
+    "sensing_range": 800.0,
+    "trace_enable_time": 250,
+    "trace_duration": 1000,
+    "trace_range": 1500.0,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "explosion_sound": "equip/311099/eva_as_wound_02.wav",
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav",
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {
+    "frozen_break": "적팀만 공격"
+   }
+  },
+  "23029": {
+   "id": 23029,
+   "slot": null,
+   "identity": {
+    "type": 20,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0,
+    "char_piercing": 0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.2,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250
+   },
+   "range": {
+    "change_range1": 0.0,
+    "change_angle_h1": 3.0,
+    "change_angle_v1": -3.0,
+    "explosion_range": 45.0,
+    "trace_range": 1500.0,
+    "sensing_range": 800.0,
+    "map_collisionbox_rate": 0.0
+   },
+   "timing": {
+    "explosion_wait_time": 0,
+    "live_time": 1200,
+    "trace_duration": 1000,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "sensing_duration": 1200,
+    "sensing_enable_time": 0,
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "change_dir_cnt": 1,
+    "shake_camera": 4
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "target_wound_type": 1
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "end_explosion": 1,
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav"
+   },
+   "raw": {
+    "type": 20,
+    "element_type": 0,
+    "shake_camera": 4,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.2,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1,
+    "enable_down_attack": 1,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "ignore_map_collision": 1,
+    "char_piercing": 0,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.0,
+    "target_wound_type": 1,
+    "live_time": 1200,
+    "move_speed": 1200.0,
+    "weapon_offset_x": -56.6,
+    "weapon_offset_y": 76.6,
+    "weapon_offset_z": 0.0,
+    "change_dir_cnt": 1,
+    "change_range1": 0.0,
+    "change_angle_v1": -3.0,
+    "change_angle_h1": 3.0,
+    "explosion_range": 45.0,
+    "explosion_wait_time": 0,
+    "end_explosion": 1,
+    "sensing_enable_time": 0,
+    "sensing_duration": 1200,
+    "sensing_range": 800.0,
+    "trace_enable_time": 250,
+    "trace_duration": 1000,
+    "trace_range": 1500.0,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "explosion_sound": "equip/311099/eva_as_wound_02.wav",
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav",
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {
+    "frozen_break": "적팀만 공격"
+   }
+  },
+  "23030": {
+   "id": 23030,
+   "slot": null,
+   "identity": {
+    "type": 20,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 6.0,
+    "collision_delay": 0,
+    "char_piercing": 0
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 1.2,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250
+   },
+   "range": {
+    "change_range1": 0.0,
+    "change_angle_h1": 0.0,
+    "change_angle_v1": -4.0,
+    "explosion_range": 45.0,
+    "trace_range": 1500.0,
+    "sensing_range": 800.0,
+    "map_collisionbox_rate": 0.0
+   },
+   "timing": {
+    "explosion_wait_time": 0,
+    "live_time": 1200,
+    "trace_duration": 1000,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "sensing_duration": 1200,
+    "sensing_enable_time": 0,
+    "move_speed": 1200.0
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 1,
+    "change_dir_cnt": 1,
+    "shake_camera": 4
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "target_wound_type": 1
+   },
+   "assets": {
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "end_explosion": 1,
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav"
+   },
+   "raw": {
+    "type": 20,
+    "element_type": 0,
+    "shake_camera": 4,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 1.2,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 1.2,
+    "down_state_push_power_rate": 0.25,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 1,
+    "attack_direction_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 0.4,
+    "frozen_break": 1,
+    "enable_down_attack": 1,
+    "damage_rate": 6.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 30,
+    "ignore_map_collision": 1,
+    "char_piercing": 0,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.0,
+    "target_wound_type": 1,
+    "live_time": 1200,
+    "move_speed": 1200.0,
+    "weapon_offset_x": 0.0,
+    "weapon_offset_y": 100.0,
+    "weapon_offset_z": 0.0,
+    "change_dir_cnt": 1,
+    "change_range1": 0.0,
+    "change_angle_v1": -4.0,
+    "change_angle_h1": 0.0,
+    "explosion_range": 45.0,
+    "explosion_wait_time": 0,
+    "end_explosion": 1,
+    "sensing_enable_time": 0,
+    "sensing_duration": 1200,
+    "sensing_range": 800.0,
+    "trace_enable_time": 250,
+    "trace_duration": 1000,
+    "trace_range": 1500.0,
+    "trace_speed": 1200.0,
+    "trace_rotate_speed": 200.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "230MB_Charge_Att",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "230MB_Charge_Att",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "230MB_Charge_Att",
+    "weapon_effect": "eva_as_laser_sub.txt",
+    "explosion_effect": "eva_as_exp_sub.txt",
+    "extra_explosion_effect": "",
+    "explosion_sound": "equip/311099/eva_as_wound_02.wav",
+    "defensed_sound": "equip/311099/eva_as_wound_02.wav",
+    "ball_push_power": 750,
+    "ball_blow_power": 250,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 250,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {
+    "frozen_break": "적팀만 공격"
+   }
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "레인보우 서클릿",
+   "name": "230ES_rainbow_ad",
+   "desc_name": "Raining",
+   "desc": "Drop a rainbow and blow it away (Direction key control, D click)",
+   "type": 3,
+   "sub_type": 10,
+   "gauge": {
+    "need_gauge": 28.0
+   },
+   "motion": {
+    "ani": "rainbow_ad_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 500,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "rainbow_ad_delay.ani",
+    "pre_delay_effect": "skill_eff_yellow.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": 1500.0,
+    "magic_view": 0,
+    "magic_speed": 1500.0,
+    "magic_offset": 450.0,
+    "ready_circle": "rainbow_ad_circle.txt",
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": "004_Teleport_Sight"
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack307#s230_cap",
+    "emoticon": "Ex2SkillIconPack307#s230_cap",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "230ES_rainbow_ad",
+    "desc_name": "Raining",
+    "desc": "Drop a rainbow and blow it away (Direction key control, D click)",
+    "type": 3,
+    "sub_type": 10,
+    "need_gauge": 28.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_yellow.txt",
+    "pre_delay_animation": "rainbow_ad_delay.ani",
+    "pre_delay_time": 500,
+    "skill_motion": "rainbow_ad_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "gauge_use_type": 2,
+    "skill_protect_time": 1000,
+    "area_weapon_name": "230EA_rainbow_ad",
+    "magic_circle_view": 0,
+    "magic_circle_range": 1500.0,
+    "magic_circle_offset": 450.0,
+    "magic_circle_move_speed": 1500.0,
+    "magic_circle_height_gap": 0.0,
+    "camera_buff": "004_Teleport_Sight",
+    "ready_circle": "rainbow_ad_circle.txt",
+    "red_team_effect": "rainbow_ad_circle.txt",
+    "blue_team_effect": "rainbow_ad_circle.txt",
+    "hand_mesh_on_delay_ani": 1,
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "icon": "Ex2SkillIconPack307#s230_cap",
+    "skill_emoticon": "Ex2SkillIconPack307#s230_cap"
+   },
+   "raw_notes": {}
+  },
+  "skill2": {
+   "section": "skill2",
+   "slot": "230. 이브; SD",
+   "name": "230MS_SD",
+   "desc_name": "Full Burst",
+   "desc": "Pour beams to scorch the front (D fire)",
+   "type": 1,
+   "sub_type": 167,
+   "gauge": {
+    "need_gauge": 10.0
+   },
+   "motion": {
+    "ani": "eva_sd_action.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 250,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "eva_sd_delay.ani",
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": "032EB_sf_cap_ExtraSight"
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "SkillIconPack107#s230_weapon",
+    "emoticon": "SkillIconPack107#s230_weapon",
+    "camera_event": null,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "230MS_SD",
+    "desc_name": "Full Burst",
+    "desc": "Pour beams to scorch the front (D fire)",
+    "type": 1,
+    "sub_type": 167,
+    "need_gauge": 10.0,
+    "reduce_gauge_tic_time": 100,
+    "reduce_gauge": 0.5,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "check_enable_skill": 1,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "camera_buff": "032EB_sf_cap_ExtraSight",
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_animation": "eva_sd_delay.ani",
+    "pre_delay_time": 250,
+    "skill_up_loop_motion": "eva_sd_loop.ani",
+    "skill_loop_motion": "eva_sd_loop.ani",
+    "skill_down_loop_motion": "eva_sd_loop.ani",
+    "skill_up_motion": "eva_sd_action.ani",
+    "skill_motion": "eva_sd_action.ani",
+    "skill_down_motion": "eva_sd_action.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "aim_info_count": 5,
+    "aim1_mark_effect": "none.txt",
+    "aim1_time": 500,
+    "aim1_attack_count": 1,
+    "aim1_attack_type1": 23026,
+    "aim2_mark_effect": "none.txt",
+    "aim2_time": 500,
+    "aim2_attack_count": 1,
+    "aim2_attack_type1": 23027,
+    "aim3_mark_effect": "none.txt",
+    "aim3_time": 500,
+    "aim3_attack_count": 1,
+    "aim3_attack_type1": 23028,
+    "aim4_mark_effect": "none.txt",
+    "aim4_time": 500,
+    "aim4_attack_count": 1,
+    "aim4_attack_type1": 23029,
+    "aim5_mark_effect": "none.txt",
+    "aim5_time": 500,
+    "aim5_attack_count": 1,
+    "aim5_attack_type1": 23030,
+    "extra_guid_effect": "none.txt",
+    "skill_protect_time": 1000,
+    "switch_skill": 500,
+    "enable_down_aim": 0,
+    "use_wait_time": 1,
+    "fire_and_wait_time": 100,
+    "all_fire_state": 0,
+    "icon": "SkillIconPack107#s230_weapon",
+    "skill_emoticon": "SkillIconPack107#s230_weapon"
+   },
+   "raw_notes": {
+    "skill_protect_time": "spec"
+   }
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "레인보우 서클릿",
+   "name": "230EB_rainbow_ad",
+   "identity": {
+    "type": 42,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 0
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 42,
+    "name": "230EB_rainbow_ad",
+    "operation_type": 1,
+    "duration": 0,
+    "good_bad_type": 1,
+    "creator_look": 1,
+    "push_friction_linear": 1,
+    "push_power_friction": 1.0,
+    "push_power_cnt": 1,
+    "push_power1": 500.0,
+    "blow_power_cnt": 1,
+    "blow_power1": 2750.0,
+    "push_angle_cnt": 1,
+    "push_angle1": 0.0
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "230EB_AD_Balance",
+   "identity": {
+    "type": 46,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 5000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 46,
+    "name": "230EB_AD_Balance",
+    "operation_type": 1,
+    "duration": 5000,
+    "good_bad_type": 1,
+    "system_damage_rate": 0.5
+   }
+  },
+  "buff3": {
+   "slot": "230. 이브",
+   "name": "230MB_Charge_Att",
+   "identity": {
+    "type": 3,
+    "good_bad_type": 2,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 8000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 3,
+    "name": "230MB_Charge_Att",
+    "operation_type": 1,
+    "duration": 8000,
+    "check_buff": 1,
+    "duplicate_buff": 1,
+    "good_bad_type": 2,
+    "disable_down_state": 0,
+    "call_area_weapon_name": "230MA_Charge_Area",
+    "call_area_weapon_time": 1
+   }
+  },
+  "buff4": {
+   "slot": null,
+   "name": "230MB_Dash_Teleport",
+   "identity": {
+    "type": 2,
+    "good_bad_type": 2,
+    "operation_type": 0
+   },
+   "duration": {},
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 2,
+    "name": "230MB_Dash_Teleport",
+    "operation_type": 0,
+    "good_bad_type": 2,
+    "buff_effect": "none.txt"
+   }
+  }
+ },
+ "items": {
+  "item1": {
+   "slot": "230. �̺�; Weapon",
+   "name": "Epic Eve Handgun",
+   "item_type": "WEAPON",
+   "sub_type": "EVA_ITEM",
+   "armor_class": 0.0,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_eva_weapon.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     "eva_weapon",
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": "collision_hook.cms",
+    "collision_mesh_scale": 0.95
+   },
+   "camera": {
+    "item_cam": {
+     "item_cam_height": 540.0,
+     "item_cam_distance": 1200.0,
+     "item_cam_fov": 35.0,
+     "item_cam_zoom_time": 1000
+    },
+    "run_cam": {
+     "run_cam_height": 540.0,
+     "run_cam_distance": 1200.0,
+     "run_cam_fov": 35.0
+    }
+   },
+   "raw": {
+    "name": "Epic Eve Handgun",
+    "code": 230,
+    "enable_class": 230,
+    "set_item_code": 700230,
+    "growth_info_num1": 2301,
+    "item_large_icon0": "ItemIconPack107#n230_weapon",
+    "grade_type": 3,
+    "item_type": "WEAPON",
+    "sub_type": "EVA_ITEM",
+    "armor_class": 0.0,
+    "speed_class": 0.0,
+    "priority_defense": 30.0,
+    "priority_dash": 30.0,
+    "priority_jump": 30.0,
+    "priority_getup": 30.0,
+    "priority_wounded": 30.0,
+    "priority_delay": 30.0,
+    "priority_run": 30.0,
+    "priority_attack": 30.0,
+    "priority_extend_attack": 30.0,
+    "delay_camera_buff": "000_Delay_Sight",
+    "item_cam_height": 540.0,
+    "item_cam_distance": 1200.0,
+    "item_cam_fov": 35.0,
+    "item_cam_zoom_time": 1000,
+    "run_cam_height": 540.0,
+    "run_cam_distance": 1200.0,
+    "run_cam_fov": 35.0,
+    "run_cam_zoom_time": 500,
+    "charging_cam_height": 864.0,
+    "charging_cam_distance": 1920.0,
+    "charging_cam_fov": 35.0,
+    "charging_cam_zoom_distance": 500,
+    "field_mesh0": "staticmodel/drop_eva_weapon.txt",
+    "equip_mesh0": "eva_weapon",
+    "collision_mesh": "collision_hook.cms",
+    "collision_mesh_scale": 0.95,
+    "delay_animation": "eva_delay.ani",
+    "run_animation": "eva_nor_run.ani",
+    "start_motion": "public_change_pose.ani",
+    "shop_motion": "eva_shop_delay.ani",
+    "special_motion": "eva_shop_delay.ani",
+    "special_motion_camera": 8,
+    "win_motion": "win_motion_02.ani",
+    "lose_motion": "",
+    "award_motion_0": "win_motion_02.ani",
+    "award_motion_1": "award_motion_bad_01.ani",
+    "defense_animation": "eva_defense.ani",
+    "defense_weak_wounded_ani": "public_defense_normal_wounded.ani",
+    "defense_strong_wounded_ani": "public_defense_critical_wounded.ani",
+    "defense_skill_wounded_ani": "public_defense_critical_wounded.ani",
+    "defense_weak_wounded_rate": 0.45,
+    "defense_strong_wounded_rate": 0.6,
+    "defense_skill_wounded_rate": 1.0,
+    "defense_pre_duration": 0,
+    "defense_end_duration": 135,
+    "defense_duration": 200,
+    "defense_duration_extend": 1000,
+    "defense_damage_rate": 1.0,
+    "autotarget_range": 400.0,
+    "autotarget_min_angle": 0.0,
+    "autotarget_max_angle": 120.0,
+    "max_combo": 3,
+    "normal_attack01": "eva_nor_att_01.ani",
+    "normal_attack02": "eva_nor_att_02.ani",
+    "normal_attack03": "eva_nor_att_03.ani",
+    "normal_attack01_time_rate": 1.0,
+    "normal_attack02_time_rate": 1.0,
+    "normal_attack03_time_rate": 1.0,
+    "normal_attack01_delay": 250,
+    "normal_attack02_delay": 250,
+    "normal_attack03_delay": 0,
+    "normal_attack01_type_count": 1,
+    "normal_attack01_type1": 23002,
+    "normal_attack02_type_count": 1,
+    "normal_attack02_type1": 23003,
+    "normal_attack03_type_count": 1,
+    "normal_attack03_type1": 23004,
+    "normal_attack01_force_cnt": 1,
+    "normal_attack01_force_move1": 2000,
+    "normal_attack01_force_friction1": 20.0,
+    "normal_attack02_force_cnt": 1,
+    "normal_attack02_force_move1": 2200,
+    "normal_attack02_force_friction1": 20.0,
+    "normal_attack03_force_cnt": 1,
+    "normal_attack03_force_move1": 2400,
+    "normal_attack03_force_friction1": 20.0,
+    "normal_attack01_type1_wounded": "knight_wounded_weak02.ani",
+    "normal_attack01_type1_wounded_time": 405,
+    "normal_attack02_type1_wounded": "knight_wounded_weak.ani",
+    "normal_attack02_type1_wounded_time": 405,
+    "normal_cancel_dash": "eva_dash_run.ani",
+    "normal_cancel_dash_time_rate": 1.1,
+    "normal_cancel_dash_delay": 0,
+    "normal_cancel_dash_type_count": 0,
+    "normal_cancel_dash_type1": 0,
+    "normal_cancel_dash_force_cnt": 1,
+    "normal_cancel_dash_force_move1": 1750.0,
+    "normal_cancel_dash_force_friction1": 4.0,
+    "max_sub_weapon_cnt": 5,
+    "sub_weapon1_attack_type_count": 1,
+    "sub_weapon1_attack_type1": 23012,
+    "sub_weapon2_attack_type_count": 1,
+    "sub_weapon2_attack_type1": 23012,
+    "sub_weapon3_attack_type_count": 1,
+    "sub_weapon3_attack_type1": 23012,
+    "sub_weapon4_attack_type_count": 1,
+    "sub_weapon4_attack_type1": 23012,
+    "sub_weapon5_attack_type_count": 1,
+    "sub_weapon5_attack_type1": 23012,
+    "sub_weapon1_effect": "eva_charge_canon.txt",
+    "sub_weapon1_angle": 0.0,
+    "sub_weapon1_offset_x": 0.0,
+    "sub_weapon1_offset_y": 100.0,
+    "sub_weapon1_offset_z": 30.0,
+    "sub_weapon2_effect": "eva_charge_canon.txt",
+    "sub_weapon2_angle": 0.0,
+    "sub_weapon2_offset_x": -56.6,
+    "sub_weapon2_offset_y": 76.6,
+    "sub_weapon2_offset_z": 30.0,
+    "sub_weapon3_effect": "eva_charge_canon.txt",
+    "sub_weapon3_angle": 0.0,
+    "sub_weapon3_offset_x": 56.6,
+    "sub_weapon3_offset_y": 76.6,
+    "sub_weapon3_offset_z": 30.0,
+    "sub_weapon4_effect": "eva_charge_canon.txt",
+    "sub_weapon4_angle": 0.0,
+    "sub_weapon4_offset_x": -80.0,
+    "sub_weapon4_offset_y": 20.0,
+    "sub_weapon4_offset_z": 30.0,
+    "sub_weapon5_effect": "eva_charge_canon.txt",
+    "sub_weapon5_angle": 0.0,
+    "sub_weapon5_offset_x": 80.0,
+    "sub_weapon5_offset_y": 20.0,
+    "sub_weapon5_offset_z": 30.0,
+    "sub_weapon_attack_sound": "mercenary/066/066_gun_effect_02.wav",
+    "dash_autotarget_range": 400.0,
+    "dash_autotarget_min_angle": 0.0,
+    "dash_autotarget_max_angle": 0.0,
+    "dash_type": "EVA_DASH",
+    "dash_action_attack": "eva_dash_run.ani",
+    "dash_action_attack_time_rate": 1.1,
+    "dash_action_attack_delay": 0,
+    "dash_action_attack_type_count": 0,
+    "dash_action_attack_type1": 0,
+    "dash_action_attack_force_cnt": 1,
+    "dash_action_attack_force_move1": 1750.0,
+    "dash_action_attack_force_friction1": 4.0,
+    "enable_charge_area_dash": 1,
+    "charge_area_name": "230MA_Charge_Area",
+    "teleport_dash_animation": "eva_teleport_start.ani",
+    "teleport_dash_run_max_speed_rate": 1.0,
+    "teleport_dash_end_action": "eva_teleport_end.ani",
+    "teleport_dash_end_action_time_rate": 1.0,
+    "teleport_start_effect": "eva_teleport_start.txt",
+    "teleport_end_effect": "eva_teleport_end.txt",
+    "teleport_offset": 250.0,
+    "jump_height_gap": 30.0,
+    "teleport_jump": "eva_jumpping.ani",
+    "teleport_jump_time_rate": 0.5,
+    "teleport_jump_power": 650.0,
+    "teleport_limit_height": 300.0,
+    "teleport_end_delay": 100,
+    "jump_autotarget_range": 450.0,
+    "jump_autotarget_min_angle": 0.0,
+    "jump_autotarget_max_angle": 120.0,
+    "jump_type": "EVACOMBO_JUMP",
+    "jump_power_rate": 1.0,
+    "jump_charge_time": 100,
+    "rotate_jump_attack_enable": 1,
+    "jump_attack_enable": 1,
+    "jump_attack_enable_time": 0,
+    "jump_air_power": 250.0,
+    "jump_air_force_power": 10.0,
+    "jump_ready_animation": "public_super_jump_ready.ani",
+    "aim_jump_ready_animation": "public_super_jump_ready.ani",
+    "jump_max_combo": 2,
+    "jump_attack1": "eva_jump_att_01.ani",
+    "jump_attack1_time_rate": 1.0,
+    "jump_attack1_type_count": 1,
+    "jump_attack1_type1": 23005,
+    "jump_attack2": "eva_jump_att_02.ani",
+    "jump_attack2_time_rate": 1.0,
+    "jump_attack2_type_count": 1,
+    "jump_attack2_type1": 23006,
+    "jump_max_charge_combo": 3,
+    "jump_charge_attack1": "eva_jump_charge_center_att.ani",
+    "jump_charge_attack2": "eva_jump_charge_center_att.ani",
+    "jump_charge_attack3": "eva_jump_charge_center_att.ani",
+    "jump_charge_attack1_time_rate": 1.0,
+    "jump_charge_attack2_time_rate": 1.0,
+    "jump_charge_attack3_time_rate": 1.0,
+    "jump_charge_attack1_type_count": 1,
+    "jump_charge_attack1_type1": 23007,
+    "jump_charge_attack2_type_count": 1,
+    "jump_charge_attack2_type1": 23008,
+    "jump_charge_attack3_type_count": 1,
+    "jump_charge_attack3_type1": 23009,
+    "jump_charge_attack1_type1_wounded": "savage_wounded_weak02.ani",
+    "jump_charge_attack1_type1_wounded_time": 400,
+    "jump_charge_attack2_type1_wounded": "savage_wounded_weak02.ani",
+    "jump_charge_attack2_type1_wounded_time": 400,
+    "jump_aim_up_animation": "eva_jump_charge_up_aim.ani",
+    "jump_aim_center_animation": "eva_jump_charge_center_aim.ani",
+    "jump_aim_down_animation": "eva_jump_charge_down_aim.ani",
+    "jump_fire_up_animation": "eva_jump_charge_up_att.ani",
+    "jump_fire_center_animation": "eva_jump_charge_center_att.ani",
+    "jump_fire_down_animation": "eva_jump_charge_down_att.ani",
+    "jump_fire_up_animation1": "eva_jump_charge_up_att.ani",
+    "jump_fire_center_animation1": "eva_jump_charge_center_att.ani",
+    "jump_fire_down_animation1": "eva_jump_charge_down_att.ani",
+    "jump_fire_up_animation2": "eva_jump_charge_up_att.ani",
+    "jump_fire_center_animation2": "eva_jump_charge_center_att.ani",
+    "jump_fire_down_animation2": "eva_jump_charge_down_att.ani",
+    "jump_fire_up_animation3": "eva_jump_charge_up_att.ani",
+    "jump_fire_center_animation3": "eva_jump_charge_center_att.ani",
+    "jump_fire_down_animation3": "eva_jump_charge_down_att.ani",
+    "jump_end_animation": "public_jump_end.ani",
+    "extend_jump_end_animation": "public_extend_jump_end.ani",
+    "extend_landing_rate": 1.8,
+    "charge_time": 100,
+    "attack_ready_animation1": "eva_branch_01.ani",
+    "attack_ready_animation2": "eva_branch_02.ani",
+    "attack_ready_animation3": "eva_branch_03.ani",
+    "marker_range": 490.0,
+    "ready_marker": "eva_aim01.txt",
+    "aiming_marker": "eva_aim01.txt",
+    "aimed_marker": "eva_aim01.txt",
+    "zero_aimed_marker": "eva_aim02.txt",
+    "enable_charge_rotate": 1,
+    "enable_zero_aiming": 0,
+    "aim_time": 0,
+    "enable_down_aim": 0,
+    "aim_min_range": 0.0,
+    "aim_angle": 100.0,
+    "aim_range": 520.0,
+    "aim_range_in_fight": 520.0,
+    "zero_aimed_check_time": 0,
+    "aim_up_animation": "eva_charge_up_aim.ani",
+    "aim_center_animation": "eva_charge_center_aim.ani",
+    "aim_down_animation": "eva_charge_down_aim.ani",
+    "zero_aim_up_animation": "eva_charge_up_aim.ani",
+    "zero_aim_center_animation": "eva_charge_center_aim.ani",
+    "zero_aim_down_animation": "eva_charge_down_aim.ani",
+    "charge_combo_max_time": 3000,
+    "charge_combo_max_cnt": 3,
+    "charge_combo_attack_Angle": 20.0,
+    "fire_up_animation": "eva_charge_up_att.ani",
+    "fire_center_animation": "eva_charge_center_att.ani",
+    "fire_down_animation": "eva_charge_down_att.ani",
+    "zero_fire_up_animation": "eva_charge_up_att.ani",
+    "zero_fire_center_animation": "eva_charge_center_att.ani",
+    "zero_fire_down_animation": "eva_charge_down_att.ani",
+    "charge_combo_attack1": "eva_charge_center_att.ani",
+    "charge_combo_attack2": "eva_charge_center_att.ani",
+    "charge_combo_attack3": "eva_charge_center_att.ani",
+    "charge_combo_attack1_up": "eva_charge_up_att.ani",
+    "charge_combo_attack2_up": "eva_charge_up_att.ani",
+    "charge_combo_attack3_up": "eva_charge_up_att.ani",
+    "charge_combo_attack1_down": "eva_charge_down_att.ani",
+    "charge_combo_attack2_down": "eva_charge_down_att.ani",
+    "charge_combo_attack3_down": "eva_charge_down_att.ani",
+    "charge_combo_attack1_time_rate": 1.0,
+    "charge_combo_attack2_time_rate": 1.0,
+    "charge_combo_attack3_time_rate": 1.0,
+    "charge_combo_attack1_pre_delay": 0,
+    "charge_combo_attack2_pre_delay": 0,
+    "charge_combo_attack3_pre_delay": 0,
+    "charge_combo_attack1_delay": 0,
+    "charge_combo_attack2_delay": 0,
+    "charge_combo_attack3_delay": 0,
+    "charge_combo_attack1_type_count": 1,
+    "charge_combo_attack1_type1": 23010,
+    "charge_combo_attack2_type_count": 1,
+    "charge_combo_attack2_type1": 23011,
+    "charge_combo_attack3_type_count": 1,
+    "charge_combo_attack3_type1": 23011,
+    "charge_combo_attack1_type1_wounded": "victory_wounded_weak.ani",
+    "charge_combo_attack1_type1_wounded_time": 500,
+    "charge_combo_attack2_type1_wounded": "victory_wounded_weak.ani",
+    "charge_combo_attack2_type1_wounded_time": 500,
+    "charge_combo_attack3_type1_wounded": "victory_wounded_weak.ani",
+    "charge_combo_attack3_type1_wounded_time": 500,
+    "max_cool_time": 100,
+    "use_cool_time": 20,
+    "recover_cool_time": 20.0,
+    "bullet_gauage_init_by_change_char": 0,
+    "teleport_move_animation": "eva_teleport_start.ani",
+    "teleport_move_run_max_speed_rate": 1.0,
+    "teleport_move_end_action": "eva_teleport_end.ani",
+    "teleport_move_end_action_time_rate": 1.0,
+    "teleport_move_start_effect": "eva_teleport_start.txt",
+    "teleport_move_end_effect": "eva_teleport_end.txt",
+    "teleport_move_offset": -100.0,
+    "jump_move_height_gap": 30.0,
+    "teleport_jump_move": "eva_jumpping.ani",
+    "teleport_jump_move_time_rate": 0.5,
+    "teleport_jump_move_power": 500.0,
+    "teleport_move_end_delay": 100,
+    "skill0": "230MS_SD",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 20.0
+   }
+  },
+  "item2": {
+   "slot": "Normal; Dash; Jump; Charge; SD; Armor",
+   "name": "Epic Eve Armor",
+   "item_type": "ARMOR",
+   "sub_type": "DEFAULT",
+   "armor_class": 5.0,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_eva_upper.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     "eva_body",
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     "eva_hand",
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": null,
+    "collision_mesh_scale": null
+   },
+   "camera": {
+    "item_cam": {},
+    "run_cam": {}
+   },
+   "raw": {
+    "name": "Epic Eve Armor",
+    "code": 100230,
+    "set_item_code": 700230,
+    "growth_info_num1": 2302,
+    "item_large_icon0": "Ex2ItemIconPack209#n322_armor",
+    "grade_type": 3,
+    "item_type": "ARMOR",
+    "sub_type": "DEFAULT",
+    "armor_class": 5.0,
+    "speed_class": 0.0,
+    "priority_defense": 10.0,
+    "priority_dash": 10.0,
+    "priority_jump": 10.0,
+    "priority_getup": 10.0,
+    "priority_wounded": 10.0,
+    "priority_delay": 10.0,
+    "priority_run": 10.0,
+    "priority_attack": 10.0,
+    "priority_extend_attack": 10.0,
+    "field_mesh0": "staticmodel/drop_eva_upper.txt",
+    "body_mesh0": "eva_body",
+    "hand_mesh0": "eva_hand",
+    "skill0": "322ES_ASD",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 44.0
+   }
+  },
+  "item3": {
+   "slot": "ASD; Cap",
+   "name": "Epic Eve Helmet",
+   "item_type": "HELMET",
+   "sub_type": null,
+   "armor_class": 2.5,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_eva_cap.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     "eva_cap",
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": null,
+    "collision_mesh_scale": null
+   },
+   "camera": {
+    "item_cam": {},
+    "run_cam": {}
+   },
+   "raw": {
+    "name": "Epic Eve Helmet",
+    "code": 200230,
+    "set_item_code": 700230,
+    "growth_info_num1": 2303,
+    "item_large_icon0": "Ex2ItemIconPack306#n186_cap",
+    "grade_type": 3,
+    "item_type": "HELMET",
+    "armor_class": 2.5,
+    "speed_class": 0.0,
+    "field_mesh0": "staticmodel/drop_eva_cap.txt",
+    "equip_mesh0": "eva_cap",
+    "hair_change_all0_hm": 3,
+    "hair_change_all0_hw": 3,
+    "item_equip_effect": "eq_eva_cap.txt",
+    "skill0": "186ES_eva_ad",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 36.0
+   }
+  },
+  "item4": {
+   "slot": "AS; Cloak",
+   "name": "Epic Eve Trinket",
+   "item_type": "CLOAK",
+   "sub_type": null,
+   "armor_class": 2.5,
+   "speed_class": 0.0,
+   "meshes": {
+    "field_mesh": [
+     "staticmodel/drop_eva_cloak.txt",
+     null,
+     null,
+     null
+    ],
+    "equip_mesh": [
+     "eva_cloak",
+     null,
+     null,
+     null
+    ],
+    "body_mesh": [
+     null,
+     null,
+     null,
+     null
+    ],
+    "hand_mesh": [
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "collision": {
+    "collision_mesh": null,
+    "collision_mesh_scale": null
+   },
+   "camera": {
+    "item_cam": {},
+    "run_cam": {}
+   },
+   "raw": {
+    "name": "Epic Eve Trinket",
+    "code": 300230,
+    "set_item_code": 700230,
+    "growth_info_num1": 2304,
+    "item_large_icon0": "Ex2ItemIconPack403#n099_cloak",
+    "grade_type": 3,
+    "item_type": "CLOAK",
+    "armor_class": 2.5,
+    "speed_class": 0.0,
+    "field_mesh0": "staticmodel/drop_eva_cloak.txt",
+    "equip_mesh0": "eva_cloak",
+    "skill0": "099ES_eva_as",
+    "has_skill_gauge": 1,
+    "max_skill_gauge": 46.0
+   }
+  }
+ },
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "레인보우 서클릿",
+   "growth_info_num": 21230,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_2",
+   "slot": "230. 이브; SD",
+   "growth_info_num": 2301,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_3",
+   "slot": "ASD",
+   "growth_info_num": 2302,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_4",
+   "slot": "AD",
+   "growth_info_num": 2303,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_5",
+   "slot": "AS",
+   "growth_info_num": 2304,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {
+  "item1": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_eva_weapon.txt",
+    "mesh_name": "drop_eva_weapon",
+    "mesh": [
+     "map/resource/mesh/drop_eva_weapon.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_eva_weapon.txt",
+     "rs/resource/model/staticmodel/drop_eva_weapon.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "equip_mesh",
+    "source": "eva_weapon",
+    "mesh_name": "eva_weapon",
+    "mesh": [
+     "map/resource/mesh/eva_weapon.msh"
+    ],
+    "material": [
+     "rs/resource/material/eva_weapon.txt"
+    ],
+    "texture": [
+     "map/resource/texture/eva_weapon.dds"
+    ]
+   }
+  ],
+  "item2": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_eva_upper.txt",
+    "mesh_name": "drop_eva_upper",
+    "mesh": [
+     "map/resource/mesh/drop_eva_upper.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_eva_upper.txt",
+     "rs/resource/model/staticmodel/drop_eva_upper.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "body_mesh",
+    "source": "eva_body",
+    "mesh_name": "eva_body",
+    "mesh": [
+     "map/resource/mesh/eva_body.msh"
+    ],
+    "material": [
+     "rs/resource/material/eva_body.txt"
+    ],
+    "texture": [
+     "map/resource/texture/eva_body.dds"
+    ]
+   },
+   {
+    "family": "hand_mesh",
+    "source": "eva_hand",
+    "mesh_name": "eva_hand",
+    "mesh": [
+     "map/resource/mesh/eva_hand.msh"
+    ],
+    "material": [
+     "rs/resource/material/eva_hand.txt"
+    ],
+    "texture": []
+   }
+  ],
+  "item3": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_eva_cap.txt",
+    "mesh_name": "drop_eva_cap",
+    "mesh": [
+     "map/resource/mesh/drop_eva_cap.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_eva_cap.txt",
+     "rs/resource/model/staticmodel/drop_eva_cap.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "equip_mesh",
+    "source": "eva_cap",
+    "mesh_name": "eva_cap",
+    "mesh": [
+     "map/resource/mesh/eva_cap.msh"
+    ],
+    "material": [
+     "rs/resource/material/eva_cap.txt"
+    ],
+    "texture": [
+     "map/resource/texture/eva_cap.dds"
+    ]
+   }
+  ],
+  "item4": [
+   {
+    "family": "field_mesh",
+    "source": "staticmodel/drop_eva_cloak.txt",
+    "mesh_name": "drop_eva_cloak",
+    "mesh": [
+     "map/resource/mesh/drop_eva_cloak.msh"
+    ],
+    "material": [
+     "rs/resource/material/drop_eva_cloak.txt",
+     "rs/resource/model/staticmodel/drop_eva_cloak.txt"
+    ],
+    "texture": []
+   },
+   {
+    "family": "equip_mesh",
+    "source": "eva_cloak",
+    "mesh_name": "eva_cloak",
+    "mesh": [
+     "map/resource/mesh/eva_cloak.msh"
+    ],
+    "material": [
+     "rs/resource/material/eva_cloak.txt"
+    ],
+    "texture": [
+     "map/resource/texture/eva_cloak.dds"
+    ]
+   }
+  ]
+ },
+ "assets_refs": {
+  ".ani": [
+   "award_motion_bad_01.ani",
+   "eva_branch_01.ani",
+   "eva_branch_02.ani",
+   "eva_branch_03.ani",
+   "eva_charge_center_aim.ani",
+   "eva_charge_center_att.ani",
+   "eva_charge_down_aim.ani",
+   "eva_charge_down_att.ani",
+   "eva_charge_up_aim.ani",
+   "eva_charge_up_att.ani",
+   "eva_dash_run.ani",
+   "eva_defense.ani",
+   "eva_delay.ani",
+   "eva_jump_att_01.ani",
+   "eva_jump_att_02.ani",
+   "eva_jump_charge_center_aim.ani",
+   "eva_jump_charge_center_att.ani",
+   "eva_jump_charge_down_aim.ani",
+   "eva_jump_charge_down_att.ani",
+   "eva_jump_charge_up_aim.ani",
+   "eva_jump_charge_up_att.ani",
+   "eva_jumpping.ani",
+   "eva_nor_att_01.ani",
+   "eva_nor_att_02.ani",
+   "eva_nor_att_03.ani",
+   "eva_nor_run.ani",
+   "eva_sd_action.ani",
+   "eva_sd_delay.ani",
+   "eva_sd_loop.ani",
+   "eva_shop_delay.ani",
+   "eva_teleport_end.ani",
+   "eva_teleport_start.ani",
+   "knight_wounded_weak.ani",
+   "knight_wounded_weak02.ani",
+   "public_change_pose.ani",
+   "public_defense_critical_wounded.ani",
+   "public_defense_normal_wounded.ani",
+   "public_extend_jump_end.ani",
+   "public_jump_end.ani",
+   "public_super_jump_ready.ani",
+   "rainbow_ad_action.ani",
+   "rainbow_ad_delay.ani",
+   "savage_wounded_weak02.ani",
+   "victory_wounded_weak.ani",
+   "win_motion_02.ani"
+  ],
+  ".msh": [
+   "map/resource/mesh/drop_eva_cap.msh",
+   "map/resource/mesh/drop_eva_cloak.msh",
+   "map/resource/mesh/drop_eva_upper.msh",
+   "map/resource/mesh/drop_eva_weapon.msh",
+   "map/resource/mesh/eva_body.msh",
+   "map/resource/mesh/eva_cap.msh",
+   "map/resource/mesh/eva_cloak.msh",
+   "map/resource/mesh/eva_hand.msh",
+   "map/resource/mesh/eva_weapon.msh"
+  ],
+  ".cms": [
+   "collision_hook.cms"
+  ],
+  ".txt": [
+   "attack_eff_blue.txt",
+   "attack_eff_green.txt",
+   "attack_eff_rainbow.txt",
+   "eq_eva_cap.txt",
+   "eva_aim01.txt",
+   "eva_aim02.txt",
+   "eva_as_exp_sub.txt",
+   "eva_as_laser_sub.txt",
+   "eva_charge_canon.txt",
+   "eva_charge_laser.txt",
+   "eva_teleport_end.txt",
+   "eva_teleport_start.txt",
+   "knight_exp01.txt",
+   "none.txt",
+   "rainbow_ad_circle.txt",
+   "rainbow_ad_laser.txt",
+   "rainbow_ad_laser_exp.txt",
+   "rs/resource/material/drop_eva_cap.txt",
+   "rs/resource/material/drop_eva_cloak.txt",
+   "rs/resource/material/drop_eva_upper.txt",
+   "rs/resource/material/drop_eva_weapon.txt",
+   "rs/resource/material/eva_body.txt",
+   "rs/resource/material/eva_cap.txt",
+   "rs/resource/material/eva_cloak.txt",
+   "rs/resource/material/eva_hand.txt",
+   "rs/resource/material/eva_weapon.txt",
+   "rs/resource/model/staticmodel/drop_eva_cap.txt",
+   "rs/resource/model/staticmodel/drop_eva_cloak.txt",
+   "rs/resource/model/staticmodel/drop_eva_upper.txt",
+   "rs/resource/model/staticmodel/drop_eva_weapon.txt",
+   "skill_eff_blue.txt",
+   "skill_eff_yellow.txt",
+   "staticmodel/drop_eva_cap.txt",
+   "staticmodel/drop_eva_cloak.txt",
+   "staticmodel/drop_eva_upper.txt",
+   "staticmodel/drop_eva_weapon.txt"
+  ],
+  ".wav": [
+   "equip/311099/eva_as_wound_02.wav",
+   "mercenary/000/foot_def_01.wav",
+   "mercenary/000/foot_hit_01.wav",
+   "mercenary/000/foot_hit_02.wav",
+   "mercenary/000/hand_def_01.wav",
+   "mercenary/000/hand_hit_01.wav",
+   "mercenary/001/sword_def_01.wav",
+   "mercenary/002/hook_hit_01.wav",
+   "mercenary/011/beamgun_def_00.wav",
+   "mercenary/011/beamgun_hit_00.wav",
+   "mercenary/039/kungfu_effect_04.wav",
+   "mercenary/066/066_gun_effect_02.wav"
+  ],
+  ".dds": [
+   "map/resource/texture/eva_body.dds",
+   "map/resource/texture/eva_cap.dds",
+   "map/resource/texture/eva_cloak.dds",
+   "map/resource/texture/eva_weapon.dds"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "award_motion_bad_01.ani",
+    "found": [
+     "rs/resource/animation/award_motion_bad_01.ani"
+    ]
+   },
+   {
+    "name": "eva_branch_01.ani",
+    "found": [
+     "rs/resource/animation/eva_branch_01.ani"
+    ]
+   },
+   {
+    "name": "eva_branch_02.ani",
+    "found": [
+     "rs/resource/animation/eva_branch_02.ani"
+    ]
+   },
+   {
+    "name": "eva_branch_03.ani",
+    "found": [
+     "rs/resource/animation/eva_branch_03.ani"
+    ]
+   },
+   {
+    "name": "eva_charge_center_aim.ani",
+    "found": [
+     "rs/resource/animation/eva_charge_center_aim.ani"
+    ]
+   },
+   {
+    "name": "eva_charge_center_att.ani",
+    "found": [
+     "rs/resource/animation/eva_charge_center_att.ani"
+    ]
+   },
+   {
+    "name": "eva_charge_down_aim.ani",
+    "found": [
+     "rs/resource/animation/eva_charge_down_aim.ani"
+    ]
+   },
+   {
+    "name": "eva_charge_down_att.ani",
+    "found": [
+     "rs/resource/animation/eva_charge_down_att.ani"
+    ]
+   },
+   {
+    "name": "eva_charge_up_aim.ani",
+    "found": [
+     "rs/resource/animation/eva_charge_up_aim.ani"
+    ]
+   },
+   {
+    "name": "eva_charge_up_att.ani",
+    "found": [
+     "rs/resource/animation/eva_charge_up_att.ani"
+    ]
+   },
+   {
+    "name": "eva_dash_run.ani",
+    "found": [
+     "rs/resource/animation/eva_dash_run.ani"
+    ]
+   },
+   {
+    "name": "eva_defense.ani",
+    "found": [
+     "rs/resource/animation/eva_defense.ani"
+    ]
+   },
+   {
+    "name": "eva_delay.ani",
+    "found": [
+     "rs/resource/animation/eva_delay.ani"
+    ]
+   },
+   {
+    "name": "eva_jump_att_01.ani",
+    "found": [
+     "rs/resource/animation/eva_jump_att_01.ani"
+    ]
+   },
+   {
+    "name": "eva_jump_att_02.ani",
+    "found": [
+     "rs/resource/animation/eva_jump_att_02.ani"
+    ]
+   },
+   {
+    "name": "eva_jump_charge_center_aim.ani",
+    "found": [
+     "rs/resource/animation/eva_jump_charge_center_aim.ani"
+    ]
+   },
+   {
+    "name": "eva_jump_charge_center_att.ani",
+    "found": [
+     "rs/resource/animation/eva_jump_charge_center_att.ani"
+    ]
+   },
+   {
+    "name": "eva_jump_charge_down_aim.ani",
+    "found": [
+     "rs/resource/animation/eva_jump_charge_down_aim.ani"
+    ]
+   },
+   {
+    "name": "eva_jump_charge_down_att.ani",
+    "found": [
+     "rs/resource/animation/eva_jump_charge_down_att.ani"
+    ]
+   },
+   {
+    "name": "eva_jump_charge_up_aim.ani",
+    "found": [
+     "rs/resource/animation/eva_jump_charge_up_aim.ani"
+    ]
+   },
+   {
+    "name": "eva_jump_charge_up_att.ani",
+    "found": [
+     "rs/resource/animation/eva_jump_charge_up_att.ani"
+    ]
+   },
+   {
+    "name": "eva_jumpping.ani",
+    "found": [
+     "rs/resource/animation/eva_jumpping.ani"
+    ]
+   },
+   {
+    "name": "eva_nor_att_01.ani",
+    "found": [
+     "rs/resource/animation/eva_nor_att_01.ani"
+    ]
+   },
+   {
+    "name": "eva_nor_att_02.ani",
+    "found": [
+     "rs/resource/animation/eva_nor_att_02.ani"
+    ]
+   },
+   {
+    "name": "eva_nor_att_03.ani",
+    "found": [
+     "rs/resource/animation/eva_nor_att_03.ani"
+    ]
+   },
+   {
+    "name": "eva_nor_run.ani",
+    "found": [
+     "rs/resource/animation/eva_nor_run.ani"
+    ]
+   },
+   {
+    "name": "eva_sd_action.ani",
+    "found": [
+     "rs/resource/animation/eva_sd_action.ani"
+    ]
+   },
+   {
+    "name": "eva_sd_delay.ani",
+    "found": [
+     "rs/resource/animation/eva_sd_delay.ani"
+    ]
+   },
+   {
+    "name": "eva_sd_loop.ani",
+    "found": [
+     "rs/resource/animation/eva_sd_loop.ani"
+    ]
+   },
+   {
+    "name": "eva_shop_delay.ani",
+    "found": [
+     "rs/resource/animation/eva_shop_delay.ani"
+    ]
+   },
+   {
+    "name": "eva_teleport_end.ani",
+    "found": [
+     "rs/resource/animation/eva_teleport_end.ani"
+    ]
+   },
+   {
+    "name": "eva_teleport_start.ani",
+    "found": [
+     "rs/resource/animation/eva_teleport_start.ani"
+    ]
+   },
+   {
+    "name": "knight_wounded_weak.ani",
+    "found": []
+   },
+   {
+    "name": "knight_wounded_weak02.ani",
+    "found": []
+   },
+   {
+    "name": "public_change_pose.ani",
+    "found": [
+     "rs/resource/animation/public_change_pose.ani"
+    ]
+   },
+   {
+    "name": "public_defense_critical_wounded.ani",
+    "found": [
+     "rs/resource/animation/public_defense_critical_wounded.ani"
+    ]
+   },
+   {
+    "name": "public_defense_normal_wounded.ani",
+    "found": [
+     "rs/resource/animation/public_defense_normal_wounded.ani"
+    ]
+   },
+   {
+    "name": "public_extend_jump_end.ani",
+    "found": [
+     "rs/resource/animation/public_extend_jump_end.ani"
+    ]
+   },
+   {
+    "name": "public_jump_end.ani",
+    "found": [
+     "rs/resource/animation/public_jump_end.ani"
+    ]
+   },
+   {
+    "name": "public_super_jump_ready.ani",
+    "found": [
+     "rs/resource/animation/public_super_jump_ready.ani"
+    ]
+   },
+   {
+    "name": "rainbow_ad_action.ani",
+    "found": [
+     "rs/resource/animation/rainbow_ad_action.ani"
+    ]
+   },
+   {
+    "name": "rainbow_ad_delay.ani",
+    "found": [
+     "rs/resource/animation/rainbow_ad_delay.ani"
+    ]
+   },
+   {
+    "name": "savage_wounded_weak02.ani",
+    "found": []
+   },
+   {
+    "name": "victory_wounded_weak.ani",
+    "found": []
+   },
+   {
+    "name": "win_motion_02.ani",
+    "found": [
+     "rs/resource/animation/win_motion_02.ani"
+    ]
+   }
+  ],
+  ".skl": [],
+  ".msh": [
+   {
+    "name": "map/resource/mesh/drop_eva_cap.msh",
+    "found": [
+     "map/resource/mesh/drop_eva_cap.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/drop_eva_cloak.msh",
+    "found": [
+     "map/resource/mesh/drop_eva_cloak.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/drop_eva_upper.msh",
+    "found": [
+     "map/resource/mesh/drop_eva_upper.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/drop_eva_weapon.msh",
+    "found": [
+     "map/resource/mesh/drop_eva_weapon.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/eva_body.msh",
+    "found": [
+     "map/resource/mesh/eva_body.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/eva_cap.msh",
+    "found": [
+     "map/resource/mesh/eva_cap.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/eva_cloak.msh",
+    "found": [
+     "map/resource/mesh/eva_cloak.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/eva_hand.msh",
+    "found": [
+     "map/resource/mesh/eva_hand.msh"
+    ]
+   },
+   {
+    "name": "map/resource/mesh/eva_weapon.msh",
+    "found": [
+     "map/resource/mesh/eva_weapon.msh"
+    ]
+   }
+  ],
+  ".cms": [
+   {
+    "name": "collision_hook.cms",
+    "found": [
+     "rs/resource/mesh/collision_hook.cms"
+    ]
+   }
+  ],
+  ".txt": [
+   {
+    "name": "attack_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_blue.txt"
+    ]
+   },
+   {
+    "name": "attack_eff_green.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_green.txt"
+    ]
+   },
+   {
+    "name": "attack_eff_rainbow.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_rainbow.txt"
+    ]
+   },
+   {
+    "name": "eq_eva_cap.txt",
+    "found": [
+     "rs/resource/effect/eq_eva_cap.txt"
+    ]
+   },
+   {
+    "name": "eva_aim01.txt",
+    "found": [
+     "rs/resource/effect/eva_aim01.txt"
+    ]
+   },
+   {
+    "name": "eva_aim02.txt",
+    "found": [
+     "rs/resource/effect/eva_aim02.txt"
+    ]
+   },
+   {
+    "name": "eva_as_exp_sub.txt",
+    "found": [
+     "rs/resource/effect/eva_as_exp_sub.txt"
+    ]
+   },
+   {
+    "name": "eva_as_laser_sub.txt",
+    "found": [
+     "rs/resource/effect/eva_as_laser_sub.txt"
+    ]
+   },
+   {
+    "name": "eva_charge_canon.txt",
+    "found": [
+     "rs/resource/effect/eva_charge_canon.txt",
+     "rs/resource/material/eva_charge_canon.txt"
+    ]
+   },
+   {
+    "name": "eva_charge_laser.txt",
+    "found": [
+     "rs/resource/effect/eva_charge_laser.txt"
+    ]
+   },
+   {
+    "name": "eva_teleport_end.txt",
+    "found": [
+     "rs/resource/effect/eva_teleport_end.txt"
+    ]
+   },
+   {
+    "name": "eva_teleport_start.txt",
+    "found": [
+     "rs/resource/effect/eva_teleport_start.txt"
+    ]
+   },
+   {
+    "name": "knight_exp01.txt",
+    "found": [
+     "rs/resource/effect/knight_exp01.txt"
+    ]
+   },
+   {
+    "name": "none.txt",
+    "found": [
+     "rs/resource/effect/none.txt"
+    ]
+   },
+   {
+    "name": "rainbow_ad_circle.txt",
+    "found": [
+     "rs/resource/effect/rainbow_ad_circle.txt"
+    ]
+   },
+   {
+    "name": "rainbow_ad_laser.txt",
+    "found": [
+     "rs/resource/effect/rainbow_ad_laser.txt"
+    ]
+   },
+   {
+    "name": "rainbow_ad_laser_exp.txt",
+    "found": [
+     "rs/resource/effect/rainbow_ad_laser_exp.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_eva_cap.txt",
+    "found": [
+     "rs/resource/material/drop_eva_cap.txt",
+     "rs/resource/model/staticmodel/drop_eva_cap.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_eva_cloak.txt",
+    "found": [
+     "rs/resource/material/drop_eva_cloak.txt",
+     "rs/resource/model/staticmodel/drop_eva_cloak.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_eva_upper.txt",
+    "found": [
+     "rs/resource/material/drop_eva_upper.txt",
+     "rs/resource/model/staticmodel/drop_eva_upper.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/drop_eva_weapon.txt",
+    "found": [
+     "rs/resource/material/drop_eva_weapon.txt",
+     "rs/resource/model/staticmodel/drop_eva_weapon.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/eva_body.txt",
+    "found": [
+     "rs/resource/material/eva_body.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/eva_cap.txt",
+    "found": [
+     "rs/resource/material/eva_cap.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/eva_cloak.txt",
+    "found": [
+     "rs/resource/material/eva_cloak.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/eva_hand.txt",
+    "found": [
+     "rs/resource/material/eva_hand.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/material/eva_weapon.txt",
+    "found": [
+     "rs/resource/material/eva_weapon.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_eva_cap.txt",
+    "found": [
+     "rs/resource/material/drop_eva_cap.txt",
+     "rs/resource/model/staticmodel/drop_eva_cap.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_eva_cloak.txt",
+    "found": [
+     "rs/resource/material/drop_eva_cloak.txt",
+     "rs/resource/model/staticmodel/drop_eva_cloak.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_eva_upper.txt",
+    "found": [
+     "rs/resource/material/drop_eva_upper.txt",
+     "rs/resource/model/staticmodel/drop_eva_upper.txt"
+    ]
+   },
+   {
+    "name": "rs/resource/model/staticmodel/drop_eva_weapon.txt",
+    "found": [
+     "rs/resource/material/drop_eva_weapon.txt",
+     "rs/resource/model/staticmodel/drop_eva_weapon.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_blue.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_yellow.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_yellow.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_eva_cap.txt",
+    "found": [
+     "rs/resource/material/drop_eva_cap.txt",
+     "rs/resource/model/staticmodel/drop_eva_cap.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_eva_cloak.txt",
+    "found": [
+     "rs/resource/material/drop_eva_cloak.txt",
+     "rs/resource/model/staticmodel/drop_eva_cloak.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_eva_upper.txt",
+    "found": [
+     "rs/resource/material/drop_eva_upper.txt",
+     "rs/resource/model/staticmodel/drop_eva_upper.txt"
+    ]
+   },
+   {
+    "name": "staticmodel/drop_eva_weapon.txt",
+    "found": [
+     "rs/resource/material/drop_eva_weapon.txt",
+     "rs/resource/model/staticmodel/drop_eva_weapon.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "equip/311099/eva_as_wound_02.wav",
+    "found": [
+     "map/resource/wave/equip/311099/eva_as_wound_02.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/foot_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/foot_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_hit_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/foot_hit_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_hit_02.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/hand_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/hand_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/hand_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/hand_hit_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/001/sword_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/001/sword_def_01.wav",
+     "map/resource/wave/mercenary/029/sword_def_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/002/hook_hit_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/002/hook_hit_01.wav"
+    ]
+   },
+   {
+    "name": "mercenary/011/beamgun_def_00.wav",
+    "found": [
+     "map/resource/wave/mercenary/011/beamgun_def_00.wav"
+    ]
+   },
+   {
+    "name": "mercenary/011/beamgun_hit_00.wav",
+    "found": [
+     "map/resource/wave/mercenary/011/beamgun_hit_00.wav"
+    ]
+   },
+   {
+    "name": "mercenary/039/kungfu_effect_04.wav",
+    "found": [
+     "map/resource/wave/mercenary/039/kungfu_effect_04.wav"
+    ]
+   },
+   {
+    "name": "mercenary/066/066_gun_effect_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/066/066_gun_effect_02.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [
+   {
+    "name": "map/resource/texture/eva_body.dds",
+    "found": [
+     "map/resource/texture/eva_body.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/eva_cap.dds",
+    "found": [
+     "map/resource/texture/eva_cap.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/eva_cloak.dds",
+    "found": [
+     "map/resource/texture/eva_cloak.dds"
+    ]
+   },
+   {
+    "name": "map/resource/texture/eva_weapon.dds",
+    "found": [
+     "map/resource/texture/eva_weapon.dds"
+    ]
+   }
+  ],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

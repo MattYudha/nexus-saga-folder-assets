@@ -1,0 +1,152 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "130",
+  "assetKey": "hero/130-jack-o-lantern",
+  "roleReason": "weapon \"Jack-o'-lantern Staff\" contains 'staff'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 40
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/jack_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/jack_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_jack_cap.msh",
+    "map/resource/mesh/drop_jack_cloak.msh",
+    "map/resource/mesh/drop_jack_upper.msh",
+    "map/resource/mesh/drop_jack_weapon.msh",
+    "map/resource/mesh/jack_cap.msh",
+    "map/resource/mesh/jack_cloak.msh",
+    "map/resource/mesh/jack_hand.msh",
+    "map/resource/mesh/jack_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "deathknight_asd_stun_move.ani",
+    "guanyu_wounded_weak.ani",
+    "jack_as_delay.ani",
+    "jack_as_jump_action.ani",
+    "jack_as_jump_delay.ani",
+    "jack_asd_action.ani",
+    "jack_asd_delay.ani",
+    "jack_branch_01.ani",
+    "jack_charge_att.ani",
+    "jack_counter_att.ani",
+    "jack_counter_att_stun.ani",
+    "jack_counter_att_stun_move.ani",
+    "jack_dash_att_01.ani",
+    "jack_dash_att_02.ani",
+    "jack_dash_branch_01.ani",
+    "jack_dash_run.ani",
+    "jack_defence.ani",
+    "jack_defence_crictical_wounded.ani",
+    "jack_defence_normal_wounded.ani",
+    "jack_delay.ani",
+    "jack_jump_att_01.ani",
+    "jack_jump_att_02.ani",
+    "jack_jump_att_03.ani",
+    "jack_jump_branch_01.ani",
+    "jack_jump_charge_att.ani",
+    "jack_jump_end.ani",
+    "jack_jump_move_att.ani",
+    "jack_jump_run.ani",
+    "jack_jumpping.ani",
+    "jack_nor_att_01.ani"
+   ],
+   "nAnimRefs": 52
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 132,
+ "name": "Jack O' Lantern",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "jack_body",
+ "mesh": "jack_body",
+ "controls": [
+  "J  130MS_SD",
+  "K  130MS_ASD"
+ ],
+ "gear": [
+  23000,
+  23001,
+  23002,
+  23003
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "130-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/jack_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "130-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/jack_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

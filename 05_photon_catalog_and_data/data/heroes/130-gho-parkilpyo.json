@@ -1,0 +1,172 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "128",
+  "assetKey": "hero/128-gho-parkilpyo",
+  "roleReason": "move_range 500 cm <= 500 cm (close-quarters)",
+  "reachBand": "close",
+  "counts": {
+   "items": 5,
+   "skills": 7,
+   "attributes": 61
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/parkilpyo_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/parkilpyo_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_parkilpyo_upper.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 3,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak.ani",
+    "award_motion_bad_01.ani",
+    "bubble_as_action.ani",
+    "bubble_as_att.ani",
+    "bubble_as_delay.ani",
+    "bubble_as_loop.ani",
+    "bubble_as_move.ani",
+    "bubble_asd_float.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "giant_ad_stun.ani",
+    "gravity_ad_action.ani",
+    "gravity_ad_delay.ani",
+    "guanyu_wounded_weak.ani",
+    "jinmori_as_delay.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "ksf_sd_stun_bk.ani",
+    "ksf_sd_stun_fr.ani",
+    "ninja_double_jump.ani",
+    "ninja_double_jump_bk.ani",
+    "ninja_double_jump_lt.ani",
+    "ninja_double_jump_rt.ani",
+    "parkilpyo_ad_action.ani",
+    "parkilpyo_ad_delay.ani",
+    "parkilpyo_as_delay.ani",
+    "parkilpyo_as_end.ani",
+    "parkilpyo_as_loop.ani",
+    "parkilpyo_as_start.ani",
+    "parkilpyo_asd_action.ani",
+    "parkilpyo_asd_delay.ani",
+    "parkilpyo_branch_01.ani"
+   ],
+   "nAnimRefs": 104
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 130,
+ "name": "GHO Parkilpyo",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "parkilpyo_body",
+ "mesh": "parkilpyo_body",
+ "controls": [
+  "J  128MS_SD",
+  "K  128MS_ASD"
+ ],
+ "gear": [
+  22800,
+  22801,
+  22802,
+  22803
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 3.0,
+  "attackRange2": 5.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "128-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 10,
+   "recovery": 11,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 16,
+   "knockback": 1,
+   "launchUp": 18,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/004/staff_swing_00.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_02.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "parkilpyo_sd_boom_01.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/parkilpyo_sd_start.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "128-skill2",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 48,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/parkilpyo_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,1294 @@
+/* ============================================================
+   NEXUS SAGA — Lobby (UI Toolkit, PC-first) — Tahap 1 design system
+   Panel & tombol pakai sprite 9-slice (Assets/NexusUI/Sprites, generate via menu Nexus).
+   Palet sesuai referensi target (ML x LostSaga).
+   ============================================================ */
+
+/* Variabel/token di NexusTokens.uss (:root). Muat tokens SEBELUM file ini di tiap UXML. */
+.nxl-root {
+    flex-grow: 1;
+    color: var(--nxl-text);
+    font-size: 16px;
+    -unity-font-definition: var(--nxl-font-body);
+    background-color: var(--nxl-navy-2);
+    background-image: url("Sprites/lobby_vignette.png");
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+/* backdrop (vignette gelap di tepi — gambar scene menyusul) */
+.nxl-vignette { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+
+/* ---- Panel (9-slice) ---- */
+.nxl-panel {
+    background-image: url("Sprites/panel_frame.png");
+    -unity-slice-left: 12; -unity-slice-right: 12; -unity-slice-top: 12; -unity-slice-bottom: 12;
+    padding-left: 12px; padding-right: 12px; padding-top: 10px; padding-bottom: 10px;
+}
+
+/* ---- Typography ---- */
+.nxl-h1 { font-size: 28px; -unity-font-style: bold; color: var(--nxl-text); letter-spacing: 1px; -unity-font-definition: var(--nxl-font-title); }
+.nxl-h2 { font-size: 24px; -unity-font-style: bold; color: var(--nxl-cyan); letter-spacing: 1px; -unity-font-definition: var(--nxl-font-title); }
+.nxl-label { font-size: 16px; -unity-font-style: bold; color: var(--nxl-text-2); letter-spacing: 1px; -unity-font-definition: var(--nxl-font-head); }
+.nxl-dim { font-size: 16px; color: var(--nxl-dim); }
+.nxl-gold { color: var(--nxl-gold); -unity-font-style: bold; }
+.nxl-accent { color: var(--nxl-cyan); -unity-font-style: bold; }
+
+/* ---- Buttons (9-slice) ---- */
+.nxl-btn {
+    height: 46px;
+    -unity-text-align: middle-center;
+    font-size: 18px; -unity-font-style: bold; letter-spacing: 1px;
+    -unity-font-definition: var(--nxl-font-title);
+    color: var(--nxl-text);
+    text-shadow: 0 2px 3px rgba(0, 0, 0, 0.7);
+    -unity-text-outline-width: 0.8px;
+    -unity-text-outline-color: rgba(0, 0, 0, 0.55);
+    background-color: rgba(0, 0, 0, 0);
+    border-left-width: 0; border-right-width: 0; border-top-width: 0; border-bottom-width: 0;
+    -unity-slice-left: 12; -unity-slice-right: 12; -unity-slice-top: 12; -unity-slice-bottom: 12;
+    transition-property: scale; transition-duration: 0.08s;
+    margin-top: 6px;
+}
+.nxl-btn:hover { scale: 1.03 1.03; }
+.nxl-btn:active { scale: 0.96 0.96; }
+.nxl-btn:disabled { opacity: 0.45; }
+.nxl-btn--orange { background-image: url("Sprites/btn_orange.png"); }
+.nxl-btn--green  { background-image: url("Sprites/btn_green.png"); }
+.nxl-btn--blue   { background-image: url("Sprites/btn_blue.png"); }
+.nxl-btn--gray   { background-image: url("Sprites/btn_gray.png"); }
+.nxl-btn--red    { background-image: url("Sprites/btn_red.png"); }
+
+/* tombol utama besar (CTA) */
+.nxl-btn--hero { height: 58px; font-size: 22px; letter-spacing: 2px; }
+.nxl-btn--sm { height: 34px; font-size: 16px; }
+
+/* ---- Mode buttons (kolom kiri / sidebar) ---- */
+.nxl-mode {
+    flex-direction: row; align-items: center;
+    min-height: 56px;
+    background-image: url("Sprites/btn_mode.png");
+    -unity-slice-left: 12; -unity-slice-right: 12; -unity-slice-top: 12; -unity-slice-bottom: 12;
+    padding-left: 10px; padding-right: 10px; padding-top: 6px; padding-bottom: 6px; margin-bottom: 8px;
+    transition-property: scale; transition-duration: 0.08s;
+}
+.nxl-mode:hover { scale: 1.02 1.02; }
+.nxl-mode--active { background-image: url("Sprites/btn_mode_active.png"); }
+.nxl-mode--locked { opacity: 0.6; }
+.nxl-mode-title { font-size: 18px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-title); }
+.nxl-mode-sub { font-size: 16px; color: var(--nxl-text-2); }
+
+/* ---- Tabs ---- */
+.nxl-tab {
+    background-image: url("Sprites/tab_inactive.png");
+    -unity-slice-left: 12; -unity-slice-right: 12; -unity-slice-top: 12; -unity-slice-bottom: 12;
+    padding-left: 12px; padding-right: 12px; padding-top: 6px; padding-bottom: 6px; margin-right: 4px;
+    font-size: 16px; -unity-font-style: bold; color: var(--nxl-text-2);
+    -unity-font-definition: var(--nxl-font-head);
+    -unity-text-align: middle-center;
+}
+.nxl-tab--active { background-image: url("Sprites/tab_active.png"); color: var(--nxl-text); }
+
+/* ---- badge status ---- */
+.nxl-badge {
+    position: absolute; top: -4px; right: -4px;
+    font-size: 9px; -unity-font-style: bold; color: var(--nxl-text);
+    padding-left: 6px; padding-right: 6px; padding-top: 1px; padding-bottom: 1px;
+    border-top-left-radius: 8px; border-top-right-radius: 8px; border-bottom-left-radius: 8px; border-bottom-right-radius: 8px;
+}
+.nxl-badge--off { background-color: var(--nxl-red); }
+.nxl-badge--new { background-color: var(--nxl-orange); }
+
+/* ---- placeholder ikon (kotak warna + huruf) ---- */
+.nxl-ic {
+    width: 40px; height: 40px;
+    border-top-left-radius: 10px; border-top-right-radius: 10px; border-bottom-left-radius: 10px; border-bottom-right-radius: 10px;
+    align-items: center; justify-content: center;
+    -unity-font-style: bold; color: var(--nxl-text); font-size: 20px;
+    -unity-font-definition: var(--nxl-font-title);
+    -unity-text-align: middle-center;
+}
+
+/* ---- utils ---- */
+.nxl-row { flex-direction: row; align-items: center; }
+.nxl-col { flex-direction: column; }
+.nxl-spacer { flex-grow: 1; }
+.nxl-center { align-items: center; justify-content: center; }
+.nxl-pill {
+    flex-direction: row; align-items: center;
+    background-image: url("Sprites/panel_frame.png");
+    -unity-slice-left: 12; -unity-slice-right: 12; -unity-slice-top: 12; -unity-slice-bottom: 12;
+    padding-left: 10px; padding-right: 10px; padding-top: 3px; padding-bottom: 3px; margin-left: 6px;
+}
+
+/* ============================================================
+   TAHAP 2 — TopBar / RankBlock / BottomNav
+   Prinsip restraint: hanya elemen klik yang ber-bevel/border;
+   panel info & nav = latar lembut semi-transparan, nyaris tanpa bingkai.
+   ============================================================ */
+
+/* ---- Top bar ---- */
+.nxl-topbar {
+    flex-direction: row; align-items: center;
+    height: 88px; padding-left: 24px; padding-right: 24px;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("Sprites/strip_top.png");
+    -unity-background-scale-mode: stretch-to-fill;
+}
+.nxl-logo {
+    font-size: 32px; -unity-font-style: bold; color: var(--nxl-gold);
+    -unity-font-definition: var(--nxl-font-title); letter-spacing: 4px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+.nxl-chronicles {
+    font-size: 12px; color: var(--nxl-cyan); letter-spacing: 8px;
+    -unity-font-definition: var(--nxl-font-head); -unity-text-align: middle-center;
+}
+
+/* profil (borderless) */
+.nxl-profile { flex-direction: row; align-items: center; }
+.nxl-avatar { width: 64px; height: 64px; background-color: var(--nxl-border); font-size: 26px; }
+.nxl-xp-track { height: 8px; background-color: rgba(0, 0, 0, 0.45); border-radius: 4px; }
+.nxl-xp-fill { height: 8px; background-color: var(--nxl-cyan); border-radius: 4px; }
+
+/* currency pill (lembut, tanpa bingkai tegas) */
+.nxl-cur {
+    flex-direction: row; align-items: center; margin-left: 10px;
+    background-color: rgba(10, 20, 44, 0.6); border-radius: 9px;
+    padding-left: 10px; padding-right: 6px; padding-top: 6px; padding-bottom: 6px;
+}
+.nxl-cur-ic { font-size: 20px; -unity-font-style: bold; color: var(--nxl-gold); -unity-font-definition: var(--nxl-font-title); }
+.nxl-cur-val { font-size: 20px; -unity-font-style: bold; color: var(--nxl-text); margin-left: 8px; -unity-font-definition: var(--nxl-font-head); }
+.nxl-cur-plus {
+    width: 28px; height: 28px; margin-left: 8px; border-width: 0; border-radius: 7px;
+    background-color: rgba(60, 176, 67, 0.25); color: var(--nxl-green); font-size: 20px; -unity-font-style: bold;
+    -unity-text-align: middle-center; transition-property: background-color; transition-duration: 0.1s;
+}
+.nxl-cur-plus:hover { background-color: rgba(60, 176, 67, 0.45); }
+
+/* ikon tombol (mail/settings/panah) borderless */
+.nxl-icon-btn {
+    width: 44px; height: 44px; margin-left: 10px;
+    background-color: rgba(10, 20, 44, 0.6); border-width: 0; border-radius: 10px;
+    color: var(--nxl-text); font-size: 18px; -unity-font-style: bold;
+    -unity-font-definition: var(--nxl-font-title); -unity-text-align: middle-center;
+    transition-property: background-color; transition-duration: 0.1s;
+}
+.nxl-icon-btn:hover { background-color: rgba(79, 209, 255, 0.18); }
+.nxl-ic-mail { background-image: url("Sprites/ic_mail.png"); -unity-background-scale-mode: scale-to-fit; }
+.nxl-ic-gear { background-image: url("Sprites/ic_settings.png"); -unity-background-scale-mode: scale-to-fit; }
+
+/* ---- Rank block (panel lembut, nyaris tanpa bingkai) ---- */
+.nxl-rankblock {
+    align-items: center; padding-left: 14px; padding-right: 14px; padding-top: 14px; padding-bottom: 14px;
+    background-color: rgba(15, 30, 60, 0.45); border-radius: 10px;
+}
+.nxl-rank-emblem {
+    width: 72px; height: 72px; align-items: center; justify-content: center;
+    background-color: rgba(245, 197, 66, 0.14);
+    border-width: 2px; border-color: var(--nxl-gold); border-radius: 12px;
+    color: var(--nxl-gold); font-size: 30px; -unity-font-style: bold;
+    -unity-font-definition: var(--nxl-font-title); -unity-text-align: middle-center;
+}
+.nxl-rp-track { width: 170px; height: 6px; background-color: rgba(0, 0, 0, 0.45); border-radius: 3px; }
+.nxl-rp-fill { height: 6px; background-color: var(--nxl-gold); border-radius: 3px; }
+
+/* ---- Bottom nav (strip tipis; ikon+teks, bukan tombol berbingkai) ---- */
+.nxl-bottomnav {
+    flex-direction: row; justify-content: space-around; align-items: center;
+    height: 96px; padding-left: 48px; padding-right: 48px;
+    background-color: rgba(0, 0, 0, 0);
+    background-image: url("Sprites/strip_bottom.png");
+    -unity-background-scale-mode: stretch-to-fill;
+}
+.nxl-navitem {
+    width: 100px; height: 80px;
+    align-items: center; justify-content: center;
+    background-color: rgba(0, 0, 0, 0); border-width: 0; border-radius: 10px;
+    transition-property: background-color; transition-duration: 0.1s;
+}
+.nxl-navitem:hover { background-color: rgba(79, 209, 255, 0.12); }
+.nxl-nav-ic {
+    width: 40px; height: 40px; align-items: center; justify-content: center;
+    background-color: rgba(58, 123, 213, 0.22); border-radius: 11px;
+    color: var(--nxl-text); font-size: 18px; -unity-font-style: bold;
+    -unity-font-definition: var(--nxl-font-title); -unity-text-align: middle-center;
+}
+.nxl-nav-lbl { font-size: 16px; color: var(--nxl-text-2); margin-top: 6px; -unity-font-definition: var(--nxl-font-head); }
+
+/* ---- Komposisi: kolom kiri menyatu, panel kanan, float bawah ---- */
+.nxl-leftcol { width: 300px; }
+.nxl-rightpanel { width: 340px; }
+.nxl-card { background-color: rgb(18, 34, 66); border-width: 1px; border-color: rgba(58, 123, 213, 0.35); border-radius: 12px; padding-left: 14px; padding-right: 14px; padding-top: 14px; padding-bottom: 14px; }
+.nxl-profilecard { flex-direction: row; align-items: center; }
+
+/* chat & tombol utama mengambang tepat di atas bottom nav */
+.nxl-chat-float { position: absolute; left: 24px; bottom: 112px; width: 420px; height: 200px; }
+.nxl-cta-float  { position: absolute; left: 0; right: 0; bottom: 112px; align-items: center; }
+
+/* ---- Pemilih mode + tombol utama ---- */
+.nxl-mode-arrow { width: 48px; height: 48px; font-size: 22px; }
+.nxl-hidden { display: none; }
+
+/* tombol akses HQ / Plaza (72x72, di samping panel mode) */
+.nxl-access-btn {
+    width: 72px; height: 72px; align-items: center; justify-content: center;
+    background-image: url("Sprites/btn_mode.png");
+    -unity-slice-left: 12; -unity-slice-right: 12; -unity-slice-top: 12; -unity-slice-bottom: 12;
+    border-width: 0; transition-property: scale; transition-duration: 0.08s;
+}
+.nxl-access-btn:hover { scale: 1.04 1.04; }
+.nxl-access-ic { font-size: 22px; -unity-font-style: bold; color: var(--nxl-cyan); -unity-font-definition: var(--nxl-font-title); -unity-text-align: middle-center; }
+.nxl-access-lbl { font-size: 14px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); margin-top: 2px; -unity-text-align: middle-center; }
+
+/* dots indikator mode */
+.nxl-dot { width: 8px; height: 8px; border-radius: 4px; background-color: rgba(168, 196, 232, 0.35); margin-left: 4px; margin-right: 4px; }
+.nxl-dot--active { width: 20px; background-color: var(--nxl-cyan); }
+
+/* emblem rank mini (kontekstual mode Ranked) */
+.nxl-rank-emblem-sm {
+    width: 48px; height: 48px; align-items: center; justify-content: center;
+    background-color: rgba(245, 197, 66, 0.14); border-width: 2px; border-color: var(--nxl-gold); border-radius: 10px;
+    color: var(--nxl-gold); font-size: 22px; -unity-font-style: bold;
+    -unity-font-definition: var(--nxl-font-title); -unity-text-align: middle-center;
+}
+
+/* ---- Lobby chat (panel lembut) ---- */
+.nxl-chatbox {
+    background-color: rgba(15, 30, 60, 0.45); border-radius: 10px;
+    padding-left: 12px; padding-right: 12px; padding-top: 10px; padding-bottom: 10px;
+}
+.nxl-chat-log { flex-grow: 1; margin-top: 6px; }
+/* SOCIAL-5: avatar (set kurasi, warna via key) */
+.nxl-avatar { width: 48px; height: 48px; border-radius: 24px; border-width: 2px; border-color: rgba(255,255,255,0.25); background-color: rgb(60, 80, 120); flex-shrink: 0; }
+.nxl-avatar--sm { width: 28px; height: 28px; border-radius: 14px; border-width: 2px; }
+.nxl-avatar--online { border-color: rgb(64, 200, 120); }
+.nxl-av-opt { width: 64px; height: 64px; border-radius: 32px; margin: 8px; border-width: 2px; border-color: rgba(255,255,255,0.2); }
+.nxl-av-opt--sel { border-color: var(--nxl-gold); border-width: 3px; }
+/* tile avatar = PNG placeholder (gradien hue + siluet), scale-and-crop agar penuh lingkaran/kotak */
+.nxl-av--av1, .nxl-av--av2, .nxl-av--av3, .nxl-av--av4,
+.nxl-av--av5, .nxl-av--av6, .nxl-av--av7, .nxl-av--av8 { -unity-background-scale-mode: scale-and-crop; }
+.nxl-av--av1 { background-color: rgb(231, 76, 60);  background-image: url("Sprites/avatars/av1.png"); }
+.nxl-av--av2 { background-color: rgb(230, 126, 34); background-image: url("Sprites/avatars/av2.png"); }
+.nxl-av--av3 { background-color: rgb(241, 196, 15); background-image: url("Sprites/avatars/av3.png"); }
+.nxl-av--av4 { background-color: rgb(46, 204, 113); background-image: url("Sprites/avatars/av4.png"); }
+.nxl-av--av5 { background-color: rgb(52, 152, 219); background-image: url("Sprites/avatars/av5.png"); }
+.nxl-av--av6 { background-color: rgb(155, 89, 182); background-image: url("Sprites/avatars/av6.png"); }
+.nxl-av--av7 { background-color: rgb(26, 188, 156); background-image: url("Sprites/avatars/av7.png"); }
+.nxl-av--av8 { background-color: rgb(236, 64, 122); background-image: url("Sprites/avatars/av8.png"); }
+
+/* ===== Popup Avatar (profil): modal kotak + sidebar tab + grid + bingkai ===== */
+.nxl-avatar-modal { width: 620px; height: 440px; padding: 0; overflow: hidden; background-color: rgb(16, 26, 46); border-width: 1px; border-color: rgba(120,170,230,0.35); border-radius: 14px; }
+.nxl-avm-head { flex-direction: row; align-items: center; justify-content: space-between; height: 48px; padding-left: 18px; padding-right: 12px; border-bottom-width: 1px; border-bottom-color: rgba(120,150,200,0.25); }
+.nxl-avm-body { flex-direction: row; flex-grow: 1; }
+.nxl-avm-side { width: 128px; padding: 12px 8px; border-right-width: 1px; border-right-color: rgba(120,150,200,0.2); }
+.nxl-avm-tab { height: 40px; -unity-text-align: middle-center; border-radius: 8px; margin-bottom: 6px; color: var(--nxl-dim); background-color: rgba(40,60,96,0.4); }
+.nxl-avm-tab--active { color: var(--nxl-text); background-color: rgba(60,96,150,0.75); }
+.nxl-avm-page { flex-grow: 1; padding: 16px; }
+.nxl-avm-grid { flex-direction: row; flex-wrap: wrap; justify-content: flex-start; }
+/* sel avatar di grid popup: kotak membulat + bingkai pilih + IN USE */
+.nxl-avm-cell { width: 84px; height: 84px; margin: 8px; border-radius: 16px; border-width: 2px; border-color: rgba(255,255,255,0.14); -unity-background-scale-mode: scale-and-crop; overflow: hidden; justify-content: flex-end; align-items: center; }
+.nxl-avm-cell--sel { border-color: var(--nxl-gold); border-width: 3px; }
+.nxl-avm-cell--locked { opacity: 0.5; }
+.nxl-avm-inuse { font-size: 9px; color: rgb(20,30,20); background-color: rgb(120,220,150); width: 100%; -unity-text-align: middle-center; -unity-font-style: bold; }
+.nxl-avm-lock { font-size: 20px; color: rgba(255,255,255,0.85); }
+/* sel UNGGAH (dari device): dashed + plus */
+.nxl-avm-upload { background-color: rgba(60,96,150,0.25); border-color: rgba(130,180,240,0.55); justify-content: center; align-items: center; }
+.nxl-avm-uplus { font-size: 30px; color: rgb(150,200,245); -unity-font-style: bold; }
+.nxl-avm-upcap { font-size: 10px; color: var(--nxl-dim); margin-top: -2px; }
+/* bingkai avatar (border) */
+.nxl-avborder { position: absolute; left: -8px; top: -8px; right: -8px; bottom: -8px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-avborder--swatch { left: 2px; top: 2px; right: 2px; bottom: 2px; }   /* di dalam sel grid (overflow hidden) */
+.nxl-avborder--default { background-image: url("Sprites/avatars/border_default.png"); }
+.nxl-avborder--locked { background-image: url("Sprites/avatars/border_locked.png"); }
+/* Border premium terkunci (kosmetik eksklusif, hanya player ber-entitlement) */
+.nxl-avborder--mythic { background-image: url("Sprites/avatars/border_mythic.png"); }
+.nxl-avborder--flame { background-image: url("Sprites/avatars/border_flame.png"); }
+.nxl-avborder--frost { background-image: url("Sprites/avatars/border_frost.png"); }
+.nxl-avborder--elite { background-image: url("Sprites/avatars/border_elite.png"); }
+
+/* ===== Kosmetik: AURA Kartu Nama = cincin warna di LUAR kartu, MURNI USS (tanpa gambar → tak ada segitiga). =====
+   Varian hanya menyetel custom-property warna (--nc-a dekat kartu, --nc-b lebih luar/redup); cincin mewarisinya. */
+.nxl-namecard { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(0,0,0,0);
+    --nc-a: rgba(0,0,0,0); --nc-b: rgba(0,0,0,0); }
+.nxl-namecard--default { --nc-a: rgba(0,0,0,0); --nc-b: rgba(0,0,0,0); }
+.nxl-namecard--aurora  { --nc-a: rgba(130,225,255,0.95); --nc-b: rgba(120,90,230,0.42); }
+.nxl-namecard--ember   { --nc-a: rgba(255,185,90,0.95);  --nc-b: rgba(225,70,30,0.42); }
+.nxl-namecard--glacier { --nc-a: rgba(228,246,255,0.98); --nc-b: rgba(80,150,235,0.42); }
+/* swatch mini di picker: cincin warna di tile gelap (tanpa gambar) */
+.nxl-namecard-swatch { width: 100%; height: 100%; border-radius: 8px; background-color: rgba(10,18,40,0.92);
+    border-width: 3px; border-color: var(--nc-a); }
+.nxl-avm-cardcell { }
+/* edit pensil di avatar profil */
+.nxl-av-edit { position: absolute; right: -2px; bottom: -2px; width: 28px; height: 28px; border-radius: 14px; font-size: 13px; padding: 0; }
+
+/* ===== Battle Lobby: slot = PENNANT (atas lurus, bawah segitiga) via PNG background ===== */
+.nxl-bslot { width: 190px; height: 272px; align-items: center; margin-left: 2px; margin-right: 2px; padding-top: 24px;
+    background-image: url("Sprites/pennant_slot.png"); -unity-background-scale-mode: scale-to-fit; }
+.nxl-bslot-avwrap { width: 120px; height: 120px; align-items: center; justify-content: center; }
+.nxl-bslot-avwrap--off { opacity: 0.45; }
+.nxl-bslot-avwrap--empty { border-width: 2px; border-color: rgba(120,170,230,0.4); border-radius: 20px; background-color: rgba(40,64,104,0.25); }
+.nxl-bslot-av { width: 114px; height: 114px; border-radius: 16px; -unity-background-scale-mode: scale-and-crop; background-color: rgb(40,60,96); overflow: hidden; }
+.nxl-bslot-initial { position: absolute; font-size: 42px; color: rgba(255,255,255,0.9); -unity-font-style: bold; }
+.nxl-bslot-crown { position: absolute; top: -20px; font-size: 26px; color: var(--nxl-gold); -unity-text-align: middle-center; }
+.nxl-bslot-ready { position: absolute; right: -2px; bottom: -2px; width: 34px; height: 34px; border-radius: 17px; background-color: rgb(60,190,110); color: rgb(12,30,16); font-size: 18px; -unity-text-align: middle-center; -unity-font-style: bold; border-width: 2px; border-color: rgba(255,255,255,0.85); }
+.nxl-bslot-kick { position: absolute; right: -8px; top: -8px; width: 28px; height: 28px; border-radius: 14px; background-color: rgb(210,70,66); color: rgb(255,255,255); font-size: 14px; -unity-text-align: middle-center; -unity-font-style: bold; border-width: 0; padding: 0; }
+.nxl-bslot-plus { font-size: 52px; color: rgb(140,185,235); -unity-font-style: bold; }
+.nxl-bslot-emblem { width: 66px; height: 66px; margin-top: 8px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-bslot-name { margin-top: 4px; font-size: 16px; color: var(--nxl-text); -unity-font-style: bold; max-width: 150px; overflow: hidden; -unity-text-align: middle-center; }
+.nxl-bslot-name--dim { color: var(--nxl-dim); -unity-font-style: normal; }
+.nxl-bslot-tier { font-size: 11px; color: var(--nxl-dim); margin-top: 1px; }
+.nxl-bslot-tier--ready { color: rgb(90,215,135); -unity-font-style: bold; }
+.nxl-bslot--empty { }
+/* Tombol START GAME = PNG emas beraksen segitiga (ganti kotak) */
+.nxl-startbtn { background-image: url("Sprites/btn_start.png"); -unity-background-scale-mode: scale-to-fit; background-color: rgba(0,0,0,0); border-width: 0; color: rgb(54,36,8); -unity-font-style: bold; }
+/* Undang teman: baris offline redup/gelap (ref lobbyoff) */
+.nxl-inv-off { opacity: 0.5; }
+
+/* ===== Popup UNDANGAN MAIN (card besar + countdown 30s) ===== */
+.nxl-invite-card { width: 340px; padding: 24px; align-items: center; background-color: rgb(16, 26, 46); border-width: 1px; border-color: rgba(120,170,230,0.35); border-radius: 16px; }
+.nxl-invite-avwrap { width: 120px; height: 120px; align-items: center; justify-content: center; margin-top: 16px; }
+.nxl-invite-av { width: 112px; height: 112px; border-radius: 16px; -unity-background-scale-mode: scale-and-crop; background-color: rgb(40,60,96); -unity-text-align: middle-center; font-size: 40px; color: rgba(255,255,255,0.9); -unity-font-style: bold; overflow: hidden; }
+.nxl-invite-emblem { width: 60px; height: 60px; margin-top: 12px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-invite-name { font-size: 20px; -unity-font-style: bold; color: var(--nxl-text); margin-top: 6px; }
+.nxl-invite-ring { width: 56px; height: 56px; border-radius: 28px; border-width: 3px; border-color: rgb(79,209,255); align-items: center; justify-content: center; margin-top: 16px; background-color: rgba(79,209,255,0.08); }
+.nxl-invite-timer { font-size: 22px; -unity-font-style: bold; color: rgb(79,209,255); }
+/* SOCIAL: dot presence teman (abu = offline, hijau = online) */
+.nxl-online-dot { width: 10px; height: 10px; border-radius: 5px; background-color: rgba(120,140,170,0.5); flex-shrink: 0; }
+.nxl-online-dot--on { background-color: rgb(64, 200, 120); }
+/* SOCIAL-2a: baris chat lobby */
+.nxl-chat-row { flex-direction: row; margin-bottom: 2px; }
+.nxl-chat-who { font-size: 13px; -unity-font-style: bold; color: var(--nxl-cyan); flex-shrink: 0; }
+.nxl-chat-body { font-size: 13px; color: var(--nxl-text); white-space: normal; flex-shrink: 1; }
+.nxl-input { -unity-font-definition: var(--nxl-font-body); font-size: 16px; color: var(--nxl-text); }
+.nxl-input .unity-base-text-field__input {
+    min-height: 44px; font-size: 16px;
+    background-color: rgba(0, 0, 0, 0.35); border-width: 1px; border-color: var(--nxl-border-dim);
+    border-radius: 6px; padding-left: 10px; padding-right: 10px; color: var(--nxl-text);
+    -unity-text-align: middle-left;
+}
+
+/* ---- Overlay (searching / settings) + banner (disconnect) ---- */
+.nxl-overlay {
+    position: absolute; left: 0; top: 0; right: 0; bottom: 0;
+    background-color: rgba(4, 8, 16, 0.78);
+    align-items: center; justify-content: center;
+}
+.nxl-dialog {
+    width: 420px; background-color: rgba(15, 30, 60, 0.96);
+    border-width: 1px; border-color: var(--nxl-border-dim); border-radius: 14px;
+    padding-left: 24px; padding-right: 24px; padding-top: 22px; padding-bottom: 22px;
+    align-items: center;
+}
+.nxl-banner {
+    position: absolute; left: 0; right: 0; top: 0;
+    flex-direction: row; align-items: center; justify-content: center;
+    height: 54px; background-color: rgba(214, 72, 68, 0.95);
+}
+.nxl-banner-txt { font-size: 16px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-head); margin-right: 14px; }
+
+/* ---- Layar login (sendiri) + lobby fade ---- */
+.nxl-lobbybody { flex-grow: 1; transition-property: opacity; transition-duration: 0.3s; }
+
+/* ---- Ruang Tim (Party Lobby) ---- */
+.nxl-overlay-screen { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.nxl-party-glow {
+    position: absolute; left: 0; right: 0; top: 150px; height: 430px;
+    background-image: url("Sprites/glow.png"); -unity-background-scale-mode: scale-and-crop; opacity: 0.5;
+}
+.nxl-party-stage { flex-grow: 1; }
+.nxl-back-btn--lg { padding-top: 10px; padding-bottom: 10px; }
+
+.nxl-pbanner-wrap { align-items: center; margin-left: 14px; margin-right: 14px; }
+.nxl-pbanner {
+    width: 280px; height: 440px; align-items: center;
+    background-image: url("Sprites/banner_player.png"); -unity-background-scale-mode: stretch-to-fill;
+    padding-top: 18px; padding-left: 16px; padding-right: 16px; padding-bottom: 70px;
+    transition-property: scale; transition-duration: 0.1s;
+}
+.nxl-pbanner--empty { background-image: url("Sprites/banner_dim.png"); justify-content: center; }
+.nxl-platform { width: 200px; height: 30px; background-image: url("Sprites/glow.png"); -unity-background-scale-mode: scale-to-fit; margin-top: -8px; }
+
+.nxl-pb-crown {
+    font-size: 12px; -unity-font-style: bold; color: var(--nxl-navy-2); background-color: var(--nxl-gold);
+    padding-left: 10px; padding-right: 10px; padding-top: 1px; padding-bottom: 1px; border-radius: 7px;
+    -unity-font-definition: var(--nxl-font-head);
+}
+.nxl-pb-avatar { width: 128px; height: 128px; font-size: 44px; background-color: var(--nxl-border); margin-top: 8px; }
+.nxl-pb-name { font-size: 22px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-title); margin-top: 10px; }
+.nxl-pb-sub { font-size: 16px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); margin-top: 2px; }
+.nxl-pb-rank {
+    flex-direction: row; align-items: center; margin-top: 10px;
+    background-color: rgba(10, 20, 44, 0.5); border-radius: 8px;
+    padding-left: 10px; padding-right: 12px; padding-top: 5px; padding-bottom: 5px;
+}
+.nxl-pb-ping { font-size: 13px; -unity-font-style: bold; color: var(--nxl-green); -unity-font-definition: var(--nxl-font-head); margin-top: 8px; }
+.nxl-pb-q { font-size: 80px; -unity-font-style: bold; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-title); }
+.nxl-pb-wait { font-size: 16px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); margin-top: 8px; }
+.nxl-vs {
+    font-size: 72px; -unity-font-style: bold; color: var(--nxl-gold); -unity-font-definition: var(--nxl-font-title);
+    margin-left: 18px; margin-right: 18px; text-shadow: 0 3px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* ---- Ruang Ladder (Ranked Solo) ---- */
+.nxl-lwindow { flex-direction: column; padding-left: 6px; padding-right: 6px; padding-top: 6px; padding-bottom: 6px; }
+.nxl-lwinhead {
+    flex-direction: row; align-items: center; height: 56px;
+    padding-left: 20px; padding-right: 12px; margin-bottom: 4px;
+    background-color: rgba(10, 20, 44, 0.55); border-radius: 10px;
+}
+.nxl-lcard { flex-grow: 1; margin-left: 6px; margin-right: 6px; align-items: center; justify-content: space-between; padding-top: 20px; padding-bottom: 20px; }
+.nxl-lcard-visual { height: 140px; align-items: center; justify-content: center; }
+.nxl-lcard-big { font-size: 44px; -unity-font-style: bold; color: var(--nxl-gold); -unity-font-definition: var(--nxl-font-title); margin-top: 6px; }
+.nxl-lcard-label { font-size: 16px; -unity-font-style: bold; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); letter-spacing: 1px; }
+.nxl-lcard-detail { font-size: 18px; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-head); margin-top: 2px; }
+.nxl-ic-crest { width: 128px; height: 128px; background-image: url("Sprites/ic_crest.png"); -unity-background-scale-mode: scale-to-fit; }
+.nxl-emblem { width: 56px; height: 56px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-emblem-lg { width: 128px; height: 128px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-emblem-wrap { width: 56px; height: 56px; flex-shrink: 0; align-items: center; justify-content: center; }
+.nxl-emblem-lg-wrap { width: 128px; height: 128px; flex-shrink: 0; align-items: center; justify-content: center; }
+/* Panel undang teman di room: full-height sisi kanan, tab Teman/Anggota + sekat online/offline */
+.nxl-invitepanel { position: absolute; right: 0; top: 0; bottom: 0; width: 324px; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.nxl-inv-sep { -unity-text-align: middle-center; font-size: 10px; letter-spacing: 2px; color: var(--nxl-dim); margin-top: 12px; margin-bottom: 4px; border-top-width: 1px; border-top-color: rgba(255,255,255,0.06); padding-top: 8px; }
+.nxl-inv-name-off { color: rgba(170,178,196,0.75); }
+
+/* ======= SQUAD fullscreen (epic MLBB) ======= */
+.nxl-squadscreen { width: 96%; height: 94%; padding: 20px; }
+.nxl-squad-top { padding-bottom: 10px; border-bottom-width: 1px; border-bottom-color: rgba(255,255,255,0.08); }
+.nxl-squad-nav { width: 196px; flex-shrink: 0; padding-top: 10px; padding-right: 10px; }
+.nxl-squadnav { -unity-text-align: middle-right; font-size: 16px; -unity-font-style: bold; color: var(--nxl-text-2); background-color: rgba(0,0,0,0); border-width: 0; height: 52px; padding-right: 12px; white-space: normal; }
+.nxl-squadnav:hover { color: var(--nxl-text); }
+.nxl-squadnav--on { color: var(--nxl-gold); background-color: rgba(79,209,255,0.08); border-right-width: 3px; border-right-color: var(--nxl-gold); }
+.nxl-squad-content { padding-left: 14px; padding-right: 14px; }
+.nxl-squad-page { flex-grow: 1; }
+.nxl-squad-rail { width: 236px; flex-shrink: 0; padding-left: 12px; border-left-width: 1px; border-left-color: rgba(255,255,255,0.06); }
+.nxl-squad-idcard { padding-top: 16px; padding-bottom: 16px; background-color: rgba(15,30,60,0.35); }
+.nxl-squad-levelpill { flex-direction: row; align-items: center; justify-content: center; background-color: rgba(10,20,40,0.6); border-width: 1px; border-color: var(--nxl-gold); border-radius: 18px; padding-left: 16px; padding-right: 16px; height: 36px; }
+.nxl-squad-levelpill Label { color: var(--nxl-gold); -unity-font-style: bold; font-size: 14px; }
+.nxl-squad-statbox { padding: 12px; background-color: rgba(15,30,60,0.4); align-items: center; }
+.nxl-sq-editbtn { width: 28px; height: 28px; border-radius: 14px; background-color: rgba(79,209,255,0.18); border-width: 1px; border-color: rgba(79,209,255,0.5); color: var(--nxl-text); font-size: 13px; padding: 0; }
+.nxl-sqlogo { width: 128px; height: 128px; -unity-background-scale-mode: scale-to-fit; background-color: rgba(10,20,40,0.5); border-radius: 64px; }
+.nxl-sqlogo-0 { background-image: url("Sprites/squad_logo_0.png"); }
+.nxl-sqlogo-1 { background-image: url("Sprites/squad_logo_1.png"); }
+.nxl-sqlogo-2 { background-image: url("Sprites/squad_logo_2.png"); }
+.nxl-sqlogo-3 { background-image: url("Sprites/squad_logo_3.png"); }
+.nxl-sqlogo-4 { background-image: url("Sprites/squad_logo_4.png"); }
+.nxl-sqlogo--sm { width: 48px; height: 48px; border-radius: 24px; }
+.nxl-squad-circle { width: 120px; height: 120px; border-radius: 60px; border-width: 3px; border-color: var(--nxl-gold); align-items: center; justify-content: center; background-color: rgba(10,20,40,0.5); }
+.nxl-squad-circle-num { font-size: 26px; -unity-font-style: bold; color: var(--nxl-text); }
+.nxl-squad-teamcard { width: 48%; flex-direction: row; align-items: center; background-color: rgba(15,30,60,0.4); border-radius: 10px; padding: 10px; margin-bottom: 10px; }
+.nxl-squad-apphead { padding-bottom: 8px; border-bottom-width: 1px; border-bottom-color: rgba(255,255,255,0.1); color: var(--nxl-text-2); font-size: 12px; }
+.nxl-squad-mcard { flex-direction: row; align-items: center; background-color: rgba(15,30,60,0.45); border-radius: 10px; padding: 10px; margin-bottom: 8px; }
+.nxl-squad-dots { width: 36px; height: 36px; border-radius: 18px; background-color: rgba(255,255,255,0.08); border-width: 1px; border-color: rgba(255,255,255,0.18); color: var(--nxl-text); font-size: 16px; padding: 0; flex-shrink: 0; }
+.nxl-squad-dots:hover { background-color: rgba(79,209,255,0.2); border-color: rgba(79,209,255,0.6); }
+
+/* empty-state belum punya squad */
+.nxl-squad-empty { flex-grow: 1; align-items: center; justify-content: center; padding-top: 10px; }
+.nxl-squad-emptyhero { align-items: center; margin-bottom: 18px; }
+.nxl-squad-emptylogo { width: 96px; height: 96px; opacity: 0.85; }
+.nxl-squad-emptycard { width: 560px; max-width: 94%; padding: 20px; }
+/* empty-state generik (pendaftaran dll) */
+.nxl-squad-emptystate { flex-grow: 1; align-items: center; justify-content: center; }
+
+/* tombol region & desc clickable */
+.nxl-squad-regionbtn { background-color: rgba(10,20,40,0.5); border-width: 1px; border-color: rgba(79,209,255,0.35); border-radius: 14px; color: var(--nxl-accent); font-size: 13px; height: 28px; padding-left: 12px; padding-right: 12px; }
+.nxl-squad-regionbtn:hover { border-color: var(--nxl-gold); color: var(--nxl-gold); }
+.nxl-squad-descbox { border-width: 1px; border-color: rgba(255,255,255,0.06); }
+.nxl-squad-descbox:hover { border-color: rgba(79,209,255,0.45); background-color: rgba(79,209,255,0.04); }
+
+/* reward marker milestone quest */
+.nxl-squad-rwcell { align-items: center; width: 56px; }
+.nxl-squad-rwicon { font-size: 16px; color: rgb(246,196,83); }
+.nxl-squad-mscell { align-items: center; width: 56px; }
+
+/* kolom statistik (lingkaran + caption di bawah) */
+.nxl-squad-statcol { align-items: center; width: 150px; }
+.nxl-squad-circle-num { font-size: 26px; -unity-font-style: bold; color: var(--nxl-text); }
+
+/* bingkai avatar + border tier (member/pendaftaran/top) */
+.nxl-squad-avwrap { width: 52px; height: 52px; flex-shrink: 0; align-items: center; justify-content: center; }
+.nxl-squad-avframe { border-radius: 26px; border-width: 2px; }
+.nxl-squad-crown { width: 22px; height: 22px; position: absolute; top: -6px; right: -4px; background-image: url("Sprites/crown_gold.png"); -unity-background-scale-mode: scale-to-fit; }
+
+/* baris anggota 2 kolom */
+.nxl-squad-mrow { flex-direction: row; justify-content: space-between; }
+.nxl-squad-mcell { width: 49%; }
+
+/* undang ke squad */
+.nxl-squad-invitecard { width: 560px; max-width: 94%; padding: 22px; margin-top: 10px; }
+.nxl-squad-invitesbox { width: 560px; max-width: 94%; padding: 16px; margin-bottom: 16px; border-color: rgba(246,196,83,0.4); }
+.nxl-squad-invrow { flex-direction: row; align-items: center; background-color: rgba(15,30,60,0.5); border-radius: 10px; padding: 10px; margin-top: 8px; }
+.nxl-squad-invicon { width: 72px; height: 72px; border-radius: 36px; background-color: rgba(246,196,83,0.14); border-width: 2px; border-color: rgba(246,196,83,0.65); align-items: center; justify-content: center; }
+
+/* nama squad: font terang + sedikit partikel (sparkle pulsing dari kode) */
+.nxl-squad-nameglow { color: rgb(255,234,170); -unity-font-style: bold; }
+.nxl-squad-spark { font-size: 14px; color: rgb(255,226,130); margin-right: 5px; }
+
+/* rail kanan: judul squad (sparkle sebaris) */
+.nxl-squad-railhead { align-items: center; padding-top: 6px; padding-bottom: 8px; border-bottom-width: 1px; border-bottom-color: rgba(255,255,255,0.06); }
+
+/* ===== Quest Squad (rombak 2026-12-08: tak ada lagi teks/progress bertabrakan) ===== */
+.nxl-sqq-levelcard { width: 232px; flex-shrink: 0; padding: 16px; align-items: stretch; background-color: rgba(15,30,60,0.45); }
+.nxl-sqq-levelbadge { width: 104px; height: 104px; border-radius: 52px; border-width: 3px; border-color: var(--nxl-gold); background-color: rgba(246,196,83,0.10); align-self: center; align-items: center; justify-content: center; margin-top: 10px; }
+.nxl-sqq-levelnum { font-size: 52px; -unity-font-style: bold; color: rgb(255,234,170); -unity-text-align: middle-center; }
+.nxl-sqq-divider { height: 1px; background-color: rgba(255,255,255,0.08); margin-top: 12px; margin-bottom: 12px; }
+.nxl-sqq-track { height: 6px; background-color: rgba(0,0,0,0.45); border-radius: 3px; overflow: hidden; }
+.nxl-sqq-track--big { height: 10px; border-radius: 5px; }
+.nxl-sqq-fill { height: 100%; background-color: var(--nxl-gold); border-radius: 3px; }
+.nxl-sqq-weekly { padding: 16px; padding-bottom: 12px; }
+/* kotak milestone: padding kiri/kanan = setengah lebar sel → penanda 0%/100% tak terpotong */
+.nxl-sqq-msbox { margin-top: 12px; padding-left: 30px; padding-right: 30px; }
+.nxl-sqq-mslayer { height: 38px; }
+.nxl-sqq-mslayer--top { margin-bottom: 4px; }
+.nxl-sqq-mslayer--bot { height: 30px; margin-top: 4px; }
+.nxl-sqq-mscell { position: absolute; width: 60px; margin-left: -30px; align-items: center; }
+.nxl-sqq-mslayer--top .nxl-sqq-mscell { bottom: 0; }
+.nxl-sqq-mslayer--bot .nxl-sqq-mscell { top: 0; }
+.nxl-sqq-chest { width: 22px; height: 22px; border-radius: 6px; border-width: 1px; border-color: rgba(246,196,83,0.5); background-color: rgba(246,196,83,0.10); align-items: center; justify-content: center; }
+.nxl-sqq-chest--hit { background-color: rgba(246,196,83,0.85); border-color: rgb(255,234,170); }
+.nxl-sqq-chest Label { font-size: 12px; color: rgb(246,196,83); -unity-text-align: middle-center; padding: 0; margin: 0; }
+.nxl-sqq-chest--hit Label { color: rgb(40,28,6); }
+.nxl-sqq-qcard { flex-direction: row; align-items: center; background-color: rgba(15,30,60,0.45); border-radius: 10px; border-width: 1px; border-color: rgba(58,123,213,0.25); padding: 12px; margin-bottom: 8px; }
+.nxl-sqq-qcard--done { border-color: rgba(80,200,110,0.55); background-color: rgba(40,90,60,0.25); }
+.nxl-sqq-qicon { width: 40px; height: 40px; border-radius: 20px; flex-shrink: 0; align-items: center; justify-content: center; background-color: rgba(79,209,255,0.12); border-width: 1px; border-color: rgba(79,209,255,0.45); margin-right: 12px; }
+.nxl-sqq-qcard--done .nxl-sqq-qicon { background-color: rgba(80,200,110,0.2); border-color: rgba(80,200,110,0.7); }
+.nxl-sqq-qicon Label { font-size: 16px; color: var(--nxl-text); -unity-text-align: middle-center; }
+.nxl-sqq-qbody { flex-grow: 1; flex-shrink: 1; min-width: 0; }
+.nxl-sqq-qreward { flex-shrink: 0; margin-left: 14px; min-width: 84px; height: 30px; border-radius: 15px; padding-left: 10px; padding-right: 10px; background-color: rgba(246,196,83,0.12); border-width: 1px; border-color: rgba(246,196,83,0.45); align-items: center; justify-content: center; }
+.nxl-sqq-qreward Label { font-size: 12px; color: rgb(246,196,83); -unity-font-style: bold; -unity-text-align: middle-center; }
+
+/* ===== Undang Teman (squad) ===== */
+.nxl-sqi-idcard { padding: 16px; }
+.nxl-sqi-idcard .nxl-squad-invicon { width: 56px; height: 56px; border-radius: 28px; flex-shrink: 0; }
+.nxl-sqi-input { flex-grow: 1; flex-shrink: 1; flex-basis: 0; min-width: 0; margin: 0; height: 40px; }
+.nxl-sqi-send { flex-shrink: 0; width: 120px; height: 40px; margin-left: 10px; margin-top: 0; margin-bottom: 0; }
+.nxl-sqi-frow { flex-direction: row; align-items: center; background-color: rgba(15,30,60,0.45); border-radius: 10px; padding: 8px; padding-left: 10px; padding-right: 10px; margin-bottom: 6px; }
+.nxl-sqi-fname { flex-grow: 1; flex-shrink: 1; min-width: 0; margin-left: 12px; }
+.nxl-sqi-fbtn { flex-shrink: 0; width: 112px; height: 32px; margin-left: 10px; }
+/* panel undang Ruang Tim */
+.nxl-pinv-row { flex-direction: row; align-items: center; background-color: rgba(15,30,60,0.45); border-radius: 8px; padding: 6px; padding-left: 8px; padding-right: 8px; margin-top: 6px; }
+.nxl-pinv-col { flex-grow: 1; flex-shrink: 1; min-width: 0; margin-left: 10px; }
+.nxl-pinv-btn { flex-shrink: 0; width: 74px; height: 28px; font-size: 13px; margin-left: 8px; }
+.nxl-pinv-tag { flex-shrink: 0; font-size: 10px; color: rgb(102,199,120); -unity-font-style: bold; margin-left: 8px; }
+.nxl-sqi-tag { flex-shrink: 0; font-size: 11px; color: var(--nxl-text-2); margin-left: 10px; -unity-text-align: middle-right; }
+.nxl-emblem--rookie { background-image: url("Sprites/emblem_rookie.png"); }
+.nxl-emblem--contender { background-image: url("Sprites/emblem_contender.png"); }
+.nxl-emblem--rival { background-image: url("Sprites/emblem_rival.png"); }
+.nxl-emblem--gladiator { background-image: url("Sprites/emblem_gladiator.png"); }
+.nxl-emblem--conqueror { background-image: url("Sprites/emblem_conqueror.png"); }
+.nxl-emblem--nexuslegend { background-image: url("Sprites/emblem_nexuslegend.png"); }
+.nxl-ic-trophy { width: 120px; height: 120px; background-image: url("Sprites/ic_trophy.png"); -unity-background-scale-mode: scale-to-fit; }
+.nxl-ic-swords { width: 120px; height: 120px; background-image: url("Sprites/ic_swords.png"); -unity-background-scale-mode: scale-to-fit; }
+.nxl-ladder-divider { height: 1px; width: 82%; background-color: var(--nxl-border-dim); margin-top: 14px; margin-bottom: 10px; }
+.nxl-ladder-list { flex-grow: 1; margin-top: 10px; }
+.nxl-ladder-row {
+    flex-direction: row; align-items: center; margin-bottom: 5px;
+    padding-left: 10px; padding-right: 10px; padding-top: 7px; padding-bottom: 7px;
+    background-color: rgba(10, 20, 44, 0.45); border-radius: 7px;
+    border-left-width: 4px; border-left-color: var(--nxl-border-dim);
+}
+.nxl-ladder-row--win { border-left-color: var(--nxl-gold); }
+.nxl-ladder-row--loss { border-left-color: var(--nx-result-loss); } /* KALAH = abu-baja, bukan merah */
+.nxl-ladder-row--me {
+    background-color: rgba(79, 209, 255, 0.2); border-left-color: var(--nxl-cyan);
+    border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px;
+    border-top-color: var(--nxl-cyan); border-right-color: var(--nxl-cyan); border-bottom-color: var(--nxl-cyan);
+}
+.nxl-ladder-rowtxt { font-size: 16px; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-head); -unity-text-align: middle-left; }
+.nxl-ladder-rowdim { font-size: 15px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); -unity-text-align: middle-left; }
+.nxl-graph-tier { font-size: 13px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); }
+.nxl-graph-now { font-size: 13px; -unity-font-style: bold; color: var(--nxl-cyan); -unity-font-definition: var(--nxl-font-head); }
+
+/* ---- Statistik (ring + grid) ---- */
+.nxl-statring {
+    width: 150px; height: 150px; border-width: 6px; align-items: center; justify-content: center;
+    background-color: rgba(10, 20, 44, 0.4);
+    border-top-left-radius: 75px; border-top-right-radius: 75px; border-bottom-left-radius: 75px; border-bottom-right-radius: 75px;
+}
+.nxl-statring--purple { border-color: rgb(184, 124, 255); }
+.nxl-statring--gold { border-color: var(--nxl-gold); }
+.nxl-statring--green { border-color: var(--nxl-green); }
+.nxl-statring-num { font-size: 40px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-title); }
+/* Ring kompak (Statistik muat 1 layar) */
+.nxl-statring--sm { width: 108px; height: 108px; border-width: 5px; border-top-left-radius: 54px; border-top-right-radius: 54px; border-bottom-left-radius: 54px; border-bottom-right-radius: 54px; }
+.nxl-statring--sm .nxl-statring-num { font-size: 28px; }
+/* Toast lobby (mis. di-kick dari room) — atas-tengah, solid, auto-hilang */
+.nxl-toast {
+    position: absolute; top: 90px; left: 50%; translate: -50% 0;
+    background-color: rgb(20, 38, 72); border-width: 1px; border-color: var(--nxl-cyan);
+    border-radius: 10px; padding-left: 18px; padding-right: 18px; padding-top: 10px; padding-bottom: 10px;
+    color: var(--nxl-text); font-size: 14px; -unity-font-style: bold; -unity-text-align: middle-center;
+    max-width: 520px; white-space: normal;
+}
+
+/* Sembunyikan scrollbar di log chat (estetika) — scroll tetap jalan lewat roda mouse */
+.nxl-chat-log .unity-scroller--vertical,
+.nxl-chat-log .unity-scroller--horizontal { display: none; width: 0; height: 0; }
+.nxl-chat-log #unity-content-viewport { margin-right: 0; }
+
+/* Tab kanal chat lobby (All/Team/Room/Squad) */
+.nxl-chattab {
+    font-size: 11px; -unity-font-style: bold; color: var(--nxl-dim);
+    background-color: rgba(0, 0, 0, 0); background-image: none; border-width: 0;
+    border-radius: 6px; padding-left: 9px; padding-right: 9px; padding-top: 3px; padding-bottom: 3px;
+    height: 24px; margin-right: 4px; -unity-font-definition: var(--nxl-font-head);
+    transition-property: background-color, color; transition-duration: 0.1s;
+}
+.nxl-chattab:hover { color: var(--nxl-text-2); background-color: rgba(58, 123, 213, 0.18); }
+.nxl-chattab--on { color: var(--nxl-text); background-color: rgba(58, 123, 213, 0.38); }
+
+.nxl-statrow {
+    flex-direction: row; justify-content: space-between; align-items: center;
+    padding-top: 9px; padding-bottom: 9px; padding-left: 10px; padding-right: 10px;
+    border-bottom-width: 1px; border-bottom-color: rgba(42, 74, 122, 0.5);
+}
+.nxl-statrow-l { font-size: 16px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); }
+.nxl-statrow-v { font-size: 18px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-head); }
+.nxl-authscreen {
+    position: absolute; left: 0; top: 0; right: 0; bottom: 0;
+    align-items: center; justify-content: center;
+    background-color: rgba(4, 8, 20, 0.8);   /* dim backdrop: modal tak lagi tembus pandang */
+}
+.nxl-field-label {
+    font-size: 14px; -unity-font-style: bold; color: var(--nxl-text-2);
+    -unity-font-definition: var(--nxl-font-head);
+    align-self: flex-start; margin-top: 12px; margin-bottom: 4px; letter-spacing: 1px;
+}
+.nxl-link {
+    font-size: 14px; color: var(--nxl-cyan); -unity-font-definition: var(--nxl-font-head);
+    -unity-text-align: middle-center; margin-top: 12px;
+}
+.nxl-link:hover { color: var(--nxl-text); }
+
+/* ---- Halaman Profil ---- */
+.nxl-back-btn {
+    flex-direction: row; align-items: center; align-self: flex-start;
+    margin-left: 20px; margin-top: 18px; margin-bottom: 6px;
+    padding-left: 12px; padding-right: 16px; padding-top: 8px; padding-bottom: 8px;
+    background-color: rgba(10, 20, 44, 0.6); border-width: 0; border-radius: 10px;
+    transition-property: background-color; transition-duration: 0.1s;
+}
+.nxl-back-btn:hover { background-color: rgba(79, 209, 255, 0.18); }
+.nxl-back-ic { font-size: 22px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-title); margin-right: 6px; }
+.nxl-back-lbl { font-size: 16px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-head); }
+
+.nxl-prof-sidebar { width: 260px; }
+.nxl-prof-navitem {
+    height: 54px; margin-bottom: 8px;
+    background-image: url("Sprites/tab_inactive.png");
+    -unity-slice-left: 12; -unity-slice-right: 12; -unity-slice-top: 12; -unity-slice-bottom: 12;
+    border-width: 0; padding-left: 18px;
+    font-size: 18px; -unity-font-style: bold; color: var(--nxl-text-2);
+    -unity-font-definition: var(--nxl-font-title); -unity-text-align: middle-left;
+    transition-property: color; transition-duration: 0.1s;
+}
+.nxl-prof-navitem:hover { color: var(--nxl-text); }
+.nxl-prof-navitem--active { background-image: url("Sprites/tab_active.png"); color: var(--nxl-text); }
+
+.nxl-prof-title { font-size: 32px; -unity-font-style: bold; color: var(--nxl-text); letter-spacing: 1px; -unity-font-definition: var(--nxl-font-title); }
+.nxl-prof-content { }
+.nxl-prof-tab { }
+.nxl-badge-faction {
+    font-size: 14px; -unity-font-style: bold; color: var(--nxl-navy-2); background-color: var(--nxl-cyan);
+    padding-left: 10px; padding-right: 10px; padding-top: 2px; padding-bottom: 2px; border-radius: 6px;
+    -unity-font-definition: var(--nxl-font-head);
+}
+.nxl-ic-eye { background-image: url("Sprites/ic_eye.png"); }
+.nxl-ic-eye-off { background-image: url("Sprites/ic_eye_off.png"); }
+
+/* kolom password: field selebar username, ikon mata absolut di sisi kanan */
+.nxl-pass-wrap { width: 100%; }
+.nxl-input--pass .unity-base-text-field__input { padding-right: 40px; }
+.nxl-eye {
+    position: absolute; right: 10px; top: 50%; translate: 0 -50%;
+    width: 32px; height: 32px;
+    padding-left: 6px; padding-right: 6px; padding-top: 6px; padding-bottom: 6px;
+    background-color: rgba(0, 0, 0, 0); border-width: 0;
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: rgb(120, 146, 186);
+    transition-property: -unity-background-image-tint-color; transition-duration: 0.1s;
+}
+.nxl-eye:hover { -unity-background-image-tint-color: rgb(210, 228, 250); }
+
+/* ===== Tab RIWAYAT — kartu match gaya ML (docs/34, 1920x1080) ===== */
+.nxl-hist-summary {
+    margin-top: 10px; font-size: 15px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head);
+    background-color: rgba(10, 20, 44, 0.45); border-radius: 8px; padding: 8px 14px;
+}
+.nxl-hist-scroll { height: 100%; }
+.nxl-hist-nav {
+    width: 48px; height: 48px; margin: 0 6px; flex-shrink: 0; font-size: 30px; -unity-text-align: middle-center;
+    color: var(--nxl-text); background-color: rgba(10, 20, 44, 0.8); border-radius: 24px;
+    border-width: 1px; border-color: var(--nxl-border-dim); -unity-font-definition: var(--nxl-font-title);
+    transition-property: background-color, scale; transition-duration: 0.1s;
+}
+.nxl-hist-nav:hover { background-color: rgba(79, 209, 255, 0.4); scale: 1.08; }
+
+.nxl-hist-card {
+    width: 280px; height: 548px; margin-right: 16px; padding: 0; flex-shrink: 0;
+    background-color: rgba(10, 20, 44, 0.6); border-radius: 14px; overflow: hidden;
+    border-width: 2px; border-color: var(--nxl-border-dim);
+    transition-property: translate, border-color; transition-duration: 0.12s;
+}
+.nxl-hist-card:hover { translate: 0 -6px; border-color: var(--nxl-cyan); }
+.nxl-hist-card--win  { border-color: var(--nxl-gold); }
+.nxl-hist-card--loss { border-color: var(--nx-result-loss); }
+.nxl-hist-card--draw { border-color: var(--nx-result-draw); }
+
+.nxl-hist-head { height: 44px; flex-direction: row; align-items: center; padding-left: 12px; padding-right: 12px; }
+.nxl-hist-head--win  { background-color: rgba(214, 170, 60, 0.32); }
+.nxl-hist-head--loss { background-color: rgba(110, 122, 140, 0.28); } /* abu-baja tint, bukan merah */
+.nxl-hist-head--draw { background-color: rgba(226, 232, 240, 0.12); } /* seri: netral */
+.nxl-hist-res { font-size: 22px; -unity-font-definition: var(--nxl-font-title); }
+.nxl-hist-res--win  { color: var(--nxl-gold); }
+.nxl-hist-res--loss { color: var(--nx-result-loss); }
+.nxl-hist-res--draw { color: var(--nx-result-draw); }
+.nxl-hist-end { font-size: 16px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); margin-top: 2px; white-space: normal; -unity-text-align: middle-center; padding-left: 10px; padding-right: 10px; } /* sebab akhir: waktu habis / WO */
+.nxl-hist-mode { font-size: 12px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); }
+
+.nxl-hist-art { height: 260px; overflow: hidden; background-color: var(--nx-hero-neutral); } /* bidang netral di balik sprite hero */
+.nxl-hist-hero { position: absolute; left: 0; top: 0; right: 0; bottom: 0; -unity-background-scale-mode: scale-and-crop; transition-property: scale; transition-duration: 0.12s; }
+.nxl-hist-card:hover .nxl-hist-hero { scale: 1.03; }
+.nxl-hero-titan   { background-image: url("Sprites/hero_titan.png"); }
+.nxl-hero-pulse   { background-image: url("Sprites/hero_pulse.png"); }
+.nxl-hero-unknown { background-image: url("Sprites/hero_unknown.png"); }
+.nxl-hist-desat { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(18, 20, 28, 0.5); } /* KALAH: redup/desaturate */
+.nxl-hist-legacy-ov { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(8, 10, 18, 0.72); align-items: center; justify-content: center; }
+.nxl-hist-legacy-ov Label { font-size: 18px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-title); letter-spacing: 1px; }
+.nxl-hist-heroalt { position: absolute; right: 8px; top: 8px; width: 40px; height: 40px; border-radius: 20px; border-width: 2px; border-color: var(--nxl-text); -unity-background-scale-mode: scale-and-crop; }
+.nxl-hist-herobanner { position: absolute; left: 0; right: 0; bottom: 0; height: 32px; -unity-text-align: middle-center; font-size: 15px; -unity-font-definition: var(--nxl-font-head); color: var(--nxl-text); background-color: rgba(6, 10, 20, 0.6); }
+
+.nxl-hist-body { flex-grow: 1; padding: 10px 12px; }
+.nxl-hist-score { font-size: 32px; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); -unity-text-align: middle-center; }
+.nxl-hist-vs { font-size: 15px; color: var(--nxl-text-2); -unity-text-align: middle-center; margin-top: -2px; }
+.nxl-hist-rank { flex-direction: row; align-items: center; justify-content: center; margin-top: 8px; }
+.nxl-hist-rankpts { font-size: 15px; -unity-font-definition: var(--nxl-font-head); margin-left: 8px; }
+.nxl-pts-up { color: var(--nx-gain); }                /* +Poin Ladder */
+.nxl-pts-dn { color: var(--nx-result-loss); }         /* −Poin Ladder = abu-baja, BUKAN merah */
+.nxl-hist-tierlbl { -unity-text-align: middle-center; font-size: 12px; margin-top: 2px; }
+.nxl-hist-tierup { color: var(--nxl-gold); -unity-font-definition: var(--nxl-font-title); }
+.nxl-hist-tierdn { color: var(--nxl-text-2); }
+.nxl-hist-kd { flex-direction: row; align-items: center; justify-content: center; margin-top: 10px; }
+.nxl-kd-ic { width: 26px; height: 26px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-kd-v { font-size: 20px; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); margin-left: 4px; margin-right: 16px; }
+.nxl-kd-na { font-size: 13px; color: var(--nxl-text-2); -unity-text-align: middle-center; margin-top: 10px; }
+.nxl-badges { flex-direction: row; flex-wrap: wrap; justify-content: center; margin-top: 10px; }
+/* Chip prestasi: SATU gaya netral (steel-dim + teks putih), dibedakan ikon + label.
+   Merah/hijau TIDAK dipakai di sini (merah=lawan, hijau=perolehan/online).
+   FLAWLESS = pengecualian: garis emas tipis (prestise menang). */
+.nxl-badge { font-size: 10px; padding: 3px 9px; border-radius: 9px; margin: 3px; -unity-font-definition: var(--nxl-font-head); color: var(--nx-badge-fg); background-color: var(--nx-badge-bg); }
+.nxl-badge--flawless { border-width: 1px; border-color: var(--nxl-gold); }  /* prestise = garis emas tipis */
+.nxl-badge--comeback { }      /* chip netral (BUKAN hijau --nx-gain) */
+.nxl-badge--firstblood { }    /* chip netral (BUKAN merah) */
+.nxl-badge--party { }         /* chip netral (BUKAN cyan) */
+.nxl-hist-foot { flex-direction: row; justify-content: space-between; align-items: center; padding: 8px 12px; border-top-width: 1px; border-top-color: var(--nxl-border-dim); }
+.nxl-hist-foot-t { font-size: 12px; color: var(--nxl-text-2); }
+.nxl-foot-dur { flex-direction: row; align-items: center; }
+.nxl-foot-clock { width: 16px; height: 16px; margin-right: 4px; -unity-background-scale-mode: scale-to-fit; background-image: url("Sprites/ic_clock.png"); }
+
+/* Detail scoreboard overlay — OPAK penuh */
+.nxl-detail-overlay { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgb(6, 9, 20); padding: 24px; }
+.nxl-dt-side { width: 46%; }
+.nxl-kd-sword { background-image: url("Sprites/ic_sword.png"); }
+.nxl-kd-skull { background-image: url("Sprites/ic_skull.png"); }
+.nxl-dt-title { font-size: 48px; -unity-font-definition: var(--nxl-font-title); -unity-text-align: middle-center; }
+.nxl-dt-score { font-size: 56px; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); }
+.nxl-dt-pname { font-size: 20px; -unity-font-definition: var(--nxl-font-head); color: var(--nxl-text); }
+.nxl-dt-hero { height: 200px; -unity-background-scale-mode: scale-and-crop; border-radius: 10px; overflow: hidden; background-color: var(--nx-hero-neutral); }
+.nxl-dt-accent-you { color: var(--nx-team-ally); }   /* kamu = kawan (biru) */
+.nxl-dt-accent-opp { color: var(--nx-team-enemy); }  /* lawan = musuh (merah) */
+.nxl-dt-statrow { margin-top: 10px; }
+.nxl-dt-statline { flex-direction: row; align-items: center; }
+.nxl-dt-statval { width: 80px; font-size: 18px; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); }
+.nxl-dt-statval--you { -unity-text-align: middle-left; }
+.nxl-dt-statval--opp { -unity-text-align: middle-right; }
+.nxl-dt-statlbl { flex-grow: 1; font-size: 16px; color: var(--nxl-text-2); -unity-text-align: middle-center; }
+.nxl-dt-win { color: var(--nxl-gold); }
+.nxl-dt-barwrap { flex-direction: row; height: 8px; margin-top: 4px; border-radius: 4px; overflow: hidden; background-color: rgba(255,255,255,0.08); }
+.nxl-dt-bar-you { background-color: var(--nx-team-ally); }
+.nxl-dt-bar-opp { background-color: var(--nx-team-enemy); }
+.nxl-dt-herorow { flex-direction: row; justify-content: space-between; }
+
+/* ===== Detail Match v2 (post-match gaya Wild Rift, adaptasi 1v1) — docs/34. Semua warna dari token, teks ≥16px. ===== */
+.nxl-dtx-banner { align-items: center; }
+.nxl-dtx-brow { flex-direction: row; align-items: center; justify-content: center; }
+.nxl-dtx-score { font-size: 64px; -unity-font-definition: var(--nxl-font-title); }
+.nxl-dtx-score--you { color: var(--nx-team-ally); }
+.nxl-dtx-score--opp { color: var(--nx-team-enemy); }
+.nxl-dtx-res { font-size: 56px; margin-left: 28px; margin-right: 28px; -unity-font-definition: var(--nxl-font-title); letter-spacing: 2px; }
+.nxl-dtx-res--win { color: var(--nx-result-win); }    /* MENANG = emas */
+.nxl-dtx-res--loss { color: var(--nx-result-loss); }  /* KALAH = abu-baja */
+.nxl-dtx-res--draw { color: var(--nx-result-draw); }  /* SERI = netral terang */
+.nxl-dtx-meta { font-size: 16px; color: var(--nxl-text-2); margin-top: 8px; -unity-font-definition: var(--nxl-font-head); }
+
+.nxl-dtx-body { flex-direction: row; flex-grow: 1; margin-top: 16px; }
+.nxl-dtx-col { width: 26%; align-items: stretch; }
+.nxl-dtx-center { flex-grow: 1; margin-left: 18px; margin-right: 18px; }
+
+.nxl-dtx-colhead { font-size: 18px; -unity-font-definition: var(--nxl-font-title); letter-spacing: 1px; -unity-text-align: middle-center; padding-top: 4px; padding-bottom: 6px; }
+.nxl-dtx-colhead--you { color: var(--nx-team-ally); }
+.nxl-dtx-colhead--opp { color: var(--nx-team-enemy); }
+.nxl-dtx-portrait { flex-grow: 1; min-height: 300px; -unity-background-scale-mode: scale-and-crop; background-color: var(--nx-hero-neutral); border-radius: 12px; overflow: hidden; }
+.nxl-dtx-portrait-desat { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(18, 20, 28, 0.5); }
+.nxl-dtx-name { font-size: 28px; -unity-font-definition: var(--nxl-font-head); margin-top: 10px; -unity-text-align: middle-center; }
+.nxl-dtx-tier { flex-direction: row; align-items: center; justify-content: center; margin-top: 6px; }
+.nxl-dtx-tiername { font-size: 16px; color: var(--nxl-text-2); margin-left: 6px; -unity-font-definition: var(--nxl-font-head); }
+.nxl-dtx-heroline { font-size: 16px; color: var(--nxl-text-2); -unity-text-align: middle-center; margin-top: 4px; }
+.nxl-dtx-badges { flex-direction: row; flex-wrap: wrap; justify-content: center; margin-top: 8px; }
+.nxl-dtx-oppdelta { font-size: 18px; -unity-font-definition: var(--nxl-font-head); -unity-text-align: middle-center; margin-top: 10px; }
+
+.nxl-dtx-ladder { margin-top: 10px; }
+.nxl-dtx-ladcap { font-size: 14px; color: var(--nxl-text-2); -unity-text-align: middle-center; }
+.nxl-dtx-ladtrack { height: 12px; border-radius: 6px; background-color: rgba(255, 255, 255, 0.08); overflow: hidden; margin-top: 4px; }
+.nxl-dtx-ladfill { height: 100%; width: 0; background-color: var(--nx-team-ally); transition-property: width; transition-duration: 0.8s; }
+.nxl-dtx-laddelta { font-size: 16px; -unity-font-definition: var(--nxl-font-head); -unity-text-align: middle-center; margin-top: 4px; }
+.nxl-dtx-tierup { color: var(--nxl-gold); font-size: 18px; -unity-font-definition: var(--nxl-font-title); -unity-text-align: middle-center; margin-top: 4px; letter-spacing: 1px; }
+
+.nxl-dtx-tabs { flex-direction: row; justify-content: center; margin-bottom: 12px; }
+.nxl-dtx-tab { font-size: 16px; -unity-font-definition: var(--nxl-font-head); color: var(--nxl-text-2); padding-left: 16px; padding-right: 16px; padding-top: 6px; padding-bottom: 6px; }
+.nxl-dtx-tab--active { color: var(--nxl-text); border-bottom-width: 2px; border-bottom-color: var(--nxl-cyan); }  /* cyan = aktif/fokus */
+.nxl-dtx-tab--click:hover { color: var(--nxl-text); }
+
+/* Tab "Jalannya Match" (T2 koTimeline): satu baris per KO, kronologis. Kamu = biru, lawan = merah. */
+.nxl-dtx-ko { flex-direction: row; align-items: center; height: 40px; border-bottom-width: 1px; border-bottom-color: rgba(255, 255, 255, 0.06); padding-left: 8px; padding-right: 8px; }
+.nxl-dtx-ko-time { width: 72px; font-size: 16px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); }
+.nxl-dtx-ko-who { flex-grow: 1; font-size: 18px; -unity-font-definition: var(--nxl-font-head); }
+.nxl-dtx-ko-score { width: 80px; font-size: 22px; color: var(--nxl-text); -unity-text-align: middle-right; -unity-font-definition: var(--nxl-font-title); }
+.nxl-dtx-ko-end { margin-top: 12px; font-size: 16px; color: var(--nxl-text-2); -unity-text-align: middle-center; }
+
+.nxl-dtx-trow { margin-bottom: 10px; }
+.nxl-dtx-tlabel { font-size: 16px; -unity-font-definition: var(--nxl-font-body); color: var(--nxl-text-2); -unity-text-align: middle-center; margin-bottom: 4px; }
+.nxl-dtx-tbarline { flex-direction: row; align-items: center; height: 28px; }
+.nxl-dtx-tval { width: 70px; font-size: 22px; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); }
+.nxl-dtx-tval--you { -unity-text-align: middle-left; }
+.nxl-dtx-tval--opp { -unity-text-align: middle-right; }
+.nxl-dtx-tval--big { -unity-font-style: bold; }
+.nxl-dtx-tbar { flex-grow: 1; flex-direction: row; height: 14px; border-radius: 7px; overflow: hidden; background-color: rgba(255, 255, 255, 0.06); margin-left: 12px; margin-right: 12px; }
+.nxl-dtx-tbar-you { background-color: var(--nx-team-ally); }
+.nxl-dtx-tbar-opp { flex-grow: 1; background-color: var(--nx-team-enemy); }
+.nxl-dtx-tneutral { flex-grow: 1; background-color: var(--nx-result-loss-dim); }  /* 0–0 / tak terdefinisi = abu netral */
+
+.nxl-dtx-foot { flex-direction: row; align-items: center; margin-top: 14px; }
+
+/* --- Onboarding faksi (docs/35) --- */
+.nxl-faccard {
+    width: 300px; min-height: 360px; margin-left: 16px; margin-right: 16px;
+    padding: 24px; align-items: center; justify-content: flex-start;
+    border-radius: 14px; border-width: 2px; border-color: rgba(255,255,255,0.10);
+    background-color: rgba(255,255,255,0.03);
+    transition-property: border-color, background-color, scale; transition-duration: 0.12s;
+}
+/* PALET 4 "Terang vs Gelap" — ORDE ivory/platinum (shield), LEGION onyx/volt (chevron).
+   Emas TIDAK dipakai di token faksi (eksklusif rank). Ilustrasi kartu boleh glow lore (cyan/crimson). */
+.nxl-faccard:hover { scale: 1.03 1.03; border-color: rgba(255,255,255,0.28); }
+.nxl-faccard--orde:hover { border-color: rgb(174, 185, 201); }         /* platinum-baja */
+.nxl-faccard--legion:hover { border-color: rgb(198, 240, 0); }          /* volt */
+.nxl-faccard--sel { background-color: rgba(255,255,255,0.07); }
+.nxl-faccard--orde.nxl-faccard--sel { border-color: rgb(245, 243, 236); background-color: rgba(245,243,236,0.10); }  /* ivory */
+.nxl-faccard--legion.nxl-faccard--sel { border-color: rgb(198, 240, 0); background-color: rgba(198,240,0,0.08); }
+.nxl-fac-crest { width: 132px; height: 132px; margin-top: 6px; margin-bottom: 12px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-fac-crest--orde { background-image: url("Sprites/fac_orde.png"); }     /* perisai, glow cyan (lore) */
+.nxl-fac-crest--legion { background-image: url("Sprites/fac_legion.png"); } /* chevron/taring, glow crimson (lore) */
+.nxl-fac-name { font-size: 30px; -unity-font-style: bold; -unity-font-definition: var(--nxl-font-head); letter-spacing: 2px; color: var(--nxl-text-1); }
+.nxl-fac-sub { font-size: 14px; -unity-font-style: bold; color: var(--nxl-text-2); letter-spacing: 1px; margin-top: 2px; }
+.nxl-fac-desc { font-size: 16px; color: var(--nxl-text-2); white-space: normal; -unity-text-align: middle-center; margin-top: 10px; }
+.nxl-fac-need {
+    font-size: 12px; -unity-font-style: bold; color: rgb(10,20,44); background-color: rgb(245, 243, 236); /* ivory chip, bukan emas */
+    padding: 3px 10px; border-radius: 10px; letter-spacing: 1px; align-self: center; margin-bottom: 6px;
+}
+
+/* --- Badge faksi konsisten (PALET 4; beda lewat BENTUK/teks, bukan hanya warna) --- */
+.nxl-facbadge {
+    font-size: 11px; -unity-font-style: bold; -unity-font-definition: var(--nxl-font-head);
+    letter-spacing: 1px; padding: 1px 8px; border-radius: 8px; border-width: 1px;
+    -unity-text-align: middle-center;
+}
+.nxl-facbadge--orde   { color: rgb(21,21,26); background-color: rgb(245,243,236); border-color: rgb(174,185,201); }  /* ivory + platinum */
+.nxl-facbadge--legion { color: rgb(198,240,0); background-color: rgb(21,21,26); border-color: rgb(198,240,0); }       /* onyx + volt */
+.nxl-facbadge--none { display: none; }
+
+/* ================= Poin d (NX-13): Settings, Segera Hadir, Pengumuman, hero lobby ================= */
+.nxl-set-dialog { width: 640px; max-height: 88%; align-items: stretch; }
+.nxl-set-head { align-items: center; }
+.nxl-set-tabs { margin-top: 14px; margin-bottom: 12px; }
+.nxl-set-page { flex-grow: 1; }
+.nxl-set-field { margin-top: 6px; margin-bottom: 6px; font-size: 16px; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-body); }
+.nxl-set-field > .unity-label { min-width: 200px; font-size: 16px; color: var(--nxl-text-2); }
+.nxl-set-row { align-items: center; min-height: 40px; }
+.nxl-set-lbl { min-width: 200px; font-size: 16px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-body); }
+.nxl-set-val { flex-grow: 1; font-size: 16px; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-head); }
+.nxl-set-id { font-size: 16px; overflow: hidden; text-overflow: ellipsis; }
+.nxl-set-note { font-size: 16px; margin-left: 200px; }
+.nxl-set-soon { align-items: center; min-height: 40px; opacity: 0.6; }
+.nxl-set-key { flex-direction: row; min-height: 34px; align-items: center; }
+.nxl-set-keycap { min-width: 90px; font-size: 16px; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-title); -unity-text-align: middle-center;
+    background-color: rgba(0, 0, 0, 0.35); border-radius: 6px; margin-right: 14px; padding-top: 2px; padding-bottom: 2px; }
+.nxl-set-upgrade { margin-top: 12px; padding-top: 12px; border-top-width: 1px; border-top-color: var(--nxl-border-dim); }
+
+/* Tombol belum berfungsi: nonaktif + tag "SEGERA HADIR" (aturan: tombol tampil = berfungsi, atau nonaktif + Segera Hadir) */
+.nxl-soon { opacity: 0.55; }
+.nxl-soon-tag { font-size: 16px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-head);
+    background-color: var(--nx-badge-bg); border-radius: 6px; padding-left: 6px; padding-right: 6px; -unity-text-align: middle-center; }
+.nxl-soon-tag--float { position: absolute; top: -12px; left: 50%; translate: -50% 0; white-space: nowrap; }
+.nxl-soon-tag--badge { position: absolute; top: 4px; right: 4px; left: auto; translate: 0 0;
+    font-size: 9px; -unity-font-style: bold; white-space: nowrap; color: #11151f;
+    background-color: rgba(255, 162, 66, 0.95); padding: 1px 5px; border-radius: 8px; }
+
+/* Pengumuman (kiri-atas lobby) */
+.nxl-ann { width: 340px; margin-left: 24px; align-self: flex-start; background-color: rgba(15, 30, 60, 0.55); border-radius: 12px;
+    padding-left: 14px; padding-right: 14px; padding-top: 12px; padding-bottom: 12px; }
+.nxl-ann-head { font-size: 16px; -unity-font-definition: var(--nxl-font-head); color: var(--nxl-text-2); letter-spacing: 1px; }
+.nxl-ann-item { margin-top: 10px; }
+.nxl-ann-kind { font-size: 16px; -unity-font-definition: var(--nxl-font-head); color: var(--nxl-cyan); }
+.nxl-ann-title { font-size: 18px; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); white-space: normal; }
+.nxl-ann-body { font-size: 16px; color: var(--nxl-text-2); white-space: normal; margin-top: 2px; }
+.nxl-ann-empty { font-size: 16px; color: var(--nxl-text-2); margin-top: 10px; white-space: normal; }
+
+/* Hero terakhir dimainkan (tengah lobby) */
+.nxl-lobby-herowrap { align-items: center; justify-content: center; }
+.nxl-lobby-hero { width: 300px; height: 330px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-lobby-heroname { font-size: 22px; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); margin-top: 6px; }
+
+/* ================= NX-12 sisa: ikon per-badge + ikon baris statistik (glyph putih, diwarnai via tint) ================= */
+.nxl-badge--chip { flex-direction: row; align-items: center; }
+.nxl-badge-txt { font-size: 10px; color: var(--nx-badge-fg); -unity-font-definition: var(--nxl-font-head); padding: 0; margin: 0; }
+.nxl-badge-ic { width: 14px; height: 14px; margin-right: 4px; -unity-background-scale-mode: scale-to-fit; -unity-background-image-tint-color: var(--nx-badge-fg); }
+.nxl-badge--flawless .nxl-badge-ic { background-image: url("Sprites/ic_b_flawless.png"); -unity-background-image-tint-color: var(--nxl-gold); } /* prestise = emas, sama dgn garis chip */
+.nxl-badge--comeback .nxl-badge-ic { background-image: url("Sprites/ic_b_comeback.png"); }
+.nxl-badge--firstblood .nxl-badge-ic { background-image: url("Sprites/ic_b_firstblood.png"); }
+.nxl-badge--party .nxl-badge-ic { background-image: url("Sprites/ic_b_party.png"); }
+
+.nxl-dtx-thead { flex-direction: row; justify-content: center; align-items: center; margin-bottom: 4px; }
+.nxl-dtx-thead > .nxl-dtx-tlabel { margin-bottom: 0; }
+.nxl-stat-ic { width: 18px; height: 18px; margin-right: 6px; -unity-background-scale-mode: scale-to-fit; -unity-background-image-tint-color: var(--nxl-text-2); }
+.nxl-stat-ic--ko { background-image: url("Sprites/ic_swords.png"); }
+.nxl-stat-ic--damage { background-image: url("Sprites/ic_s_damage.png"); }
+.nxl-stat-ic--critical { background-image: url("Sprites/ic_s_critical.png"); }
+.nxl-stat-ic--guardcrush { background-image: url("Sprites/ic_s_guardcrush.png"); }
+.nxl-stat-ic--geardrop { background-image: url("Sprites/ic_s_geardrop.png"); }
+.nxl-stat-ic--dodge { background-image: url("Sprites/ic_s_dodge.png"); }
+.nxl-stat-ic--blocked { background-image: url("Sprites/ic_s_blocked.png"); }
+.nxl-stat-ic--accuracy { background-image: url("Sprites/ic_s_accuracy.png"); }
+.nxl-stat-ic--streak { background-image: url("Sprites/ic_s_streak.png"); }
+
+/* NX-21: kartu Disputed "TIDAK DIHITUNG" — abu redup, bukan warna menang/kalah/seri (satu warna = satu arti) */
+.nxl-hist-card--disputed { border-color: var(--nxl-border-dim); opacity: 0.8; }
+.nxl-hist-head--disputed { background-color: rgba(255, 255, 255, 0.05); }
+.nxl-hist-res--disputed { color: var(--nxl-text-2); font-size: 18px; }
+.nxl-dtx-res--disputed { color: var(--nxl-text-2); font-size: 44px; }
+
+/* NX-22: Hero Favorit — kartu KECIL gaya ML: portret BULAT (kepala) + nama + stat */
+.nxl-heroes-grid { flex-direction: row; flex-wrap: wrap; margin-top: 4px; }
+.nxl-herocard { width: 190px; margin-right: 14px; margin-bottom: 14px; background-color: rgba(15, 30, 60, 0.55); border-radius: 12px;
+    border-width: 1px; border-color: var(--nxl-border-dim); padding-top: 14px; padding-bottom: 12px; align-items: center; }
+/* lingkaran kepala: wrapper clip + art tinggi rata-atas supaya yang tampak kepala */
+.nxl-herocircle { width: 92px; height: 92px; border-radius: 46px; overflow: hidden; border-width: 2px; border-color: var(--nxl-cyan); background-color: var(--nx-hero-neutral); }
+.nxl-herocircle-art { position: absolute; left: 0; top: 0; width: 92px; height: 160px; -unity-background-scale-mode: scale-and-crop; }
+.nxl-herocard-name { font-size: 18px; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); margin-top: 8px; margin-bottom: 6px; -unity-text-align: middle-center; }
+.nxl-herocard-row { flex-direction: row; justify-content: space-between; width: 100%; padding-left: 12px; padding-right: 12px; min-height: 24px; align-items: center; }
+.nxl-herocard-k { font-size: 16px; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-body); }
+.nxl-herocard-v { font-size: 16px; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-head); }
+
+/* NX-IN-LOBBY: background scene lobby (stopgap prosedural; ganti art AI/asli nanti) */
+.nxl-lobby-bg {
+    position: absolute; left: 0; top: 0; right: 0; bottom: 0;
+    background-image: url("Sprites/lobby_bg.png");
+    -unity-background-scale-mode: scale-and-crop;
+}
+
+/* Profil (gaya referensi ML): header card + dinding badge/stat */
+.nxl-prof-hero { border-color: var(--nxl-cyan); }
+.nxl-prof-section { color: var(--nxl-text-2); letter-spacing: 1px; }
+.nxl-prof-badgegrid { flex-direction: row; flex-wrap: wrap; margin-top: 10px; }
+.nxl-prof-badge {
+    width: 32%; min-width: 230px; margin-right: 1.3%; margin-bottom: 14px;
+    min-height: 118px;
+    border-width: 0; background-color: rgba(15, 30, 60, 0.30);
+}
+.nxl-prof-badge-label { font-size: 13px; -unity-font-style: bold; color: var(--nxl-text-2); letter-spacing: 1px; -unity-font-definition: var(--nxl-font-head); }
+.nxl-prof-badge-big { font-size: 22px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-title); }
+.nxl-prof-badge-num { font-size: 34px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-title); margin-top: 8px; }
+/* Header kaya: avatar + aura + border + foto hero bulat + penanda slot */
+.nxl-prof-avatar-wrap { width: 140px; height: 140px; align-items: center; justify-content: center; }
+.nxl-prof-aura { position: absolute; left: -6px; top: -6px; right: -6px; bottom: -6px; border-radius: 20px; background-color: rgba(79, 209, 255, 0.12); border-width: 1px; border-color: rgba(79, 209, 255, 0.35); }
+.nxl-prof-avatar-big { width: 128px; height: 128px; font-size: 48px; border-width: 3px; border-color: var(--nxl-gold); border-radius: 14px; }
+.nxl-prof-soon { font-size: 12px; color: var(--nxl-dim); -unity-font-style: italic; }
+.nxl-prof-herodot { width: 48px; height: 48px; border-radius: 24px; overflow: hidden; background-color: var(--nx-hero-neutral); border-width: 2px; border-color: var(--nxl-border-dim); -unity-background-scale-mode: scale-and-crop; }
+/* Dinding emblem/medali besar (gaya ML) — tanpa "kotak" keras, mengambang */
+.nxl-prof-medalwall { align-items: stretch; }
+.nxl-prof-medal { flex-grow: 1; width: 0; margin-left: 6px; margin-right: 6px; align-items: center; justify-content: flex-start; min-height: 220px; padding-top: 18px; border-width: 0; background-color: rgba(15, 30, 60, 0.30); }
+.nxl-prof-medal-emblem-wrap { width: 108px; height: 108px; align-items: center; justify-content: center; }
+.nxl-prof-medal-aura { position: absolute; left: -34px; top: -34px; right: -34px; bottom: -34px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-prof-medal-emblem { width: 108px; height: 108px; -unity-background-scale-mode: scale-to-fit; }
+.nxl-aura--rookie { background-image: url("Sprites/aura_rookie.png"); }
+.nxl-aura--contender { background-image: url("Sprites/aura_contender.png"); }
+.nxl-aura--rival { background-image: url("Sprites/aura_rival.png"); }
+.nxl-aura--gladiator { background-image: url("Sprites/aura_gladiator.png"); }
+.nxl-aura--conqueror { background-image: url("Sprites/aura_conqueror.png"); }
+.nxl-aura--nexuslegend { background-image: url("Sprites/aura_nexuslegend.png"); }
+/* Aura kecil (partikel tier) di belakang emblem lobby/room — dianimasikan dari kode (EmblemWithAura/AnimateAura). */
+.nxl-emblem-aura { position: absolute; left: -32%; top: -32%; right: -32%; bottom: -32%; -unity-background-scale-mode: scale-to-fit; opacity: 0.6; }
+.nxl-prof-medal-emblem--dim { background-color: rgba(255, 255, 255, 0.05); border-radius: 14px; border-width: 1px; border-color: var(--nxl-border-dim); }
+.nxl-prof-medal-big { font-size: 22px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-title); margin-top: 10px; }
+.nxl-prof-medal-cap { font-size: 13px; color: var(--nxl-text-2); letter-spacing: 1px; -unity-font-definition: var(--nxl-font-head); margin-top: 2px; }
+/* Likes (placeholder, kanan header) */
+.nxl-prof-likes { flex-direction: row; align-items: center; }
+.nxl-prof-like-ic { font-size: 22px; color: var(--nxl-gold); }
+.nxl-prof-like-n { font-size: 14px; color: var(--nxl-text-2); margin-top: 2px; }
+/* NX-20 radar (Statistik) */
+.nxl-radar-wrap { width: 260px; height: 260px; }
+.nxl-radar-lbl { position: absolute; font-size: 12px; -unity-font-style: bold; color: var(--nxl-text-2); -unity-font-definition: var(--nxl-font-head); }
+/* NX-22 splash hero (Hero Favorit) */
+.nxl-hero-splash { width: 300px; flex-shrink: 0; align-items: center; padding-top: 16px; padding-bottom: 16px; }
+.nxl-hero-splash-art { width: 260px; height: 360px; background-color: var(--nx-hero-neutral); border-radius: 12px; -unity-background-scale-mode: scale-and-crop; border-width: 2px; border-color: var(--nxl-cyan); }
+.nxl-hero-splash-name { font-size: 28px; -unity-font-style: bold; color: var(--nxl-text); -unity-font-definition: var(--nxl-font-title); margin-top: 12px; }
+
+/* Scrollbar chat disembunyikan lewat kode (ScrollerVisibility.Hidden di BindChat) — USS display:none
+   tak mempan karena ScrollView memasang inline display saat Auto+overflow. Scrollview lain pakai default. */
+
+/* Settings HALAMAN PENUH gaya ML: back + judul + sidebar kiri + konten kanan (bukan popup) */
+.nxl-fullpage { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: var(--nxl-navy-2); }
+.nxl-set-dialog { width: 920px; height: 580px; max-width: 95%; }
+.nxl-set-body { margin-top: 8px; padding-left: 20px; padding-right: 20px; padding-bottom: 20px; }
+.nxl-set-sidebar { width: 200px; flex-shrink: 0; margin-right: 16px; }
+.nxl-set-navitem {
+    width: 100%; height: 46px; margin-bottom: 8px; padding-left: 16px;
+    -unity-text-align: middle-left; font-size: 16px; -unity-font-style: bold;
+    -unity-font-definition: var(--nxl-font-head); color: var(--nxl-text-2); letter-spacing: 1px;
+    background-color: rgba(15, 30, 60, 0.45); border-radius: 8px;
+    border-left-width: 3px; border-left-color: rgba(0, 0, 0, 0);
+}
+.nxl-set-navitem:hover { color: var(--nxl-text); }
+.nxl-set-navitem.nxl-tab--active { color: var(--nxl-text); background-color: rgba(30, 60, 110, 0.9); border-left-color: var(--nxl-cyan); }
+.nxl-set-content { flex-grow: 1; }
+
+/* Fase 2: Hero Collection — kartu roster potret tinggi (gaya referensi) */
+.nxl-heroroster-grid { flex-direction: row; flex-wrap: wrap; margin-top: 4px; }
+.nxl-rostercard { width: 190px; height: 280px; margin-right: 16px; margin-bottom: 16px; border-radius: 12px; overflow: hidden;
+    border-width: 1px; border-color: var(--nxl-border-dim); background-color: rgba(15, 30, 60, 0.55); }
+.nxl-rostercard-art { flex-grow: 1; background-color: var(--nx-hero-neutral); -unity-background-scale-mode: scale-and-crop; }
+.nxl-rostercard-foot { background-color: rgba(10, 20, 44, 0.78); padding: 6px 0 8px 0; align-items: center; }
+.nxl-rostercard-name { font-size: 18px; -unity-font-style: bold; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); }
+.nxl-rostercard-arc { font-size: 12px; color: var(--nxl-cyan); -unity-font-definition: var(--nxl-font-head); margin-top: 2px; }
+
+/* Settings: preset grafis (kartu RENDAH/HD/KUSTOM ala ML) */
+.nxl-set-presets { margin-bottom: 14px; }
+.nxl-set-preset {
+    flex-grow: 1; height: 88px; margin-right: 12px; padding: 12px;
+    background-color: rgba(15, 30, 60, 0.6); border-radius: 10px;
+    border-width: 2px; border-color: var(--nxl-border-dim);
+    align-items: flex-start; justify-content: center;
+    transition-property: border-color, background-color; transition-duration: 0.12s;
+}
+.nxl-set-preset:hover { border-color: var(--nxl-text-2); }
+.nxl-set-preset--active { border-color: var(--nxl-cyan); background-color: rgba(30, 60, 110, 0.9); }
+.nxl-set-preset-t { font-size: 20px; -unity-font-style: bold; -unity-font-definition: var(--nxl-font-title); color: var(--nxl-text); letter-spacing: 1px; }
+.nxl-set-preset-s { font-size: 12px; color: var(--nxl-text-2); white-space: normal; margin-top: 4px; }
+
+/* ===== Theming kontrol Settings ke palet Nexus (hilangkan abu-abu default UITK) ===== */
+.nxl-set-field { min-height: 44px; }
+/* Dropdown (Resolusi/Mode layar/Batas FPS/Kualitas) */
+.nxl-set-field .unity-base-popup-field__input {
+    min-height: 40px; background-color: rgba(0, 0, 0, 0.35);
+    border-width: 1px; border-color: var(--nxl-border-dim); border-radius: 6px;
+    padding-left: 12px; padding-right: 8px;
+}
+.nxl-set-field .unity-base-popup-field__input:hover { border-color: var(--nxl-cyan); }
+.nxl-set-field .unity-base-popup-field__text { color: var(--nxl-text); font-size: 15px; -unity-text-align: middle-left; }
+.nxl-set-field .unity-base-popup-field__arrow { -unity-background-image-tint-color: var(--nxl-text-2); }
+/* Popup list saat dibuka */
+.unity-base-dropdown__container { background-color: var(--nxl-navy-2); border-width: 1px; border-color: var(--nxl-cyan); }
+.unity-base-dropdown__item { color: var(--nxl-text); min-height: 32px; font-size: 15px; }
+.unity-base-dropdown__item:hover { background-color: rgba(30, 60, 110, 0.9); }
+/* Toggle (VSync/Bisukan/Tampilkan FPS) */
+.nxl-set-field .unity-toggle__checkmark {
+    width: 24px; height: 24px; background-color: rgba(0, 0, 0, 0.35);
+    border-width: 1px; border-color: var(--nxl-border-dim); border-radius: 5px;
+}
+.nxl-set-field .unity-toggle__checkmark:hover { border-color: var(--nxl-cyan); }
+/* Slider (Volume) */
+.nxl-set-field .unity-base-slider__tracker { background-color: rgba(0, 0, 0, 0.35); border-color: var(--nxl-border-dim); }
+.nxl-set-field .unity-base-slider__dragger { background-color: var(--nxl-cyan); border-color: var(--nxl-cyan); border-radius: 6px; }
+.nxl-set-field .unity-base-slider__fill { background-color: var(--nxl-cyan); }
+
+/* F1 ekonomi (docs/37): perolehan Gold per match di kartu riwayat & detail */
+.nxl-hist-gold { font-size: 15px; color: var(--nxl-gold); -unity-font-definition: var(--nxl-font-head); -unity-text-align: middle-center; margin-top: 4px; }
+
+/* ---- F2 Inventory (docs/37) — flex-wrap pakai lebar tetap + margin (hindari overlap, lihat uitk gotchas) ---- */
+.nxl-inv-row { flex-grow: 1; align-items: stretch; padding: 12px 20px 20px 20px; }
+.nxl-inv-main { flex-grow: 1; flex-shrink: 1; overflow: hidden; }
+.nxl-inv-filters { flex-direction: row; flex-wrap: wrap; margin-bottom: 8px; }
+.nxl-inv-chip { font-size: 13px; color: var(--nxl-text-2); padding: 4px 10px; margin: 0 6px 6px 0; border-radius: 12px; background-color: rgba(20, 40, 80, 0.7); border-width: 1px; border-color: rgba(79, 209, 255, 0.25); }
+.nxl-inv-chip:hover { border-color: var(--nxl-cyan); }
+.nxl-inv-chip--on { color: var(--nxl-text); background-color: rgba(30, 90, 160, 0.95); border-color: var(--nxl-cyan); }
+.nxl-inv-msg { color: var(--nxl-text-2); font-size: 14px; margin: 4px 0 8px 0; white-space: normal; }
+.nxl-inv-scroll { flex-grow: 1; flex-shrink: 1; }
+/* Padding bawah grid: baris TERAKHIR kartu tidak lagi menempel ke teks paginasi
+   ("Halaman 1/23 · 884 item · Gear (katalog)"). Kartu sudah punya
+   margin 0 12px 12px 0, jadi ini hanya sisanya. */
+.nxl-inv-grid { flex-direction: row; flex-wrap: wrap; padding-bottom: 10px; }
+.nxl-inv-card { width: 168px; margin: 0 12px 12px 0; padding: 10px; border-radius: 8px; background-color: rgba(14, 28, 56, 0.92); border-width: 2px; border-color: rgba(79, 209, 255, 0.15); align-items: center; }
+.nxl-inv-card--on { border-color: var(--nxl-cyan); background-color: rgba(20, 50, 95, 0.95); }
+.nxl-inv-card--expired { opacity: 0.55; }
+.nxl-inv-icon { width: 96px; height: 96px; border-radius: 10px; align-items: center; justify-content: center; margin-bottom: 8px; border-width: 2px; border-color: rgba(255, 255, 255, 0.18); }
+.nxl-inv-glyph { font-size: 26px; color: rgba(255, 255, 255, 0.85); -unity-font-style: bold; -unity-font-definition: var(--nxl-font-head); }
+.nxl-inv-heroart { width: 140px; height: 140px; background-size: contain; -unity-background-scale-mode: scale-to-fit; margin-bottom: 8px; }
+/* Nama item bisa panjang setelah pembersihan nama (a684 poin 4):
+   "angkorwat03_lface" -> "Angkorwat03 Left Face", "badgangsi_cloak" ->
+   "Badgangsi Cloak". white-space: normal = tetap MEMBOLEHKAN wrap (2 baris),
+   lalu max-height + overflow/text-overflow memotong rapi di baris ke-3
+   daripada menambah tinggi kartu sehingga baris grid jadi tidak rata.
+   Pola ellipsis yang sama dipakai .nxl-set-id di atas. */
+.nxl-inv-name { font-size: 15px; color: var(--nxl-text); -unity-font-style: bold; -unity-text-align: middle-center; white-space: normal; overflow: hidden; text-overflow: ellipsis; max-height: 42px; }
+.nxl-inv-meta { font-size: 12px; color: var(--nxl-text-2); -unity-text-align: middle-center; }
+.nxl-inv-rar--rare { color: #4FD1FF; }
+.nxl-inv-rar--epic { color: #B794F6; }
+.nxl-inv-rar--legendary { color: var(--nxl-gold); }
+.nxl-inv-dur { font-size: 12px; color: var(--nxl-gold); margin: 4px 0 6px 0; -unity-text-align: middle-center; }
+.nxl-inv-btn { width: 120px; height: 34px; font-size: 13px; }
+.nxl-inv-worn { width: 240px; flex-shrink: 0; margin-left: 16px; padding: 12px; border-radius: 8px; background-color: rgba(10, 22, 46, 0.92); border-width: 1px; border-color: rgba(79, 209, 255, 0.2); }
+.nxl-inv-worn-title { font-size: 16px; color: var(--nxl-text); -unity-font-style: bold; margin-bottom: 8px; -unity-font-definition: var(--nxl-font-head); }
+.nxl-inv-wornrow { flex-direction: row; justify-content: space-between; padding: 4px 0; border-bottom-width: 1px; border-color: rgba(79, 209, 255, 0.1); }
+.nxl-inv-wornval { font-size: 12px; color: var(--nxl-text); white-space: normal; max-width: 140px; -unity-text-align: middle-right; }
+.nxl-inv-note { font-size: 12px; color: var(--nxl-text-2); margin-top: 10px; white-space: normal; }
+.nxl-inv-section { width: 100%; margin-bottom: 14px; }
+.nxl-inv-sectitle { font-size: 16px; color: var(--nxl-text); -unity-font-style: bold; margin-bottom: 6px; }
+.nxl-inv-gearrow { flex-direction: row; flex-wrap: wrap; }
+/* Fase 4: sel gear kini berisi DAFTAR item (semua yang dimiliki), bukan satu nama
+   terpasang — jadi lebarnya boleh melebar dan isinya di-stretch, bukan center. */
+.nxl-inv-gear { min-width: 150px; max-width: 230px; margin: 0 10px 10px 0; padding: 8px; border-radius: 8px; background-color: rgba(14, 28, 56, 0.92); border-width: 1px; border-color: rgba(79, 209, 255, 0.2); align-items: stretch; }
+.nxl-inv-gearhead { flex-direction: row; align-items: center; justify-content: space-between; }
+.nxl-inv-gearlist { flex-direction: column; margin-top: 4px; }
+.nxl-inv-gearitem { flex-direction: row; align-items: center; padding: 3px 4px; margin-bottom: 3px; border-radius: 6px; background-color: rgba(20, 40, 80, 0.55); border-width: 1px; border-color: rgba(79, 209, 255, 0.12); }
+.nxl-inv-gearitem:hover { border-color: var(--nxl-cyan); }
+.nxl-inv-gearitem--on { background-color: rgba(30, 90, 160, 0.9); border-color: var(--nxl-cyan); }
+.nxl-inv-gearart { width: 34px; height: 34px; border-radius: 5px; margin-right: 6px; flex-shrink: 0; -unity-background-scale-mode: scale-and-crop; }
+.nxl-inv-gearname { font-size: 12px; color: var(--nxl-text); white-space: normal; flex-shrink: 1; }
+
+/* ---- Fase 4: preview avatar 3D di panel DIPAKAI ----
+   Isinya RenderTexture 512² dari NxAvatarPreview (Camera + layer sendiri).
+   Lebar = isi .nxl-inv-worn (240px - 2*12px padding). */
+.nxl-avatar-view { width: 100%; height: 260px; border-radius: 8px; overflow: hidden; background-color: rgba(8, 14, 30, 0.95); border-width: 1px; border-color: rgba(79, 209, 255, 0.25); -unity-background-scale-mode: scale-to-fit; }
+.nxl-avatar-fallback { width: 100%; height: 100%; -unity-background-scale-mode: scale-to-fit; }
+/* Anak yang menampilkan RenderTexture NxAvatarPreview. Sengaja ANAK, bukan
+   backgroundImage _avatarView: dengan begitu hero tanpa .glb bisa melepas
+   viewport 3D lewat _avatarView.Clear() tanpa perlu "StyleBackground.None". */
+.nxl-avatar-stage { width: 100%; height: 100%; }
+
+/* ---- Fase 4c -----------------------------------------------------------
+   (1) Panel DIPAKAI seragam di KETIGA tab: chip pemilih hero ikut pindah ke
+       dalam panel, jadi tab Kosmetik pun bisa memilih hero yang dipratinjau.
+   (2) Overlay "LIHAT 3D" dari layar Hero / Shop — pratinjau sebelum membeli.
+   (3) .nxl-card-btns: kartu Shop kini punya DUA tombol (3D + Beli); tanpa
+       aturan ini .nxl-inv-btn (width 120px) overflowing kartu 168px. */
+.nxl-avatar-title { font-size: 14px; color: var(--nxl-cyan); -unity-font-style: bold; margin: 2px 0 6px 0; white-space: normal; }
+.nxl-avatar-pickers { flex-direction: row; flex-wrap: wrap; margin-bottom: 6px; }
+.nxl-qp-page { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(4, 8, 18, 0.84); align-items: center; justify-content: center; }
+.nxl-qp-dlg { width: 480px; padding: 16px; border-radius: 10px; background-color: var(--nxl-navy); border-width: 2px; border-color: var(--nxl-cyan); }
+.nxl-qp-name { font-size: 20px; color: var(--nxl-text); -unity-font-style: bold; margin-bottom: 2px; white-space: normal; }
+.nxl-qp-stage { width: 100%; height: 300px; border-radius: 8px; margin-top: 8px; overflow: hidden; background-color: rgba(8, 14, 30, 0.95); border-width: 1px; border-color: rgba(79, 209, 255, 0.25); align-items: center; justify-content: center; }
+.nxl-qp-stageimg { width: 100%; height: 100%; }
+.nxl-qp-glyph { font-size: 64px; color: rgba(255, 255, 255, 0.8); -unity-font-style: bold; }
+.nxl-qp-note { font-size: 12px; color: var(--nxl-text-2); white-space: normal; margin-top: 8px; }
+.nxl-qp-btns { flex-direction: row; justify-content: flex-end; margin-top: 10px; }
+.nxl-card-btns { flex-direction: row; align-items: stretch; margin-top: 6px; }
+.nxl-card-btns > .nxl-inv-btn { width: auto; flex-grow: 1; min-width: 0; font-size: 12px; padding: 0 4px; -unity-text-align: middle-center; }
+
+/* ---- Fase 4: paginasi grid (dipakai Hero Deck 221 hero & Shop 221/405/884 item) ---- */
+/* flex-shrink: 0 WAJIB di Shop: paginasi adalah sibling ScrollView di dalam
+   .nxl-inv-main, dan tanpa ini baris kartu ke-3 (dst.) menimpa teks
+   "Halaman 1/23 · 884 item · Gear (katalog)" saat grid lebih tinggi dari
+   ruang sisa. Hero Deck tidak kena karena paginasinya di-Insert ke dalam
+   contentContainer (scroll bersama konten). */
+.nxl-hero-pager { flex-direction: row; align-items: center; flex-shrink: 0; margin-top: 10px; padding-bottom: 4px; }
+.nxl-hero-pager > .nxl-inv-meta { flex-grow: 1; -unity-text-align: middle-center; margin: 0 10px; }
+
+/* ---- F3 Shop (docs/37) ---- */
+.nxl-shop-head { flex-direction: row; align-items: center; justify-content: space-between; padding: 0 20px; }
+.nxl-shop-wallet { font-size: 16px; color: var(--nxl-gold); -unity-font-definition: var(--nxl-font-head); }
+.nxl-shop-info { font-size: 13px; color: var(--nxl-cyan); margin-bottom: 8px; }
+.nxl-shop-dim { position: absolute; left: 0; top: 0; right: 0; bottom: 0; background-color: rgba(0, 0, 0, 0.6); align-items: center; justify-content: center; }
+.nxl-shop-dlg { width: 460px; padding: 18px; border-radius: 10px; background-color: var(--nxl-navy); border-width: 2px; border-color: var(--nxl-cyan); }
+.nxl-shop-dlgname { font-size: 20px; color: var(--nxl-text); -unity-font-style: bold; margin: 4px 0 10px 0; white-space: normal; }
+.nxl-shop-opts { flex-direction: row; margin: 6px 0 12px 0; }
+.nxl-shop-opt { flex-grow: 1; flex-basis: 0; margin-right: 8px; padding: 8px 4px; border-radius: 8px; font-size: 13px; color: var(--nxl-text-2); -unity-text-align: middle-center; background-color: rgba(20, 40, 80, 0.8); border-width: 2px; border-color: rgba(79, 209, 255, 0.2); }
+.nxl-shop-opt:hover { border-color: var(--nxl-cyan); }
+.nxl-shop-opt--on { color: var(--nxl-text); background-color: rgba(30, 90, 160, 0.95); border-color: var(--nxl-cyan); }
+.nxl-shop-line { font-size: 14px; color: var(--nxl-text); margin-top: 4px; }
+.nxl-shop-err { color: var(--nxl-red); font-size: 13px; margin-top: 6px; white-space: normal; }
+.nxl-shop-btns { flex-direction: row; justify-content: flex-end; margin-top: 14px; }
+.nxl-shop-btns > Button { margin-left: 10px; }
+
+/* ---- F5 Mail ---- */
+.nxl-icon-btn { overflow: visible; }
+.nxl-mail-badge {
+    position: absolute; top: -6px; right: -6px; min-width: 22px; height: 22px; padding: 0 5px;
+    border-radius: 11px; background-color: var(--nxl-red); color: #FFFFFF; font-size: 13px;
+    -unity-font-style: bold; -unity-text-align: middle-center;
+}
+.nxl-mail-allbtn { margin-left: auto; height: 40px; padding: 0 18px; font-size: 15px; }
+.nxl-mail-left { width: 46%; min-width: 360px; }
+.nxl-mail-item {
+    flex-direction: row; align-items: center; margin-bottom: 8px; padding: 10px 12px;
+    background-color: rgba(10, 20, 44, 0.75); border-width: 1px; border-color: var(--nxl-border); border-radius: 8px;
+}
+.nxl-mail-item:hover { border-color: var(--nxl-cyan); }
+.nxl-mail-item--sel { border-color: var(--nxl-cyan); background-color: rgba(79, 209, 255, 0.14); }
+.nxl-mail-kind {
+    width: 104px; margin-right: 12px; padding: 4px 0; border-radius: 6px; font-size: 11px; -unity-font-style: bold;
+    -unity-text-align: middle-center; color: var(--nxl-gold); background-color: rgba(255, 196, 0, 0.12);
+}
+.nxl-mail-title { font-size: 15px; color: var(--nxl-text-2); white-space: normal; }
+.nxl-mail-item--unread .nxl-mail-title { color: var(--nxl-text); -unity-font-style: bold; }
+.nxl-mail-sub { font-size: 12px; color: var(--nxl-dim); margin-top: 2px; }
+.nxl-mail-detail {
+    flex-grow: 1; margin-left: 18px; padding: 18px 20px; border-radius: 10px; border-width: 1px;
+    border-color: var(--nxl-border); background-color: rgba(10, 20, 44, 0.85);
+}
+.nxl-mail-meta { font-size: 12px; color: var(--nxl-dim); margin-bottom: 12px; }
+.nxl-mail-body { font-size: 15px; color: var(--nxl-text); white-space: normal; margin-bottom: 16px; }
+.nxl-mail-att { font-size: 15px; color: var(--nxl-gold); white-space: normal; margin-bottom: 8px; }
+
+/* ---- F4 Hero Deck ---- */
+.nxl-deck-top { margin-bottom: 14px; padding: 12px 14px; border-radius: 10px; border-width: 1px; border-color: var(--nxl-border); background-color: rgba(10, 20, 44, 0.75); }
+.nxl-deck-strip { flex-direction: row; align-items: center; margin-top: 8px; }
+.nxl-deck-slot { width: 200px; margin-right: 12px; padding: 8px 12px; border-radius: 8px; border-width: 1px; border-color: var(--nxl-cyan); background-color: rgba(79, 209, 255, 0.10); }
+.nxl-deck-slotno { font-size: 11px; color: var(--nxl-cyan); -unity-font-style: bold; }
+.nxl-deck-slotname { font-size: 17px; color: var(--nxl-text); -unity-font-style: bold; margin-top: 2px; }
+.nxl-rostercard { border-width: 2px; border-color: rgba(0, 0, 0, 0); }
+.nxl-rostercard--sel { border-color: var(--nxl-cyan); }
+.nxl-rostercard--locked .nxl-rostercard-art { opacity: 0.35; }
+.nxl-rostercard-deck { position: absolute; top: 8px; left: 8px; padding: 2px 8px; border-radius: 6px; font-size: 11px; -unity-font-style: bold; color: #FFFFFF; background-color: rgba(79, 209, 255, 0.85); }
+.nxl-rostercard-status { font-size: 11px; color: var(--nxl-gold); margin-top: 3px; }
+.nxl-rostercard-mastery { font-size: 11px; color: var(--nxl-text-2); margin-top: 2px; }
+.nxl-mastery-bar { width: 150px; height: 6px; margin-top: 5px; border-radius: 3px; background-color: rgba(255, 255, 255, 0.12); }
+.nxl-mastery-fill { height: 100%; border-radius: 3px; background-color: var(--nxl-cyan); }
+.nxl-hero-detail { width: 340px; margin-left: 16px; padding: 18px 20px; border-radius: 10px; border-width: 1px; border-color: var(--nxl-border); background-color: rgba(10, 20, 44, 0.85); }
+.nxl-hero-gear { font-size: 14px; color: var(--nxl-text); margin-bottom: 4px; white-space: normal; }
+
+/* ---- F6 Quest + login harian ---- */
+.nxl-quest-badge { top: 0; right: 8px; }
+.nxl-quest-card {
+    flex-direction: row; align-items: center; margin-bottom: 8px; padding: 12px 16px; border-radius: 8px;
+    border-width: 1px; border-color: var(--nxl-border); background-color: rgba(10, 20, 44, 0.8);
+}
+.nxl-quest-card--ready { border-color: var(--nxl-cyan); background-color: rgba(79, 209, 255, 0.14); }
+.nxl-quest-card--done { opacity: 0.55; }
+.nxl-quest-body { flex-grow: 1; flex-shrink: 1; flex-basis: 0; margin-right: 16px; }
+.nxl-quest-title { font-size: 17px; color: var(--nxl-text); -unity-font-style: bold; }
+.nxl-quest-prog { flex-direction: row; align-items: center; margin-top: 6px; }
+.nxl-quest-track { flex-grow: 1; height: 8px; border-radius: 4px; background-color: rgba(255, 255, 255, 0.12); overflow: hidden; }
+.nxl-quest-num { width: 110px; font-size: 13px; color: var(--nxl-text-2); -unity-text-align: middle-right; }
+.nxl-quest-btn { width: 120px; margin-left: 14px; flex-shrink: 0; }
+.nxl-reward-row { flex-shrink: 0; }
+.nxl-reward { flex-direction: row; align-items: center; margin: 2px 0; }
+.nxl-reward-ic { width: 22px; height: 22px; margin: 0 6px 0 0; padding: 0; border-radius: 11px; font-size: 12px; -unity-font-style: bold; -unity-text-align: middle-center; color: #0A142C; flex-shrink: 0; }
+.nxl-reward-txt { font-size: 13px; color: var(--nxl-text); white-space: normal; flex-shrink: 1; }
+.nxl-attend-strip { flex-direction: row; align-items: stretch; margin-bottom: 12px; flex-shrink: 0; }
+.nxl-attend-day {
+    flex-grow: 1; flex-basis: 0; margin-right: 8px; padding: 8px 10px; border-radius: 8px;
+    border-width: 1px; border-color: var(--nxl-border); background-color: rgba(10, 20, 44, 0.75);
+}
+.nxl-attend-day--today { border-color: var(--nxl-gold); background-color: rgba(255, 196, 0, 0.12); }
+.nxl-attend-day--taken { opacity: 0.5; }
+.nxl-attend-ok { font-size: 11px; color: var(--nxl-cyan); margin-top: 4px; }
+.nxl-attend-dlg { width: 1080px; max-width: 94%; }

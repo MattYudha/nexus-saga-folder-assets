@@ -1,0 +1,9734 @@
+{
+ "cache": "C:\\Users\\US3R\\photon-backend\\game\\Assets\\NexusCache\\ls-assets",
+ "cap": 2000,
+ "stats": {
+  "DXT1": 1249,
+  "decoder:pil": 1612,
+  "written": 1613,
+  "DXT5": 251,
+  "decoder:manual": 1,
+  "DXT3": 112,
+  "no_dds": 50,
+  "RGB65": 1
+ },
+ "decoderCheck": {
+  "date": "2026-12-22",
+  "pillow": "10.3.0",
+  "samples": {
+   "DXT1_00.dds_64x64": {
+    "diff": "0/4096 piksel (0.000%)",
+    "verdict": "identik"
+   },
+   "DXT3_2013santa_sled_512x512": {
+    "diff": "0/262144 piksel (0.000%)",
+    "verdict": "identik SETELAH green rounding diperbaiki (sebelumnya 55,5% piksel, delta maksimum 2)"
+   },
+   "DXT5_2013santa_weapon_512x512": {
+    "diff": "24/16384 blok",
+    "verdict": "beda HANYA di cabang a0<=a1 && a0!=a1"
+   }
+  },
+  "dxt5_census": {
+   "files": 153,
+   "blocks": 2199552,
+   "blocks_a0_le_a1_and_neq": 243963,
+   "blocks_actually_differing": 31267,
+   "pct_of_blocks": 1.4215,
+   "pixels_differing": 96158,
+   "worst_alpha_delta": 153
+  },
+  "fixes_applied": [
+   "decode_block(): DXT3/DXT5 -> warna dari off+8, alpha dari off (sebelumnya terbalik)",
+   "decode_dxt5_alphas(): tabel a0>a1 jadi 8 entri penuh (tanpa 0 dan 255)",
+   "_c565_to_rgb888(): hijau (g<<2)|(g>>4), bukan (g<<2)|(g>>5)"
+  ],
+  "authority": "Pillow (default). Decoder tangan tetap ada via --decoder manual.",
+  "known_divergence": "Pillow membalik entri 2..5 tabel alpha DXT5 saat a0<=a1; tabel SGI/DirectX kanonik ada di decode_dxt5_alphas(). Dampak terukur: 1,42% blok DXT5, 96.158 piksel, delta alpha maksimum 153. Sengaja DIBIARKAN -- Pillow lebih cepat dan ikut menangani BC4/BC5/BC7/DX10."
+ },
+ "pilFails": [
+  {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\map\\resource\\texture\\object_tube.dds",
+   "error": "OSError: Unsupported header size 24"
+  }
+ ],
+ "written": [
+  {
+   "tex": "angel_ring.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "detector.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "detector_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "angel_ring_eff.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "boxer_headgear.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crown-blue.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "crown-nor.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "crown-red.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "object_cementblock.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "object_coconut.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nuclear_bomb.dds",
+   "fmt": "DXT1",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "tex": "construct_cone.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 256
+  },
+  {
+   "tex": "const_block.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "object_tube.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "reaper_hat_02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "reaper_scroll_02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "reaper_scythe_02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "reaper_body_02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "object_bigsnow.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "object_snow.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "flag_red.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "none.dds",
+   "fmt": "DXT3",
+   "w": 16,
+   "h": 16
+  },
+  {
+   "tex": "reaper_hand_02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "knight_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "knight_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "knight_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "knight_ironsword.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "captain_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "captain_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "default_hand.dds",
+   "fmt": "DXT3",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "tex": "captain_parrot.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "captain_hookbomb.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bomb.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "western_body.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "western_gun.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "western_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "western_rope.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fire_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fire_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fire_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fire_staff.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "medic_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "medic_booster.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "medic_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "medic_healspear.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "savage_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "savage_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "horn.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "savage_sword.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "walker_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "walker_longbow.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "walker_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crazy_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crazy_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crazy_mine.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crazy_nuclearkit.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ice_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ice_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ice_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ice_staff.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "army_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "army_backpack.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "army_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "army_m16.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "space_suit.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "space_booster.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "space_gun.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "space_helmet.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "space_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shadow_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shadow_claw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shadow_bottle.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shadow_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "victory_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "victory_booster.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "victory_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "victory_shield.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "guanwoo_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "guanwoo_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "guanwoo_paper.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "guanwoo_spear.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "boxer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "boxer_belt.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "viking_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "viking_axe.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "viking_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "viking_shield.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ninja_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ninja_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ninja_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ninja_tando.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "musket_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "musket_gun.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "musket_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "musket_rapier.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fighter_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fighter_band.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fighter_sign.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shaman_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shaman_doll.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shaman_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shaman_staff.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "joker_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "joker_balloon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "joker_hammer.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "joker_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "explorer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "explorer_camera.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "explorer_hat.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "explorer_shotgun.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "parts_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "reaper_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "reaper_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "reaper_scroll.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "reaper_scythe.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "reaper_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "lightning_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lightning_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lightning_staff.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lightning_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "paladin_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "paladin_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "paladin_hammer.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "paladin_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mafia_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mafia_dualgun.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mafia_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mafia_knife.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tiger_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tiger_claw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tiger_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tiger_tail.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arabian_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arabian_lamp.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arabian_sword.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arabian_turban.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathknight_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathknight_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathknight_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathknight_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathknight_sword.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "solbadguy_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "solbadguy_band.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "solbadguy_belt.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "solbadguy_sword.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "solbadguy_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crasher_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crasher_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crasher_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crasher_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crasher_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ksf_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ksf_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ksf_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ksf_gun.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ksf_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "samurai_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "samurai_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "samurai_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "samurai_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nfl_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nfl_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nfl_helmet.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nfl_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "daliah_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "daliah_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "daliah_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "daliah_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "daliah_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "zorro_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "zorro_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "zorro_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "zorro_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "zorro_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jin_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jin_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jin_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jin_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lich_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lich_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lich_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lich_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lich_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kungfu_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kungfu_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kungfu_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kungfu_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gladiator_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gladiator_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gladiator_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gladiator_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gladiator_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "exorcist_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "exorcist_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "eff_exorcist_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "wrestler_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "engineer_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "wrestler_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "wrestler_cloak.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "wrestler_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lancer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lancer_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lancer_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lancer_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lancer_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "puppet_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "puppet_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "puppet_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "puppet_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "puppet_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "assassin_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "assassin_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "assassin_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "assassin_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ranger_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ranger_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ranger_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ranger_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ranger_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "spear_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "spear_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "spear_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "spear_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "spear_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ivan_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ivan_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ivan_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ivan_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ivan_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ragna_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ragna_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ragna_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ragna_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ragna_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sonogong_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "powered_asd_gun.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sonogong_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sonogong_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sonogong_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dongsu_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dongsu_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dongsu_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dongsu_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dongsu_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "indian_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "indian_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "indian_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "indian_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "indian_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hazama_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hazama_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hazama_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hazama_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hazama_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rockstar_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rockstar_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rockstar_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rockstar_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rockstar_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changchun_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changchun_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changchun_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changchun_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changchun_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "werewolf_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bomberman_cap_mine.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "werewolf_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "werewolf_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "werewolf_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "werewolf_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "werewolf_hand01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "may_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "may_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "may_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "may_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "may_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "muaythai_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "muaythai_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "muaythai_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "muaythai_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "refud_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "refud_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "refud_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "refud_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gatotkaca_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gatotkaca_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gatotkaca_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gatotkaca_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rachel_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rachel_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rachel_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rachel_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "iljimae_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "iljimae_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "iljimae_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "iljimae_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "iljimae_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hong_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hong_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hong_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hong_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witch_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witch_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witch_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witch_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mechanic_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chemical_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mechanic_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mechanic_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "Mechanic_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mechanic_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arthur_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arthur_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arthur_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arthur_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arthur_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jowoon_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jowoon_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jowoon_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jowoon_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "warmachine_cap_gun.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "card_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "card_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "card_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "card_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "powered_ad_gun.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "barbarian_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "barbarian_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "barbarian_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "barbarian_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "iori_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "iori_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "iori_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dartagnan_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dartagnan_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dartagnan_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dartagnan_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "graffiti_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "graffiti_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "graffiti_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "graffiti_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "graffiti_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "haohmaru_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "haohmaru_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "haohmaru_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "haohmaru_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phantom_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phantom_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phantom_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sorcerer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sorcerer_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sorcerer_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mai_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mai_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mai_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mai_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mai_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "wind_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "wind_hat.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "wind_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "wind_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "forcer_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "forcer_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "forcer_cap.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "tex": "mira_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mira_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mira_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mira_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mira_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mira_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lucifer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lucifer_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lucifer_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lucifer_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lucifer_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kyo_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kyo_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kyo_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kyo_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "desp_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "desp_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "desp_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "desp_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "desp_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nakoruru_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nakoruru_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nakoruru_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nakoruru_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nakoruru_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nakoruru_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nakoruru_hand.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cyborg_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cyborg_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cyborg_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cyborg_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cyborg_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cyborg_cap_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cyborg_body_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "michael_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "angel_ring_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "angel_ring_eff_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "simple_lm03.dds",
+   "fmt": "DXT1",
+   "w": 32,
+   "h": 128
+  },
+  {
+   "tex": "michael_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "doggaebi_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "doggaebi_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "doggaebi_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "doggaebi_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kumiho_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kumiho_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kumiho_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kumiho_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "peterpan_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "peterpan_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "peterpan_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "peterpan_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rider_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rider_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rider_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rider_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rider_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rider_spear.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "succu_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "succu_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "succu_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "succu_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "succu_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "android_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "android_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "android_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "android_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trinity_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trinity_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trinity_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trinity_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trinity_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trinity_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trinity_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hwarang_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hwarang_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hwarang_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hwarang_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "windrunner_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "windrunner_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "windrunner_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "windrunner_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "windrunner_weapon_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "windrunner_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "windrunner_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "windrunner_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "shaolin_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shaolin_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shaolin_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shaolin_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "anubis_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "anubis_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "anubis_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "anubis_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kali_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kali_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kali_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kali_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kali_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "skadi_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "skadi_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "skadi_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "demonthief_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "demonthief_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "demonthief_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "demonthief_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinmori_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinmori_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinmori_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "jinmori_bong.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "vampire_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "vampire_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "vampire_hat.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vampire_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "projectk_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "projectk_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "projectk_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "projectk_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "projectk_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hakumen_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hakumen_cap01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hakumen_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hakumen_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "devil_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "devil_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "devil_hand.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "devil_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "devil_wing.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "servant_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "servant_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "servant_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "servant_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "servant_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "flashman_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "flashman_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "flashman_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "flashman_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "flashman_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "evy_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "evy_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "evy_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "evy_body_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "evy_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "evy_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "evy_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "evy_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "psychometry_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "psychometry_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "psychometry_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "psy_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "psychometry_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "suddenattack_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "suddenattack_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "suddenattack_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "suddenattack_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "suddenattack_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "slasher_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "slasher_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "slasher_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "slasher_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "slasher_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "topplate_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "topplate_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "topplate_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "topplate_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "earthmage_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "earthmage_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "earthmage_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "earthmage_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "titan_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "titan_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "titan_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "titan_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "boomerang.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "timespace_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jumper.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jumper_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "timespace.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kimyunseong_body.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "kimyunseong_cap.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "kimyunseong_weapon.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "kaelthas_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kaelthas_weapon.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kaelthas_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kaelthas_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "galaxy_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "galaxy_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "galaxy_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "galaxy_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonslayer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonslayer_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonslayer_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonslayer_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonslayer_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nangin_body.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nangin_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nangin_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nangin_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nangin_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "striker_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "striker_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "striker_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "stryker_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "striker_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "donquixote_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "donquixote_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "donquixote_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "donquixote_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonnest_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonnest_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonnest_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonnest_body02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dragonnest_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "thunderbird_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "thunderbird_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "thunderbird_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "thunderbird_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "thunderbird_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "alice_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "alice_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "alice_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "alice_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "alice_machinegun.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "alice_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "alice_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "alice_body01_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "brucelee_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "brucelee_ex1_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "valkyrie_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "valkyrie_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "valkyrie_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "valkyrie_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "valkyrie_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "valkyrie_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "parkilpyo_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "earthquake_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "earthquake_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "earthquake_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "earthquake_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jack_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jack_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "jack_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jack_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jack_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "pentjaksilat_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "pentjaksilat_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "pentjaksilat_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shadowranger_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shadowranger_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shadowranger_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "shadowranger_weapon.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dark_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dark_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dark_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dark_body02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "instantmove_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "instantmove_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "instantmove_weapon.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "instantmove_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "engineer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "engineer_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "engineer_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "engineer_hand.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "geomje_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "geomje_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "geomje_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "geomje_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "zeus_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "zeus_cap.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "zeus_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "zeus_body02.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "saber_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "saber_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "saber_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "saber_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "saber_body02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "outboxer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "outboxer_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "outboxer_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "outboxer_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathangel_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathangel_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathangel_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathangel_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathangel_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hades_body01.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hades_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hades_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hades_weapon.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hades_body02.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "magicsword_body01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "magicsword_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "magicsword_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "magicsword_cloak.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "magicsword_body02.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nata_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nata_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nata_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nata_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "yisunsin_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "yisunsin_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "yisunsin_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "yisunsin_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "yisunsin_body02.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "researcher_body01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "researcher_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "researcher_cloak.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "researcher_body01_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "researcher_weapon.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "blade_body.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "blade_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "blade_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "blade_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "blade_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "bullfight_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bullfight_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bullfight_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "bullfight_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "woochi_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "woochi_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "woochi_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "woochi_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sawang_body01.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sawang_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sawang_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "sawang_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chemical_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chemical_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chemical_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chemical_weapon.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "chainmagician_body_01.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chainmagician_cap.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "chainmagician_body_02.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chainmagician_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "chainmagician_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "redhood_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "redhood_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "redhood_cloak.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "redhood_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "redhood_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "strider_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "strider_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "strider_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "strider_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nephilim_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nephilim_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nephilim_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nephilim_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "apostate_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "apostate_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "apostate_weapon.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mutant_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mutant_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mutant_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mutant_hand.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "ganesha_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ganesha_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ganesha_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ganesha_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mirwarrior_body01.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mirwarrior_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mirwarrior_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mirwarrior_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cuchulain_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cuchulain_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cuchulain_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cuchulain_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "galford_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "galford_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "galford_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "galford_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gwimusa_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "gwimusa_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "gwimusa_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "gwimusa_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "druid_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "druid_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "druid_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "druid_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "druid_bear_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "druid_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2015_korean_body01.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2015_korean_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2015_korean_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "darksith_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "darksith_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "darksith_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "darksith_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "darksith_weapon.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "predator_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "predator_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "predator_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "predator_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "predator_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crow_body01.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "crow_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "crow_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "crow_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "soulmaster_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "soulmaster_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "soulmaster_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "soulmaster_paper.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "blackspear_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "blackspear_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "blackspear_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "blackspear_body02.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "blackspear_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mephisto_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mephisto_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mephisto_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mephisto_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gunner_body01.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gunner_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gunner_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gunner_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gunner_body02.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "powered_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "powered_cap.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "powered_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trap_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trap_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trap_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "trap_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bangtan_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bangtan_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bangtan_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bangtan_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witchdoctor_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witchdoctor_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witchdoctor_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witchdoctor_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witchdoctor_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "surfing_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "surfing_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "surfing_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "surfing_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bf_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bf_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bf_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bf_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinyoung_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinyoung_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinyoung_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinyoung_body_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinyoung_weapon_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinyoung_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinyoung_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "uriel_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "uriel_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "uriel_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "uriel_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "patriot_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "patriot_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "patriot_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "patriot_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "pungsin_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "pungsin_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "pungsin_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "warpman_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "warpman_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "warpman_cloak.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "warpman_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2014santa_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2014santa_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2014santa_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "drill_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "drill_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "drill_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "drill_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "stranger_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "stranger_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "stranger_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "stranger_weapon.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gargoyle_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gargoyle_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gargoyle_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gargoyle_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hacker_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hacker_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hacker_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hacker_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cannon_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cannon_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cannon_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cannon_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "magicengineer_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "magicengineer_cap.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "magicengineer_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "magicengineer_hand.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "magicengineer_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "jinrah_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinrah_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jinrah_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kungfumaster_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kungfumaster_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kungfumaster_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kungfumaster_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nightday_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nightday_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nightday_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nightday_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "azazel_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "azazel_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "azazel_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "azazel_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "megaagent_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "megaagent_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "megaagent_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "megaagent_weapon_02.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "neo_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "neo_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "neo_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "neo_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2013santa_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2013santa_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "2013santa_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2013santa_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2017santa_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jackfrost_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jackfrost_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jackfrost_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "jackfrost_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "automaton_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "automaton_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "automaton_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "automaton_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gardener_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gardener_cap_hw.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gardener_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gardener_body_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gardener_weapon_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gardener_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gardener_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "megabat_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "megabat_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "superman_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "megabat_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "megabat_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "ufc_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ufc_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ufc_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ufc_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ufc_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "soccer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "soccer_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "soccer_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cross_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cross_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cross_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cross_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bubble_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bubble_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bubble_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bubble_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bubble_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changeon_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changeon_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changeon_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changeon_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mulim_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "mulim_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mulim_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mulim_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ghost_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ghost_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "ghost_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ghost_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "slaf_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "slaf_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "slaf_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "slaf_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "odin01_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "odin_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "odin.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "odin01_hand.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "odin_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hanzo_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hanzo_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hanzo_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hanzo_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phoenix_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phoenix_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phoenix_weapon.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phoenix_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phoenix_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tgate_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tgate_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tgate_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tgate_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "omen_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "omen_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "omen_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "omen_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "madblaster_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "madblaster_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "madblaster_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "madblaster_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "spider_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "spider_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "spider_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "spider_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lupin_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lupin_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lupin_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lupin_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lupin_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "midnight_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "midnight_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "midnight_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "midnight_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "midnight_weapon02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rocketlauncher_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rocketlauncher_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rocketlauncher_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rocketlauncher_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rocketlauncher_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rocketlauncher_ad_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dimension_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dimension_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dimension_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "paparazzi_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "countermine_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "paparazzi_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "paparazzi_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "paparazzi_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "paparazzi_ad_camera.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "tyr_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tyr_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tyr_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "tyr_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nuclearsoldier_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nuclearsoldier_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nuclearsoldier_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nuclearsoldier_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "frozen_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "frozen_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "frozen_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "frozen_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "poseidon_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "poseidon_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "poseidon_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "skywalker_body.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "skywalker_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "skywalker_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "skywalker_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gwonwang_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gwonwang_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gwonwang_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gwonwang_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gwonwang_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "genesis_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "genesis_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "genesis_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "genesis_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lily_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lily_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lily_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lily_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lily_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "heracles_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "heracles_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "heracles_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "heracles_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "size_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "size_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "size_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "size_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "pokeball_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "eva_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "eva_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "eva_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "eva_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "magnet_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "magnet_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "magnet_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "magnetic_weapon_02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "magnet_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "taoist_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "taoist_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "taoist_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "taoist_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "guardian_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "guardian_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "guardian_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "guardian_weapon_02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "guardian_body02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vanish_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vanish_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vanish_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vanish_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "demonlord_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "demonlord_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "demonlord_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "demonlord_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "medium_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "medium_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "medium_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "medium_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "furious_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "furious_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "furious_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "furious_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "liquid_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "liquid_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "liquid_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gigasuit_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gigasuit_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gigasuit_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gigasuit_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "warmachine_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "warmachine_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "warmachine_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "warmachine_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "royalguard_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "royalguard_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "royalguard_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "royalguard_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bari_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bari_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bari_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bari_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bari_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fenrir_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fenrir_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fenrir_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fenrir_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "avanger_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "avanger_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "avenger_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "avenger_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "avenger_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "exile_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "exile_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "exile_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "exile_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "asura_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "asura_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "asura_cloak.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "asura_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "asura_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vulcan_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vulcan_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vulcan_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vulcan_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "vulcan_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "floria_body_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "floria_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "floria_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "floria_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "floria_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "desperado_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "desperado_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "desperado_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "desperado_hand.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "desperado_weapon.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nuada_body.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nuada_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nuada_cloak.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nuada_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "nuada_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "alchemist_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "alchemist_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "alchemist_cloak.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "alchemist_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "alchemist_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "freischutz_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "freischutz_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "freischutz_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "freischutz_weapon_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "transcend_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "transcend_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "transcend_cloak.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "transcend_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "elaim_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "elaim_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "elaim01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "elaim_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lichking_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lichking_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lichking_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lichking_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "priest_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "priest_biretta.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "priest_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "priest_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "parasite_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "parasite_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "parasite_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "parasite_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "breaker_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "breaker_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "breaker_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "breaker_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "giant_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "giant_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "giant_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "giant_hand.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "karna_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "karna_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "karna_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "karna_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "glacies_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "glacies_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_medic_body01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_medic_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_medic_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_medic_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_ice_body01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_ice_cap.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_ice_cloak.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_ice_body02.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_ice_weapon.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "guanwoo_cap_cn.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "guanwoo_paper_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "guanwoo_body_cn_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "guanwoo_weapon_cn.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "layairama_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "layairama_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "layairama_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "layairama_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gfriend_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "gfriend_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "gfriend_body02_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "walker_power_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gfriend_body02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gfriend_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "gfriend_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "gfriend_body01_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gfriend_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hair_01_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_01_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_02_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_02_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_03_1.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "hair_03_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_04_1.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "hair_04_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_05_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_05_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_06_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_06_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_07_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_07_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_08_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_08_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_09_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_09_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_10_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_10_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_11_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_11_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_12_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_12_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_13_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_13_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_14_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_14_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_15_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_15_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_16_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_16_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_17_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_17_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_18_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_18_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_19_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_19_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_20_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_20_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_21_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_21_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_22_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_22_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_23_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_23_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_24_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_25_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_25_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_26_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_26_1_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_27_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_27_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_28_1.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_28_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_29_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_29_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_30_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_30_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_31_1.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_31_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_32_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_32_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_33_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_33_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_34_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_34_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_35_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_35_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_36_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_36_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_37_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_37_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_38_1.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_38_1_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_39_1.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_39_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hair_40_1.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "hair_40_1_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "angkorwat01_lm.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "tex": "angkorwat02_lm.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "tex": "angkorwat03_lm.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "tex": "face_human_man_1.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_1_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "construct_bg_lm.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "00.dds",
+   "fmt": "DXT1",
+   "w": 64,
+   "h": 64
+  },
+  {
+   "tex": "developer_k_face.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "simple_lm02.dds",
+   "fmt": "DXT1",
+   "w": 32,
+   "h": 128
+  },
+  {
+   "tex": "eff_fenrir_eye_01.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "eff_fenrir_eye_02.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "eff_ufo.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "flyingship_glow.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_100_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_101_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_102_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_103_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_104_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_105_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_106_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_107_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_108_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_109_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_10_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_110_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_111_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_112_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_113_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_114_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_115_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_116_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_11_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_12_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_13_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_14_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_15_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_16_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_17_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_18_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_19_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_20_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_21_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_22_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_23_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_24_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_25_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_26_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_27_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_28_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_29_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_2_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_30_hw.dds",
+   "fmt": "DXT3",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_31_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_32_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_33_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "face_34_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_35_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_36_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "face_37_hw.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "badgangsi_coffin.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bladetop_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cannon_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "caribbeanbay03_lm.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "tex": "2014_galaxy_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2014_red_soccer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2014_white_soccer_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2015kaelthas_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2016kumiho_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2019christmas_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2019limited_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "acer_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arabian_body_01.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "arang_body01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "army_body_01.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "assassin_ex1_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "avatar_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "badgangsi_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bboy_body.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "billiards_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bishop_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "blaze_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "botanist_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "brucelee_body_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "brucelee_body_02.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "brucelee_body_03.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "brujo_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bugs_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "buster_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "checkmate_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chef_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chenhwang_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "corpse_ex1_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "countermine_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "craider_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crasher_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crazy_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "crescendo_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "daemodal_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "deathknight_body_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "demigod_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "demolisher_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "eclipse_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "elaser_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "emperor_body01.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "energy_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "explorer_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fighter_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "figureskating_body.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "fire_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "fireman_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ghostshadow_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gladiator_ex1_body.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "godfather_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "gravity_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "guanwoo_body_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "hermit_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ice_body_01.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "iceman_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "idol_body.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "impact_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "imperial_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "indian_ex1_body.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "infinity_body02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "joker_body_01.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "king_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "knight_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "korean_body.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "korean_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "kurma_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "lich_ex1_body.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "lightning_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "machinegunner_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "madboy_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "mafia_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "martialarts_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "medic_body_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "medic_body_02_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "metal_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "colosseum01_bottom.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "colosseum02_bottom.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "boxer_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "engineer_weapon_dummy.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "stone.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "etcmotion_181_flower_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "gardener_flower_blue.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "gardener_flower_red.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "hc_lm.dds",
+   "fmt": "DXT1",
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "tex": "costume_033_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_034_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_035_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_036.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "tex": "costume_037.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "tex": "costume_038.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "tex": "costume_039_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_039_body_hw01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_040_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_040_body_hw01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_041_body01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_041_body_hw01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_042_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_042_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_043_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_043_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_044_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_044_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_045_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_045_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_046_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_046_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_047_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_047_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_048_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_048_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_049_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_049_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_050_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_050_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_051_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_051_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_053_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_053_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_053_hand.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "costume_053_hand_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "costume_054_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_054_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_055_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_055_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_056_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_056_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_057_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_057_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_058_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_058_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_059_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_059_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "costume_060_body.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2014_stick_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "2015kaelthas_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2016kumiho_cloak.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "2019christmas_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2019limited_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2022_christmas_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2022prince_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2022prince_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2022prince_cloak_rose.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "acer_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "angel_wing.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "angel_wing_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "army_backpack_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "arthur_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "assassin_ex1_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "asura_cloak_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "automaton_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "avatar_cloak.dds",
+   "fmt": "DXT3",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "azazel_devil_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "ps_backwall.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 512
+  },
+  {
+   "tex": "badgangsi_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bf_cloak_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "tree02.dds",
+   "fmt": "DXT3",
+   "w": 1024,
+   "h": 256
+  },
+  {
+   "tex": "bishop_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "blaze_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "blaze_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bomberman_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "botanist_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "brucelee_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bubble_cloak_seahorse.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bugs_cloak.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "buster_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_ex1_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "caribbeanbay_bg_01.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 128
+  },
+  {
+   "tex": "tree06.dds",
+   "fmt": "DXT5",
+   "w": 1024,
+   "h": 256
+  },
+  {
+   "tex": "changeon_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changeon_cloak_machine.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "checkmate_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chef_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "chenhwang_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chicken_cloak.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "clone_cloak01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "clone_cloak02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cn_captain_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_knight_cloak.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_walker_cloak.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "2013_santa_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "2013_santa_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "2014_instantmove_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "2014_jack_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "2015kaelthas_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2016kumiho_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2019christmas_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2019christmas_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2019limited_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2019limited_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2022_christmas_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "2022prince_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "amber_armor.dds",
+   "fmt": "DXT1",
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "tex": "anubis_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "apostate_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "arang_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arang_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "army_hat_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "army_helmet_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "arthur_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "assassin_ex1_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "automaton_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "avenger_cap_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "azazel_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "badgangsi_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "barbarian_cap_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "beast_cap.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bf_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bishop_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bishop_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "blaze_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bomberman_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bomberman_cap_mine_exp.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "botanist_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "boxer_glove_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "brujo_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "bugs_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "pve_bee_dummy.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 128
+  },
+  {
+   "tex": "bullfight_cap_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "buster_cap.dds",
+   "fmt": "DXT3",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cannon_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capo_trail_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 128
+  },
+  {
+   "tex": "capoeira_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_ex1_body.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "capoeira_ex1_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_ex1_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_ex1_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "capoeira_ex1_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "captain_body_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "captain_body_01_hw01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "captain_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "dynamite.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "captain_hat_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "captain_parrot_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "card_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changchun_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changchun_dummy_cap.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "changchun_dummy_cap_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "changeon_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changeon_cap_machine.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "checkmate_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "checkmate_cap_horse_01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "chenhwang_cap.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "cn_captain_body01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_captain_body_hw01.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_captain_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_ice_cap_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_knight_cap.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_knight_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "cn_medic_cap_hw.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "boxer_belt_01.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "chainmagician_asd_line_02.dds",
+   "fmt": "DXT5",
+   "w": 128,
+   "h": 64
+  },
+  {
+   "tex": "eff_dimension_ring_lm.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "eff_ring.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 128
+  },
+  {
+   "tex": "eff_trinity_ring.dds",
+   "fmt": "DXT1",
+   "w": 1024,
+   "h": 64
+  },
+  {
+   "tex": "eff_trinity_ring02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 32
+  },
+  {
+   "tex": "flamescion_armor.dds",
+   "fmt": "RGB65",
+   "w": 1024,
+   "h": 1024
+  },
+  {
+   "tex": "magnetic_linghtning_blue.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "magnetic_linghtning_red.dds",
+   "fmt": "DXT1",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "nata_eff_ring_trail.dds",
+   "fmt": "DXT5",
+   "w": 256,
+   "h": 256
+  },
+  {
+   "tex": "solbadguy_belt_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "simple_lm06.dds",
+   "fmt": "DXT1",
+   "w": 128,
+   "h": 256
+  },
+  {
+   "tex": "lancer_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "changchun_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "may_body_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "may_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rachel_body01_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rachel_cap02.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "rachel_cloak_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "witch_body_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "Mechanic_weapon.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phantom_body_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "phantom_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "succu_body_hw.dds",
+   "fmt": "DXT5",
+   "w": 512,
+   "h": 512
+  },
+  {
+   "tex": "servant_cap_hw.dds",
+   "fmt": "DXT1",
+   "w": 512,
+   "h": 512
+  }
+ ]
+}

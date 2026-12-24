@@ -1,0 +1,202 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "102",
+  "assetKey": "hero/102-skeleton-hook",
+  "roleReason": "display_name contains 'hook'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 35
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/vampire_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/vampire_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_vampire_cloak.msh",
+    "map/resource/mesh/drop_vampire_hat.msh",
+    "map/resource/mesh/drop_vampire_weapon.msh",
+    "map/resource/mesh/vampire_cloak.msh",
+    "map/resource/mesh/vampire_hat.msh",
+    "map/resource/mesh/vampire_weapon.msh"
+   ],
+   "nMeshes": 7,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "druid_asd_stun.ani",
+    "guanyu_wounded_weak.ani",
+    "hazama_branch_01.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "mechanic_dash_branch.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_wound_03_action.ani",
+    "public_wound_06_action.ani",
+    "savage_wounded_weak02.ani",
+    "vampire_as_action.ani",
+    "vampire_as_delay.ani",
+    "vampire_as_end.ani",
+    "vampire_as_loop.ani",
+    "vampire_counter_att.ani",
+    "vampire_dash_att_01.ani",
+    "vampire_dash_att_02.ani",
+    "vampire_dash_run.ani",
+    "vampire_defence.ani",
+    "vampire_delay.ani",
+    "vampire_double_jump_bk.ani",
+    "vampire_double_jump_fr.ani",
+    "vampire_double_jump_lt.ani",
+    "vampire_double_jump_rt.ani",
+    "vampire_jump_att_01.ani",
+    "vampire_jump_att_02.ani",
+    "vampire_jump_att_03.ani",
+    "vampire_jump_att_04.ani",
+    "vampire_jump_branch.ani"
+   ],
+   "nAnimRefs": 48
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 104,
+ "name": "Skeleton Hook",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "vampire_body",
+ "mesh": "vampire_body",
+ "controls": [
+  "J  102MS_SD",
+  "K  102MD_AS"
+ ],
+ "gear": [
+  20200,
+  20201,
+  20202,
+  20203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "102-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 1,
+   "recovery": 21,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 4,
+   "knockback": 1,
+   "launchUp": 10,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/003/pistol_shot_00.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "44"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/vampire_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "102-skill2",
+   "kind": "melee",
+   "startup": 9,
+   "active": 18,
+   "recovery": 9,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "vampire_as_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "equip/211020/020_fire.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/vampire_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "AS",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

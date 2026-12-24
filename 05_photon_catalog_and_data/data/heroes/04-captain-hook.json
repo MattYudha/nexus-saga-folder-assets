@@ -1,0 +1,218 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "002",
+  "assetKey": "hero/002-captain-hook",
+  "roleReason": "display_name contains 'hook'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 11,
+   "attributes": 18
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/captain_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/captain_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/captain_hat.msh",
+    "map/resource/mesh/captain_hookbomb.msh",
+    "map/resource/mesh/captain_parrot.msh",
+    "map/resource/mesh/drop_captain_hat.msh",
+    "map/resource/mesh/drop_captain_hookbomb.msh",
+    "map/resource/mesh/drop_captain_parrot.msh",
+    "map/resource/mesh/drop_captain_upper.msh",
+    "map/resource/mesh/drop_pirate_bomb.msh",
+    "map/resource/mesh/pirate_bomb.msh"
+   ],
+   "nMeshes": 10,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_02.ani",
+    "catch_standstun_02.ani",
+    "fire_double_jump.ani",
+    "fire_double_jump_bk.ani",
+    "fire_double_jump_lt.ani",
+    "fire_double_jump_rt.ani",
+    "hook_as_down_delay.ani",
+    "hook_as_rolling.ani",
+    "hook_asd_delay.ani",
+    "hook_asd_end.ani",
+    "hook_asd_loop.ani",
+    "hook_asd_start.ani",
+    "hook_bomb_attack_jumping.ani",
+    "hook_bomb_delay.ani",
+    "hook_bomb_jump_attack_01.ani",
+    "hook_bomb_jump_end.ani",
+    "hook_bomb_jump_ready.ani",
+    "hook_bomb_jumpping.ani",
+    "hook_bomb_normal_throw_01.ani",
+    "hook_bomb_run.ani",
+    "hook_bomb_throw.ani",
+    "hook_branch.ani",
+    "hook_counter_att_01.ani",
+    "hook_dash_action_01.ani",
+    "hook_dash_att_01.ani",
+    "hook_delay.ani",
+    "hook_equip_bomb.ani",
+    "hook_equip_move.ani",
+    "hook_hat_special_delay.ani",
+    "hook_hat_special_end.ani",
+    "hook_hat_special_loop.ani",
+    "hook_hat_special_start.ani"
+   ],
+   "nAnimRefs": 70
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 4,
+ "name": "Captain Hook",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "captain_body",
+ "mesh": "captain_body",
+ "controls": [
+  "J  BombShower",
+  "K  SUPERBOMB"
+ ],
+ "gear": [
+  10200,
+  10201,
+  10202,
+  10203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "002-skill1",
+   "kind": "projectile",
+   "startup": 12,
+   "active": 39,
+   "recovery": 39,
+   "cooldown": 32,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 72,
+   "knockback": 1,
+   "launchUp": 15,
+   "hitStun": 20,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 349 all"
+    },
+    {
+     "tick": 21,
+     "type": "expression",
+     "param": "attack_face.dds 1250 all"
+    },
+    {
+     "tick": 23,
+     "type": "vfx",
+     "param": "hook_special_attack_02.txt"
+    },
+    {
+     "tick": 23,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/002/bomb_throw_02.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 54,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 70,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hook_special_attack_01.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "name/ani contains 'bomb'"
+   }
+  },
+  "skill": {
+   "moveId": "002-skill2",
+   "kind": "projectile",
+   "startup": 2,
+   "active": 5,
+   "recovery": 3,
+   "cooldown": 30,
+   "groundOnly": false,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "projectileSpeed": 12.0,
+   "projectileLife": 90,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hook_asd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "name/ani contains 'bomb'"
+   }
+  }
+ }
+}

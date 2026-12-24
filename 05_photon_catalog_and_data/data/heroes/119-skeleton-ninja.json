@@ -1,0 +1,186 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "117",
+  "assetKey": "hero/117-skeleton-ninja",
+  "roleReason": "display_name contains 'ninja'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 56
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/kaelthas_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/kaelthas_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_kaelthas_weapon.msh",
+    "map/resource/mesh/kaelthas_cap.msh",
+    "map/resource/mesh/kaelthas_cloak.msh",
+    "map/resource/mesh/kaelthas_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "blackspear_ad_action.ani",
+    "boomerang_stun.ani",
+    "eclipse_asd_att.ani",
+    "eclipse_asd_delay.ani",
+    "eclipse_asd_floating.ani",
+    "eclipse_asd_fly_delay.ani",
+    "eclipse_asd_fly_move.ani",
+    "guanyu_wounded_weak.ani",
+    "kaelthas_branch_01.ani",
+    "kaelthas_charge_att_01.ani",
+    "kaelthas_charge_att_02.ani",
+    "kaelthas_charge_att_02_move.ani",
+    "kaelthas_dash_att_01.ani",
+    "kaelthas_dash_att_02.ani",
+    "kaelthas_dash_branch_01.ani",
+    "kaelthas_dash_branch_02.ani",
+    "kaelthas_dash_charge_att.ani",
+    "kaelthas_dash_run.ani",
+    "kaelthas_defence.ani",
+    "kaelthas_delay.ani",
+    "kaelthas_double_jump_bk.ani",
+    "kaelthas_double_jump_fr.ani",
+    "kaelthas_double_jump_lt.ani",
+    "kaelthas_double_jump_rt.ani",
+    "kaelthas_extend_jumpping.ani",
+    "kaelthas_jump_att_01.ani",
+    "kaelthas_jump_branch.ani",
+    "kaelthas_jump_charge_att.ani",
+    "kaelthas_jump_end.ani",
+    "kaelthas_jumpping.ani",
+    "kaelthas_nor_att_01.ani",
+    "kaelthas_nor_att_02.ani"
+   ],
+   "nAnimRefs": 52
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 119,
+ "name": "Skeleton Ninja",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / mid-or-unknown",
+ "portrait": "kaelthas_body",
+ "mesh": "kaelthas_body",
+ "controls": [
+  "J  117MS_SD",
+  "K  117ES_rolling_as"
+ ],
+ "gear": [
+  21700,
+  21701,
+  21702,
+  21703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "117-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "117-skill2",
+   "kind": "lunge",
+   "startup": 0,
+   "active": 1,
+   "recovery": 18,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 6.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "rolling_as_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 15,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "dashTicks": 1,
+   "invulnTicks": 1,
+   "_ls": {
+    "source": "extracted/rs/resource/animation/rolling_as_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "117. L111 엘리오 롤링",
+    "kindReason": "name/ani contains 'roll'"
+   }
+  }
+ }
+}

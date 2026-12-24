@@ -1,0 +1,364 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "049",
+  "assetKey": "hero/049-capoeira",
+  "roleReason": "display_name contains 'capoeira'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 8,
+   "attributes": 46
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/capoeira_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/capoeira_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/capoeira_cap.msh",
+    "map/resource/mesh/capoeira_cloak.msh",
+    "map/resource/mesh/capoeira_weapon.msh"
+   ],
+   "nMeshes": 4,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "buster_asd_action.ani",
+    "buster_asd_delay.ani",
+    "capo_ad_action.ani",
+    "capo_ad_delay.ani",
+    "capo_as_action.ani",
+    "capo_as_attack_01.ani",
+    "capo_as_attack_02.ani",
+    "capo_as_delay.ani",
+    "capo_as_stun.ani",
+    "capo_asd_action.ani",
+    "capo_asd_delay.ani",
+    "capo_asd_end.ani",
+    "capo_asd_end_stun.ani",
+    "capo_asd_loop.ani",
+    "capo_asd_loop_stun.ani",
+    "capo_branch_01.ani",
+    "capo_branch_02.ani",
+    "capo_branch_03.ani",
+    "capo_branch_04.ani",
+    "capo_branch_05.ani",
+    "capo_charge_att_01.ani",
+    "capo_charge_att_01_return.ani",
+    "capo_charge_att_02.ani",
+    "capo_charge_att_02_return.ani",
+    "capo_charge_att_03.ani",
+    "capo_charge_att_03_return.ani",
+    "capo_charge_att_04.ani",
+    "capo_charge_att_04_return.ani",
+    "capo_charge_att_05.ani",
+    "capo_charge_att_05_return.ani",
+    "capo_charge_att_06.ani"
+   ],
+   "nAnimRefs": 87
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 51,
+ "name": "Capoeira",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "capoeira_body",
+ "mesh": "capoeira_body",
+ "controls": [
+  "J  049MS_SD",
+  "K  049MS_ASD"
+ ],
+ "gear": [
+  14900,
+  14901,
+  14902,
+  14903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "049-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 120,
+   "recovery": 12,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 36,
+   "knockback": 2,
+   "launchUp": 8,
+   "hitStun": 24,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 2200 all"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "r_foot 1.2 1.2 1.2 50"
+    },
+    {
+     "tick": 4,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_02.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "r_foot"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "l_foot 1.2 1.2 1.2 50"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "l_foot"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "capo_sd_action.txt"
+    },
+    {
+     "tick": 16,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_02.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": "capo_sd_action.txt"
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": "capo_sd_action.txt"
+    },
+    {
+     "tick": 53,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 54,
+     "type": "vfx",
+     "param": "r_foot"
+    },
+    {
+     "tick": 58,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_02.wav"
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": "r_foot"
+    },
+    {
+     "tick": 60,
+     "type": "vfx",
+     "param": "l_foot"
+    },
+    {
+     "tick": 66,
+     "type": "vfx",
+     "param": "capo_sd_action.txt"
+    },
+    {
+     "tick": 67,
+     "type": "vfx",
+     "param": "l_foot"
+    },
+    {
+     "tick": 70,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_02.wav"
+    },
+    {
+     "tick": 84,
+     "type": "vfx",
+     "param": "capo_sd_action.txt"
+    },
+    {
+     "tick": 102,
+     "type": "vfx",
+     "param": "capo_sd_action.txt"
+    },
+    {
+     "tick": 102,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 108,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 109,
+     "type": "vfx",
+     "param": "r_foot"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/capo_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "049-skill2",
+   "kind": "melee",
+   "startup": 24,
+   "active": 24,
+   "recovery": 24,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 32,
+   "knockback": 8,
+   "launchUp": 2,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 350 all"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "capo_asd_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": "l_foot 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 21,
+     "type": "expression",
+     "param": "attack_face.dds 550 all"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "l_foot"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 45,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 55,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 56,
+     "type": "vfx",
+     "param": "tiger_jump_end.txt"
+    },
+    {
+     "tick": 68,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/capo_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

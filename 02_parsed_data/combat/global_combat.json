@@ -1,0 +1,1957 @@
+{
+ "schema": "nexus.combat.v1",
+ "global": {
+  "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\sp2_char.ini",
+  "meta": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\sp2_char.ini",
+   "bytes": 60751,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 22,
+   "n_keys": 1366,
+   "dup_keys": 0,
+   "n_disabled_keys": 12,
+   "n_bad_lines": 0
+  },
+  "banner_by_section": {
+   "char_growth_info": "기본육성",
+   "levelup": "캐릭터 즉시 교체시 점프 파워(공중교체) 2020.07.24; 캐릭터 즉시 교체 게이지 회복량; 체력, 이동속도; 겹침 방지율; 힘충돌시 추가율; 용병 교체; 무적 (피격무시 / 피해율 & 표현 / 대화상태); 무적시간 (기본 / 기립 / 시작 / 교체); 무적효과; 시선; 드랍존 딜레이; 스킬 착지딜레이; 점프 공격 높이 / 속도; 대시 체크 시간 / 실패 시간; 반격 (약/강/방어); 공격키 조작 이동 속도 비율; 캔슬 버프; 타격 경직 시간 (delay + damage * rate = 경직시간ms); 죽움 경직 시간; 판정 각도; 약 / 강공격 / 방어파괴 방어율 (0 = 100%); 방어피격중 방어가능 시간 비율; 방어키 조작 이동 속도 비율; 약피격 / 약경직 / 약밀림 / 강경직 / 강밀림; 0.405s / 0.81s  / 0.63s  / 2.0s   / 2.0s); 피해율 (후면 / 다운 / 공중 / 빙결) (1 = 100%); 공중 띄움 감소율; 바운딩 중력 증가; 납작 피격 확대/축소; 죽음 표현 / 동작 시간; 기립 감소 / 최소 시간; 기본 피격 이펙트; 스킬무적중 피격시 ShakeCamera; 일정시간 대기상태 유지시 특수동작 발생; 스킬 체크 시간; 집기 제한 시간; 팀원판; 챔피온; 등장 이펙트; 보스 이펙트; PvE 이모티콘; 킬/데스 효과음; 자신 표시 아이콘 오프셋; 이모티콘  (대시 / 무적 / 종료 / 킬 / 데스 / 집기 / 콤보 / 저항 / 불가); 낙하; 오늘의 모드 UI; 미사용; KO시 HP 회복률( Max * rate ); 세트 (게이지 회복률 / 이펙트; 게이지 (최대량 / 회복 / 필살기 준비); 그레이드 업 확대/축소; 강피격 동작 구분; 레벨업",
+   "recovery_gauge": "페소; 스킬/체력; 소극적 플레이 : 1단계 페널티; 2단계 페널티; 스킬 회복",
+   "catch": "미사용",
+   "developerK": "공용; 등장; 종료; 죽음 동작; NPC 죽음 동작 (Type 0인 NPC에만 적용); 계급업 - NPC; 특별 동작; 개발자K; 임시 상태; 코인 부활 무적; 강시 변신; 개발자 K",
+   "character1": "Human Man",
+   "character2": "Elf Man",
+   "character3": "Dwarf Man",
+   "character4": "Human Woman",
+   "character5": "Elf Woman",
+   "character6": "Dwarf Woman"
+  },
+  "combo": {
+   "skill_combo_time": 2000,
+   "skill_fire_add_time": 2000,
+   "skill_combo_view_cnt": 2,
+   "skill_combo_max_cnt": 70,
+   "skill_combo_5_sound": "impact/combo/05_combo.wav",
+   "skill_combo_10_sound": "impact/combo/10_combo.wav",
+   "skill_combo_20_sound": "impact/combo/20_combo.wav",
+   "skill_combo_30_sound": "impact/combo/30_combo.wav",
+   "skill_combo_40_sound": "impact/combo/40_combo.wav",
+   "skill_combo_50_sound": "impact/combo/50_combo.wav",
+   "skill_combo_60_sound": "impact/combo/60_combo.wav",
+   "skill_combo_70_sound": "impact/combo/70_combo.wav",
+   "kill_combo_max_cnt": 8
+  },
+  "combo_notes": {},
+  "auto_target": {
+   "target_range": 300.0,
+   "min_target_angle": 30.0,
+   "max_target_angle": 120.0
+  },
+  "auto_target_notes": {},
+  "hp_gauge": {
+   "gauge_tic": 75,
+   "alpha_tic": 75
+  },
+  "hp_gauge_notes": {},
+  "animation": {
+   "ani_hand_delay": "public_delay.ani",
+   "ani_hand_jump_ready": "public_jump_ready.ani",
+   "ani_hand_jumpping": "public_jumpping.ani",
+   "ani_hand_jump_end": "public_jump_end.ani",
+   "ani_hand_dashrun": "public_dash_run.ani",
+   "ani_empty_attackrun": "public_normal_run.ani",
+   "ani_pick_item": "public_pickup.ani",
+   "ani_rope_delay": "char_rope_delay.ani",
+   "ani_rope_move": "char_rope_move.ani",
+   "ani_rope_damage": "char_rope_damage.ani",
+   "ani_rope_getup": "char_rope_getup.ani",
+   "ani_rope_jump_ready": "char_rope_jumpready.ani",
+   "ani_rope_jumpping": "char_rope_jumpping.ani",
+   "ani_rope_jump_landing": "char_rope_jumplanding.ani",
+   "ani_rope_down": "char_rope_down01.ani",
+   "ani_rope_blow": "char_rope_down.ani",
+   "ani_rope_blow_down": "char_rope_down02.ani",
+   "ani_dorp_down_action": "public_drop_01_fr.ani",
+   "ani_fall_down_action": "public_fall_01_fr.ani",
+   "ani_fall_back_down_action": "public_fall_01_bk.ani",
+   "ani_jump_ko_action": "public_wound_01_action_fr.ani",
+   "ani_backjump_ko_action": "public_wound_01_action_bk.ani",
+   "ani_blow_push": "public_wound_02_action2_fr.ani",
+   "ani_blow_getup": "public_getup_01_fr.ani",
+   "ani_back_blow_getup": "public_getup_01_bk.ani",
+   "ani_ko_action": "public_wound_01_both_fr.ani",
+   "ani_back_ko_action": "public_wound_01_both_bk.ani",
+   "ani_down_ko_action": "public_wound_01_down_fr.ani",
+   "ani_backdown_ko_action": "public_wound_01_down_bk.ani",
+   "ani_ko_action2": "public_wound_07_action_fr.ani",
+   "ani_back_ko_action2": "public_wound_07_action_bk.ani",
+   "ani_down_ko_action2": "public_wound_07_down_fr.ani",
+   "ani_backdown_ko_action2": "public_wound_07_down_bk.ani",
+   "ani_ko_action3": "public_wound_07_action_fr.ani",
+   "ani_back_ko_action3": "public_wound_07_action_bk.ani",
+   "ani_down_ko_action3": "public_wound_08_down_fr.ani",
+   "ani_backdown_ko_action3": "public_wound_08_down_bk.ani",
+   "ani_stand_ko_action": "public_wound_05_action_fr.ani",
+   "ani_back_stand_ko_action": "public_wound_05_action_bk.ani",
+   "ani_stand_ko_down": "public_wound_05_down_fr.ani",
+   "ani_back_stand_ko_down": "public_wound_05_down_bk.ani",
+   "ani_stand_ko2_action": "public_wound_06_action_fr.ani",
+   "ani_back_stand_ko2_action": "public_wound_06_action_bk.ani",
+   "ani_stand_ko2_down": "public_wound_06_down_fr.ani",
+   "ani_back_stand_ko2_down": "public_wound_06_down_bk.ani",
+   "ani_bound_blow_action": "public_wound_09_action_fr.ani",
+   "ani_bound_blow_back_action": "public_wound_09_action_bk.ani",
+   "ani_bound_blow2_action": "public_wound_09_bound_fr.ani",
+   "ani_bound_blow2_back_action": "public_wound_09_bound_bk.ani",
+   "ani_bound_down_action": "public_wound_01_down_fr.ani",
+   "ani_bound_down_back_action": "public_wound_01_down_bk.ani",
+   "ani_bound_rope_blow": "char_rope_down.ani",
+   "ani_bound_rope_blow2": "char_rope_down.ani",
+   "ani_create_char": "public_change_pose.ani",
+   "ani_create_char_effect": "teleport_end.txt",
+   "ani_start_motion": "public_change_pose.ani",
+   "round_end_win_motion": "win_motion_00.ani",
+   "round_end_lose_motion": "defeat_motion_00.ani",
+   "round_end_draw_motion": "draw_motion_00.ani",
+   "ani_die_action": "public_ko_stand_fr.ani",
+   "ani_back_die_action": "public_ko_stand_bk.ani",
+   "ani_blow_die_action": "public_ko_action_fr.ani",
+   "ani_back_blow_die_action": "public_ko_action_bk.ani",
+   "ani_down_blow_die_action": "public_ko_down_fr.ani",
+   "ani_backdown_blow_die_action": "public_ko_down_bk.ani",
+   "ani_npc_die_action": "public_ko_stand_fr.ani",
+   "ani_npc_back_die_action": "public_ko_stand_bk.ani",
+   "ani_npc_blow_die_action": "public_ko_action_fr.ani",
+   "ani_npc_back_blow_die_action": "public_ko_action_bk.ani",
+   "ani_npc_down_blow_die_action": "public_ko_down_fr.ani",
+   "ani_npc_backdown_blow_die_action": "public_ko_down_bk.ani",
+   "ani_grade_up": "rebirth.ani",
+   "ani_grade_up_effect": "",
+   "ani_special_motion": "public_shop_delay.ani",
+   "ani_developerk_motion": "dev_k.ani",
+   "ani_dummy_state_motion": "priest_ad_warp_end.ani",
+   "ani_dummy_state_rate": 0.75,
+   "ani_coin_rebirth_motion": "rebirth.ani",
+   "ani_coin_rebirth_camera": 111,
+   "ani_change_gangsi_motion": "gangsi_change.ani"
+  },
+  "animation_notes": {
+   "ani_bound_blow_action": "Bound Wound"
+  },
+  "getup_refresh": {
+   "getup_time_refresh": 0,
+   "getup_protect_enable": 0
+  },
+  "getup_refresh_notes": {},
+  "common": {
+   "immediately_change_jump_power": 350.0,
+   "immediately_change_delay": 5.0,
+   "immediately_change_run": 3.0,
+   "immediately_change_dash": 3.0,
+   "immediately_change_wound": 3.0,
+   "immediately_change_attack": 0.0,
+   "default_hp": 196.0,
+   "default_speed": 300.0,
+   "collision_box_rate": 0.8,
+   "attack_collision_box_rate": 0.85,
+   "force_power_add_rate": 0.25,
+   "collision_down_force_rate": 0.5,
+   "char_change_wait_time": 0,
+   "char_change_ani": "public_change.ani",
+   "change_char_input_gap": 500,
+   "change_char_enable_cnt": 1,
+   "change_char_input_delay": 1,
+   "ignore_attack_in_protection": 0,
+   "protection_mode_damage_rate": 0.0,
+   "protection_twinkle_gap_time": 50,
+   "protection_line_width": 3.0,
+   "red_protection_color_r": 1.0,
+   "red_protection_color_g": 0.2,
+   "red_protection_color_b": 0.0,
+   "blue_protection_color_r": 0.0,
+   "blue_protection_color_g": 0.6,
+   "blue_protection_color_b": 1.0,
+   "boss_protection_color_r": 1.0,
+   "boss_protection_color_g": 0.7,
+   "boss_protection_color_b": 0.0,
+   "training_protection_color_r": 1.0,
+   "training_protection_color_g": 1.0,
+   "training_protection_color_b": 0.0,
+   "no_input_delay_time": 500,
+   "npc_no_input_delay_time": 2500,
+   "blow_state_protection_time": 500,
+   "start_protection_time": 3000,
+   "start_protection_time2": 5000,
+   "change_char_protect_time": 0,
+   "protection_check_time1": 10000,
+   "protection_check_time2": 0,
+   "red_protection_skin_color_r": 1.0,
+   "red_protection_skin_color_g": 1.0,
+   "red_protection_skin_color_b": 1.0,
+   "red_protection_skin_color_a": 1.0,
+   "blue_protection_skin_color_r": 1.0,
+   "blue_protection_skin_color_g": 1.0,
+   "blue_protection_skin_color_b": 1.0,
+   "blue_protection_skin_color_a": 1.0,
+   "skill_check_time1": 10000,
+   "skill_check_time2": 0,
+   "skill_skin_color_r": 1.0,
+   "skill_skin_color_g": 1.0,
+   "skill_skin_color_b": 1.0,
+   "skill_skin_color_a": 1.0,
+   "sight_range": 500.0,
+   "sight_angle": 90.0,
+   "sight_angle_speed": 2.0,
+   "drop_zone_getup_time": 500,
+   "skill_end_next_jump_land_rate": 1.8,
+   "min_jump_attack_enable_height": 50.0,
+   "jump_max_speed_rate": 1.3,
+   "back_jump_speed_rate": 0.6,
+   "dash_key_check_duration": 300,
+   "extend_dash_check_duration": 250,
+   "dash_upkeep_duration": 250,
+   "dash_cool_time": 0,
+   "exception_dash_fail_duration": 0,
+   "weak_counter_attack_enable": 1,
+   "strong_counter_attack_enable": 1,
+   "defense_reserve_attack_time_rate": 1.0,
+   "attack_max_speed_rate": 0.5,
+   "attack_push_buff": "000_Symbol_Canceal",
+   "ani_stop_default_delay": 100,
+   "ani_stop_delay_rate": 0.2,
+   "ani_stop_loose_rate": 0.5,
+   "ani_stop_skill_default_delay": 100,
+   "ani_stop_skill_delay_rate": 0.2,
+   "ani_stop_skill_loose_rate": 0.5,
+   "kill_ani_stop_default_delay": 3000,
+   "kill_ani_stop_loose_rate": 0.5,
+   "front_side_angle": 190.0,
+   "normal_damage_defense_rate": 0.0,
+   "blow_damage_defense_rate": 0.0,
+   "defense_broken_damage_rate": 1.0,
+   "skill_damage_defense_rate": 0.5,
+   "skill_protect_damage_rate": 0.0,
+   "defense_reserve_defense_enable_rate": 1.0,
+   "defense_max_speed_rate": 0.5,
+   "weak_stiff_rate": 0.81,
+   "mid_stiff_rate": 0.81,
+   "str_stiff_rate": 0.64,
+   "stand_ko_rate": 1.74,
+   "stand_ko2_rate": 1.43,
+   "back_attack_damage_rate": 1.0,
+   "back_attack_gap_time": 0,
+   "blow_state_damage_rate": 0.5,
+   "blow_state_push_power_rate": 0.1,
+   "blow3_state_push_power_rate": 0.3,
+   "blow_state_blow_power_rate": 1.0,
+   "float_state_damage_rate": 0.5,
+   "frozen_damage_rate": 0.5,
+   "floating_blow_down_rate": 0.02,
+   "blow_bound_gravity_cnt": 19,
+   "blow_bound_gravity_amt1": 0.0,
+   "blow_bound_gravity_amt2": 0.0,
+   "blow_bound_gravity_amt3": 0.0,
+   "blow_bound_gravity_amt4": 0.0,
+   "blow_bound_gravity_amt5": 0.0,
+   "blow_bound_gravity_amt6": 20.0,
+   "blow_bound_gravity_amt7": 40.0,
+   "blow_bound_gravity_amt8": 60.0,
+   "blow_bound_gravity_amt9": 80.0,
+   "blow_bound_gravity_amt10": 100.0,
+   "blow_bound_gravity_amt11": 150.0,
+   "blow_bound_gravity_amt12": 200.0,
+   "blow_bound_gravity_amt13": 250.0,
+   "blow_bound_gravity_amt14": 300.0,
+   "blow_bound_gravity_amt15": 400.0,
+   "blow_bound_gravity_amt16": 500.0,
+   "blow_bound_gravity_amt17": 600.0,
+   "blow_bound_gravity_amt18": 700.0,
+   "blow_bound_gravity_amt19": 800.0,
+   "flatten_scale_x": 1.0,
+   "flatten_scale_y": 0.3,
+   "flatten_scale_z": 1.0,
+   "limite_die_fly_time": 3000,
+   "die_action_ani_rate": 0.6,
+   "die_down_action_ani_rate": 0.6,
+   "limite_npc_die_fly_time": 3000,
+   "npc_die_action_ani_rate": 0.6,
+   "npc_die_down_action_ani_rate": 0.6,
+   "fast_getup_value": 400,
+   "min_fast_getup_time_rate": 0.24,
+   "stick_input_gap_time": 50,
+   "char_wound_extra_effect": "wounded_eff.txt",
+   "protect_shake_camera": 46,
+   "kill_shake_camera": 47,
+   "dropped_shake_camera": 48,
+   "owner_dropped_shake_camera": 48,
+   "special_motion_camera": 8,
+   "owner_killed_shake_camera": 47,
+   "check_special_motion_min_time": 10000,
+   "check_special_motion_max_time": 30000,
+   "skill_use_enable_time": 50,
+   "item_pickup_standard_time": 0,
+   "team_circle_check": 0,
+   "red_team_circle": "red_team_circle.txt",
+   "blue_team_circle": "blue_team_circle.txt",
+   "default_shadow": "circle_shadow.txt",
+   "char_change_effect_red": "char_change.txt",
+   "char_change_effect_blue": "char_change.txt",
+   "boss_protect_effect": "boss_protect.txt",
+   "boss_protect_end_effect": "boss_protect_end.txt",
+   "boss_emoticon": "UIIconPack8#boss_%.2d",
+   "boss_scale": 1.5,
+   "boss_man_skeleton": "human_man.skl",
+   "boss_woman_skeleton": "human_woman.skl",
+   "target_command_emoticon": "",
+   "targeting_emoticon": "",
+   "kill_effect_sound": "interface/ceremony/ko_00.wav",
+   "death_effect_sound": "interface/ceremony/death_00.wav",
+   "coin_event_sound": "interface/event_coin_get_02.wav",
+   "owner_icon_offset_x": -18,
+   "owner_icon_offset_y": -51,
+   "owner_icon_offset_y_ex": -126,
+   "only_my_emoticon": 1,
+   "protect_emoticon": "",
+   "start_emoticon": "UIIconPack3#arrow",
+   "disable_dash_emoticon": "UIIconPack2#event_player_no_icon",
+   "exit_room_emoticon": "UIIconPack2#event_player_exit_icon",
+   "kill_emoticon": "UIIconPack2#event_player_devil_icon",
+   "kill_combo_emoticon1": "UIIconPack7#kill_1",
+   "kill_combo_emoticon2": "UIIconPack85#kill_double",
+   "kill_combo_emoticon3": "UIIconPack85#kill_triple",
+   "kill_combo_emoticon4": "UIIconPack85#kill_multi",
+   "kill_combo_emoticon5": "UIIconPack85#kill_fantastic",
+   "kill_combo_emoticon6": "UIIconPack85#kill_increadible",
+   "kill_combo_emoticon7": "UIIconPack85#kill_rampage",
+   "kill_combo_emoticon8": "UIIconPack85#kill_godlike",
+   "kill_combo_max_emoticon": "UIIconPack7#kill_max",
+   "death_emoticon": "UIIconPack2#event_player_toondeath_icon",
+   "enable_pick_item_emoticon": "UIIconPack2#event_player_getitem_icon",
+   "hit_emoticon_blue": "UIIconPack7#combo_hit_blue",
+   "hit_emoticon_red": "UIIconPack7#combo_hit_red",
+   "max_combo_emoticon_blue": "UIIconPack5#combo_blue",
+   "max_combo_emoticon_red": "UIIconPack5#combo_red",
+   "combo_emoticon_blue1": "UIIconPack5#combo_blue",
+   "combo_emoticon_blue2": "UIIconPack5#combo_blue",
+   "combo_emoticon_blue3": "UIIconPack5#combo_blue",
+   "combo_emoticon_blue4": "UIIconPack5#combo_blue",
+   "combo_emoticon_blue5": "UIIconPack5#combo_blue",
+   "combo_emoticon_blue6": "UIIconPack85#combo_blue_coolhit",
+   "combo_emoticon_blue7": "UIIconPack85#combo_blue_coolhit",
+   "combo_emoticon_blue8": "UIIconPack85#combo_blue_coolhit",
+   "combo_emoticon_blue9": "UIIconPack85#combo_blue_coolhit",
+   "combo_emoticon_blue10": "UIIconPack85#combo_blue",
+   "combo_emoticon_blue11": "UIIconPack85#combo_blue_tencombo",
+   "combo_emoticon_blue12": "UIIconPack85#combo_blue_tencombo",
+   "combo_emoticon_blue13": "UIIconPack85#combo_blue_tencombo",
+   "combo_emoticon_blue14": "UIIconPack85#combo_blue_tencombo",
+   "combo_emoticon_blue15": "UIIconPack85#combo_blue_tencombo",
+   "combo_emoticon_blue16": "UIIconPack85#combo_blue_tencombo",
+   "combo_emoticon_blue17": "UIIconPack85#combo_blue_tencombo",
+   "combo_emoticon_blue18": "UIIconPack85#combo_blue_tencombo",
+   "combo_emoticon_blue19": "UIIconPack85#combo_blue_tencombo",
+   "combo_emoticon_blue20": "UIIconPack85#combo_blue",
+   "combo_emoticon_blue21": "UIIconPack85#combo_blue_ultracombo",
+   "combo_emoticon_blue22": "UIIconPack85#combo_blue_ultracombo",
+   "combo_emoticon_blue23": "UIIconPack85#combo_blue_ultracombo",
+   "combo_emoticon_blue24": "UIIconPack85#combo_blue_ultracombo",
+   "combo_emoticon_blue25": "UIIconPack85#combo_blue_ultracombo",
+   "combo_emoticon_blue26": "UIIconPack85#combo_blue_ultracombo",
+   "combo_emoticon_blue27": "UIIconPack85#combo_blue_ultracombo",
+   "combo_emoticon_blue28": "UIIconPack85#combo_blue_ultracombo",
+   "combo_emoticon_blue29": "UIIconPack85#combo_blue_ultracombo",
+   "combo_emoticon_blue30": "UIIconPack85#combo_blue",
+   "combo_emoticon_blue31": "UIIconPack85#combo_blue_amazing",
+   "combo_emoticon_blue32": "UIIconPack85#combo_blue_amazing",
+   "combo_emoticon_blue33": "UIIconPack85#combo_blue_amazing",
+   "combo_emoticon_blue34": "UIIconPack85#combo_blue_amazing",
+   "combo_emoticon_blue35": "UIIconPack85#combo_blue_amazing",
+   "combo_emoticon_blue36": "UIIconPack85#combo_blue_amazing",
+   "combo_emoticon_blue37": "UIIconPack85#combo_blue_amazing",
+   "combo_emoticon_blue38": "UIIconPack85#combo_blue_amazing",
+   "combo_emoticon_blue39": "UIIconPack85#combo_blue_amazing",
+   "combo_emoticon_blue40": "UIIconPack85#combo_blue",
+   "combo_emoticon_blue41": "UIIconPack85#combo_blue_megahit",
+   "combo_emoticon_blue42": "UIIconPack85#combo_blue_megahit",
+   "combo_emoticon_blue43": "UIIconPack85#combo_blue_megahit",
+   "combo_emoticon_blue44": "UIIconPack85#combo_blue_megahit",
+   "combo_emoticon_blue45": "UIIconPack85#combo_blue_megahit",
+   "combo_emoticon_blue46": "UIIconPack85#combo_blue_megahit",
+   "combo_emoticon_blue47": "UIIconPack85#combo_blue_megahit",
+   "combo_emoticon_blue48": "UIIconPack85#combo_blue_megahit",
+   "combo_emoticon_blue49": "UIIconPack85#combo_blue_megahit",
+   "combo_emoticon_blue50": "UIIconPack85#combo_blue",
+   "combo_emoticon_blue51": "UIIconPack85#combo_blue_unstoppable",
+   "combo_emoticon_blue52": "UIIconPack85#combo_blue_unstoppable",
+   "combo_emoticon_blue53": "UIIconPack85#combo_blue_unstoppable",
+   "combo_emoticon_blue54": "UIIconPack85#combo_blue_unstoppable",
+   "combo_emoticon_blue55": "UIIconPack85#combo_blue_unstoppable",
+   "combo_emoticon_blue56": "UIIconPack85#combo_blue_unstoppable",
+   "combo_emoticon_blue57": "UIIconPack85#combo_blue_unstoppable",
+   "combo_emoticon_blue58": "UIIconPack85#combo_blue_unstoppable",
+   "combo_emoticon_blue59": "UIIconPack85#combo_blue_unstoppable",
+   "combo_emoticon_blue60": "UIIconPack85#combo_blue",
+   "combo_emoticon_blue61": "UIIconPack85#combo_blue_superstar",
+   "combo_emoticon_blue62": "UIIconPack85#combo_blue_superstar",
+   "combo_emoticon_blue63": "UIIconPack85#combo_blue_superstar",
+   "combo_emoticon_blue64": "UIIconPack85#combo_blue_superstar",
+   "combo_emoticon_blue65": "UIIconPack85#combo_blue_superstar",
+   "combo_emoticon_blue66": "UIIconPack85#combo_blue_superstar",
+   "combo_emoticon_blue67": "UIIconPack85#combo_blue_superstar",
+   "combo_emoticon_blue68": "UIIconPack85#combo_blue_superstar",
+   "combo_emoticon_blue69": "UIIconPack85#combo_blue_superstar",
+   "combo_emoticon_blue70": "UIIconPack85#combo_blue",
+   "combo_emoticon_red1": "UIIconPack5#combo_red",
+   "combo_emoticon_red2": "UIIconPack5#combo_red",
+   "combo_emoticon_red3": "UIIconPack5#combo_red",
+   "combo_emoticon_red4": "UIIconPack5#combo_red",
+   "combo_emoticon_red5": "UIIconPack5#combo_red",
+   "combo_emoticon_red6": "UIIconPack85#combo_red_coolhit",
+   "combo_emoticon_red7": "UIIconPack85#combo_red_coolhit",
+   "combo_emoticon_red8": "UIIconPack85#combo_red_coolhit",
+   "combo_emoticon_red9": "UIIconPack85#combo_red_coolhit",
+   "combo_emoticon_red10": "UIIconPack85#combo_red",
+   "combo_emoticon_red11": "UIIconPack85#combo_red_tencombo",
+   "combo_emoticon_red12": "UIIconPack85#combo_red_tencombo",
+   "combo_emoticon_red13": "UIIconPack85#combo_red_tencombo",
+   "combo_emoticon_red14": "UIIconPack85#combo_red_tencombo",
+   "combo_emoticon_red15": "UIIconPack85#combo_red_tencombo",
+   "combo_emoticon_red16": "UIIconPack85#combo_red_tencombo",
+   "combo_emoticon_red17": "UIIconPack85#combo_red_tencombo",
+   "combo_emoticon_red18": "UIIconPack85#combo_red_tencombo",
+   "combo_emoticon_red19": "UIIconPack85#combo_red_tencombo",
+   "combo_emoticon_red20": "UIIconPack85#combo_red",
+   "combo_emoticon_red21": "UIIconPack85#combo_red_ultracombo",
+   "combo_emoticon_red22": "UIIconPack85#combo_red_ultracombo",
+   "combo_emoticon_red23": "UIIconPack85#combo_red_ultracombo",
+   "combo_emoticon_red24": "UIIconPack85#combo_red_ultracombo",
+   "combo_emoticon_red25": "UIIconPack85#combo_red_ultracombo",
+   "combo_emoticon_red26": "UIIconPack85#combo_red_ultracombo",
+   "combo_emoticon_red27": "UIIconPack85#combo_red_ultracombo",
+   "combo_emoticon_red28": "UIIconPack85#combo_red_ultracombo",
+   "combo_emoticon_red29": "UIIconPack85#combo_red_ultracombo",
+   "combo_emoticon_red30": "UIIconPack85#combo_red",
+   "combo_emoticon_red31": "UIIconPack85#combo_red_amazing",
+   "combo_emoticon_red32": "UIIconPack85#combo_red_amazing",
+   "combo_emoticon_red33": "UIIconPack85#combo_red_amazing",
+   "combo_emoticon_red34": "UIIconPack85#combo_red_amazing",
+   "combo_emoticon_red35": "UIIconPack85#combo_red_amazing",
+   "combo_emoticon_red36": "UIIconPack85#combo_red_amazing",
+   "combo_emoticon_red37": "UIIconPack85#combo_red_amazing",
+   "combo_emoticon_red38": "UIIconPack85#combo_red_amazing",
+   "combo_emoticon_red39": "UIIconPack85#combo_red_amazing",
+   "combo_emoticon_red40": "UIIconPack85#combo_red",
+   "combo_emoticon_red41": "UIIconPack85#combo_red_megahit",
+   "combo_emoticon_red42": "UIIconPack85#combo_red_megahit",
+   "combo_emoticon_red43": "UIIconPack85#combo_red_megahit",
+   "combo_emoticon_red44": "UIIconPack85#combo_red_megahit",
+   "combo_emoticon_red45": "UIIconPack85#combo_red_megahit",
+   "combo_emoticon_red46": "UIIconPack85#combo_red_megahit",
+   "combo_emoticon_red47": "UIIconPack85#combo_red_megahit",
+   "combo_emoticon_red48": "UIIconPack85#combo_red_megahit",
+   "combo_emoticon_red49": "UIIconPack85#combo_red_megahit",
+   "combo_emoticon_red50": "UIIconPack85#combo_red",
+   "combo_emoticon_red51": "UIIconPack85#combo_red_unstoppable",
+   "combo_emoticon_red52": "UIIconPack85#combo_red_unstoppable",
+   "combo_emoticon_red53": "UIIconPack85#combo_red_unstoppable",
+   "combo_emoticon_red54": "UIIconPack85#combo_red_unstoppable",
+   "combo_emoticon_red55": "UIIconPack85#combo_red_unstoppable",
+   "combo_emoticon_red56": "UIIconPack85#combo_red_unstoppable",
+   "combo_emoticon_red57": "UIIconPack85#combo_red_unstoppable",
+   "combo_emoticon_red58": "UIIconPack85#combo_red_unstoppable",
+   "combo_emoticon_red59": "UIIconPack85#combo_red_unstoppable",
+   "combo_emoticon_red60": "UIIconPack85#combo_red",
+   "combo_emoticon_red61": "UIIconPack85#combo_red_superstar",
+   "combo_emoticon_red62": "UIIconPack85#combo_red_superstar",
+   "combo_emoticon_red63": "UIIconPack85#combo_red_superstar",
+   "combo_emoticon_red64": "UIIconPack85#combo_red_superstar",
+   "combo_emoticon_red65": "UIIconPack85#combo_red_superstar",
+   "combo_emoticon_red66": "UIIconPack85#combo_red_superstar",
+   "combo_emoticon_red67": "UIIconPack85#combo_red_superstar",
+   "combo_emoticon_red68": "UIIconPack85#combo_red_superstar",
+   "combo_emoticon_red69": "UIIconPack85#combo_red_superstar",
+   "combo_emoticon_red70": "UIIconPack85#combo_red",
+   "combo_number_emoticon1": "UIIconPack5#combo_01",
+   "combo_number_emoticon2": "UIIconPack5#combo_02",
+   "combo_number_emoticon3": "UIIconPack5#combo_03",
+   "combo_number_emoticon4": "UIIconPack5#combo_04",
+   "combo_number_emoticon5": "UIIconPack85#coolhit",
+   "combo_number_emoticon6": "UIIconPack5#combo_06",
+   "combo_number_emoticon7": "UIIconPack5#combo_07",
+   "combo_number_emoticon8": "UIIconPack5#combo_08",
+   "combo_number_emoticon9": "UIIconPack5#combo_09",
+   "combo_number_emoticon10": "UIIconPack85#tencombo",
+   "combo_number_emoticon11": "UIIconPack5#combo_11",
+   "combo_number_emoticon12": "UIIconPack5#combo_12",
+   "combo_number_emoticon13": "UIIconPack5#combo_13",
+   "combo_number_emoticon14": "UIIconPack5#combo_14",
+   "combo_number_emoticon15": "UIIconPack5#combo_15",
+   "combo_number_emoticon16": "UIIconPack5#combo_16",
+   "combo_number_emoticon17": "UIIconPack5#combo_17",
+   "combo_number_emoticon18": "UIIconPack5#combo_18",
+   "combo_number_emoticon19": "UIIconPack5#combo_19",
+   "combo_number_emoticon20": "UIIconPack85#ultracombo",
+   "combo_number_emoticon21": "UIIconPack86#combo_21",
+   "combo_number_emoticon22": "UIIconPack86#combo_22",
+   "combo_number_emoticon23": "UIIconPack86#combo_23",
+   "combo_number_emoticon24": "UIIconPack86#combo_24",
+   "combo_number_emoticon25": "UIIconPack86#combo_25",
+   "combo_number_emoticon26": "UIIconPack86#combo_26",
+   "combo_number_emoticon27": "UIIconPack86#combo_27",
+   "combo_number_emoticon28": "UIIconPack86#combo_28",
+   "combo_number_emoticon29": "UIIconPack86#combo_29",
+   "combo_number_emoticon30": "UIIconPack85#amazing",
+   "combo_number_emoticon31": "UIIconPack86#combo_31",
+   "combo_number_emoticon32": "UIIconPack86#combo_32",
+   "combo_number_emoticon33": "UIIconPack86#combo_33",
+   "combo_number_emoticon34": "UIIconPack86#combo_34",
+   "combo_number_emoticon35": "UIIconPack86#combo_35",
+   "combo_number_emoticon36": "UIIconPack86#combo_36",
+   "combo_number_emoticon37": "UIIconPack86#combo_37",
+   "combo_number_emoticon38": "UIIconPack86#combo_38",
+   "combo_number_emoticon39": "UIIconPack86#combo_39",
+   "combo_number_emoticon40": "UIIconPack85#megahit",
+   "combo_number_emoticon41": "UIIconPack86#combo_41",
+   "combo_number_emoticon42": "UIIconPack86#combo_42",
+   "combo_number_emoticon43": "UIIconPack86#combo_43",
+   "combo_number_emoticon44": "UIIconPack86#combo_44",
+   "combo_number_emoticon45": "UIIconPack86#combo_45",
+   "combo_number_emoticon46": "UIIconPack86#combo_46",
+   "combo_number_emoticon47": "UIIconPack86#combo_47",
+   "combo_number_emoticon48": "UIIconPack86#combo_48",
+   "combo_number_emoticon49": "UIIconPack86#combo_49",
+   "combo_number_emoticon50": "UIIconPack85#unstoppable",
+   "combo_number_emoticon51": "UIIconPack86#combo_51",
+   "combo_number_emoticon52": "UIIconPack86#combo_52",
+   "combo_number_emoticon53": "UIIconPack86#combo_53",
+   "combo_number_emoticon54": "UIIconPack86#combo_54",
+   "combo_number_emoticon55": "UIIconPack86#combo_55",
+   "combo_number_emoticon56": "UIIconPack86#combo_56",
+   "combo_number_emoticon57": "UIIconPack86#combo_57",
+   "combo_number_emoticon58": "UIIconPack86#combo_58",
+   "combo_number_emoticon59": "UIIconPack86#combo_59",
+   "combo_number_emoticon60": "UIIconPack85#superstar",
+   "combo_number_emoticon61": "UIIconPack86#combo_61",
+   "combo_number_emoticon62": "UIIconPack86#combo_62",
+   "combo_number_emoticon63": "UIIconPack86#combo_63",
+   "combo_number_emoticon64": "UIIconPack86#combo_64",
+   "combo_number_emoticon65": "UIIconPack86#combo_65",
+   "combo_number_emoticon66": "UIIconPack86#combo_66",
+   "combo_number_emoticon67": "UIIconPack86#combo_67",
+   "combo_number_emoticon68": "UIIconPack86#combo_68",
+   "combo_number_emoticon69": "UIIconPack86#combo_69",
+   "combo_number_emoticon70": "UIIconPack85#scream",
+   "combo_number_max_emoticon": "UIIconPack5#combo_max",
+   "owner_rank_emoticon": "",
+   "other_rank_emoticon": "",
+   "resistance_emoticon": "UIIconPack2#event_player_safe_icon",
+   "disable_attack_emoticon": "UIIconPack2#event_player_no_icon",
+   "none_gauge_emoticon": "UIIconPack2#event_player_cold_icon",
+   "network_timeout_emoticon": "UIIconPack4#net_unplugged",
+   "screenshot_emoticon": "UIIconPack4#screenshot",
+   "homepage_emoticon": "UIIconPack1#event_player_minihome_icon",
+   "protect_wound_emoticon": "",
+   "coin_event_emoticon": "UIIconPack1#coin_event",
+   "max_network_bad": 2,
+   "network_bad_ms": 120,
+   "jump_min_height_rate": 0.25,
+   "fall_min_height_rate": 1.5,
+   "fall_gravity_amount": 2000.0,
+   "fall_damage_gravity_amount": 2500.0,
+   "ui_star_bg": "BaseImage027#today_top_star",
+   "ui_star_num": "BaseImage027#today_number_icon",
+   "kill_hp_recover_rate": 0.0,
+   "kill_mp_recover_rate": 0.0,
+   "set_gauge_recover": 1.0,
+   "no_set_gauge_recover": 1.0,
+   "max_skill_gauge": 200.0,
+   "damage_skill_gauge_rate": 0.0,
+   "attack_skill_gauge_rate": 0.0,
+   "wounded_skill_gauge_rate": 0.0,
+   "levelup_scale_increase": 18.0,
+   "levelup_scale_balance": 31.0,
+   "ko_action_blow_power": -5000.0
+  },
+  "common_notes": {
+   "kill_shake_camera": "상대 ko시",
+   "dropped_shake_camera": "상대 드랍시",
+   "owner_dropped_shake_camera": "내가 드랍됨",
+   "special_motion_camera": "내캐릭터 스킬 피격 | 기본 특수 동작 카메라",
+   "owner_killed_shake_camera": "내캐릭터 ko당했을때 카메라 흔들림",
+   "default_shadow": "기본 그림자 이펙트",
+   "combo_number_emoticon1": "combo_number_emoticon1은 사용되지 않지만 세팅 필요."
+  },
+  "disabled_keys": [
+   [
+    "common",
+    "char_change_effect",
+    "sp2_escape.txt",
+    41
+   ],
+   [
+    "common",
+    "owner_skill_wounded_camera_event",
+    1,
+    264
+   ],
+   [
+    "common",
+    "champ_change_time",
+    1000,
+    295
+   ],
+   [
+    "common",
+    "champ_start_effect",
+    "starplayer_start.txt",
+    297
+   ],
+   [
+    "common",
+    "champ_effect",
+    "starplayer_loop.txt",
+    298
+   ],
+   [
+    "common",
+    "champ_end_effect",
+    "starplayer_end.txt",
+    299
+   ],
+   [
+    "common",
+    "get_champ_sound",
+    "interface/ceremony/star_player_get_00.wav",
+    301
+   ],
+   [
+    "common",
+    "lose_champ_sound",
+    "interface/ceremony/star_player_lose_00.wav",
+    302
+   ],
+   [
+    "common",
+    "target_command_emoticon",
+    "Ex1ItemIconPack401#n020_cloak",
+    321
+   ],
+   [
+    "common",
+    "targeting_emoticon",
+    "ShopExpressionSet006#expression12_hw_chaos",
+    322
+   ],
+   [
+    "fishing",
+    "fishing_level_up_text",
+    "ImageSet001#Lvup_R2",
+    792
+   ],
+   [
+    "animation",
+    "ani_change_gangsi_camera",
+    111,
+    924
+   ]
+  ],
+  "duplicate_keys": [],
+  "characters": {
+   "character1": {
+    "name": "인간 남성",
+    "race_type": "HUMAN",
+    "male": 1,
+    "model_file": "animodel/sp2_human_man.txt",
+    "model": {
+     "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\resource\\model\\animodel\\sp2_human_man.txt",
+     "bytes": 588,
+     "exists": true,
+     "skeleton": [
+      "human_man.skl"
+     ],
+     "aabox": {
+      "min": [
+       -14.0,
+       0.0,
+       -14.0
+      ],
+      "max": [
+       14.0,
+       160.0,
+       14.0
+      ]
+     },
+     "sphere": {
+      "center": [
+       0.0,
+       80.0,
+       0.0
+      ],
+      "radius": 80.0
+     },
+     "model_color": [
+      243.0,
+      210.0,
+      143.0
+     ],
+     "animation_list": [
+      {
+       "name": "public_delay.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_super_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_jumpping.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_end.ani",
+       "found": []
+      },
+      {
+       "name": "public_normal_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_dash_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_fr.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_bk.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_normal_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_critical_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_pickup.ani",
+       "found": []
+      }
+     ],
+     "meshes": [
+      {
+       "name": "human_face_1",
+       "mesh": [
+        "map/resource/mesh/human_face_1.msh"
+       ],
+       "material": [
+        "rs/resource/material/human_face_1.txt"
+       ],
+       "texture": []
+      },
+      {
+       "name": "hair_01",
+       "mesh": [
+        "map/resource/mesh/hair_01.msh"
+       ],
+       "material": [
+        "rs/resource/material/hair_01.txt"
+       ],
+       "texture": []
+      },
+      {
+       "name": "human_body",
+       "mesh": [
+        "map/resource/mesh/human_body.msh"
+       ],
+       "material": [
+        "rs/resource/material/human_body.txt"
+       ],
+       "texture": [
+        "map/resource/texture/human_body.dds"
+       ]
+      },
+      {
+       "name": "default_hand",
+       "mesh": [
+        "map/resource/mesh/default_hand.msh"
+       ],
+       "material": [
+        "rs/resource/material/default_hand.txt"
+       ],
+       "texture": [
+        "map/resource/texture/default_hand.dds"
+       ]
+      }
+     ]
+    },
+    "default_collision_mesh": "collision_char_default.cms",
+    "wounded_collision_mesh": "collision_char_wounded.cms",
+    "normal_attack": [
+     "human_normal_attack_01.ani",
+     "human_normal_attack_02.ani",
+     "human_normal_attack_03.ani"
+    ],
+    "normal_attack_end": [
+     "human_normal_attack_01_return.ani",
+     "human_normal_attack_02_return.ani",
+     null
+    ],
+    "dash_animation": "public_dash_run.ani",
+    "dash_attack": "human_dash_attack_01.ani",
+    "jump_attack": "human_jump_attack_01.ani",
+    "ani_defense": "public_defense_loop.ani",
+    "ani_defense_wounded": "public_defense_normal_wounded.ani",
+    "stats": {
+     "strength": 2.0,
+     "dexterity": 2.0,
+     "intelligence": 2.0,
+     "vitality": 2.0
+    },
+    "move": {
+     "move_accel_speed": 2500.0,
+     "rotate_speed": 2000.0
+    },
+    "priority": {
+     "priority_defense": 20.0,
+     "priority_dash": 20.0,
+     "priority_jump": 20.0,
+     "priority_getup": 20.0,
+     "priority_wounded": 20.0,
+     "priority_delay": 20.0,
+     "priority_run": 20.0,
+     "priority_attack": 20.0,
+     "priority_extend_attack": 20.0
+    }
+   },
+   "character2": {
+    "name": null,
+    "race_type": "HUMAN",
+    "male": 1,
+    "model_file": "animodel/sp2_human_man.txt",
+    "model": {
+     "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\resource\\model\\animodel\\sp2_human_man.txt",
+     "bytes": 588,
+     "exists": true,
+     "skeleton": [
+      "human_man.skl"
+     ],
+     "aabox": {
+      "min": [
+       -14.0,
+       0.0,
+       -14.0
+      ],
+      "max": [
+       14.0,
+       160.0,
+       14.0
+      ]
+     },
+     "sphere": {
+      "center": [
+       0.0,
+       80.0,
+       0.0
+      ],
+      "radius": 80.0
+     },
+     "model_color": [
+      243.0,
+      210.0,
+      143.0
+     ],
+     "animation_list": [
+      {
+       "name": "public_delay.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_super_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_jumpping.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_end.ani",
+       "found": []
+      },
+      {
+       "name": "public_normal_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_dash_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_fr.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_bk.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_normal_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_critical_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_pickup.ani",
+       "found": []
+      }
+     ],
+     "meshes": [
+      {
+       "name": "human_face_1",
+       "mesh": [
+        "map/resource/mesh/human_face_1.msh"
+       ],
+       "material": [
+        "rs/resource/material/human_face_1.txt"
+       ],
+       "texture": []
+      },
+      {
+       "name": "hair_01",
+       "mesh": [
+        "map/resource/mesh/hair_01.msh"
+       ],
+       "material": [
+        "rs/resource/material/hair_01.txt"
+       ],
+       "texture": []
+      },
+      {
+       "name": "human_body",
+       "mesh": [
+        "map/resource/mesh/human_body.msh"
+       ],
+       "material": [
+        "rs/resource/material/human_body.txt"
+       ],
+       "texture": [
+        "map/resource/texture/human_body.dds"
+       ]
+      },
+      {
+       "name": "default_hand",
+       "mesh": [
+        "map/resource/mesh/default_hand.msh"
+       ],
+       "material": [
+        "rs/resource/material/default_hand.txt"
+       ],
+       "texture": [
+        "map/resource/texture/default_hand.dds"
+       ]
+      }
+     ]
+    },
+    "default_collision_mesh": "collision_char_default.cms",
+    "wounded_collision_mesh": "collision_char_wounded.cms",
+    "normal_attack": [
+     "human_normal_attack_01.ani",
+     "human_normal_attack_02.ani",
+     "human_normal_attack_03.ani"
+    ],
+    "normal_attack_end": [
+     "human_normal_attack_01_return.ani",
+     "human_normal_attack_02_return.ani",
+     null
+    ],
+    "dash_animation": "public_dash_run.ani",
+    "dash_attack": "human_dash_attack_01.ani",
+    "jump_attack": "human_jump_attack_01.ani",
+    "ani_defense": "public_defense_loop.ani",
+    "ani_defense_wounded": "public_defense_normal_wounded.ani",
+    "stats": {
+     "strength": 2.0,
+     "dexterity": 2.0,
+     "intelligence": 2.0,
+     "vitality": 2.0
+    },
+    "move": {
+     "move_accel_speed": 2500.0,
+     "rotate_speed": 1000.0
+    },
+    "priority": {
+     "priority_defense": 20.0,
+     "priority_dash": 20.0,
+     "priority_jump": 20.0,
+     "priority_getup": 20.0,
+     "priority_wounded": 20.0,
+     "priority_delay": 20.0,
+     "priority_run": 20.0,
+     "priority_attack": 20.0,
+     "priority_extend_attack": 20.0
+    }
+   },
+   "character3": {
+    "name": null,
+    "race_type": "HUMAN",
+    "male": 1,
+    "model_file": "animodel/sp2_human_man.txt",
+    "model": {
+     "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\resource\\model\\animodel\\sp2_human_man.txt",
+     "bytes": 588,
+     "exists": true,
+     "skeleton": [
+      "human_man.skl"
+     ],
+     "aabox": {
+      "min": [
+       -14.0,
+       0.0,
+       -14.0
+      ],
+      "max": [
+       14.0,
+       160.0,
+       14.0
+      ]
+     },
+     "sphere": {
+      "center": [
+       0.0,
+       80.0,
+       0.0
+      ],
+      "radius": 80.0
+     },
+     "model_color": [
+      243.0,
+      210.0,
+      143.0
+     ],
+     "animation_list": [
+      {
+       "name": "public_delay.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_super_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_jumpping.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_end.ani",
+       "found": []
+      },
+      {
+       "name": "public_normal_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_dash_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_fr.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_bk.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_normal_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_critical_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_pickup.ani",
+       "found": []
+      }
+     ],
+     "meshes": [
+      {
+       "name": "human_face_1",
+       "mesh": [
+        "map/resource/mesh/human_face_1.msh"
+       ],
+       "material": [
+        "rs/resource/material/human_face_1.txt"
+       ],
+       "texture": []
+      },
+      {
+       "name": "hair_01",
+       "mesh": [
+        "map/resource/mesh/hair_01.msh"
+       ],
+       "material": [
+        "rs/resource/material/hair_01.txt"
+       ],
+       "texture": []
+      },
+      {
+       "name": "human_body",
+       "mesh": [
+        "map/resource/mesh/human_body.msh"
+       ],
+       "material": [
+        "rs/resource/material/human_body.txt"
+       ],
+       "texture": [
+        "map/resource/texture/human_body.dds"
+       ]
+      },
+      {
+       "name": "default_hand",
+       "mesh": [
+        "map/resource/mesh/default_hand.msh"
+       ],
+       "material": [
+        "rs/resource/material/default_hand.txt"
+       ],
+       "texture": [
+        "map/resource/texture/default_hand.dds"
+       ]
+      }
+     ]
+    },
+    "default_collision_mesh": "collision_char_default.cms",
+    "wounded_collision_mesh": "collision_char_wounded.cms",
+    "normal_attack": [
+     "human_normal_attack_01.ani",
+     "human_normal_attack_02.ani",
+     "human_normal_attack_03.ani"
+    ],
+    "normal_attack_end": [
+     "human_normal_attack_01_return.ani",
+     "human_normal_attack_02_return.ani",
+     null
+    ],
+    "dash_animation": "public_dash_run.ani",
+    "dash_attack": "human_dash_attack_01.ani",
+    "jump_attack": "human_jump_attack_01.ani",
+    "ani_defense": "public_defense_loop.ani",
+    "ani_defense_wounded": "public_defense_normal_wounded.ani",
+    "stats": {
+     "strength": 2.0,
+     "dexterity": 2.0,
+     "intelligence": 2.0,
+     "vitality": 2.0
+    },
+    "move": {
+     "move_accel_speed": 2500.0,
+     "rotate_speed": 1000.0
+    },
+    "priority": {
+     "priority_defense": 20.0,
+     "priority_dash": 20.0,
+     "priority_jump": 20.0,
+     "priority_getup": 20.0,
+     "priority_wounded": 20.0,
+     "priority_delay": 20.0,
+     "priority_run": 20.0,
+     "priority_attack": 20.0,
+     "priority_extend_attack": 20.0
+    }
+   },
+   "character4": {
+    "name": "인간 여성",
+    "race_type": "HUMAN",
+    "male": 0,
+    "model_file": "animodel/sp2_human_woman.txt",
+    "model": {
+     "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\resource\\model\\animodel\\sp2_human_woman.txt",
+     "bytes": 653,
+     "exists": true,
+     "skeleton": [
+      "human_man.skl"
+     ],
+     "aabox": {
+      "min": [
+       -14.0,
+       0.0,
+       -14.0
+      ],
+      "max": [
+       14.0,
+       160.0,
+       14.0
+      ]
+     },
+     "sphere": {
+      "center": [
+       0.0,
+       80.0,
+       0.0
+      ],
+      "radius": 80.0
+     },
+     "model_color": [
+      243.0,
+      210.0,
+      143.0
+     ],
+     "animation_list": [
+      {
+       "name": "public_delay.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_super_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_jumpping.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_end.ani",
+       "found": []
+      },
+      {
+       "name": "public_normal_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_dash_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_fr.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_bk.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_normal_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_critical_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_pickup.ani",
+       "found": []
+      },
+      {
+       "name": "etcmotion_175_honeyworks.ani",
+       "found": []
+      },
+      {
+       "name": "etcmotion_176_hophop.ani",
+       "found": []
+      }
+     ],
+     "meshes": [
+      {
+       "name": "face_1_hw",
+       "mesh": [
+        "map/resource/mesh/face_1_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/face_1_hw.txt"
+       ],
+       "texture": [
+        "map/resource/texture/face_1_hw.dds"
+       ]
+      },
+      {
+       "name": "hair_01_hw",
+       "mesh": [
+        "map/resource/mesh/hair_01_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/hair_01_hw.txt"
+       ],
+       "texture": []
+      },
+      {
+       "name": "basic_body_01_hw",
+       "mesh": [
+        "map/resource/mesh/basic_body_01_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/basic_body_01_hw.txt"
+       ],
+       "texture": [
+        "map/resource/texture/basic_body_01_hw.dds"
+       ]
+      },
+      {
+       "name": "default_hand_hw",
+       "mesh": [
+        "map/resource/mesh/default_hand_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/default_hand_hw.txt"
+       ],
+       "texture": [
+        "map/resource/texture/default_hand_hw.dds"
+       ]
+      }
+     ]
+    },
+    "default_collision_mesh": "collision_char_default.cms",
+    "wounded_collision_mesh": "collision_char_wounded.cms",
+    "normal_attack": [
+     "human_normal_attack_01.ani",
+     "human_normal_attack_02.ani",
+     "human_normal_attack_03.ani"
+    ],
+    "normal_attack_end": [
+     "human_normal_attack_01_return.ani",
+     "human_normal_attack_02_return.ani",
+     null
+    ],
+    "dash_animation": "public_dash_run.ani",
+    "dash_attack": "human_dash_attack_01.ani",
+    "jump_attack": "human_jump_attack_01.ani",
+    "ani_defense": "public_defense_loop.ani",
+    "ani_defense_wounded": "public_defense_normal_wounded.ani",
+    "stats": {
+     "strength": 2.0,
+     "dexterity": 2.0,
+     "intelligence": 2.0,
+     "vitality": 2.0
+    },
+    "move": {
+     "move_accel_speed": 2500.0,
+     "rotate_speed": 2000.0
+    },
+    "priority": {
+     "priority_defense": 20.0,
+     "priority_dash": 20.0,
+     "priority_jump": 20.0,
+     "priority_getup": 20.0,
+     "priority_wounded": 20.0,
+     "priority_delay": 20.0,
+     "priority_run": 20.0,
+     "priority_attack": 20.0,
+     "priority_extend_attack": 20.0
+    }
+   },
+   "character5": {
+    "name": null,
+    "race_type": "HUMAN",
+    "male": 0,
+    "model_file": "animodel/sp2_human_woman.txt",
+    "model": {
+     "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\resource\\model\\animodel\\sp2_human_woman.txt",
+     "bytes": 653,
+     "exists": true,
+     "skeleton": [
+      "human_man.skl"
+     ],
+     "aabox": {
+      "min": [
+       -14.0,
+       0.0,
+       -14.0
+      ],
+      "max": [
+       14.0,
+       160.0,
+       14.0
+      ]
+     },
+     "sphere": {
+      "center": [
+       0.0,
+       80.0,
+       0.0
+      ],
+      "radius": 80.0
+     },
+     "model_color": [
+      243.0,
+      210.0,
+      143.0
+     ],
+     "animation_list": [
+      {
+       "name": "public_delay.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_super_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_jumpping.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_end.ani",
+       "found": []
+      },
+      {
+       "name": "public_normal_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_dash_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_fr.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_bk.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_normal_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_critical_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_pickup.ani",
+       "found": []
+      },
+      {
+       "name": "etcmotion_175_honeyworks.ani",
+       "found": []
+      },
+      {
+       "name": "etcmotion_176_hophop.ani",
+       "found": []
+      }
+     ],
+     "meshes": [
+      {
+       "name": "face_1_hw",
+       "mesh": [
+        "map/resource/mesh/face_1_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/face_1_hw.txt"
+       ],
+       "texture": [
+        "map/resource/texture/face_1_hw.dds"
+       ]
+      },
+      {
+       "name": "hair_01_hw",
+       "mesh": [
+        "map/resource/mesh/hair_01_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/hair_01_hw.txt"
+       ],
+       "texture": []
+      },
+      {
+       "name": "basic_body_01_hw",
+       "mesh": [
+        "map/resource/mesh/basic_body_01_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/basic_body_01_hw.txt"
+       ],
+       "texture": [
+        "map/resource/texture/basic_body_01_hw.dds"
+       ]
+      },
+      {
+       "name": "default_hand_hw",
+       "mesh": [
+        "map/resource/mesh/default_hand_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/default_hand_hw.txt"
+       ],
+       "texture": [
+        "map/resource/texture/default_hand_hw.dds"
+       ]
+      }
+     ]
+    },
+    "default_collision_mesh": "collision_char_default.cms",
+    "wounded_collision_mesh": "collision_char_wounded.cms",
+    "normal_attack": [
+     "human_normal_attack_01.ani",
+     "human_normal_attack_02.ani",
+     "human_normal_attack_03.ani"
+    ],
+    "normal_attack_end": [
+     "human_normal_attack_01_return.ani",
+     "human_normal_attack_02_return.ani",
+     null
+    ],
+    "dash_animation": "public_dash_run.ani",
+    "dash_attack": "human_dash_attack_01.ani",
+    "jump_attack": "human_jump_attack_01.ani",
+    "ani_defense": "public_defense_loop.ani",
+    "ani_defense_wounded": "public_defense_normal_wounded.ani",
+    "stats": {
+     "strength": 2.0,
+     "dexterity": 2.0,
+     "intelligence": 2.0,
+     "vitality": 2.0
+    },
+    "move": {
+     "move_accel_speed": 2500.0,
+     "rotate_speed": 1000.0
+    },
+    "priority": {
+     "priority_defense": 20.0,
+     "priority_dash": 20.0,
+     "priority_jump": 20.0,
+     "priority_getup": 20.0,
+     "priority_wounded": 20.0,
+     "priority_delay": 20.0,
+     "priority_run": 20.0,
+     "priority_attack": 20.0,
+     "priority_extend_attack": 20.0
+    }
+   },
+   "character6": {
+    "name": null,
+    "race_type": "HUMAN",
+    "male": 0,
+    "model_file": "animodel/sp2_human_woman.txt",
+    "model": {
+     "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\resource\\model\\animodel\\sp2_human_woman.txt",
+     "bytes": 653,
+     "exists": true,
+     "skeleton": [
+      "human_man.skl"
+     ],
+     "aabox": {
+      "min": [
+       -14.0,
+       0.0,
+       -14.0
+      ],
+      "max": [
+       14.0,
+       160.0,
+       14.0
+      ]
+     },
+     "sphere": {
+      "center": [
+       0.0,
+       80.0,
+       0.0
+      ],
+      "radius": 80.0
+     },
+     "model_color": [
+      243.0,
+      210.0,
+      143.0
+     ],
+     "animation_list": [
+      {
+       "name": "public_delay.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_super_jump_ready.ani",
+       "found": []
+      },
+      {
+       "name": "public_jumpping.ani",
+       "found": []
+      },
+      {
+       "name": "public_jump_end.ani",
+       "found": []
+      },
+      {
+       "name": "public_normal_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_dash_run.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_fr.ani",
+       "found": []
+      },
+      {
+       "name": "public_getup_01_bk.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_normal_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_defense_critical_wounded.ani",
+       "found": []
+      },
+      {
+       "name": "public_pickup.ani",
+       "found": []
+      },
+      {
+       "name": "etcmotion_175_honeyworks.ani",
+       "found": []
+      },
+      {
+       "name": "etcmotion_176_hophop.ani",
+       "found": []
+      }
+     ],
+     "meshes": [
+      {
+       "name": "face_1_hw",
+       "mesh": [
+        "map/resource/mesh/face_1_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/face_1_hw.txt"
+       ],
+       "texture": [
+        "map/resource/texture/face_1_hw.dds"
+       ]
+      },
+      {
+       "name": "hair_01_hw",
+       "mesh": [
+        "map/resource/mesh/hair_01_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/hair_01_hw.txt"
+       ],
+       "texture": []
+      },
+      {
+       "name": "basic_body_01_hw",
+       "mesh": [
+        "map/resource/mesh/basic_body_01_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/basic_body_01_hw.txt"
+       ],
+       "texture": [
+        "map/resource/texture/basic_body_01_hw.dds"
+       ]
+      },
+      {
+       "name": "default_hand_hw",
+       "mesh": [
+        "map/resource/mesh/default_hand_hw.msh"
+       ],
+       "material": [
+        "rs/resource/material/default_hand_hw.txt"
+       ],
+       "texture": [
+        "map/resource/texture/default_hand_hw.dds"
+       ]
+      }
+     ]
+    },
+    "default_collision_mesh": "collision_char_default.cms",
+    "wounded_collision_mesh": "collision_char_wounded.cms",
+    "normal_attack": [
+     "human_normal_attack_01.ani",
+     "human_normal_attack_02.ani",
+     "human_normal_attack_03.ani"
+    ],
+    "normal_attack_end": [
+     "human_normal_attack_01_return.ani",
+     "human_normal_attack_02_return.ani",
+     null
+    ],
+    "dash_animation": "public_dash_run.ani",
+    "dash_attack": "human_dash_attack_01.ani",
+    "jump_attack": "human_jump_attack_01.ani",
+    "ani_defense": "public_defense_loop.ani",
+    "ani_defense_wounded": "public_defense_normal_wounded.ani",
+    "stats": {
+     "strength": 2.0,
+     "dexterity": 2.0,
+     "intelligence": 2.0,
+     "vitality": 2.0
+    },
+    "move": {
+     "move_accel_speed": 2500.0,
+     "rotate_speed": 1000.0
+    },
+    "priority": {
+     "priority_defense": 20.0,
+     "priority_dash": 20.0,
+     "priority_jump": 20.0,
+     "priority_getup": 20.0,
+     "priority_wounded": 20.0,
+     "priority_delay": 20.0,
+     "priority_run": 20.0,
+     "priority_attack": 20.0,
+     "priority_extend_attack": 20.0
+    }
+   }
+  }
+ },
+ "lua": {
+  "attackskill.lua": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\scripts\\attackskill.lua",
+   "bytes": 11554,
+   "codec": "utf-8",
+   "n_replacement": 0,
+   "functions": [
+    "AttackSkill:new",
+    "AttackSkill:LoadData",
+    "AttackSkill:StartSkill",
+    "AttackSkill:ProcessSkill",
+    "AttackSkill:EndSkill",
+    "AttackSkill:StartPreDelayAnimation",
+    "AttackSkill:AttackSkillFire",
+    "AttackSkill:ProcessPreDelay",
+    "AttackSkill:ProcessAttack",
+    "AttackSkill:IsSkillFired",
+    "AttackSkill:IsSkillMotionEnd",
+    "AttackSkill:IsCanUseSkill",
+    "AttackSkill:GetPreDelayStartTime",
+    "AttackSkill:GetListCnt"
+   ],
+   "consumes_self_data": [
+    "AttackAirJumpCnt",
+    "AttackAirJumpList",
+    "AttackAttribute",
+    "CurPreDelayTime",
+    "Effect",
+    "FireMotionEndTime",
+    "JumpSkill",
+    "MotionEndTime",
+    "MotionStartTime",
+    "NeedGauge",
+    "PreAirJumpCnt",
+    "PreAirJumpList",
+    "PreDelayAni",
+    "PreDelayEffect",
+    "PreDelayStartTime",
+    "PreDelayTime",
+    "SkillMotion",
+    "WeaponIndex",
+    "bJumpSkill",
+    "bRefreshFireTime"
+   ],
+   "top_level_assignments": {
+    "AttackSkill": "Skill:new()"
+   }
+  },
+  "buffskill.lua": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\scripts\\buffskill.lua",
+   "bytes": 10389,
+   "codec": "utf-8",
+   "n_replacement": 0,
+   "functions": [
+    "BuffSkill:new",
+    "BuffSkill:LoadData",
+    "BuffSkill:StartSkill",
+    "BuffSkill:ProcessSkill",
+    "BuffSkill:EndSkill",
+    "BuffSkill:StartPreDelayAnimation",
+    "BuffSkill:BuffSkillSet",
+    "BuffSkill:IsSkillFired",
+    "BuffSkill:IsSkillMotionEnd",
+    "BuffSkill:IsCanUseSkill",
+    "BuffSkill:IsOnOffEnable",
+    "BuffSkill:IsCanUseSkillWithCrown",
+    "BuffSkill:AddOwnerBuff",
+    "BuffSkill:AddTargetBuff",
+    "BuffSkill:RemoveSkillBuff",
+    "BuffSkill:IsCanUseBuff",
+    "BuffSkill:CheckUseBuff",
+    "BuffSkill:GetPreDelayStartTime",
+    "BuffSkill:HasBuffByType"
+   ],
+   "consumes_self_data": [
+    "AniRate",
+    "Effect",
+    "EndDelay",
+    "FireMotionEndTime",
+    "HandMesh",
+    "MotionEndTime",
+    "MotionStartTime",
+    "NeedGauge",
+    "OnOffEnable",
+    "OwnerBuff",
+    "OwnerBuffCnt",
+    "PreDelayAni",
+    "PreDelayEffect",
+    "PreDelayStartTime",
+    "PreDelayTime",
+    "SetHandMesh",
+    "SkillMotion",
+    "TargetBuff",
+    "TargetBuffCnt",
+    "UseHandMesh",
+    "UseMotionEnd",
+    "bReduceGauge"
+   ],
+   "top_level_assignments": {
+    "BuffSkill": "Skill:new()"
+   }
+  },
+  "itemdrop.lua": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\scripts\\itemdrop.lua",
+   "bytes": 1482,
+   "codec": "cp949",
+   "n_replacement": 0,
+   "functions": [
+    "ItemDropCheck",
+    "ItemDropCheck2"
+   ],
+   "consumes_self_data": [],
+   "top_level_assignments": {}
+  },
+  "math.lua": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\scripts\\math.lua",
+   "bytes": 26193,
+   "codec": "cp949",
+   "n_replacement": 0,
+   "functions": [
+    "TeamBalanceCalcForBlowTime",
+    "TeamBalanceCalc",
+    "TeamBalanceCalcForGauge",
+    "ScoreBalanceCalc",
+    "ScoreBalanceCalcForGauge",
+    "TeamSurvivalBalanceDamage",
+    "TeamSurvivalBalanceGauge",
+    "ContributeBalanceForGauge",
+    "ContributeBalanceForDamage",
+    "TeamBalanceForDropDamage",
+    "ArmorClassCalc",
+    "SpeedClassCalc",
+    "SymbolBalance",
+    "SymbolRecoveryRate",
+    "StateProtectionTimeRate",
+    "BuffItemDropRate",
+    "StatAttributeCalc",
+    "ElementEffectCalc",
+    "RestorationValue",
+    "CalcBallDamageSpeedAmt",
+    "CalcBallDamageBoundAmt",
+    "TeamBalanceCalcForMoveSpeed",
+    "FightClubTimeHPDamage",
+    "FightClubTimeHPGauge",
+    "FightClubVictoryDamage",
+    "FightClubVictoryGauge"
+   ],
+   "consumes_self_data": [],
+   "top_level_assignments": {}
+  },
+  "skilldata.lua": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\scripts\\skilldata.lua",
+   "bytes": 35,
+   "codec": "utf-8",
+   "n_replacement": 0,
+   "functions": [],
+   "consumes_self_data": [],
+   "top_level_assignments": {
+    "TotalSkillCnt": "0",
+    "SkillList": "{}"
+   }
+  },
+  "skillmanager.lua": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\scripts\\skillmanager.lua",
+   "bytes": 7467,
+   "codec": "utf-8",
+   "n_replacement": 0,
+   "functions": [
+    "Skill:new",
+    "Skill:StartSkill",
+    "Skill:ProcessSkill",
+    "Skill:EndSkill",
+    "Skill:GetNeedGauge",
+    "DestroyTable",
+    "EquipSkill",
+    "StartSkill",
+    "ProcessSkill",
+    "EndSkill",
+    "RemoveSkill",
+    "GetTableSize",
+    "IsSkillFired",
+    "IsSkillMotionEnd",
+    "IsCanUseSkill",
+    "IsOnOffEnable",
+    "IsCanUseSkillWithCrown",
+    "RemoveSkillBuff",
+    "GetNeedGauge",
+    "IsCanUseBuff",
+    "CheckUseBuff",
+    "GetPreDelayStartTime",
+    "HasBuffByType"
+   ],
+   "consumes_self_data": [
+    "NeedGauge"
+   ],
+   "top_level_assignments": {
+    "SkillTable": "{}",
+    "Skill": "{}",
+    "SkillIndex": "0"
+   }
+  }
+ }
+}

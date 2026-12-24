@@ -1,0 +1,280 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "046",
+  "assetKey": "hero/046-devil-ranger",
+  "roleReason": "display_name contains 'ranger'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 9,
+   "attributes": 22
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/ranger_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/ranger_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/ranger_cap.msh",
+    "map/resource/mesh/ranger_cloak.msh",
+    "map/resource/mesh/ranger_hand.msh",
+    "map/resource/mesh/ranger_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_03.ani",
+    "desperado_asd_delay.ani",
+    "desperado_asd_fire.ani",
+    "desperado_asd_move.ani",
+    "desperado_asd_wait.ani",
+    "idol_ad_action.ani",
+    "idol_ad_delay.ani",
+    "idol_ad_end.ani",
+    "idol_ad_float.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_jump_ready.ani",
+    "public_standstun_09.ani",
+    "public_wound_03_action.ani",
+    "public_wound_04_action.ani",
+    "public_wound_05_action.ani",
+    "ranger_ad_action.ani",
+    "ranger_ad_delay.ani",
+    "ranger_ad_end.ani",
+    "ranger_as_action.ani",
+    "ranger_as_delay.ani",
+    "ranger_asd_action.ani",
+    "ranger_asd_delay.ani",
+    "ranger_asd_end.ani",
+    "ranger_asd_loop.ani",
+    "ranger_asd_stun.ani",
+    "ranger_branch_01.ani",
+    "ranger_charge_aim.ani"
+   ],
+   "nAnimRefs": 55
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 48,
+ "name": "Devil Ranger",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / close",
+ "portrait": "ranger_body",
+ "mesh": "ranger_body",
+ "controls": [
+  "J  046MS_SD",
+  "K  046MS_ASD"
+ ],
+ "gear": [
+  14600,
+  14601,
+  14602,
+  14603
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 1.4,
+  "attackRange2": 3.4,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "046-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 18,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 48,
+   "knockback": 10,
+   "launchUp": 8,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 190 all"
+    },
+    {
+     "tick": 11,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "ranger_sd.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/046/ranger_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/046/ranger_effect_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/004/staff_swing_00.wav"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ranger_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "WEAPON",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "046-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 400 all"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "r_hand 1.25 1.25 1.25 50"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "ranger_slide.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_hand"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 13,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_walk.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "ranger_asd_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ranger_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

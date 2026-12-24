@@ -1,0 +1,345 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "048",
+  "assetKey": "hero/048-priest",
+  "roleReason": "display_name contains 'priest'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 9,
+   "attributes": 45
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/ivan_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/ivan_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/ivan_cap.msh",
+    "map/resource/mesh/ivan_cloak.msh",
+    "map/resource/mesh/ivan_hand.msh",
+    "map/resource/mesh/ivan_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_04.ani",
+    "desperado_ad_action.ani",
+    "desperado_ad_delay.ani",
+    "dimension_as_action.ani",
+    "dimension_as_delay.ani",
+    "dimension_as_end.ani",
+    "dimension_as_stun.ani",
+    "guanyu_wounded_weak.ani",
+    "ivan_ad_action.ani",
+    "ivan_ad_delay.ani",
+    "ivan_ad_down_action.ani",
+    "ivan_ad_jump_action.ani",
+    "ivan_as_action.ani",
+    "ivan_as_catch_floating.ani",
+    "ivan_as_delay.ani",
+    "ivan_as_fail.ani",
+    "ivan_as_floating.ani",
+    "ivan_as_loop.ani",
+    "ivan_asd_action.ani",
+    "ivan_asd_att_01.ani",
+    "ivan_asd_delay.ani",
+    "ivan_branch_01.ani",
+    "ivan_branch_02.ani",
+    "ivan_branch_03.ani",
+    "ivan_branch_04.ani",
+    "ivan_charge_att_01.ani",
+    "ivan_charge_loop.ani",
+    "ivan_charge_move_bk.ani",
+    "ivan_charge_move_fr.ani",
+    "ivan_charge_move_lt.ani",
+    "ivan_charge_move_rt.ani"
+   ],
+   "nAnimRefs": 70
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 50,
+ "name": "Priest",
+ "archetype": "Support",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Support / mid-or-unknown",
+ "portrait": "ivan_body",
+ "mesh": "ivan_body",
+ "controls": [
+  "J  048MS_SD",
+  "K  048MS_ASD"
+ ],
+ "gear": [
+  14800,
+  14801,
+  14802,
+  14803
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 6.0,
+  "attackRange2": 8.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "048-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 3,
+   "recovery": 21,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 2,
+   "launchUp": 14,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 230 all"
+    },
+    {
+     "tick": 14,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 15,
+     "type": "trail",
+     "param": "ivan_trail_01.dds add 60 100 weapon 200"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": "ivan_slide.txt"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "l_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "trail",
+     "param": "ninja_trail_01.dds add 60 100 weapon 200"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/048/ivan_effect_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 21,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 23,
+     "type": "trail",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ivan_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "048-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 30,
+   "recovery": 30,
+   "cooldown": 34,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 50,
+   "knockback": 12,
+   "launchUp": 5,
+   "hitStun": 36,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 300 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/026/026_reload_01.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_00.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/048/ivan_effect_03.wav"
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "sp2_m16_fire_center.txt"
+    },
+    {
+     "tick": 24,
+     "type": "expression",
+     "param": "pickup_face.dds 500 all"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "sp2_m16_fire_center.txt"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_00.wav"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/048/ivan_effect_03.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": "sp2_m16_fire_center.txt"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_00.wav"
+    },
+    {
+     "tick": 30,
+     "type": "sfx",
+     "param": "mercenary/048/ivan_effect_03.wav"
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 33,
+     "type": "vfx",
+     "param": "sp2_m16_fire_center.txt"
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_00.wav"
+    },
+    {
+     "tick": 33,
+     "type": "sfx",
+     "param": "mercenary/048/ivan_effect_03.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/048/ivan_effect_03.wav"
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "sp2_m16_fire_center.txt"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/010/m16_shoot_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/ivan_asd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

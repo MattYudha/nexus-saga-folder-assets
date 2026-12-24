@@ -1,0 +1,209 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "240",
+  "assetKey": "hero/240-normal",
+  "roleReason": "weapon 'Combat Engineer Submachine Gun' contains 'gun'",
+  "reachBand": "ranged",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 45
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/warmachine_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/warmachine_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_warmachine_cap.msh",
+    "map/resource/mesh/drop_warmachine_cloak.msh",
+    "map/resource/mesh/drop_warmachine_upper.msh",
+    "map/resource/mesh/drop_warmachine_weapon.msh",
+    "map/resource/mesh/warmachine_cap.msh",
+    "map/resource/mesh/warmachine_cloak.msh",
+    "map/resource/mesh/warmachine_hand.msh",
+    "map/resource/mesh/warmachine_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_03.ani",
+    "engineer_defence_critical_wounded.ani",
+    "engineer_defence_normal_wounded.ani",
+    "guanyu_wounded_weak.ani",
+    "iceman_ad_delay.ani",
+    "iceman_ad_fire.ani",
+    "iceman_ad_loop.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "public_change_pose.ani",
+    "warmachine_branch_01.ani",
+    "warmachine_branch_02.ani",
+    "warmachine_branch_03.ani",
+    "warmachine_dash_att_01.ani",
+    "warmachine_dash_att_02.ani",
+    "warmachine_dash_att_03.ani",
+    "warmachine_dash_branch_01.ani",
+    "warmachine_dash_branch_02.ani",
+    "warmachine_dash_branch_03.ani",
+    "warmachine_dash_charge_att_01.ani",
+    "warmachine_dash_charge_att_02.ani",
+    "warmachine_dash_charge_att_03.ani",
+    "warmachine_dash_charge_att_04.ani",
+    "warmachine_dash_charge_att_05.ani",
+    "warmachine_dash_charge_att_06.ani",
+    "warmachine_dash_run.ani",
+    "warmachine_defense.ani",
+    "warmachine_delay.ani",
+    "warmachine_jump_att_01.ani",
+    "warmachine_jump_att_02.ani",
+    "warmachine_jump_att_03.ani",
+    "warmachine_jump_branch_01.ani"
+   ],
+   "nAnimRefs": 59
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 242,
+ "name": "Warmachine",
+ "archetype": "Gunner",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Gunner / ranged",
+ "portrait": "warmachine_body01",
+ "mesh": "warmachine_body",
+ "controls": [
+  "J  240ES_iceman_ad",
+  "K  240MB_SD"
+ ],
+ "gear": [
+  34000,
+  34001,
+  34002,
+  34003
+ ],
+ "ai": {
+  "style": "zoner",
+  "retreatRange2": 0,
+  "advanceRange2": 18.0,
+  "attackRange2": 20.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "240-skill1",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 15,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "pickup_face.dds 300 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "iceman_ad_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/004/as_effect_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/004/as_effect_01.wav"
+    },
+    {
+     "tick": 29,
+     "type": "sfx",
+     "param": "mercenary/004/as_effect_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/iceman_ad_fire.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "아이스맨 서클릿",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "240-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 8,
+   "recovery": 7,
+   "cooldown": 45,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 16,
+   "knockback": 14,
+   "launchUp": 1,
+   "hitStun": 36,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "warmachine_radio.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/008/as_effect_01.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "talk_face.dds 300 all"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/warmachine_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

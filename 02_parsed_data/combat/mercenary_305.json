@@ -1,0 +1,1300 @@
+{
+ "mercenary": "305",
+ "display_name": null,
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\305\\305_attack.ini",
+   "bytes": 3401,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 101,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\305\\305_skill.ini",
+   "bytes": 2626,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 78,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\305\\305_buff.ini",
+   "bytes": 5037,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 6,
+   "n_keys": 129,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\305\\305_growth.ini",
+   "bytes": 623,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 17,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 2,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "30501": {
+   "id": 30501,
+   "slot": "잭프로스트 의상",
+   "identity": {
+    "type": 8,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 5.0,
+    "collision_delay": 0
+   },
+   "force": {
+    "push_power": 0.15,
+    "push_power_linear": 1,
+    "blow_power": 0.25,
+    "air_push_power": 0.15,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 6,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 150,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 150,
+    "ball_air_blow_power": 0
+   },
+   "range": {},
+   "timing": {},
+   "guard": {
+    "blocking_rate": 15,
+    "npc_blocking_rate": 15,
+    "FC_blocking_rate": 100,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 1
+   },
+   "hit": {
+    "attack_direction_type": 1
+   },
+   "target_buffs": {
+    "target_buff_cnt": 2,
+    "target_buff1": "305EB_ASD_Hide",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "305EB_ASD_Hide",
+    "target_air_buff2": "305EB_ASD_Stun"
+   },
+   "assets": {
+    "extra_explosion_effect": "jackfrost_ad_snow_exp.txt",
+    "weapon_effect": "jackfrost_asd_snow.txt",
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_hit_02.wav"
+   },
+   "raw": {
+    "type": 8,
+    "element_type": 0,
+    "push_power_linear": 1,
+    "push_power": 0.15,
+    "blow_power": 0.25,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.15,
+    "air_blow_power": 0.25,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 6,
+    "attack_direction_type": 1,
+    "defense_break_type": 1,
+    "frozen_break": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "collision_delay": 0,
+    "collision_list_refresh_time": 1000,
+    "damage_rate": 5.0,
+    "blocking_rate": 15,
+    "npc_blocking_rate": 15,
+    "gangsi_blocking_rate": 15,
+    "FC_blocking_rate": 100,
+    "zone_collision_type": 2,
+    "zone_wound_type": 3,
+    "zone_range": 125.0,
+    "zone_offset": 0.0,
+    "zone_angle": 360.0,
+    "zone_up_height": 80.0,
+    "zone_under_height": 100.0,
+    "zone_live_time": 4500,
+    "target_buff_cnt": 2,
+    "target_buff1": "305EB_ASD_Hide",
+    "target_buff2": "305EB_ASD_Stun",
+    "target_air_buff_cnt": 2,
+    "target_air_buff1": "305EB_ASD_Hide",
+    "target_air_buff2": "305EB_ASD_Stun",
+    "weapon_effect": "jackfrost_asd_snow.txt",
+    "boom_effect": "2014santa_snow_small_exp.txt",
+    "extra_explosion_effect": "jackfrost_ad_snow_exp.txt",
+    "wounded_sound": "mercenary/000/foot_hit_02.wav",
+    "defensed_sound": "mercenary/000/foot_hit_02.wav",
+    "ball_push_power": 150,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 150,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "30502": {
+   "id": 30502,
+   "slot": "영혼술사 모자",
+   "identity": {
+    "type": 44,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 1.0,
+    "collision_delay": 50
+   },
+   "force": {
+    "push_power": 0.5,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.85,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 750,
+    "ball_blow_power": 350,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 350
+   },
+   "range": {
+    "explosion_range": 50.0,
+    "map_collisionbox_rate": 0.25
+   },
+   "timing": {
+    "live_time": 4000,
+    "move_speed": 1200
+   },
+   "guard": {
+    "blocking_rate": 50,
+    "npc_blocking_rate": 70,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "frozen_break": 0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "enable_down_attack": 0,
+    "shake_camera": 4
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "305EB_AD_Control",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "305EB_AD_Control",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "305EB_AD_Control"
+   },
+   "assets": {
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "weapon_effect": "soulcharmer_ad_bullet.txt",
+    "defensed_sound": "mercenary/015/glove_def_01.wav"
+   },
+   "raw": {
+    "type": 44,
+    "element_type": 0,
+    "shake_camera": 4,
+    "push_power_linear": 1,
+    "push_power": 0.5,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.85,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 0,
+    "defense_break_type": 1,
+    "attack_direction_type": 1,
+    "wounded_defense_enable_rate": 1.0,
+    "defense_success_ani_type": 0,
+    "frozen_break": 0,
+    "enable_down_attack": 0,
+    "damage_rate": 1.0,
+    "blocking_rate": 50,
+    "npc_blocking_rate": 70,
+    "gangsi_blocking_rate": 70,
+    "collision_delay": 50,
+    "map_collisionbox_rate": 0.25,
+    "skill_dependency": 1,
+    "live_time": 4000,
+    "move_speed": 1200,
+    "disable_automove": 1,
+    "target_buff_cnt": 1,
+    "target_buff1": "305EB_AD_Control",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "305EB_AD_Control",
+    "target_down_buff_cnt": 1,
+    "target_down_buff1": "305EB_AD_Control",
+    "explosion_range": 50.0,
+    "weapon_effect": "soulcharmer_ad_bullet.txt",
+    "boom_effect": "soulcharmer_ad_bullet_exp.txt",
+    "extra_explosion_effect": "attack_eff_blue.txt",
+    "explosion_sound": "equip/111111/medium_asd_loop.wav",
+    "defensed_sound": "mercenary/015/glove_def_01.wav",
+    "ball_push_power": 750,
+    "ball_blow_power": 350,
+    "ball_air_push_power": 750,
+    "ball_air_blow_power": 350,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "잭프로스트 의상",
+   "name": "305ES_ASD",
+   "desc_name": "Become a Snowman!",
+   "desc": "Transforms into a snowball and turns enemies into snowmen upon being hit",
+   "type": 1,
+   "sub_type": 16,
+   "gauge": {
+    "need_gauge": 35.0
+   },
+   "motion": {
+    "ani": "jackfrost_asd_loop.ani",
+    "time_rate": 1.0,
+    "end_delay": 0,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 0,
+    "pre_delay_protect": 0,
+    "pre_delay_animation": "jackfrost_asd_delay.ani",
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": 1
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack209#s305_armor",
+    "emoticon": "Ex2SkillIconPack209#s305_armor",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [
+    30501
+   ],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [
+    {
+     "hit": 1,
+     "attribute_id": 30501,
+     "slot": "잭프로스트 의상",
+     "identity": {
+      "type": 8,
+      "element_type": 0
+     },
+     "damage": {
+      "damage_rate": 5.0,
+      "collision_delay": 0
+     },
+     "force": {
+      "push_power": 0.15,
+      "push_power_linear": 1,
+      "blow_power": 0.25,
+      "air_push_power": 0.15,
+      "air_push_power_linear": 1,
+      "air_blow_power": 0.25,
+      "down_state_push_power_rate": 1.0,
+      "down_state_blow_power_rate": 1.0,
+      "defense_push_power": 1.0,
+      "blow_target": 6,
+      "gangsi_push_power": 250.0,
+      "gangsi_blow_power": 0.0,
+      "gangsi_air_push_power": 250.0,
+      "gangsi_air_blow_power": 0.0,
+      "ball_push_power": 150,
+      "ball_blow_power": 0,
+      "ball_air_push_power": 150,
+      "ball_air_blow_power": 0
+     },
+     "range": {},
+     "timing": {},
+     "guard": {
+      "blocking_rate": 15,
+      "npc_blocking_rate": 15,
+      "FC_blocking_rate": 100,
+      "defense_break_type": 1,
+      "defense_success_ani_type": 0,
+      "wounded_defense_enable_rate": 1.0,
+      "frozen_break": 1
+     },
+     "hit_flags": {
+      "attack_direction_type": 1
+     },
+     "assets": {
+      "extra_explosion_effect": "jackfrost_ad_snow_exp.txt",
+      "weapon_effect": "jackfrost_asd_snow.txt",
+      "wounded_sound": "mercenary/000/foot_hit_02.wav",
+      "defensed_sound": "mercenary/000/foot_hit_02.wav"
+     },
+     "wounded_variant": null,
+     "wounded_time": null
+    }
+   ],
+   "raw": {
+    "name": "305ES_ASD",
+    "desc_name": "Become a Snowman!",
+    "desc": "Transforms into a snowball and turns enemies into snowmen upon being hit",
+    "type": 1,
+    "sub_type": 16,
+    "need_gauge": 35.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 0,
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_animation": "jackfrost_asd_delay.ani",
+    "pre_delay_time": 0,
+    "skill_motion": "jackfrost_asd_loop.ani",
+    "animation_time_rate": 1.0,
+    "animation_end_delay": 0,
+    "attack_type_count": 1,
+    "attack_type1": 30501,
+    "no_change_fall_state": 1,
+    "running_ready_ani": "jackfrost_asd_delay.ani",
+    "running_ready_ani_rate": 2.0,
+    "running_end_ani": "jackfrost_asd_end.ani",
+    "running_end_ani_rate": 1.0,
+    "direction": 1,
+    "use_fire_end": 1,
+    "run_speed": 1000,
+    "run_duration": 2800,
+    "run_rotate_speed": 800,
+    "use_running_jump": 1,
+    "running_jump_amt": 1200.0,
+    "running_col_jump_max_cnt": 7,
+    "action_buff_list": 1,
+    "action_buff1": "305EB_ASD_State",
+    "skill_protect_time": 2000,
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "icon": "Ex2SkillIconPack209#s305_armor",
+    "skill_emoticon": "Ex2SkillIconPack209#s305_armor"
+   },
+   "raw_notes": {
+    "pre_delay_protect": "Stand",
+    "no_change_fall_state": "Jump"
+   }
+  },
+  "skill2": {
+   "section": "skill2",
+   "slot": "영혼술사 모자",
+   "name": "305ES_AD",
+   "desc_name": "Soul Control",
+   "desc": "Separate your soul to control the opponent",
+   "type": 3,
+   "sub_type": 27,
+   "gauge": {
+    "need_gauge": 38.0
+   },
+   "motion": {
+    "ani": "soulcharmer_ad_start.ani",
+    "time_rate": 1.0,
+    "end_delay": null,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": "soulcharmer_ad_loop.ani",
+    "loop_duration": 12000,
+    "loop_protect_duration": 500
+   },
+   "cancel": {
+    "pre_delay_time": 200,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "soulcharmer_ad_delay.ani",
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": 1,
+    "end_next_jump_amt": null,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": null,
+    "init_move_speed_jump_skill": null,
+    "gravity_jump_rate": null
+   },
+   "jump": {
+    "enabled": null,
+    "max_height": null,
+    "dir_rot": null,
+    "ani": null,
+    "time_rate": null,
+    "end_delay": null,
+    "pre_delay_time": null,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": null
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": null,
+    "magic_view": null,
+    "magic_speed": null,
+    "magic_offset": null,
+    "ready_circle": null,
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": null
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack309#s305_cap",
+    "emoticon": "Ex2SkillIconPack309#s305_cap",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [],
+   "raw": {
+    "name": "305ES_AD",
+    "desc_name": "Soul Control",
+    "desc": "Separate your soul to control the opponent",
+    "type": 3,
+    "sub_type": 27,
+    "need_gauge": 38.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 0,
+    "skill_cancel_by_buff": 1,
+    "target_offset": 200,
+    "create_offset": 50,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_blue.txt",
+    "pre_delay_animation": "soulcharmer_ad_delay.ani",
+    "pre_delay_time": 200,
+    "skill_motion": "soulcharmer_ad_start.ani",
+    "animation_time_rate": 1.0,
+    "loop_animation": "soulcharmer_ad_loop.ani",
+    "loop_duration": 12000,
+    "loop_protect_duration": 500,
+    "skill_end_motion": "soulcharmer_ad_end",
+    "end_motion_rate": 0.1,
+    "control_attack": "soulcharmer_ad_start.ani",
+    "control_attack_type_count": 1,
+    "control_attack_type1": 30502,
+    "stop_skill_key": 2,
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "icon": "Ex2SkillIconPack309#s305_cap",
+    "skill_emoticon": "Ex2SkillIconPack309#s305_cap"
+   },
+   "raw_notes": {}
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "잭프로스트 의상",
+   "name": "305EB_ASD_State",
+   "identity": {
+    "type": 23,
+    "good_bad_type": 0,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 4500
+   },
+   "damage": {},
+   "force": {},
+   "move": {
+    "speed_add_value": 0
+   },
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 23,
+    "name": "305EB_ASD_State",
+    "operation_type": 1,
+    "duration": 4500,
+    "good_bad_type": 0,
+    "no_check_char_state": 1,
+    "invisible_weapon": 1,
+    "invisible_head": 1,
+    "enable_delay_state": 0,
+    "hide_rate": 0.1,
+    "hiding_time": 0,
+    "speed_add_value": 0,
+    "visiblize": 0
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "305EB_ASD_Hide",
+   "identity": {
+    "type": 180,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 2500,
+    "duration_npc": 2500,
+    "duration_boss_npc": 2500
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    "003_GODBless_State",
+    "000b_DetectKit_Novice",
+    "000b_DetectKit_Novice",
+    "017EB_GODBless_State",
+    "001_Haste_100+_Own",
+    "001_Haste_100+_Team",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "051EB_Safety_AD_State",
+    "052EB_druid_protect",
+    "065EB_drill_Hide",
+    "258EB_Jackfrost_AD_Rolling",
+    "305EB_ASD_Hide",
+    "003MB_AD_State_Powerup_No2"
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "suicide_exception_cnt": 17
+   },
+   "raw": {
+    "type": 180,
+    "name": "305EB_ASD_Hide",
+    "operation_type": 1,
+    "duration": 2500,
+    "duration_npc": 2500,
+    "duration_boss_npc": 2500,
+    "good_bad_type": 1,
+    "disable_down_state": 1,
+    "map_effect": "jackfrost_ad_stun.txt",
+    "map_effect_offset": 0.0,
+    "map_effect_scale": 1.0,
+    "buff_end_effect": "npc_d03_snowman_skill_05_exp.txt",
+    "enable_wound_cancel": 1,
+    "suicide_exception_cnt": 17,
+    "suicide_exception_buff1": "003_GODBless_State",
+    "suicide_exception_buff2": "000b_DetectKit_Novice",
+    "suicide_exception_buff3": "000b_DetectKit_Novice",
+    "suicide_exception_buff4": "017EB_GODBless_State",
+    "suicide_exception_buff5": "001_Haste_100+_Own",
+    "suicide_exception_buff6": "001_Haste_100+_Team",
+    "suicide_exception_buff7": "034EB_kumiho_State",
+    "suicide_exception_buff8": "000_protect_State1",
+    "suicide_exception_buff9": "000_protect_State2",
+    "suicide_exception_buff10": "000_protect_State3",
+    "suicide_exception_buff11": "051EB_Safety_AD_State",
+    "suicide_exception_buff12": "052EB_druid_protect",
+    "suicide_exception_buff13": "065EB_drill_Hide",
+    "suicide_exception_buff14": "258EB_Jackfrost_AD_Rolling",
+    "suicide_exception_buff15": "305EB_ASD_Hide",
+    "suicide_exception_buff16": "003MB_AD_State_Powerup_No2",
+    "suicide_exception_buff17": "318EB_AD_State"
+   }
+  },
+  "buff3": {
+   "slot": null,
+   "name": "305EB_ASD_Stun",
+   "identity": {
+    "type": 112,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 2500,
+    "duration_npc": 1250,
+    "duration_boss_npc": 1000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "110EB_badgangsi_as_attack",
+    "110EB_badgangsi_as_state",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    "001_Ascension_State",
+    "003_GODBless_State",
+    "004_Stone_State",
+    "017EB_GODBless_State",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "110EB_badgangsi_as_attack",
+    "003MB_AD_State_Powerup_No2",
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 1,
+    "suicide_exception_cnt": 12
+   },
+   "raw": {
+    "type": 112,
+    "name": "305EB_ASD_Stun",
+    "operation_type": 1,
+    "duration": 2500,
+    "duration_npc": 1250,
+    "duration_boss_npc": 1000,
+    "good_bad_type": 1,
+    "hit_count": 1,
+    "enable_team_attack": 0,
+    "invisible_weapon": 1,
+    "creator_look": 1,
+    "cancel_by_escape_skill": 1,
+    "hold_animation": "pharaoh_asd_stun.ani",
+    "buff_end_buff": "305EB_ASD_Remove",
+    "suicide_exception_cnt": 12,
+    "suicide_exception_buff1": "001_Ascension_State",
+    "suicide_exception_buff2": "003_GODBless_State",
+    "suicide_exception_buff3": "004_Stone_State",
+    "suicide_exception_buff4": "017EB_GODBless_State",
+    "suicide_exception_buff5": "034EB_kumiho_State",
+    "suicide_exception_buff6": "000_protect_State1",
+    "suicide_exception_buff7": "000_protect_State2",
+    "suicide_exception_buff8": "000_protect_State3",
+    "suicide_exception_buff9": "npc_protection_state",
+    "suicide_exception_buff10": "052EB_druid_protect",
+    "suicide_exception_buff11": "110EB_badgangsi_as_attack",
+    "suicide_exception_buff12": "003MB_AD_State_Powerup_No2",
+    "killing_exception_cnt": 1,
+    "killing_buff1": "110EB_badgangsi_as_attack",
+    "killing_buff2": "110EB_badgangsi_as_state"
+   }
+  },
+  "buff4": {
+   "slot": null,
+   "name": "305EB_ASD_Remove",
+   "identity": {
+    "type": 74,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 2500
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "305EB_ASD_Hide",
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 1
+   },
+   "raw": {
+    "type": 74,
+    "name": "305EB_ASD_Remove",
+    "operation_type": 1,
+    "duration": 2500,
+    "killing_exception_cnt": 1,
+    "killing_buff1": "305EB_ASD_Hide"
+   }
+  },
+  "buff5": {
+   "slot": "영혼술사 모자",
+   "name": "305EB_AD_Control",
+   "identity": {
+    "type": 139,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 3000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    "001_Haste_100+_Own",
+    "001_Haste_100+_Team",
+    "013EB_RocketBoard_Limit",
+    "013EB_RocketBoard_State",
+    "026EB_SuperBall_State",
+    "026EB_SuperBall_Limit",
+    "027EB_ControlDummy_Limit",
+    "033EB_corpse_ad_object"
+   ],
+   "suicide_exc": [
+    "npc_unit_protect",
+    "000b_DetectKit_Novice",
+    "000b_DetectKit_Expert",
+    "000_King_Size",
+    "000_Ascension_Event",
+    "018EB_AD_State",
+    "011EB_Gangsi_Haste",
+    "000_protect_State3",
+    "051EB_Safety_AD_State",
+    "npc_underattack_effect",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "318EB_AD_State",
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "killing_exception_cnt": 21,
+    "suicide_exception_cnt": 13
+   },
+   "raw": {
+    "type": 139,
+    "name": "305EB_AD_Control",
+    "operation_type": 1,
+    "duration": 3000,
+    "good_bad_type": 1,
+    "not_target_npc": 1,
+    "disable_change_char": 1,
+    "drop_zone_check_time": 200,
+    "change_move_speed": 700.0,
+    "suicide_exception_cnt": 13,
+    "suicide_exception_buff1": "npc_unit_protect",
+    "suicide_exception_buff2": "000b_DetectKit_Novice",
+    "suicide_exception_buff3": "000b_DetectKit_Expert",
+    "suicide_exception_buff4": "000_King_Size",
+    "suicide_exception_buff5": "000_Ascension_Event",
+    "suicide_exception_buff6": "018EB_AD_State",
+    "suicide_exception_buff7": "011EB_Gangsi_Haste",
+    "suicide_exception_buff8": "000_protect_State3",
+    "suicide_exception_buff9": "051EB_Safety_AD_State",
+    "suicide_exception_buff10": "npc_underattack_effect",
+    "suicide_exception_buff11": "npc_protection_state",
+    "suicide_exception_buff12": "052EB_druid_protect",
+    "suicide_exception_buff13": "318EB_AD_State",
+    "killing_exception_cnt": 21,
+    "killing_buff1": "001_Haste_100+_Own",
+    "killing_buff2": "001_Haste_100+_Team",
+    "killing_buff3": "013EB_RocketBoard_Limit",
+    "killing_buff4": "013EB_RocketBoard_State",
+    "killing_buff5": "026EB_SuperBall_State",
+    "killing_buff6": "026EB_SuperBall_Limit",
+    "killing_buff7": "027EB_ControlDummy_Limit",
+    "killing_buff8": "033EB_corpse_ad_object",
+    "killing_buff9": "036EB_devil_object",
+    "killing_buff10": "042EB_chemical_asd_limit",
+    "killing_buff11": "043EB_BadGangsi_TagetEquip",
+    "killing_buff12": "047MB_AS_State",
+    "killing_buff13": "047MB_AS_State_01",
+    "killing_buff14": "051EB_powered_object",
+    "killing_buff15": "066EB_chemical_as_state",
+    "killing_buff16": "067EB_metal_asd_object",
+    "killing_buff17": "067EB_Fenrir_AD_object",
+    "killing_buff18": "070EB_giant_asd_object",
+    "killing_buff19": "096EB_guardian_asd_Object",
+    "killing_buff20": "097MB_Mummy_TagetEquip",
+    "killing_buff21": "097MB_ASD_TagetEquip",
+    "transfer_owner_exception_cnt": 1,
+    "transfer_owner_buff1": "305EB_AD_Control",
+    "buff_effect": "soulcharmer_ad_buff.txt"
+   }
+  }
+ },
+ "items": null,
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "잭프로스트 의상",
+   "growth_info_num": 11305,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  },
+  {
+   "section": "growth_info_2",
+   "slot": "영혼술사 모자",
+   "growth_info_num": 21305,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {},
+ "assets_refs": {
+  ".ani": [
+   "jackfrost_asd_delay.ani",
+   "jackfrost_asd_end.ani",
+   "jackfrost_asd_loop.ani",
+   "pharaoh_asd_stun.ani",
+   "soulcharmer_ad_delay.ani",
+   "soulcharmer_ad_loop.ani",
+   "soulcharmer_ad_start.ani"
+  ],
+  ".txt": [
+   "2014santa_snow_small_exp.txt",
+   "attack_eff_blue.txt",
+   "jackfrost_ad_snow_exp.txt",
+   "jackfrost_ad_stun.txt",
+   "jackfrost_asd_snow.txt",
+   "npc_d03_snowman_skill_05_exp.txt",
+   "skill_eff_blue.txt",
+   "soulcharmer_ad_buff.txt",
+   "soulcharmer_ad_bullet.txt",
+   "soulcharmer_ad_bullet_exp.txt"
+  ],
+  ".wav": [
+   "equip/111111/medium_asd_loop.wav",
+   "mercenary/000/foot_hit_02.wav",
+   "mercenary/015/glove_def_01.wav"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "jackfrost_asd_delay.ani",
+    "found": [
+     "rs/resource/animation/jackfrost_asd_delay.ani"
+    ]
+   },
+   {
+    "name": "jackfrost_asd_end.ani",
+    "found": [
+     "rs/resource/animation/jackfrost_asd_end.ani"
+    ]
+   },
+   {
+    "name": "jackfrost_asd_loop.ani",
+    "found": [
+     "rs/resource/animation/jackfrost_asd_loop.ani"
+    ]
+   },
+   {
+    "name": "pharaoh_asd_stun.ani",
+    "found": [
+     "rs/resource/animation/pharaoh_asd_stun.ani"
+    ]
+   },
+   {
+    "name": "soulcharmer_ad_delay.ani",
+    "found": [
+     "rs/resource/animation/soulcharmer_ad_delay.ani"
+    ]
+   },
+   {
+    "name": "soulcharmer_ad_loop.ani",
+    "found": [
+     "rs/resource/animation/soulcharmer_ad_loop.ani"
+    ]
+   },
+   {
+    "name": "soulcharmer_ad_start.ani",
+    "found": [
+     "rs/resource/animation/soulcharmer_ad_start.ani"
+    ]
+   }
+  ],
+  ".skl": [],
+  ".msh": [],
+  ".cms": [],
+  ".txt": [
+   {
+    "name": "2014santa_snow_small_exp.txt",
+    "found": [
+     "rs/resource/effect/2014santa_snow_small_exp.txt"
+    ]
+   },
+   {
+    "name": "attack_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_blue.txt"
+    ]
+   },
+   {
+    "name": "jackfrost_ad_snow_exp.txt",
+    "found": [
+     "rs/resource/effect/jackfrost_ad_snow_exp.txt"
+    ]
+   },
+   {
+    "name": "jackfrost_ad_stun.txt",
+    "found": [
+     "rs/resource/effect/jackfrost_ad_stun.txt"
+    ]
+   },
+   {
+    "name": "jackfrost_asd_snow.txt",
+    "found": [
+     "rs/resource/effect/jackfrost_asd_snow.txt"
+    ]
+   },
+   {
+    "name": "npc_d03_snowman_skill_05_exp.txt",
+    "found": [
+     "rs/resource/effect/npc_d03_snowman_skill_05_exp.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_blue.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_blue.txt"
+    ]
+   },
+   {
+    "name": "soulcharmer_ad_buff.txt",
+    "found": [
+     "rs/resource/effect/soulcharmer_ad_buff.txt"
+    ]
+   },
+   {
+    "name": "soulcharmer_ad_bullet.txt",
+    "found": [
+     "rs/resource/effect/soulcharmer_ad_bullet.txt"
+    ]
+   },
+   {
+    "name": "soulcharmer_ad_bullet_exp.txt",
+    "found": [
+     "rs/resource/effect/soulcharmer_ad_bullet_exp.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "equip/111111/medium_asd_loop.wav",
+    "found": [
+     "map/resource/wave/equip/111111/medium_asd_loop.wav"
+    ]
+   },
+   {
+    "name": "mercenary/000/foot_hit_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/000/foot_hit_02.wav"
+    ]
+   },
+   {
+    "name": "mercenary/015/glove_def_01.wav",
+    "found": [
+     "map/resource/wave/mercenary/015/glove_def_01.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

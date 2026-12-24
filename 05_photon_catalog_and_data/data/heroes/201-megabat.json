@@ -1,0 +1,202 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "199",
+  "assetKey": "hero/199-normal",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 20
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/megabat_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/megabat_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_megabat_upper.msh",
+    "map/resource/mesh/drop_megabat_weapon.msh",
+    "map/resource/mesh/drop_superman_cap.msh",
+    "map/resource/mesh/megabat_cloak.msh",
+    "map/resource/mesh/megabat_hand.msh",
+    "map/resource/mesh/megabat_weapon.msh",
+    "map/resource/mesh/superman_cap.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "deathangel_as_warp_catch.ani",
+    "jackfrost_dash_branch.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "medium_as_delay.ani",
+    "medium_as_end.ani",
+    "medium_as_loop.ani",
+    "medium_as_start.ani",
+    "medium_as_stun.ani",
+    "medium_as_warp.ani",
+    "megabat_as_stun.ani",
+    "megabat_branch_01.ani",
+    "megabat_branch_02.ani",
+    "megabat_branch_03.ani",
+    "megabat_charge_att_01.ani",
+    "megabat_charge_att_a.ani",
+    "megabat_charge_att_d.ani",
+    "megabat_charge_loop.ani",
+    "megabat_charge_loop_end.ani",
+    "megabat_charge_start.ani",
+    "megabat_charge_stun.ani",
+    "megabat_dash_att_01.ani",
+    "megabat_dash_charge_att_01.ani",
+    "megabat_dash_run.ani",
+    "megabat_defence.ani",
+    "megabat_delay.ani",
+    "megabat_jump_att_01.ani",
+    "megabat_jump_branch.ani",
+    "megabat_jump_charge_att_01.ani",
+    "megabat_nor_att_01.ani"
+   ],
+   "nAnimRefs": 44
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 201,
+ "name": "Megabat",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "megabat_body",
+ "mesh": "megabat_body",
+ "controls": [
+  "J  199ES_medium_AS",
+  "K  199MS_SD"
+ ],
+ "gear": [
+  29900,
+  29901,
+  29902,
+  29903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "199-skill1",
+   "kind": "melee",
+   "startup": 2,
+   "active": 4,
+   "recovery": 3,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/medium_as_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "AS",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "199-skill2",
+   "kind": "melee",
+   "startup": 17,
+   "active": 27,
+   "recovery": 10,
+   "cooldown": 30,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 40,
+   "knockback": 24,
+   "launchUp": 22,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 268 all"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "megabat_bat.txt"
+    },
+    {
+     "tick": 14,
+     "type": "expression",
+     "param": "attack_face.dds 600 all"
+    },
+    {
+     "tick": 16,
+     "type": "sfx",
+     "param": "equip/311030/action1.wav"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": "special megabat_weapon_col.cms"
+    },
+    {
+     "tick": 20,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "megabat_sd_action.txt"
+    },
+    {
+     "tick": 44,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 44,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/megabat_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

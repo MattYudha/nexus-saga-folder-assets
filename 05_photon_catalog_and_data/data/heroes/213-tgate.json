@@ -1,0 +1,173 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "211",
+  "assetKey": "hero/211-tgate",
+  "roleReason": "weapon 'Timegate Sword' contains 'sword'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 4,
+   "attributes": 22
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/tgate_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/tgate_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_tgate_cap.msh",
+    "map/resource/mesh/drop_tgate_cloak.msh",
+    "map/resource/mesh/drop_tgate_upper.msh",
+    "map/resource/mesh/drop_tgate_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/tgate_cap.msh",
+    "map/resource/mesh/tgate_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "2015_korean_double_jump_bk.ani",
+    "2015_korean_double_jump_fr.ani",
+    "2015_korean_double_jump_lt.ani",
+    "2015_korean_double_jump_rt.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "drill_charge_stun.ani",
+    "gladiator_dash_stun_fr.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "magicengineer_defence_critical_wounded.ani",
+    "magicengineer_defence_normal_wounded.ani",
+    "public_change_pose.ani",
+    "public_standstun_01.ani",
+    "public_wound_06_action.ani",
+    "shadow_wounded_weak.ani",
+    "tgate_ad_action.ani",
+    "tgate_ad_delay.ani",
+    "tgate_as_action.ani",
+    "tgate_as_delay.ani",
+    "tgate_as_loop.ani",
+    "tgate_asd_delay.ani",
+    "tgate_asd_end.ani",
+    "tgate_asd_loop.ani",
+    "tgate_asd_start.ani",
+    "tgate_charge_loop.ani",
+    "tgate_charge_start.ani",
+    "tgate_charge_warp.ani",
+    "tgate_dash_att_01.ani",
+    "tgate_dash_att_02.ani",
+    "tgate_dash_branch_01.ani",
+    "tgate_dash_branch_02.ani"
+   ],
+   "nAnimRefs": 56
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 213,
+ "name": "Tgate",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "tgate_body",
+ "mesh": "tgate_body",
+ "controls": [
+  "J  211MS_SD",
+  "K  211MS_ASD"
+ ],
+ "gear": [
+  31100,
+  31101,
+  31102,
+  31103
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "211-skill1",
+   "kind": "melee",
+   "startup": 2,
+   "active": 4,
+   "recovery": 3,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "interface/public_blind_00.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "interface/artifact/forkrane_booster.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/tgate_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "211-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 46,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "interface/public_blind_00.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "tgate_asd_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/tgate_asd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

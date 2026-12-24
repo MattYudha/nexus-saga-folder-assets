@@ -1,0 +1,255 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "054",
+  "assetKey": "hero/054-hazama",
+  "roleReason": "weapon 'Hazama Knife' contains 'knife'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 7,
+   "attributes": 34
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/hazama_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/hazama_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/hazama_cap.msh",
+    "map/resource/mesh/hazama_cloak.msh",
+    "map/resource/mesh/hazama_hand.msh",
+    "map/resource/mesh/hazama_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "chemical_ad_delay.ani",
+    "chemical_ad_end.ani",
+    "chemical_ad_loop.ani",
+    "chemical_ad_start.ani",
+    "guanyu_wounded_weak.ani",
+    "hazama_ad_action.ani",
+    "hazama_ad_delay.ani",
+    "hazama_ad_down_action.ani",
+    "hazama_ad_jump_action.ani",
+    "hazama_as_action.ani",
+    "hazama_as_delay.ani",
+    "hazama_as_loop.ani",
+    "hazama_as_stun.ani",
+    "hazama_asd_action.ani",
+    "hazama_asd_delay.ani",
+    "hazama_asd_loop.ani",
+    "hazama_branch_01.ani",
+    "hazama_charge_att_01.ani",
+    "hazama_charge_loop.ani",
+    "hazama_charge_move_down.ani",
+    "hazama_charge_move_up.ani",
+    "hazama_dash_att_01.ani",
+    "hazama_dash_run.ani",
+    "hazama_defense.ani",
+    "hazama_delay.ani",
+    "hazama_double_jump.ani",
+    "hazama_double_jump_bk.ani",
+    "hazama_double_jump_lt.ani",
+    "hazama_double_jump_rt.ani",
+    "hazama_jump_att_01.ani",
+    "hazama_jump_att_02.ani"
+   ],
+   "nAnimRefs": 84
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 56,
+ "name": "Hazama",
+ "archetype": "Assassin",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Assassin / close",
+ "portrait": "hazama_body",
+ "mesh": "hazama_body",
+ "controls": [
+  "J  054MS_SD",
+  "K  054MS_ASD"
+ ],
+ "gear": [
+  15400,
+  15401,
+  15402,
+  15403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.75,
+  "attackRange2": 4.75,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "054-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 28,
+   "knockback": 8,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "expression",
+     "param": "attack_face.dds 350 all"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/054/hazama_effect_02.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/054/hazama_effect_03.wav"
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 15,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hazama_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "054-skill2",
+   "kind": "melee",
+   "startup": 12,
+   "active": 6,
+   "recovery": 18,
+   "cooldown": 18,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 60,
+   "knockback": 2,
+   "launchUp": 30,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.5,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 180 all"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_02.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 6,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": "l_foot 1.75 1.25 1.25 50"
+    },
+    {
+     "tick": 11,
+     "type": "expression",
+     "param": "attack_face.dds 300 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "l_foot"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "hazama_asd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/foot_swing_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/054/hazama_voice_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/hazama_asd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

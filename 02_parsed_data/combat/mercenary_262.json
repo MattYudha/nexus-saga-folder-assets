@@ -1,0 +1,894 @@
+{
+ "mercenary": "262",
+ "display_name": null,
+ "sources": {
+  "attack": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\262\\262_attack.ini",
+   "bytes": 3302,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 106,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "skill": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\262\\262_skill.ini",
+   "bytes": 2909,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 81,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "buff": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\262\\262_buff.ini",
+   "bytes": 1767,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 3,
+   "n_keys": 52,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  },
+  "growth": {
+   "path": "C:\\Users\\US3R\\rea-work\\extracted\\rs\\config\\mercenary\\262\\262_growth.ini",
+   "bytes": 329,
+   "codec": "cp949",
+   "decode_errors": "strict",
+   "n_replacement": 0,
+   "n_sections": 2,
+   "n_keys": 9,
+   "dup_keys": 0,
+   "n_disabled_keys": 0,
+   "n_bad_lines": 0
+  }
+ },
+ "attribute_count": 2,
+ "unreferenced_attribute_sections": [],
+ "unresolved_combo_refs": [],
+ "attributes": {
+  "26201": {
+   "id": 26201,
+   "slot": "아자젤의 날개",
+   "identity": {
+    "type": 45,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 2.0,
+    "collision_delay": 0,
+    "char_piercing": 1
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.5,
+    "air_push_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.5,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 1200,
+    "ball_blow_power": 300,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 300
+   },
+   "range": {
+    "move_range": 3000.0,
+    "map_collisionbox_rate": 0.5
+   },
+   "timing": {
+    "move_speed": 1500.0
+   },
+   "guard": {
+    "blocking_rate": 90,
+    "npc_blocking_rate": 10,
+    "FC_blocking_rate": 10,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "shake_camera": 3
+   },
+   "target_buffs": {},
+   "assets": {
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "weapon_effect": "azazel_as_bullet.txt",
+    "defensed_sound": "mercenary/004/fire_hit_02.wav"
+   },
+   "raw": {
+    "type": 45,
+    "element_type": 0,
+    "shake_camera": 3,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.5,
+    "air_push_power_linear": 1,
+    "air_push_power": 0.5,
+    "air_blow_power": 0.5,
+    "down_state_push_power_rate": 0.5,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 10,
+    "attack_direction_type": 1,
+    "defense_break_type": 0,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 2.0,
+    "blocking_rate": 90,
+    "npc_blocking_rate": 10,
+    "FC_blocking_rate": 10,
+    "char_piercing": 1,
+    "collision_delay": 0,
+    "map_collisionbox_rate": 0.5,
+    "disable_owner_scale": 1,
+    "position_offset": 0.0,
+    "start_offset_x": 0.0,
+    "start_offset_y": 10.0,
+    "start_offset_z": 10.0,
+    "move_speed": 1500.0,
+    "move_range": 3000.0,
+    "call_attribute_cnt": 1,
+    "call_attribute1_index": 26202,
+    "call_attribute1_angle": 0.0,
+    "weapon_effect": "azazel_as_bullet.txt",
+    "boom_effect": "azazel_as_bullet_exp.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "explosion_sound": "mercenary/004/fire_hit_02.wav",
+    "defensed_sound": "mercenary/004/fire_hit_02.wav",
+    "ball_push_power": 1200,
+    "ball_blow_power": 300,
+    "ball_air_push_power": 1200,
+    "ball_air_blow_power": 300,
+    "gangsi_push_power": 250.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 250.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  },
+  "26202": {
+   "id": 26202,
+   "slot": null,
+   "identity": {
+    "type": 59,
+    "element_type": 0
+   },
+   "damage": {
+    "damage_rate": 1.5,
+    "collision_delay": 100,
+    "char_piercing": 1
+   },
+   "force": {
+    "push_power": 1.0,
+    "push_power_linear": 1,
+    "blow_power": 0.0,
+    "air_push_power": 1.0,
+    "air_push_power_linear": 1,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 11,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0,
+    "ball_push_power": 500,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 500,
+    "ball_air_blow_power": 0
+   },
+   "range": {
+    "trace_range": 1000.0,
+    "sensing_range": 1000.0,
+    "map_collisionbox_rate": 0.25
+   },
+   "timing": {
+    "live_time": 5000,
+    "trace_duration": 4000,
+    "trace_speed": 200.0,
+    "trace_rotate_speed": 200.0,
+    "sensing_duration": 1000,
+    "sensing_enable_time": 1000,
+    "move_speed": 200.0
+   },
+   "guard": {
+    "blocking_rate": 25,
+    "npc_blocking_rate": 25,
+    "FC_blocking_rate": 25,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0
+   },
+   "hit": {
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "enable_down_attack": 1,
+    "shake_camera": 44
+   },
+   "target_buffs": {
+    "target_buff_cnt": 1,
+    "target_buff1": "262EB_AS_State",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "262EB_AS_State",
+    "target_wound_type": 7
+   },
+   "assets": {
+    "explosion_effect": "azazel_as_bullet_exp_02.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "weapon_effect": "azazel_as_area.txt",
+    "defensed_sound": "mercenary/004/fire_hit_02.wav"
+   },
+   "raw": {
+    "type": 59,
+    "element_type": 0,
+    "shake_camera": 44,
+    "push_power_linear": 1,
+    "push_power": 1.0,
+    "blow_power": 0.0,
+    "air_push_power_linear": 1,
+    "air_push_power": 1.0,
+    "air_blow_power": 0.0,
+    "down_state_push_power_rate": 1.0,
+    "down_state_blow_power_rate": 1.0,
+    "defense_push_power": 1.0,
+    "blow_target": 11,
+    "attack_direction_type": 1,
+    "attack_method_type": 1,
+    "defense_break_type": 1,
+    "defense_success_ani_type": 0,
+    "wounded_defense_enable_rate": 1.0,
+    "damage_rate": 1.5,
+    "blocking_rate": 25,
+    "npc_blocking_rate": 25,
+    "gangsi_blocking_rate": 25,
+    "FC_blocking_rate": 25,
+    "enable_down_attack": 1,
+    "collision_delay": 100,
+    "map_collisionbox_rate": 0.25,
+    "ignore_map_collision": 1,
+    "ignore_map_collision_effect": 1,
+    "collision_list_refresh_time": 2000,
+    "target_wound_type": 7,
+    "live_time": 5000,
+    "move_speed": 200.0,
+    "only_char_collision": 0,
+    "char_piercing": 1,
+    "sensing_enable_time": 1000,
+    "sensing_duration": 1000,
+    "sensing_range": 1000.0,
+    "trace_duration": 4000,
+    "trace_range": 1000.0,
+    "trace_speed": 200.0,
+    "trace_rotate_speed": 200.0,
+    "target_buff_cnt": 1,
+    "target_buff1": "262EB_AS_State",
+    "target_air_buff_cnt": 1,
+    "target_air_buff1": "262EB_AS_State",
+    "weapon_effect": "azazel_as_area.txt",
+    "explosion_effect": "azazel_as_bullet_exp_02.txt",
+    "extra_explosion_effect": "attack_eff_green.txt",
+    "explosion_sound": "mercenary/004/fire_hit_02.wav",
+    "defensed_sound": "mercenary/004/fire_hit_02.wav",
+    "ball_push_power": 500,
+    "ball_blow_power": 0,
+    "ball_air_push_power": 500,
+    "ball_air_blow_power": 0,
+    "gangsi_push_power": 500.0,
+    "gangsi_blow_power": 0.0,
+    "gangsi_air_push_power": 500.0,
+    "gangsi_air_blow_power": 0.0
+   },
+   "raw_notes": {}
+  }
+ },
+ "skills": {
+  "skill1": {
+   "section": "skill1",
+   "slot": "아자젤의 날개",
+   "name": "262ES_AS",
+   "desc_name": "Fall of Terror",
+   "desc": "Throw a moving fireball to the ground (direction keys - control magic circle)",
+   "type": 3,
+   "sub_type": 92,
+   "gauge": {
+    "need_gauge": 40.0
+   },
+   "motion": {
+    "ani": "azazel_as_att_ready.ani",
+    "time_rate": 1.0,
+    "end_delay": null,
+    "end_animation": null,
+    "end_ani_rate": null,
+    "loop_animation": null,
+    "loop_duration": null,
+    "loop_protect_duration": null
+   },
+   "cancel": {
+    "pre_delay_time": 400,
+    "pre_delay_protect": 1,
+    "pre_delay_animation": "azazel_as_delay_01.ani",
+    "pre_delay_effect": "skill_eff_green.txt",
+    "pre_delay_all_effect": null,
+    "cancel_by_buff": null,
+    "end_next_jump_amt": 750.0,
+    "end_next_land_rate": null,
+    "down_pre_delay_time": null,
+    "down_pre_delay_animation": null
+   },
+   "targeting": {
+    "autotarget_range": null,
+    "autotarget_min_angle": null,
+    "autotarget_max_angle": null,
+    "use_auto_target_value": null,
+    "apply_range": null,
+    "apply_angle": null,
+    "apply_up_height": null,
+    "apply_under_height": null,
+    "range_duration": null,
+    "target_collision_type": null,
+    "target_wound_type": null
+   },
+   "force": {
+    "cnt": null,
+    "move": [],
+    "friction": [],
+    "init_jump_power": 1,
+    "init_move_speed_jump_skill": 1,
+    "gravity_jump_rate": 0.01
+   },
+   "jump": {
+    "enabled": 1,
+    "max_height": 5000.0,
+    "dir_rot": 1,
+    "ani": "azazel_as_att_ready.ani",
+    "time_rate": 1.0,
+    "end_delay": null,
+    "pre_delay_time": 0,
+    "chain": [],
+    "force_cnt": null,
+    "force_move": [],
+    "force_friction": []
+   },
+   "down": {
+    "enabled": null,
+    "dir_rot": null,
+    "no_change_fall_state": 1
+   },
+   "speed": {
+    "min_speed": null,
+    "max_speed": null,
+    "use_speed_random": null
+   },
+   "bullets": {
+    "max_cnt": null,
+    "angles": []
+   },
+   "circle": {
+    "magic_range": 200.0,
+    "magic_view": null,
+    "magic_speed": 500.0,
+    "magic_offset": 275,
+    "ready_circle": "azazel_as_circle.txt",
+    "blud_guid": null,
+    "red_guid": null
+   },
+   "buffs": {
+    "owner_cnt": null,
+    "owner": [
+     null,
+     null
+    ],
+    "enemy_cnt": null,
+    "enemy": [
+     null
+    ],
+    "team_cnt": null,
+    "team": [
+     null
+    ],
+    "camera_buff": "032ES_Utan_Sight"
+   },
+   "flags": {
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 1
+   },
+   "ui": {
+    "icon": "Ex2SkillIconPack408#s262_cloak",
+    "emoticon": "Ex2SkillIconPack408#s262_cloak",
+    "camera_event": 0,
+    "screen_blind": {
+     "screen_blind_up_time": 50,
+     "screen_blind_center_time": 0,
+     "screen_blind_down_time": 50
+    }
+   },
+   "combo_chain": [
+    26201
+   ],
+   "combo_resist": [],
+   "combo_wounded": [],
+   "combo_wounded_time": [],
+   "hits": [
+    {
+     "hit": 1,
+     "attribute_id": 26201,
+     "slot": "아자젤의 날개",
+     "identity": {
+      "type": 45,
+      "element_type": 0
+     },
+     "damage": {
+      "damage_rate": 2.0,
+      "collision_delay": 0,
+      "char_piercing": 1
+     },
+     "force": {
+      "push_power": 1.0,
+      "push_power_linear": 1,
+      "blow_power": 0.5,
+      "air_push_power": 0.5,
+      "air_push_power_linear": 1,
+      "air_blow_power": 0.5,
+      "down_state_push_power_rate": 0.5,
+      "down_state_blow_power_rate": 1.0,
+      "defense_push_power": 1.0,
+      "blow_target": 10,
+      "gangsi_push_power": 250.0,
+      "gangsi_blow_power": 0.0,
+      "gangsi_air_push_power": 250.0,
+      "gangsi_air_blow_power": 0.0,
+      "ball_push_power": 1200,
+      "ball_blow_power": 300,
+      "ball_air_push_power": 1200,
+      "ball_air_blow_power": 300
+     },
+     "range": {
+      "move_range": 3000.0,
+      "map_collisionbox_rate": 0.5
+     },
+     "timing": {
+      "move_speed": 1500.0
+     },
+     "guard": {
+      "blocking_rate": 90,
+      "npc_blocking_rate": 10,
+      "FC_blocking_rate": 10,
+      "defense_break_type": 0,
+      "defense_success_ani_type": 0,
+      "wounded_defense_enable_rate": 1.0
+     },
+     "hit_flags": {
+      "attack_direction_type": 1,
+      "shake_camera": 3
+     },
+     "assets": {
+      "extra_explosion_effect": "attack_eff_green.txt",
+      "weapon_effect": "azazel_as_bullet.txt",
+      "defensed_sound": "mercenary/004/fire_hit_02.wav"
+     },
+     "wounded_variant": null,
+     "wounded_time": null
+    }
+   ],
+   "raw": {
+    "name": "262ES_AS",
+    "desc_name": "Fall of Terror",
+    "desc": "Throw a moving fireball to the ground (direction keys - control magic circle)",
+    "type": 3,
+    "sub_type": 92,
+    "need_gauge": 40.0,
+    "disable_zero_hp": 0,
+    "disable_boss": 0,
+    "disable_king": 1,
+    "camera_event": 0,
+    "screen_blind_up_time": 50,
+    "screen_blind_center_time": 0,
+    "screen_blind_down_time": 50,
+    "camera_buff": "032ES_Utan_Sight",
+    "pre_delay_protect": 1,
+    "pre_delay_effect": "skill_eff_green.txt",
+    "pre_delay_animation": "azazel_as_delay_01.ani",
+    "pre_delay_time": 400,
+    "jump_power": 2000.0,
+    "jump_angle": 250.0,
+    "pre_skill_motion": "azazel_as_delay_02.ani",
+    "pre_animation_time_rate": 1.0,
+    "skill_loop_up_motion": "azazel_as_att_01.ani",
+    "skill_loop_center_motion": "azazel_as_att_01.ani",
+    "skill_loop_down_motion": "azazel_as_att_01.ani",
+    "skill_motion": "azazel_as_att_ready.ani",
+    "animation_time_rate": 1.0,
+    "skill_loop_motion": "azazel_as_att_01.ani",
+    "skill_loop_duration": 5000,
+    "skill_loop_motion_rate": 1.0,
+    "skill_loop_protect_time": 1000,
+    "on_off_enable": 1,
+    "on_off_enable_time": 1500,
+    "switch_skill": 1500,
+    "attack_type_count": 1,
+    "attack_type1": 26201,
+    "fire_front_offset": 100,
+    "fire_height_offset": 100,
+    "fire_random_range": 0,
+    "fire_gap_time": 200,
+    "second_attack_type_count": 1,
+    "second_attack_type1": "NULL",
+    "second_fire_random_range": 350,
+    "second_fire_gap_time": 200,
+    "skill_end_motion": "azazel_as_end.ani",
+    "end_motion_rate": 1.0,
+    "no_change_fall_state": 1,
+    "init_jump_power": 1,
+    "init_move_speed_jump_skill": 1,
+    "skill_gravity_jump_rate": 0.01,
+    "enable_dir_rot_jump_skill": 1,
+    "enable_jumping_skill": 1,
+    "enable_jumping_skill_max_height": 5000.0,
+    "jump_power_InJump": 0.0,
+    "jump_angle_InJump": 0.0,
+    "jump_pre_delay_protect": 1,
+    "jump_pre_delay_effect": "skill_eff_green.txt",
+    "jump_pre_delay_animation": "azazel_as_delay_01.ani",
+    "jump_pre_delay_time": 0,
+    "jump_pre_skill_motion": "azazel_as_delay_02.ani",
+    "jump_pre_animation_time_rate": 1.0,
+    "jump_skill_motion": "azazel_as_att_ready.ani",
+    "jump_animation_time_rate": 1.0,
+    "skill_end_next_jump_amt": 750.0,
+    "rotate_speed": 5000,
+    "magic_circle_offset": 275,
+    "magic_circle_radius": 100.0,
+    "magic_circle_range": 200.0,
+    "magic_circle_move_speed": 500.0,
+    "magic_circle_height_gap": 1000.0,
+    "magic_circle_start_offset": 150.0,
+    "magic_circle_max_range": 2500.0,
+    "ready_circle": "azazel_as_circle.txt",
+    "enable_wound_skill": 1,
+    "visible_equip_mesh": 1,
+    "enable_char_collision_skip": 1,
+    "use_item_mesh": 1,
+    "hand_mesh": "",
+    "icon": "Ex2SkillIconPack408#s262_cloak",
+    "skill_emoticon": "Ex2SkillIconPack408#s262_cloak"
+   },
+   "raw_notes": {
+    "no_change_fall_state": "Jump"
+   }
+  }
+ },
+ "buffs": {
+  "buff1": {
+   "slot": "아자젤의 날개",
+   "name": "262EB_AS_State",
+   "identity": {
+    "type": 89,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 1000
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {},
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {},
+   "raw": {
+    "type": 89,
+    "name": "262EB_AS_State",
+    "operation_type": 1,
+    "duration": 1000,
+    "good_bad_type": 1,
+    "char_collision_skip": 1,
+    "invisible_weapon": 1,
+    "invisible_cloak": 1,
+    "move_min_time": 150,
+    "move_max_time": 300,
+    "move_speed": 500.0,
+    "move_angle_cnt": 9,
+    "move_angle1": 0.0,
+    "move_angle2": 30.0,
+    "move_angle3": 60.0,
+    "move_angle4": 120.0,
+    "move_angle5": 150.0,
+    "move_angle6": 180.0,
+    "move_angle7": 210.0,
+    "move_angle8": 240.0,
+    "move_angle9": 270.0,
+    "move_animation": "witch_cat_state.ani",
+    "catch_move_animation": "witch_cat_state.ani",
+    "call_buff_cnt": 1,
+    "call_buff1_name": "262EB_AS_Stun",
+    "call_buff1_time": 700
+   }
+  },
+  "buff2": {
+   "slot": null,
+   "name": "262EB_AS_Stun",
+   "identity": {
+    "type": 9,
+    "good_bad_type": 1,
+    "operation_type": 1
+   },
+   "duration": {
+    "duration": 900
+   },
+   "damage": {},
+   "force": {},
+   "move": {},
+   "hp_gauge": {},
+   "anim": {
+    "stun_animation": "witch_cat_stun.ani",
+    "stun_catch_animation": "witch_cat_stun.ani"
+   },
+   "calls": {},
+   "killing": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "suicide_exc": [
+    "009_Ice_FrozenState",
+    "009MB_AD_Frozen",
+    "001_Ascension_State",
+    "003_GODBless_State",
+    "004_Stone_State",
+    "017EB_GODBless_State",
+    "057MB_Charge_Protect",
+    "034EB_kumiho_State",
+    "000_protect_State1",
+    "000_protect_State2",
+    "000_protect_State3",
+    "051EB_Safety_AD_State",
+    "npc_protection_state",
+    "052EB_druid_protect",
+    "npc_d02_elaim_skip",
+    "003MB_AD_State_Powerup_No2"
+   ],
+   "immune": [
+    null
+   ],
+   "misc": {
+    "suicide_exception_cnt": 17
+   },
+   "raw": {
+    "type": 9,
+    "name": "262EB_AS_Stun",
+    "operation_type": 1,
+    "duration": 900,
+    "good_bad_type": 1,
+    "stun_animation": "witch_cat_stun.ani",
+    "stun_catch_animation": "witch_cat_stun.ani",
+    "suicide_exception_cnt": 17,
+    "suicide_exception_buff1": "009_Ice_FrozenState",
+    "suicide_exception_buff2": "009MB_AD_Frozen",
+    "suicide_exception_buff3": "001_Ascension_State",
+    "suicide_exception_buff4": "003_GODBless_State",
+    "suicide_exception_buff5": "004_Stone_State",
+    "suicide_exception_buff6": "017EB_GODBless_State",
+    "suicide_exception_buff7": "057MB_Charge_Protect",
+    "suicide_exception_buff8": "034EB_kumiho_State",
+    "suicide_exception_buff9": "000_protect_State1",
+    "suicide_exception_buff10": "000_protect_State2",
+    "suicide_exception_buff11": "000_protect_State3",
+    "suicide_exception_buff12": "051EB_Safety_AD_State",
+    "suicide_exception_buff13": "npc_protection_state",
+    "suicide_exception_buff14": "052EB_druid_protect",
+    "suicide_exception_buff15": "npc_d02_elaim_skip",
+    "suicide_exception_buff16": "003MB_AD_State_Powerup_No2",
+    "suicide_exception_buff17": "318EB_AD_State"
+   }
+  }
+ },
+ "items": null,
+ "growth": [
+  {
+   "section": "growth_info_1",
+   "slot": "아자젤의 날개",
+   "growth_info_num": 31262,
+   "type": 8,
+   "name": "쿨타임 감소",
+   "max_value": {
+    "max_value_section1": 90.0,
+    "max_value_section2": 70.0,
+    "max_value_section3": 50.0
+   },
+   "gap": {
+    "max_value_section1_gap": 100,
+    "max_value_section2_gap": 200
+   },
+   "note": null
+  }
+ ],
+ "item_meshes": {},
+ "assets_refs": {
+  ".ani": [
+   "azazel_as_att_01.ani",
+   "azazel_as_att_ready.ani",
+   "azazel_as_delay_01.ani",
+   "azazel_as_delay_02.ani",
+   "azazel_as_end.ani",
+   "witch_cat_state.ani",
+   "witch_cat_stun.ani"
+  ],
+  ".txt": [
+   "attack_eff_green.txt",
+   "azazel_as_area.txt",
+   "azazel_as_bullet.txt",
+   "azazel_as_bullet_exp.txt",
+   "azazel_as_bullet_exp_02.txt",
+   "azazel_as_circle.txt",
+   "skill_eff_green.txt"
+  ],
+  ".wav": [
+   "mercenary/004/fire_hit_02.wav"
+  ]
+ },
+ "assets_resolved": {
+  ".ani": [
+   {
+    "name": "azazel_as_att_01.ani",
+    "found": [
+     "rs/resource/animation/azazel_as_att_01.ani"
+    ]
+   },
+   {
+    "name": "azazel_as_att_ready.ani",
+    "found": [
+     "rs/resource/animation/azazel_as_att_ready.ani"
+    ]
+   },
+   {
+    "name": "azazel_as_delay_01.ani",
+    "found": [
+     "rs/resource/animation/azazel_as_delay_01.ani"
+    ]
+   },
+   {
+    "name": "azazel_as_delay_02.ani",
+    "found": [
+     "rs/resource/animation/azazel_as_delay_02.ani"
+    ]
+   },
+   {
+    "name": "azazel_as_end.ani",
+    "found": [
+     "rs/resource/animation/azazel_as_end.ani"
+    ]
+   },
+   {
+    "name": "witch_cat_state.ani",
+    "found": [
+     "rs/resource/animation/witch_cat_state.ani"
+    ]
+   },
+   {
+    "name": "witch_cat_stun.ani",
+    "found": [
+     "rs/resource/animation/witch_cat_stun.ani"
+    ]
+   }
+  ],
+  ".skl": [],
+  ".msh": [],
+  ".cms": [],
+  ".txt": [
+   {
+    "name": "attack_eff_green.txt",
+    "found": [
+     "rs/resource/effect/attack_eff_green.txt"
+    ]
+   },
+   {
+    "name": "azazel_as_area.txt",
+    "found": [
+     "rs/resource/effect/azazel_as_area.txt"
+    ]
+   },
+   {
+    "name": "azazel_as_bullet.txt",
+    "found": [
+     "rs/resource/effect/azazel_as_bullet.txt"
+    ]
+   },
+   {
+    "name": "azazel_as_bullet_exp.txt",
+    "found": [
+     "rs/resource/effect/azazel_as_bullet_exp.txt"
+    ]
+   },
+   {
+    "name": "azazel_as_bullet_exp_02.txt",
+    "found": [
+     "rs/resource/effect/azazel_as_bullet_exp_02.txt"
+    ]
+   },
+   {
+    "name": "azazel_as_circle.txt",
+    "found": [
+     "rs/resource/effect/azazel_as_circle.txt"
+    ]
+   },
+   {
+    "name": "skill_eff_green.txt",
+    "found": [
+     "rs/resource/effect/skill_eff_green.txt"
+    ]
+   }
+  ],
+  ".wav": [
+   {
+    "name": "mercenary/004/fire_hit_02.wav",
+    "found": [
+     "map/resource/wave/mercenary/004/fire_hit_02.wav"
+    ]
+   }
+  ],
+  ".ogg": [],
+  ".dds": [],
+  ".fx": [],
+  ".fxo": [],
+  ".lua": [],
+  ".xml": [],
+  ".tga": [],
+  ".png": []
+ }
+}

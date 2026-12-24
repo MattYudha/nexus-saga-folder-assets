@@ -1,0 +1,157 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "129",
+  "assetKey": "hero/129-earthquake",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 3,
+   "attributes": 38
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/earthquake_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/earthquake_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_earthquake_cap.msh",
+    "map/resource/mesh/drop_earthquake_cloak.msh",
+    "map/resource/mesh/drop_earthquake_upper.msh",
+    "map/resource/mesh/drop_earthquake_weapon.msh",
+    "map/resource/mesh/earthquake_cap.msh",
+    "map/resource/mesh/earthquake_cloak.msh",
+    "map/resource/mesh/earthquake_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "catch_standstun_04.ani",
+    "deathnote_as_action.ani",
+    "deathnote_as_aim.ani",
+    "deathnote_as_att_air.ani",
+    "deathnote_as_att_air_zero.ani",
+    "deathnote_as_att_land.ani",
+    "deathnote_as_att_land_zero.ani",
+    "deathnote_as_delay.ani",
+    "deathnote_as_ex_att_air_02.ani",
+    "earthquake_branch_01.ani",
+    "earthquake_charge_att.ani",
+    "earthquake_charge_att_01.ani",
+    "earthquake_charge_dash.ani",
+    "earthquake_charge_loop.ani",
+    "earthquake_charge_move.ani",
+    "earthquake_charge_start.ani",
+    "earthquake_counter_att.ani",
+    "earthquake_dash_att.ani",
+    "earthquake_dash_branch.ani",
+    "earthquake_dash_charge_att_01.ani",
+    "earthquake_dash_charge_att_02.ani",
+    "earthquake_dash_charge_att_03.ani",
+    "earthquake_dash_charge_att_04.ani",
+    "earthquake_dash_run.ani",
+    "earthquake_defence.ani",
+    "earthquake_defence_crictical_wounded.ani",
+    "earthquake_defence_normal_wounded.ani",
+    "earthquake_delay.ani",
+    "earthquake_jump_att_01.ani",
+    "earthquake_jump_att_02.ani"
+   ],
+   "nAnimRefs": 63
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 131,
+ "name": "Earthquake",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "earthquake_body",
+ "mesh": "earthquake_body",
+ "controls": [
+  "J  129MB_SD",
+  "K  129ES_deathnote_as"
+ ],
+ "gear": [
+  22900,
+  22901,
+  22902,
+  22903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "129-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 400 all"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/earthquake_sd_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "129-skill2",
+   "kind": "melee",
+   "startup": 3,
+   "active": 6,
+   "recovery": 3,
+   "cooldown": 48,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/deathnote_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "129. 데스 노트",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

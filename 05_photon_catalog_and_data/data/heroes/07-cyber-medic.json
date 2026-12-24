@@ -1,0 +1,203 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "005",
+  "assetKey": "hero/005-cyber-medic",
+  "roleReason": "display_name contains 'medic'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 15,
+   "attributes": 12
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/medic_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/medic_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_medic_booster.msh",
+    "map/resource/mesh/drop_medic_hat.msh",
+    "map/resource/mesh/drop_medic_healspear.msh",
+    "map/resource/mesh/drop_medic_upper.msh",
+    "map/resource/mesh/medic_booster.msh",
+    "map/resource/mesh/medic_hat.msh",
+    "map/resource/mesh/medic_healspear.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "angel_as_flying.ani",
+    "award_motion_bad_01.ani",
+    "booster.ani",
+    "booster02.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_03.ani",
+    "catch_standstun_04.ani",
+    "joker_as_balloon.ani",
+    "korean_asd_delay.ani",
+    "korean_asd_end.ani",
+    "korean_asd_floating.ani",
+    "korean_asd_floating_catch.ani",
+    "korean_asd_loop.ani",
+    "korean_asd_start.ani",
+    "korean_powerup_asd_loop.ani",
+    "medic_asd_delay.ani",
+    "medic_asd_end.ani",
+    "medic_asd_loop.ani",
+    "medic_asd_start.ani",
+    "medic_asd_stun.ani",
+    "medic_asd_stun_catch.ani",
+    "medic_charge_end.ani",
+    "medic_charge_loop.ani",
+    "medic_charge_start.ani",
+    "medic_dash_attack_01.ani",
+    "medic_defense.ani",
+    "medic_defense_critical_wounded.ani",
+    "medic_defense_normal_wounded.ani",
+    "medic_delay.ani",
+    "medic_double_jump.ani",
+    "medic_double_jump_bk.ani",
+    "medic_double_jump_lt.ani"
+   ],
+   "nAnimRefs": 67
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 7,
+ "name": "Cyber Medic",
+ "archetype": "Support",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Support / mid-or-unknown",
+ "portrait": "medic_body",
+ "mesh": "medic_body",
+ "controls": [
+  "J  Morphine",
+  "K  Cleansing_02"
+ ],
+ "gear": [
+  10500,
+  10501,
+  10502,
+  10503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "005-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 16,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00.wav"
+    },
+    {
+     "tick": 4,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 6,
+     "type": "expression",
+     "param": "win_face.dds 400 all"
+    },
+    {
+     "tick": 9,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/005/sd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/medic_special_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "005-skill10",
+   "kind": "melee",
+   "startup": 2,
+   "active": 4,
+   "recovery": 3,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "10"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/005/ad_effect_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/medic_headset_special_start.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "AD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

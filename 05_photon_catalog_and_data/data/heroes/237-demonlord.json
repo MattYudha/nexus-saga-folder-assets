@@ -1,0 +1,178 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "235",
+  "assetKey": "hero/235-normal",
+  "roleReason": "weapon 'Demon Lord Axe' contains 'axe'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 2,
+   "attributes": 27
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/demonlord_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/demonlord_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/demonlord_cap.msh",
+    "map/resource/mesh/demonlord_cloak.msh",
+    "map/resource/mesh/demonlord_hand.msh",
+    "map/resource/mesh/demonlord_weapon.msh",
+    "map/resource/mesh/drop_demonlord_cap.msh",
+    "map/resource/mesh/drop_demonlord_cloak.msh",
+    "map/resource/mesh/drop_demonlord_upper.msh",
+    "map/resource/mesh/drop_demonlord_weapon.msh"
+   ],
+   "nMeshes": 9,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "demonlord_branch_01.ani",
+    "demonlord_branch_02.ani",
+    "demonlord_branch_03.ani",
+    "demonlord_charge_a_area_01.ani",
+    "demonlord_charge_a_area_02.ani",
+    "demonlord_charge_a_att_01.ani",
+    "demonlord_charge_a_loop.ani",
+    "demonlord_charge_a_start.ani",
+    "demonlord_charge_att_01.ani",
+    "demonlord_charge_att_02.ani",
+    "demonlord_dash_att_01.ani",
+    "demonlord_dash_att_02.ani",
+    "demonlord_dash_branch_01.ani",
+    "demonlord_dash_branch_02.ani",
+    "demonlord_dash_charge_att_01.ani",
+    "demonlord_dash_run.ani",
+    "demonlord_defense.ani",
+    "demonlord_delay.ani",
+    "demonlord_jump_att_01.ani",
+    "demonlord_jump_att_02.ani",
+    "demonlord_jump_branch_01.ani",
+    "demonlord_jump_branch_02.ani",
+    "demonlord_jump_charge_att_01.ani",
+    "demonlord_jump_charge_att_02.ani",
+    "demonlord_jump_charge_ready.ani",
+    "demonlord_jump_end.ani",
+    "demonlord_jumpping.ani",
+    "demonlord_nor_att_01.ani",
+    "demonlord_nor_att_02.ani",
+    "demonlord_nor_att_03.ani"
+   ],
+   "nAnimRefs": 48
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 237,
+ "name": "Demonlord",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "demonlord_body",
+ "mesh": "demonlord_body",
+ "controls": [
+  "J  235ES_AS",
+  "K  235MS_SD"
+ ],
+ "gear": [
+  33500,
+  33501,
+  33502,
+  33503
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "235-skill1",
+   "kind": "melee",
+   "startup": 0,
+   "active": 1,
+   "recovery": 0,
+   "cooldown": 0,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [],
+   "_ls": {
+    "source": null,
+    "timingSource": "UNKNOWN",
+    "skillSlot": "AS",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "235-skill2",
+   "kind": "melee",
+   "startup": 6,
+   "active": 12,
+   "recovery": 6,
+   "cooldown": 46,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 200 all"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "demonlord_sd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/004/sd_effect_01.wav"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 200 all"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/demonlord_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

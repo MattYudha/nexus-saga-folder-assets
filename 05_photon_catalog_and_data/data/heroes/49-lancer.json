@@ -1,0 +1,360 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "047",
+  "assetKey": "hero/047-lancer",
+  "roleReason": "display_name contains 'lancer'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 12,
+   "attributes": 53
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/spear_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/spear_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/spear_cap.msh",
+    "map/resource/mesh/spear_cloak.msh",
+    "map/resource/mesh/spear_hand.msh",
+    "map/resource/mesh/spear_weapon.msh"
+   ],
+   "nMeshes": 5,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "darksith_ad_action.ani",
+    "darksith_ad_action_zero.ani",
+    "darksith_ad_charge.ani",
+    "darksith_ad_charge_move.ani",
+    "darksith_ad_delay.ani",
+    "guanyu_wounded_weak.ani",
+    "guanyu_wounded_weak02.ani",
+    "laser_asd_action.ani",
+    "laser_asd_action_air_center.ani",
+    "laser_asd_action_air_down.ani",
+    "laser_asd_action_air_up.ani",
+    "laser_asd_delay.ani",
+    "laser_asd_loop.ani",
+    "laser_asd_loop_air_center.ani",
+    "laser_asd_loop_air_down.ani",
+    "laser_asd_loop_air_up.ani",
+    "medic_wounded_weak.ani",
+    "paladin_asd_delay.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_extend_jump_end.ani",
+    "public_jump_end.ani",
+    "public_wound_03_action.ani",
+    "public_wound_04_action.ani",
+    "spear_ad_action_01.ani",
+    "spear_ad_action_02.ani",
+    "spear_ad_delay.ani",
+    "spear_ad_ext_att.ani",
+    "spear_as_delay.ani",
+    "spear_as_end.ani"
+   ],
+   "nAnimRefs": 76
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 49,
+ "name": "Lancer",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "spear_body",
+ "mesh": "spear_body",
+ "controls": [
+  "J  047MS_SD",
+  "K  047MS_Powerup_SD"
+ ],
+ "gear": [
+  14700,
+  14701,
+  14702,
+  14703
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 8.0,
+  "attackRange2": 10.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "047-skill1",
+   "kind": "melee",
+   "startup": 18,
+   "active": 21,
+   "recovery": 6,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 36,
+   "knockback": 10,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 200 all"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 500 all"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_03.wav"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "spear_sd_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/001/sword_trust_00.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/028/arabian_asd_effect_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "spear_sd_action.txt"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": "spear_sd_action.txt"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "spear_sd_action.txt"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 39,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/spear_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "047-skill12",
+   "kind": "melee",
+   "startup": 18,
+   "active": 21,
+   "recovery": 6,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 36,
+   "knockback": 10,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 5.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "defence_face.dds 200 all"
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 500 all"
+    },
+    {
+     "tick": 15,
+     "type": "sfx",
+     "param": "mercenary/000/movement_03.wav"
+    },
+    {
+     "tick": 17,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "spear_sd_action.txt"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": "44"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "voice/attack_21.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/001/sword_trust_00.wav"
+    },
+    {
+     "tick": 18,
+     "type": "sfx",
+     "param": "mercenary/028/arabian_asd_effect_01.wav"
+    },
+    {
+     "tick": 18,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": "spear_sd_action.txt"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "mercenary/034/nfl_effect_01.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": "spear_sd_action.txt"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 36,
+     "type": "vfx",
+     "param": "spear_sd_action.txt"
+    },
+    {
+     "tick": 36,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    },
+    {
+     "tick": 39,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 42,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/spear_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

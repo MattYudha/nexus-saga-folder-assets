@@ -1,0 +1,168 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "142",
+  "assetKey": "hero/142-magic-swordman",
+  "roleReason": "display_name contains 'magic'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 45
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/magicsword_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/magicsword_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_magicsword_cap.msh",
+    "map/resource/mesh/drop_magicsword_upper.msh",
+    "map/resource/mesh/drop_magicsword_weapon.msh",
+    "map/resource/mesh/magicsword_cap.msh",
+    "map/resource/mesh/magicsword_cloak.msh",
+    "map/resource/mesh/magicsword_hand.msh",
+    "map/resource/mesh/magicsword_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "grappler_ad_action.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "knight_wounded_weak03.ani",
+    "magicsword_ad_att_01.ani",
+    "magicsword_ad_att_02.ani",
+    "magicsword_ad_att_03.ani",
+    "magicsword_ad_delay.ani",
+    "magicsword_ad_end.ani",
+    "magicsword_as_action.ani",
+    "magicsword_as_delay.ani",
+    "magicsword_as_loop.ani",
+    "magicsword_asd_action.ani",
+    "magicsword_asd_delay.ani",
+    "magicsword_asd_end.ani",
+    "magicsword_asd_loop.ani",
+    "magicsword_branch_01.ani",
+    "magicsword_branch_02.ani",
+    "magicsword_branch_03.ani",
+    "magicsword_charge_att_01.ani",
+    "magicsword_charge_att_02.ani",
+    "magicsword_charge_att_03.ani",
+    "magicsword_charge_att_04.ani",
+    "magicsword_charge_att_05.ani",
+    "magicsword_charge_att_move.ani",
+    "magicsword_counter_att.ani",
+    "magicsword_dash_att_01.ani",
+    "magicsword_dash_att_02.ani",
+    "magicsword_dash_att_03.ani",
+    "magicsword_dash_branch_01.ani"
+   ],
+   "nAnimRefs": 71
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 144,
+ "name": "Magic SwordMan",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "magicsword_body01",
+ "mesh": "magicsword_body",
+ "controls": [
+  "J  142MS_SD",
+  "K  142MS_ASD"
+ ],
+ "gear": [
+  24200,
+  24201,
+  24202,
+  24203
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "142-skill1",
+   "kind": "melee",
+   "startup": 10,
+   "active": 20,
+   "recovery": 9,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "magicsword_sd_circle.txt"
+    },
+    {
+     "tick": 9,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/magicsword_sd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "142-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 6,
+   "recovery": 6,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 20,
+   "knockback": 2,
+   "launchUp": 5,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/004/staff_swing_00.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/magicsword_asd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

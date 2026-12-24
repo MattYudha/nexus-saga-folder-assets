@@ -1,0 +1,178 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "189",
+  "assetKey": "hero/189-predator",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 5,
+   "attributes": 39
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/jinrah_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/jinrah_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_jinrah_cap.msh",
+    "map/resource/mesh/drop_jinrah_upper.msh",
+    "map/resource/mesh/drop_jinrah_weapon.msh",
+    "map/resource/mesh/jinrah_cap.msh",
+    "map/resource/mesh/jinrah_hand.msh",
+    "map/resource/mesh/jinrah_weapon.msh",
+    "map/resource/mesh/none_phy.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "iljimae_as_end.ani",
+    "jinrah_ad_jump_action.ani",
+    "jinrah_ad_jump_delay.ani",
+    "jinrah_as_action.ani",
+    "jinrah_as_delay.ani",
+    "jinrah_asd_action.ani",
+    "jinrah_asd_delay.ani",
+    "jinrah_asd_end.ani",
+    "jinrah_asd_loop.ani",
+    "jinrah_att_dash.ani",
+    "jinrah_branch_01.ani",
+    "jinrah_branch_02.ani",
+    "jinrah_branch_03.ani",
+    "jinrah_branch_04.ani",
+    "jinrah_charge_att_01.ani",
+    "jinrah_charge_att_02.ani",
+    "jinrah_counter_att_01.ani",
+    "jinrah_dash_att_01.ani",
+    "jinrah_dash_att_02.ani",
+    "jinrah_dash_att_03.ani",
+    "jinrah_dash_branch_01.ani",
+    "jinrah_dash_branch_02.ani",
+    "jinrah_dash_branch_03.ani",
+    "jinrah_dash_charge_att_01.ani",
+    "jinrah_dash_run.ani",
+    "jinrah_defence.ani",
+    "jinrah_delay.ani",
+    "jinrah_gathering.ani",
+    "jinrah_jump_att_01.ani",
+    "jinrah_jump_att_02.ani"
+   ],
+   "nAnimRefs": 68
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 191,
+ "name": "Predator [189]",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "jinrah_body",
+ "mesh": "jinrah_body",
+ "controls": [
+  "J  189ES_AS",
+  "K  189MS_SD"
+ ],
+ "gear": [
+  28900,
+  28901,
+  28902,
+  28903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "189-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 24,
+   "recovery": 12,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 24,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 24,
+     "type": "sfx",
+     "param": "equip/211074/predator_start.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/predator_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "AS",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "189-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 2,
+   "recovery": 1,
+   "cooldown": 38,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 10,
+   "knockback": 8,
+   "launchUp": 6,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 4,
+     "type": "sfx",
+     "param": "mercenary/033/samurai_swing_01.wav"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "jinrah_sd_action.txt"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/jinrah_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

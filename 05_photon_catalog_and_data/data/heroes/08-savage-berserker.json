@@ -1,0 +1,263 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "006",
+  "assetKey": "hero/006-savage-berserker",
+  "roleReason": "display_name contains 'berserker'",
+  "reachBand": "close",
+  "counts": {
+   "items": 4,
+   "skills": 16,
+   "attributes": 31
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/savage_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/savage_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_savage_helmet.msh",
+    "map/resource/mesh/drop_savage_horn.msh",
+    "map/resource/mesh/drop_savage_sword.msh",
+    "map/resource/mesh/drop_savage_upper.msh",
+    "map/resource/mesh/horn.msh",
+    "map/resource/mesh/savage_helmet.msh",
+    "map/resource/mesh/savage_sword.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "savage_giant.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "catch_standstun_02.ani",
+    "fire_as2_action.ani",
+    "fire_as2_delay.ani",
+    "knight_dash_run.ani",
+    "public_change_pose.ani",
+    "public_downstun_01_bk.ani",
+    "public_downstun_01_fr.ani",
+    "public_jump_end.ani",
+    "public_standstun_02.ani",
+    "public_wound_04_action.ani",
+    "savage_armor_special_action.ani",
+    "savage_armor_special_delay.ani",
+    "savage_branch_01.ani",
+    "savage_branch_02.ani",
+    "savage_branch_03.ani",
+    "savage_cap_special_action.ani",
+    "savage_cap_special_delay.ani",
+    "savage_charge_attack01.ani",
+    "savage_charge_attack02.ani",
+    "savage_charge_attack03.ani",
+    "savage_dash_attack_01.ani",
+    "savage_dash_branch.ani",
+    "savage_dash_ex_attack_01.ani",
+    "savage_defense.ani",
+    "savage_defense_critical_wounded.ani",
+    "savage_defense_normal_wounded.ani",
+    "savage_delay.ani",
+    "savage_horn_special_delay.ani",
+    "savage_horn_special_end.ani",
+    "savage_horn_special_loop.ani"
+   ],
+   "nAnimRefs": 56
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 8,
+ "name": "Savage Berserker",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / close",
+ "portrait": "savage_body",
+ "mesh": "savage_body",
+ "controls": [
+  "J  ShockWave",
+  "K  Giant"
+ ],
+ "gear": [
+  10600,
+  10601,
+  10602,
+  10603
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "006-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 1,
+   "recovery": 17,
+   "cooldown": 32,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 72,
+   "knockback": 2,
+   "launchUp": 19,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 11,
+     "type": "trail",
+     "param": "savage_2.dds add 60 80 weapon 300 true"
+    },
+    {
+     "tick": 11,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "expression",
+     "param": "attack_face.dds 700 all"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "voice/attack_23.wav"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/006/sword_swing_02.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "savage_charge_attack_01.txt"
+    },
+    {
+     "tick": 13,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": "00bigsword_exp02.txt"
+    },
+    {
+     "tick": 14,
+     "type": "vfx",
+     "param": "11"
+    },
+    {
+     "tick": 14,
+     "type": "sfx",
+     "param": "mercenary/006/sd_effect_00.wav"
+    },
+    {
+     "tick": 15,
+     "type": "trail",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/savage_special_attack_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "006-skill2",
+   "kind": "melee",
+   "startup": 20,
+   "active": 39,
+   "recovery": 19,
+   "cooldown": 36,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "sp2_knock_down_dust.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "4"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 1200 all"
+    },
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/006/asd_voice_01.wav"
+    },
+    {
+     "tick": 48,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 77,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/savage_armor_special_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

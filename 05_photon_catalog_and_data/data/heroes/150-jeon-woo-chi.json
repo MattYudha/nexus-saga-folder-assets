@@ -1,0 +1,233 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "148",
+  "assetKey": "hero/148-jeon-woo-chi",
+  "roleReason": "weapon 'Sorcery Staff' contains 'staff'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 5,
+   "attributes": 51
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/woochi_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/woochi_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_woochi_cap.msh",
+    "map/resource/mesh/drop_woochi_cloak.msh",
+    "map/resource/mesh/drop_woochi_upper.msh",
+    "map/resource/mesh/drop_woochi_weapon.msh",
+    "map/resource/mesh/woochi_cap.msh",
+    "map/resource/mesh/woochi_cloak.msh",
+    "map/resource/mesh/woochi_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "army_wounded_weak.ani",
+    "award_motion_bad_01.ani",
+    "catch_standstun_01.ani",
+    "guanyu_wounded_weak.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "pirate_as_action.ani",
+    "pirate_as_att.ani",
+    "pirate_as_delay.ani",
+    "pirate_as_hold.ani",
+    "pirate_as_loop.ani",
+    "public_change_pose.ani",
+    "public_standstun_01.ani",
+    "public_wound_03_action.ani",
+    "public_wound_05_action.ani",
+    "public_wound_06_action.ani",
+    "samurai_asd_stun.ani",
+    "shadowranger_double_jump_bk.ani",
+    "shadowranger_double_jump_fr.ani",
+    "shadowranger_double_jump_lt.ani",
+    "shadowranger_double_jump_rt.ani",
+    "win_motion_01.ani",
+    "woochi_ad_action.ani",
+    "woochi_ad_delay.ani",
+    "woochi_ad_end.ani",
+    "woochi_ad_loop.ani",
+    "woochi_as_action.ani",
+    "woochi_as_delay.ani",
+    "woochi_asd_att_01.ani",
+    "woochi_asd_att_02.ani",
+    "woochi_asd_att_03.ani",
+    "woochi_asd_att_04.ani"
+   ],
+   "nAnimRefs": 77
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 150,
+ "name": "Jeon Woo-Chi",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "woochi_body",
+ "mesh": "woochi_body",
+ "controls": [
+  "J  148MS_SD",
+  "K  148MS_ASD"
+ ],
+ "gear": [
+  24800,
+  24801,
+  24802,
+  24803
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "148-skill1",
+   "kind": "melee",
+   "startup": 12,
+   "active": 18,
+   "recovery": 18,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 32,
+   "knockback": 8,
+   "launchUp": 1,
+   "hitStun": 8,
+   "hitPause": 8,
+   "range": 4.5,
+   "events": [
+    {
+     "tick": 2,
+     "type": "vfx",
+     "param": "r_weapon 1.75 2.1 1.75 175"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": "woochi_sd_att_01_01.txt"
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/064/064_stick_swing_01.wav"
+    },
+    {
+     "tick": 15,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 22,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "r_weapon"
+    },
+    {
+     "tick": 27,
+     "type": "vfx",
+     "param": "woochi_sd_att_01_02.txt"
+    },
+    {
+     "tick": 27,
+     "type": "sfx",
+     "param": "mercenary/064/064_stick_swing_01.wav"
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 30,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/woochi_sd_att_01.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "148-skill2",
+   "kind": "melee",
+   "startup": 18,
+   "active": 10,
+   "recovery": 11,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 32,
+   "knockback": 2,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 3,
+     "type": "sfx",
+     "param": "mercenary/000/movement_00_2.wav"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "sfx",
+     "param": "mercenary/000/hand_swing_01.wav"
+    },
+    {
+     "tick": 14,
+     "type": "hitstop",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/woochi_asd_att_01.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

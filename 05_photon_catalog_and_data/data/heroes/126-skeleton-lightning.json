@@ -1,0 +1,190 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "124",
+  "assetKey": "hero/124-skeleton-lightning",
+  "roleReason": "display_name contains 'lightning'",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 5,
+   "skills": 3,
+   "attributes": 37
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/thunderbird_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/thunderbird_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_thunderbird_cap.msh",
+    "map/resource/mesh/drop_thunderbird_cloak.msh",
+    "map/resource/mesh/drop_thunderbird_upper.msh",
+    "map/resource/mesh/drop_thunderbird_weapon.msh",
+    "map/resource/mesh/thunderbird_cap.msh",
+    "map/resource/mesh/thunderbird_cloak.msh",
+    "map/resource/mesh/thunderbird_hand.msh",
+    "map/resource/mesh/thunderbird_weapon.msh",
+    "map/resource/mesh/thunderbirdobject_weapon.msh"
+   ],
+   "nMeshes": 10,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "award_motion_bad_01.ani",
+    "catch_downstun_01.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "lightning_stun_01.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "public_wound_01_down_bk.ani",
+    "public_wound_01_down_fr.ani",
+    "public_wound_03_action.ani",
+    "public_wound_04_action.ani",
+    "rachel_stun_02.ani",
+    "samurai_asd_stun.ani",
+    "savage_wounded_weak.ani",
+    "savage_wounded_weak02.ani",
+    "thunderbird_as_action.ani",
+    "thunderbird_as_delay.ani",
+    "thunderbird_branch_01.ani",
+    "thunderbird_branch_02.ani",
+    "thunderbird_charge_att.ani",
+    "thunderbird_charge_branch_01.ani",
+    "thunderbird_charge_dash_run.ani",
+    "thunderbird_charge_delay.ani",
+    "thunderbird_charge_ex_att.ani",
+    "thunderbird_charge_float.ani",
+    "thunderbird_charge_jump_att.ani",
+    "thunderbird_charge_jump_ex_att.ani",
+    "thunderbird_charge_jumpping.ani",
+    "thunderbird_charge_move_bk.ani",
+    "thunderbird_charge_move_fr.ani",
+    "thunderbird_charge_move_lt.ani"
+   ],
+   "nAnimRefs": 63
+  },
+  "nameSource": "display_name"
+ },
+ "heroId": 126,
+ "name": "Skeleton Lightning",
+ "archetype": "Bruiser",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Bruiser / mid-or-unknown",
+ "portrait": "thunderbird_body",
+ "mesh": "thunderbird_body",
+ "controls": [
+  "J  124MS_SD",
+  "K  124MS_AS"
+ ],
+ "gear": [
+  22400,
+  22401,
+  22402,
+  22403
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 5.0,
+  "attackRange2": 7.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "124-skill1",
+   "kind": "melee",
+   "startup": 9,
+   "active": 16,
+   "recovery": 17,
+   "cooldown": 42,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 40,
+   "knockback": 6,
+   "launchUp": 15,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 3.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "eff_thunderbird_sd_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "thunderbird_weapon"
+    },
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "thunderbirdobject_weapon"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/311032/action.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/thunderbird_sd_action.ani",
+    "timingSource": "INFERRED(pre_delay + 50/50 split)",
+    "skillSlot": "SD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "124-skill3",
+   "kind": "melee",
+   "startup": 8,
+   "active": 15,
+   "recovery": 7,
+   "cooldown": 48,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "thunderbird_as_action.txt"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/024/ad_effect_01.wav"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/311097/demigod_as_action.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/thunderbird_as_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "AS",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "_note": "DIBUAT tools/emit_ls_hero_data.py dari korpus REA (C:\\Users\\US3R\\rea-work/parsed/catalog) — jangan edit manual.",
+ "_ls": {
+  "sourceId": "149",
+  "assetKey": "hero/149-normal",
+  "roleReason": "default: no role signal in name/weapon/sub_type/skills/move_range",
+  "reachBand": "mid-or-unknown",
+  "counts": {
+   "items": 4,
+   "skills": 6,
+   "attributes": 32
+  },
+  "assembly": {
+   "bodyMesh": "map/resource/mesh/sawang_body.msh",
+   "bodyMeshes": [
+    "map/resource/mesh/sawang_body.msh"
+   ],
+   "gearMeshes": [
+    "map/resource/mesh/drop_sawang_cap.msh",
+    "map/resource/mesh/drop_sawang_cloak.msh",
+    "map/resource/mesh/drop_sawang_upper.msh",
+    "map/resource/mesh/drop_sawang_weapon.msh",
+    "map/resource/mesh/none_phy.msh",
+    "map/resource/mesh/sawang_cap.msh",
+    "map/resource/mesh/sawang_weapon.msh"
+   ],
+   "nMeshes": 8,
+   "skeletonCandidates": [
+    "human_man.skl"
+   ],
+   "baseModelFiles": [
+    "animodel/sp2_human_man.txt",
+    "animodel/sp2_human_woman.txt"
+   ],
+   "baseModelReason": "sp2_char.ini punya hanya 6 [characterN] (2 model berbeda, semua race HUMAN) dan config mercenary tidak pernah menyebut [characterN] -> tautan hero->base model = UNKNOWN",
+   "animClips": [
+    "blaze_ad_action.ani",
+    "blaze_ad_delay.ani",
+    "gourde_as_action.ani",
+    "gourde_as_delay.ani",
+    "gourde_as_loop.ani",
+    "knight_wounded_weak.ani",
+    "knight_wounded_weak02.ani",
+    "kumiho_dash_branch.ani",
+    "kumiho_jump_branch.ani",
+    "nangin_wounded_fr.ani",
+    "public_change_pose.ani",
+    "public_defense_critical_wounded.ani",
+    "public_defense_normal_wounded.ani",
+    "ranger_asd_loop.ani",
+    "sawang_ad_action.ani",
+    "sawang_ad_att_01.ani",
+    "sawang_ad_att_03.ani",
+    "sawang_ad_delay.ani",
+    "sawang_ad_loop.ani",
+    "sawang_ad_stun.ani",
+    "sawang_ad_wound.ani",
+    "sawang_as_action.ani",
+    "sawang_as_delay.ani",
+    "sawang_as_end.ani",
+    "sawang_as_grap.ani",
+    "sawang_as_loop.ani",
+    "sawang_asd_action.ani",
+    "sawang_asd_delay.ani",
+    "sawang_branch_01.ani",
+    "sawang_branch_02.ani",
+    "sawang_branch_03.ani",
+    "sawang_branch_04.ani"
+   ],
+   "nAnimRefs": 73
+  },
+  "nameSource": "bodyMesh"
+ },
+ "heroId": 151,
+ "name": "Sawang",
+ "archetype": "Brawler",
+ "starter": false,
+ "price": "hero_std",
+ "rotationFree": false,
+ "releaseSeason": 1,
+ "tagline": "Brawler / mid-or-unknown",
+ "portrait": "sawang_body01",
+ "mesh": "sawang_body",
+ "controls": [
+  "J  149MS_SD",
+  "K  149MS_ASD"
+ ],
+ "gear": [
+  24900,
+  24901,
+  24902,
+  24903
+ ],
+ "ai": {
+  "style": "melee",
+  "retreatRange2": 0,
+  "advanceRange2": 2.0,
+  "attackRange2": 4.0,
+  "attackInterval": 90
+ },
+ "moves": {
+  "attack": {
+   "moveId": "149-skill1",
+   "kind": "melee",
+   "startup": 6,
+   "active": 6,
+   "recovery": 18,
+   "cooldown": 40,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": false,
+   "damage": 1,
+   "knockback": 16,
+   "launchUp": 1,
+   "hitStun": 4,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "mercenary/038/lich_effect_01.wav"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "sawang_sd_ready.txt"
+    },
+    {
+     "tick": 3,
+     "type": "vfx",
+     "param": "l_hand 1.5 1.5 1.5 50"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "l_hand"
+    },
+    {
+     "tick": 6,
+     "type": "vfx",
+     "param": "sawang_sd_action.txt"
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 12,
+     "type": "vfx",
+     "param": ""
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/sawang_sd_action.ani",
+    "timingSource": "OBSERVED",
+    "skillSlot": "800. 사왕",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  },
+  "skill": {
+   "moveId": "149-skill2",
+   "kind": "melee",
+   "startup": 20,
+   "active": 39,
+   "recovery": 19,
+   "cooldown": 44,
+   "groundOnly": true,
+   "allowedInCritical": true,
+   "isSkill": true,
+   "damage": 1,
+   "knockback": 1,
+   "launchUp": 1,
+   "hitStun": 1,
+   "hitPause": 8,
+   "range": 1.0,
+   "events": [
+    {
+     "tick": 0,
+     "type": "vfx",
+     "param": "4"
+    },
+    {
+     "tick": 0,
+     "type": "expression",
+     "param": "attack_face.dds 1200 all"
+    },
+    {
+     "tick": 0,
+     "type": "sfx",
+     "param": "equip/311001/as_effect_01.wav"
+    },
+    {
+     "tick": 7,
+     "type": "sfx",
+     "param": "mercenary/023/as_effect_04.wav"
+    },
+    {
+     "tick": 48,
+     "type": "hitstop",
+     "param": ""
+    },
+    {
+     "tick": 48,
+     "type": "vfx",
+     "param": ""
+    },
+    {
+     "tick": 77,
+     "type": "sfx",
+     "param": "mercenary/000/footstep_run.wav"
+    }
+   ],
+   "_ls": {
+    "source": "extracted/rs/resource/animation/sawang_asd_action.ani",
+    "timingSource": "INFERRED(25/50/25 split, no fire_* event)",
+    "skillSlot": "ASD",
+    "kindReason": "default: no projectile/lunge token"
+   }
+  }
+ }
+}
