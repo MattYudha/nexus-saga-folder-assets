@@ -36,6 +36,26 @@ memuat rig/animasi. Lihat bagian 4.
 
 ## 1. Isi paket
 
+> **Tersedia dua repo GitHub.** Paket ini **tidak** memuat korpus mentah. Rangka
+> (`.skl`), animasi (`.ani`) asli, tekstur `.dds`, mesh `.msh`, dan tabel `.ini`
+> ada di repo kedua:
+>
+> | Repo | Isi |
+> |---|---|
+> | `nexus-saga-folder-assets` (repo ini) | geometri `.glb/.gltf/.bin/.obj/.mtl`, tekstur `.png`, potret, katalog, tools, loader, dokumentasi |
+> | `nexus-animasi-dll` | korpus mentah: 485 `.skl`, 17.336 `.ani`, `.dds`, 13.055 `.msh`, 5.386 `.ini` — **86.243 berkas / 3,65 GB** |
+>
+> Cara pakai repo kedua ada di `README.md`-nya sendiri. Ringkasnya: arahkan
+> `LS_RESEARCH_PATH` ke sana, dan ganti nama `03_raw_rig_anim_tex` menjadi
+> `extracted` supaya cocok dengan yang dicari `NxAssetLoader`.
+>
+> **Peringatan yang berlaku di kedua repo:** animasi **belum bisa diputar**.
+> `NxGltfMesh.Result` membuang atribut `JOINTS_0`/`WEIGHTS_0` saat membaca glTF, dan
+> `SkeletonPath`/`AnimPaths` diisi tetapi tidak dipakai merender. Model tampil dalam
+> pose bind. Melihat bagian 0 di atas.
+
+
+
 | Folder | Berkas | Ukuran | Isi |
 |---|---|---|---|
 | `01_parsed_3d/export` | 64.256 | 1,51 GB | **12.851 mesh** korpus, masing-masing dalam 5 format berdampingan: `.glb` `.gltf` `.bin` `.obj` `.mtl` |
